@@ -381,8 +381,10 @@ function nudge() {
   const U = layers.get('flowX').arr, V = layers.get('flowY').arr, fw = F.fw, cfg = flowCfg;
   const wW = Math.max(0, P.currentCoolantWeight), wS = Math.max(0, P.currentSeedWeight), wD = Math.max(0, P.currentSedimentWeight);
   const grav = P.gravWater, ent = P.coolantEntrainment, mc = Math.max(.05, P.coolantMoveChance), step = EPS + .06;
-  let r = nudgeSeed, count = 0;
-  for (let y = 0; y < H; y++) {
+  // amortised: alternate row parity each tick (2× step probability); the gravity offset keeps entrained
+  // water suspended across the skipped tick because the core adds < EPS of fall speed in one tick
+  let r = nudgeSeed, count = 0; const par = ENV.tick & 1, sk = 2 * cfg.speedK / mc;
+  for (let y = par; y < H; y += 2) {
     const r0 = rowC[y], ry = rowF[y], base = r0 * fw, nb = fw > 1 && F.fh > 1 ? fw : 0;
     let i = y * W;
     for (let x = 0; x < W; x++, i++) {
@@ -403,8 +405,8 @@ function nudge() {
       // carries the magnitude (expected speed ≈ |flow|·speedK cells/tick)
       r ^= r << 13; r ^= r >>> 17; r ^= r << 5; const rx = (r >>> 0) / 4294967296;
       r ^= r << 13; r ^= r >>> 17; r ^= r << 5; const rv = (r >>> 0) / 4294967296;
-      const tx = rx < Math.abs(u) * cfg.speedK / mc ? (u < 0 ? -step : step) : 0;
-      const ty = rv < Math.abs(v) * cfg.speedK / mc ? (v < 0 ? -step : step) : 0;
+      const tx = rx < Math.abs(u) * sk ? (u < 0 ? -step : step) : 0;
+      const ty = rv < Math.abs(v) * sk ? (v < 0 ? -step : step) : 0;
       const gi = gravityField.length === N ? gravityAxes[gravityField[i]] : gravityAxes[0];
       const g = (t === WATER ? grav : P.gravSolid) * ent * follow;
       vx[i] += follow * (tx - vx[i]) - gi.gx * g;
@@ -465,7 +467,8 @@ function removeEmitter(id) { return emitters.delete(id); }
 
 // ---------- lifecycle ----------
 function resetState() {
-  sources.length = 0; emitters.clear(); job = null; jobIdx = 0; lastTick = {};
+  sources.length = 0; emitters.clear(); job = null; jobIdx = 0; lastTick = {}; scanRow = 0;
+  nudgeSeed = (ENV.hashSeed(ENV.seed, 'fields-nudge') | 1) >>> 0;
   lightCfg = {...DEF_LIGHT}; flowCfg = {...DEF_FLOW}; F.physical = false;
   for (const L of layers.values()) L.arr.fill(L.def.init);
   if (psi) { psi.fill(0); omega.fill(0); }
