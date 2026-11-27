@@ -6,12 +6,12 @@
 // in normalised units (0..1 unless stated). Updates are explicit, bounded and amortised:
 //   * masks (solid/ice/mineral/liquid fraction, region, gravity) are rebuilt by scanning a capped number of
 //     world rows per tick;
-//   * each diffusing field is a job (sources → Jacobi diffusion + upwind advection + relaxation) run every
+//   * each diffusing field is a job (sources → red/black diffusion + upwind advection + relaxation) run every
 //     `interval` ticks; every coefficient is clamped so each update is a convex combination (max principle:
 //     values can never leave [min,max], no NaN/Inf);
 //   * light is re-marched every few ticks from the scene light config (+ lamp emitters and occluders);
 //   * flow is a stream-function solve of buoyancy vorticity (warm rises against local gravity) plus scene
-//     circulation cells and jets, so it is divergence-free and no-flow at solid boundaries.
+//     circulation cells and jets, with attenuation at solid boundaries (illustrative, not a CFD solver).
 // Physical flow: only when a scene opts in (scene.env.flow === 'physical') the plasma-derived current is
 // suppressed for that tick (P.currentsOn temporarily 0) and liquids/seeds/surface sediment and critters are
 // nudged by this field instead, so LUT/palette edits never move scientific-mode currents.
@@ -26,7 +26,11 @@ const F = {
 };
 const layers = new Map();        // name -> {name, arr, def}
 const order = [];                // diffusing field names, in job order
-let scratch = new Float32Array(0);
+// Scene overrides are temporary; global definitions registered by peers survive unload.
+const overridden = new Map();
+const finite = (v, fallback) => Number.isFinite(v) ? v : fallback;
+const bound = (v, lo, hi, fallback = lo) => Math.min(hi, Math.max(lo, finite(v, fallback)));
+let nextCost = 0;
 // masks (coarse)
 let mSolid, mIce, mMin, mLiq, mOpen, mRegion, mGx, mGy, occl, psi, omega;
 let colC, colF, rowC, rowF;      // fine → coarse bilinear tables
@@ -44,12 +48,15 @@ let nudgeSeed = 1;
 // ---------- definitions ----------
 function define(name, d = {}) {
   const def = {init: 0, diffuse: 0, decay: 0, min: 0, max: 1, advect: true, leak: .1, ...d};
-  if (def.ambient === undefined) def.ambient = def.init;
+  def.min = finite(def.min, 0); def.max = Math.max(def.min, finite(def.max, 1));
+  def.init = bound(def.init, def.min, def.max); def.ambient = bound(def.ambient, def.min, def.max, def.init);
+  def.diffuse = bound(def.diffuse, 0, 1000); def.decay = bound(def.decay, 0, 1000); def.leak = bound(def.leak, 0, 1);
   const prev = layers.get(name);
   const L = prev || {name, arr: new Float32Array(F.fw * F.fh)};
   L.def = def; if (!prev) { L.arr.fill(def.init); layers.set(name, L); }
   const diffusing = !def.computed;
   if (diffusing && !order.includes(name)) order.push(name);
+  if (!diffusing && order.includes(name)) order.splice(order.indexOf(name), 1);
   return L.arr;
 }
 function stdFields() {
@@ -68,7 +75,7 @@ function alloc() {
   F.fw = Math.max(1, Math.ceil(W / cs)); F.fh = Math.max(1, Math.ceil(H / cs));
   const n = F.fw * F.fh;
   for (const L of layers.values()) { L.arr = new Float32Array(n); L.arr.fill(L.def.init); }
-  scratch = new Float32Array(n);
+
   mSolid = new Float32Array(n); mIce = new Float32Array(n); mMin = new Float32Array(n); mLiq = new Float32Array(n);
   mOpen = new Float32Array(n).fill(1); mRegion = new Uint8Array(n); mGx = new Int8Array(n); mGy = new Int8Array(n).fill(1);
   occl = new Float32Array(n); psi = new Float32Array(n); omega = new Float32Array(n);
@@ -116,7 +123,7 @@ function scanCoarseRow(cy) {
   }
 }
 function scanTick(full) {
-  const rows = full ? F.fh : Math.max(1, Math.floor(F.scanCap / Math.max(1, W * F.cs)));
+  const rows = full ? F.fh : Math.min(F.fh, Math.max(1, Math.floor(F.scanCap / (W * F.cs))));
   for (let r = 0; r < rows; r++) { scanCoarseRow(scanRow); scanRow = (scanRow + 1) % F.fh; }
   F.stats.scans += rows;
 }
@@ -124,23 +131,24 @@ function scanTick(full) {
 // ---------- region / containment ----------
 function contAt(r) { const R = ENV.regions[r]; return !!(R && R.policy && R.policy.containment); }
 function regionAllowed(srcRegion, strict, cellRegion) {
-  if (srcRegion < 0) return !contAt(cellRegion);
+  if (srcRegion < 0) return !strict && !contAt(cellRegion);
   if (cellRegion === srcRegion) return true;
   if (strict) return false;
   return !contAt(cellRegion) && !contAt(srcRegion);
 }
 function resolveRegion(r) {
   if (r === undefined || r === null || r === '') return -1;
-  if (typeof r === 'number') return r;
+  if (typeof r === 'number') return ENV.regions[r] ? r : -1;
   const k = ENV.regionById(r); return k;
 }
 
 // ---------- sources & sinks ----------
 function addSource(o) {
+  if (sources.length >= 256) throw new RangeError('field source limit');
   const src = {
     id: o.id || ('src' + srcSeq++), field: o.field || 'temp',
-    x: +o.x || 0, y: +o.y || 0, r: o.r ?? .04, rCells: o.rCells, rate: +o.rate || 0,
-    budget: o.budget ?? 50, spent: 0, region: resolveRegion(o.region), strict: o.region !== undefined && o.region !== null,
+    x: bound(o.x, 0, 1), y: bound(o.y, 0, 1), r: bound(o.r, 0, 1, .04), rCells: o.rCells == null ? null : bound(o.rCells, 1, Math.max(W,H)), rate: finite(o.rate, 0),
+    budget: bound(o.budget, 0, 1e9, 50), spent: 0, region: resolveRegion(o.region), strict: o.region !== undefined && o.region !== null,
     enabled: o.enabled ?? true, scale: o.scale ?? 1, cycle: o.cycle || null, lastDelta: 0, exhausted: false, cause: o.cause || null,
   };
   if (!layers.has(src.field)) define(src.field, {});
@@ -155,7 +163,7 @@ function srcScale(s) {
   if (s.cycle) { const {period = 20, duty = .5, phase = 0} = s.cycle; k *= ((((ENV.simTime / period + phase) % 1) + 1) % 1) < duty ? 1 : 0; }
   return k;
 }
-function applySources(name, arr, def, dt) {
+function* applySources(name, arr, def, dt) {
   const fw = F.fw, fh = F.fh, cs = F.cs;
   for (const s of sources) {
     if (s.field !== name) continue;
@@ -166,9 +174,12 @@ function applySources(name, arr, def, dt) {
     const rc = srcRadiusCells(s), rr = rc / cs, gx = (px + .5) / cs - .5, gy = (py + .5) / cs - .5;
     const x0 = Math.max(0, Math.floor(gx - rr)), x1 = Math.min(fw - 1, Math.ceil(gx + rr));
     const y0 = Math.max(0, Math.floor(gy - rr)), y1 = Math.min(fh - 1, Math.ceil(gy + rr));
-    const amt = s.rate * k * dt, left = s.budget - s.spent;
-    let total = 0;
-    for (let cy = y0; cy <= y1; cy++) for (let cx = x0; cx <= x1; cx++) {
+    for (let cy = y0; cy <= y1; cy++) {
+      yield x1 - x0 + 1;
+      if (!s.enabled || s.exhausted || !sources.includes(s)) break;
+      const amt = s.rate * srcScale(s) * dt, left = s.budget - s.spent;
+      let total = 0;
+      for (let cx = x0; cx <= x1; cx++) {
       const d = Math.hypot(cx - gx, cy - gy); if (d > rr + .5) continue;
       const c = cx + cy * fw;
       if (!regionAllowed(s.region, s.strict, mRegion[c])) continue;
@@ -179,56 +190,50 @@ function applySources(name, arr, def, dt) {
       if (!delta) continue;
       arr[c] += delta; total += delta;
     }
-    s.spent += Math.abs(total); s.lastDelta = total;
+    s.spent += Math.abs(total); s.lastDelta += total;
     if (s.spent >= s.budget - 1e-9) s.exhausted = true;
     if (total) ENV.account('field.' + name, total, s.cause || ('src:' + s.id));
+    }
   }
 }
 
-// ---------- field job: Jacobi diffusion + upwind advection + relaxation, convex by construction ----------
-function startFieldJob(name) {
-  const L = layers.get(name), def = L.def, now = ENV.simTime;
-  const last = lastTick[name] ?? (now - F.intervals.field / Math.max(1, P.simHz));
-  const dt = Math.min(.5, Math.max(0, now - last)); lastTick[name] = now;
-  applySources(name, L.arr, def, dt);
-  scratch.set(L.arr);
-  const hz = Math.max(1, P.simHz);
-  return {kind: 'field', name, L, def, dt, row: 0,
-    a: Math.min(.175, def.diffuse * dt / (F.cs * F.cs)),
-    cf: def.advect ? hz * dt / F.cs : 0,
-    relax: 1 - Math.exp(-def.decay * dt),
-    ice: def.ice ? Math.min(1, def.ice.rate * dt) : 0, iceT: def.ice ? def.ice.temp : 0,
-    leach: def.leach ? def.leach * dt : 0};
-}
-function runFieldRows(j, rows) {
-  const fw = F.fw, fh = F.fh, src = scratch, dst = j.L.arr, def = j.def, a = j.a, cf = j.cf, leak = def.leak;
-  const fx = layers.get('flowX').arr, fy = layers.get('flowY').arr, amb = def.ambient, relax = j.relax, lo = def.min, hi = def.max;
-  const y1 = Math.min(fh, j.row + rows);
-  for (let cy = j.row; cy < y1; cy++) {
-    for (let cx = 0, c = cy * fw; cx < fw; cx++, c++) {
-      const v = src[c], ci = Math.max(mOpen[c], leak), rc = mRegion[c], cc = contAt(rc);
-      let wsum = 0, acc = 0;
-      // 4-neighbour exchange; solid cells insulate (min conduction), containment boundaries are no-flux
-      if (cx > 0) { const n = c - 1; if (!(mRegion[n] !== rc && (cc || contAt(mRegion[n])))) { const w = a * Math.min(ci, Math.max(mOpen[n], leak)); wsum += w; acc += w * src[n]; } }
-      if (cx < fw - 1) { const n = c + 1; if (!(mRegion[n] !== rc && (cc || contAt(mRegion[n])))) { const w = a * Math.min(ci, Math.max(mOpen[n], leak)); wsum += w; acc += w * src[n]; } }
-      if (cy > 0) { const n = c - fw; if (!(mRegion[n] !== rc && (cc || contAt(mRegion[n])))) { const w = a * Math.min(ci, Math.max(mOpen[n], leak)); wsum += w; acc += w * src[n]; } }
-      if (cy < fh - 1) { const n = c + fw; if (!(mRegion[n] !== rc && (cc || contAt(mRegion[n])))) { const w = a * Math.min(ci, Math.max(mOpen[n], leak)); wsum += w; acc += w * src[n]; } }
-      if (cf) {
-        // first-order upwind; courant clamped to .15 per axis
-        const u = fx[c], w2 = fy[c];
-        if (u > 0 && cx > 0) { const k = Math.min(.15, u * cf) * mOpen[c]; wsum += k; acc += k * src[c - 1]; }
-        else if (u < 0 && cx < fw - 1) { const k = Math.min(.15, -u * cf) * mOpen[c]; wsum += k; acc += k * src[c + 1]; }
-        if (w2 > 0 && cy > 0) { const k = Math.min(.15, w2 * cf) * mOpen[c]; wsum += k; acc += k * src[c - fw]; }
-        else if (w2 < 0 && cy < fh - 1) { const k = Math.min(.15, -w2 * cf) * mOpen[c]; wsum += k; acc += k * src[c + fw]; }
+// ---------- field job: red/black diffusion + upwind advection + relaxation, convex by construction ----------
+// Each pass updates one checkerboard colour in place. All neighbours are the other
+// colour, and signed source writes by peer modules aren't lost to a stale snapshot.
+function* fieldJob(name) {
+  const {arr, def} = layers.get(name), fw = F.fw, fh = F.fh;
+  const dt = elapsed(name, F.intervals.field), hz = Math.max(1, P.simHz);
+  yield* applySources(name, arr, def, dt);
+  const a = Math.min(.175, def.diffuse * dt / (F.cs * F.cs));
+  const cf = def.advect ? hz * dt / F.cs : 0, relax = 1 - Math.exp(-def.decay * dt);
+  const fx = layers.get('flowX').arr, fy = layers.get('flowY').arr;
+  // In diffusion a<=.175; in upwind transport at most .15 on each of two
+  // faces. Combined weights <=1, independent of simHz and scheduling lag.
+  for (let parity = 0; parity < 2; parity++) for (let y = 0; y < fh; y++) {
+    yield Math.ceil(fw / 2);
+    for (let x = (y + parity) & 1, c = x + y*fw; x < fw; x += 2, c += 2) {
+      const v = arr[c], ci = Math.max(mOpen[c], def.leak), rc = mRegion[c];
+      const u = fx[c] * cf, w = fy[c] * cf;
+      let nv = v;
+      for (let face = 0; face < 4; face++) {
+        if (face === 0 ? !x : face === 1 ? x+1 === fw : face === 2 ? !y : y+1 === fh) continue;
+        const n = c + (face === 0 ? -1 : face === 1 ? 1 : face === 2 ? -fw : fw);
+        if (rc !== mRegion[n] && (contAt(rc) || contAt(mRegion[n]))) continue;
+        const drift = face === 0 ? u : face === 1 ? -u : face === 2 ? w : -w;
+        const k = a * Math.min(ci, Math.max(mOpen[n], def.leak)) +
+          Math.min(.15, Math.max(0, drift)) * Math.min(mOpen[c], mOpen[n]);
+        nv += k * (arr[n] - v);
       }
-      let nv = v * (1 - wsum) + acc;
-      nv += (amb - nv) * relax;
-      if (j.ice && mIce[c] > 0) nv += (j.iceT - nv) * Math.min(1, j.ice * mIce[c] * 4);
-      if (j.leach && mMin[c] > 0) nv += (hi - nv) * Math.min(1, j.leach * mMin[c]);
-      dst[c] = nv !== nv ? amb : nv < lo ? lo : nv > hi ? hi : nv;
+      nv += (def.ambient - nv) * relax;
+      if (def.ice && mIce[c]) nv += (def.ice.temp - nv) * bound(def.ice.rate * dt * mIce[c] * 4, 0, 1);
+      if (def.leach && mMin[c]) nv += (def.max - nv) * bound(def.leach * dt * mMin[c], 0, 1);
+      arr[c] = bound(nv, def.min, def.max, def.ambient);
     }
   }
-  const done = y1 - j.row; j.row = y1; return done;
+}
+function elapsed(name, interval) {
+  const now = ENV.simTime, last = lastTick[name] ?? (now - interval / Math.max(1, P.simHz));
+  lastTick[name] = now; return bound(now - last, 0, .5);
 }
 
 // ---------- light ----------
