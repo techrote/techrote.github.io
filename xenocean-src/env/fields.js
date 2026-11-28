@@ -26,11 +26,8 @@ const F = {
 };
 const layers = new Map();        // name -> {name, arr, def}
 const order = [];                // diffusing field names, in job order
-// Scene overrides are temporary; global definitions registered by peers survive unload.
-const overridden = new Map();
 const finite = (v, fallback) => Number.isFinite(v) ? v : fallback;
 const bound = (v, lo, hi, fallback = lo) => Math.min(hi, Math.max(lo, finite(v, fallback)));
-let nextCost = 0;
 // masks (coarse)
 let mSolid, mIce, mMin, mLiq, mOpen, mRegion, mGx, mGy, occl, psi, omega;
 let colC, colF, rowC, rowF;      // fine → coarse bilinear tables
@@ -371,11 +368,17 @@ function tickFields() {
       lastTick[key] = tick;
       if (name === 'light') { lightRun(); budget -= n * 2; jobIdx++; F.stats.jobs++; continue; }
       if (name === 'flow') { flowRun(); budget -= n * (2 + flowCfg.iters); jobIdx++; F.stats.jobs++; continue; }
-      job = startFieldJob(name); F.stats.jobs++;
+      const iter = fieldJob(name);
+      job = {iter, next: iter.next()}; F.stats.jobs++;
     }
-    const rows = Math.max(1, Math.floor(budget / F.fw));
-    budget -= runFieldRows(job, rows) * F.fw;
-    if (job.row >= F.fh) { job = null; jobIdx++; }
+    // The generator yields the cost BEFORE touching a row. Retain the pending
+    // yield across ticks; resuming executes that row and stops before the next.
+    while (!job.next.done && job.next.value <= budget) {
+      budget -= job.next.value;
+      job.next = job.iter.next();
+    }
+    if (job.next.done) { job = null; jobIdx++; }
+    else break;
   }
   F.stats.work = F.workCap - budget;
 }
