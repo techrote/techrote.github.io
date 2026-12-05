@@ -105,9 +105,31 @@ try {
         initial:[...new Set(XO.crActors.map(c=>c.s.id))].sort()};
     });
     assert.deepEqual(witness,{scenes:24,batches:9,species:44,cove:true,defaultScene:'wf-eidolon-lake',initial:['wf-charc-eel','wf-mawfish','wf-norg']});
+    const gallery=await fishing.evaluate(()=>{
+      const E=XO.ENV,S=E.modules.scenes,M=E.modules.warframeHabitats;
+      XO.paused=true;XO.applyValues({autoFit:0,gridW:384,gridH:240,pbrOn:0});
+      const rows=[];
+      for(const b of M.batches){
+        const load=S.load(b.id,{seed:13579,locks:'override',silent:true});
+        if(!load.ok){rows.push({id:b.id,load});continue;}
+        const coverage=E.census()[XO.T.WATER]/XO.N;
+        const cast=XO.crActors.length,initial=[...new Set(XO.crActors.map(c=>c.s.id))].sort();
+        const expected=[...b.species].sort();
+        XO.paused=false;for(let t=0;t<120;t++)XO.step();XO.paused=true;XO.render();
+        rows.push({id:b.id,load,coverage,cast,initial,expected,behaviour:M.snapshot(),finite:XO.crActors.every(c=>Number.isFinite(c.x)&&Number.isFinite(c.y)),regional:XO.crActors.every(c=>b.species.includes(c.s.id))});
+      }
+      return {profiles:Object.keys(M.profiles).length,rows,panel:!!document.querySelector('#wf-behaviour-panel')};
+    });
+    assert.equal(gallery.profiles,44);assert.equal(gallery.rows.length,9);assert.equal(gallery.panel,true);
+    for(const row of gallery.rows){
+      assert.equal(row.load.ok,true,JSON.stringify(row));assert.deepEqual(row.initial,row.expected,row.id);
+      assert.ok(row.coverage>.40,row.id+' initial coolant coverage '+row.coverage);assert.ok(row.cast>row.initial.length,row.id+' initial shoals');
+      assert.ok(row.finite&&row.regional,row.id+' finite regional cast');
+      assert.ok(row.behaviour.steers>0&&row.behaviour.mixed>0&&row.behaviour.wakeEvents>0&&row.behaviour.liquidWrites>0&&row.behaviour.peakWrites<=512,row.id+' behaviour '+JSON.stringify(row.behaviour));
+    }
     assert.deepEqual(fishingErrors,[]);
   } finally {await fishing.close();}
-  console.log('PASS homepage, all five Xenocean tiles, v5 boot and 4 discrete hidden gallery entries');
+  console.log('PASS homepage, all five Xenocean tiles, v5 boot and nine social/liquid scene witnesses, plus 4 discrete hidden gallery entries');
 } finally {
   await browser.close();
   await new Promise(ok => server.close(ok));
