@@ -68,7 +68,15 @@ try {
   try {
     await page.goto(origin + '/', {waitUntil:'domcontentloaded'});
     const cards = await page.locator('article.card h3').allTextContents();
-    assert.equal(cards.length, 14);
+    assert.equal(cards.length, 21);
+    assert.deepEqual(cards.filter(t => /^Xenocean/.test(t)), [
+      'Xenocean / Xenoflora Lab', 'Xenocean v2 / Player Mode', 'Xenocean v3 / Worlds',
+      'Xenocean v4 / Critter Cove', 'Xenocean v5 / Fishing Worlds'
+    ]);
+    const fishing = page.locator('article.card').filter({has: page.locator('h3', {hasText: 'Xenocean v5 / Fishing Worlds'})});
+    assert.equal(await fishing.count(), 1);
+    assert.equal(await fishing.getByRole('link', {name:'OPEN'}).getAttribute('href'), 'xenocean-v5.html');
+    assert.equal((await page.request.get(origin + '/xenocean-v5.html')).status(), 200);
     assert.deepEqual(cards.filter(t => /Relay Moth/i.test(t)), ['Relay Moth Beta']);
     const flatcad = page.locator('article.card').filter({has: page.locator('h3', {hasText: 'flatCAD'})});
     assert.equal(await flatcad.count(), 1, 'flatCAD appears once in the original card layout');
@@ -83,7 +91,23 @@ try {
       assert.equal(response.status(), 200, 'Hidden gallery is reachable: ' + link.href);
     }
   } finally { await page.close(); }
-  console.log('PASS homepage beta-only cards and 4 discrete hidden gallery entries');
+  const fishing = await browser.newPage({viewport:{width:1280,height:800}});
+  const fishingErrors=[];
+  fishing.on('pageerror',e=>fishingErrors.push(e.message));
+  try {
+    await fishing.addInitScript(()=>{window.requestAnimationFrame=()=>0;});
+    await fishing.goto(origin + '/xenocean-v5.html', {waitUntil:'domcontentloaded'});
+    await fishing.waitForFunction(()=>globalThis.XO?.N>0 && XO.ENV.scene?.id==='wf-eidolon-lake',undefined,{timeout:30000});
+    const witness=await fishing.evaluate(()=>{
+      const E=XO.ENV,S=E.modules.scenes,M=E.modules.warframeHabitats;
+      return {scenes:S.list().length,batches:M.batches.length,species:M.species.length,
+        cove:!!S.get('aquatic-critter-cove'),defaultScene:E.scene.id,
+        initial:[...new Set(XO.crActors.map(c=>c.s.id))].sort()};
+    });
+    assert.deepEqual(witness,{scenes:24,batches:9,species:44,cove:true,defaultScene:'wf-eidolon-lake',initial:['wf-charc-eel','wf-mawfish','wf-norg']});
+    assert.deepEqual(fishingErrors,[]);
+  } finally {await fishing.close();}
+  console.log('PASS homepage, all five Xenocean tiles, v5 boot and 4 discrete hidden gallery entries');
 } finally {
   await browser.close();
   await new Promise(ok => server.close(ok));
