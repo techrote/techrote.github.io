@@ -1,0 +1,46 @@
+{
+  "topology":{"label":"Layout","tags":{
+    "side-spine":["Side spine","A continuous narrow mass or service spine along one edge.","side tower wall edge"],
+    "paired-masses":["Paired masses","Two unequal structures face each other across open space.","two banks split facing"],
+    "stacked-pockets":["Stacked pockets","Small rooms or chambers stacked in discrete footholds.","modules alcoves landings rooms"],
+    "hanging-mass":["Hanging mass","A major overhead mass is suspended, tethered or overhangs the playable space.","suspended overhang roof"],
+    "large-core":["Large core","A single broad coherent mass dominates the frame.","monolith single block"],
+    "ring-enclosure":["Ring enclosure","A circular or oval outer structure frames a usable interior or central void.","halo loop circular arch"],
+    "fragment-chain":["Fragment chain","Separate masses form a connected sequence.","stepping stones floating islands pods"],
+    "terraced-mass":["Terraced mass","Successive elevations are cut or built into one main mass.","steps terraces carved shelves"],
+    "honeycomb":["Honeycomb","A repeated cellular group of interconnected small cavities.","cellular pores pockets"],
+    "serpentine":["Serpentine","A broad curved S or spiral visibly organizes the composition.","winding spiral fold"]}},
+  "route":{"label":"Ways up","tags":{
+    "lift-column":["Lift column","A visually legible vertical lift, shaft or rail spine.","elevator hoist cable rail"],
+    "switchback":["Switchbacks","A series of turns gains elevation in a single connected climb.","zigzag stairs steps sloping ramp"],
+    "ledge-hop":["Ledge sequence","Discrete landing platforms stepping through open air; capability unverified.","jump islands flight footfall"],
+    "cross-links":["Cross-links","Placed bridges or ties visibly join major sides or levels.","bridges gangways crossings"],
+    "side-return":["Side return","A secondary line can be read apart from the main climb; continuity unverified.","alternate loop secondary path"],
+    "perimeter-ascent":["Perimeter ascent","Travel is implied around the edge of one open area.","ring outer route circuit"],
+    "tethered-crossing":["Tethered crossings","Cables or sinews organize spans between supports.","wire suspension rope tendons"]}},
+  "space":{"label":"Open space","tags":{
+    "central-void":["Central void","Large scene-defining emptiness lies near the vertical centreline.","middle shaft atrium"],
+    "side-void":["Side void","Open space is clearly biased toward one edge.","one sided open flank"],
+    "open-underneath":["Open underneath","Substantial air or vacuum is visible beneath a major feature.","underwing lower overhung gap"],
+    "canopy":["Overhead canopy","A roof, hull or membrane encloses the scene from above.","ceiling overhang enclosed"],
+    "exterior-exposure":["Exposed exterior","Open external environment sits right against spaces or connectors.","vacuum atmospheric outside"],
+    "interior-expanse":["Interior expanse","An open void sits within a coherent enclosing structure or body.","inside chamber enclosed hollow"]}},
+  "fabric":{"label":"Material","tags":{
+    "metal-framework":["Metal framework","Metal struts, trusses and gantry structure materially dominate.","steel scaffold rivets girders"],
+    "mechanical-plant":["Mechanical plant","Externalized hardware, cargo or processing apparatus defines the place.","factory foundry engine machinery"],
+    "exposed-rock":["Exposed rock","Bare geology forms much of the architecture or silhouette.","basalt stone asteroid mineral"],
+    "excavated-spaces":["Excavated spaces","Rooms were cut into or embedded within a solid mass.","carved rockcut cavities"],
+    "glazing":["Glazing","Transparent rooms, domes or communication windows are prominent.","windows glass transparent"],
+    "soft-membrane":["Soft membrane","Visibly organic, flexible tissue or wall sheaths.","flesh sinew bio organic tissue"],
+    "ribbed-structure":["Ribbed structure","Repeated ribs carry scale, whether technological or organic.","ribs skeletal arches girders"],
+    "luminous-flow":["Luminous flow","A continuous luminous current, channel or conduit is visible.","gold river stream energy fluid"],
+    "planted-pockets":["Planted pockets","Cultivated or naturally grouped plant-like masses occupy sheltered areas.","greenhouse trees gardens greenery"]}},
+  "mood":{"label":"Atmosphere","tags":{
+    "warm-refuges":["Warm refuges","Small sheltered pockets of warm light stand against a larger colder/darker field.","cozy shelter alcove warm task light"],
+    "workaday":["Workaday","Livable utility, repair or service environment rather than grand spectacle.","industrial services dock mundane"],
+    "monumental":["Monumental","Strong scale contrast between tiny human-size details and vast forms.","vast giant megastructure"],
+    "ceremonial":["Ceremonial","Celebratory or grand focal spaces with pronounced lighting.","ballroom party hall gala"],
+    "weathered":["Weathered","Patched, irregular or visibly aged surfaces and hardware.","worn patina grit repair"],
+    "otherworldly-light":["Otherworldly light","Unusual scenic color and lighting drive the atmosphere.","bioluminescence accretion violet uncanny"],
+    "scenic-window":["Scenic window","A distinctive background view anchors a clearly framed opening.","planet black hole backdrop vista exterior"]}}
+}

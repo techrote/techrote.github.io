@@ -1,0 +1,3272 @@
+{
+  "schema_version": 1,
+  "tag_vocabulary": {
+    "topology": {
+      "label": "Layout",
+      "tags": {
+        "side-spine": [
+          "Side spine",
+          "A continuous narrow mass or service spine along one edge.",
+          "side tower wall edge"
+        ],
+        "paired-masses": [
+          "Paired masses",
+          "Two unequal structures face each other across open space.",
+          "two banks split facing"
+        ],
+        "stacked-pockets": [
+          "Stacked pockets",
+          "Small rooms or chambers stacked in discrete footholds.",
+          "modules alcoves landings rooms"
+        ],
+        "hanging-mass": [
+          "Hanging mass",
+          "A major overhead mass is suspended, tethered or overhangs the playable space.",
+          "suspended overhang roof"
+        ],
+        "large-core": [
+          "Large core",
+          "A single broad coherent mass dominates the frame.",
+          "monolith single block"
+        ],
+        "ring-enclosure": [
+          "Ring enclosure",
+          "A circular or oval outer structure frames a usable interior or central void.",
+          "halo loop circular arch"
+        ],
+        "fragment-chain": [
+          "Fragment chain",
+          "Separate masses form a connected sequence.",
+          "stepping stones floating islands pods"
+        ],
+        "terraced-mass": [
+          "Terraced mass",
+          "Successive elevations are cut or built into one main mass.",
+          "steps terraces carved shelves"
+        ],
+        "honeycomb": [
+          "Honeycomb",
+          "A repeated cellular group of interconnected small cavities.",
+          "cellular pores pockets"
+        ],
+        "serpentine": [
+          "Serpentine",
+          "A broad curved S or spiral visibly organizes the composition.",
+          "winding spiral fold"
+        ]
+      }
+    },
+    "route": {
+      "label": "Ways up",
+      "tags": {
+        "lift-column": [
+          "Lift column",
+          "A visually legible vertical lift, shaft or rail spine.",
+          "elevator hoist cable rail"
+        ],
+        "switchback": [
+          "Switchbacks",
+          "A series of turns gains elevation in a single connected climb.",
+          "zigzag stairs steps sloping ramp"
+        ],
+        "ledge-hop": [
+          "Ledge sequence",
+          "Discrete landing platforms stepping through open air; capability unverified.",
+          "jump islands flight footfall"
+        ],
+        "cross-links": [
+          "Cross-links",
+          "Placed bridges or ties visibly join major sides or levels.",
+          "bridges gangways crossings"
+        ],
+        "side-return": [
+          "Side return",
+          "A secondary line can be read apart from the main climb; continuity unverified.",
+          "alternate loop secondary path"
+        ],
+        "perimeter-ascent": [
+          "Perimeter ascent",
+          "Travel is implied around the edge of one open area.",
+          "ring outer route circuit"
+        ],
+        "tethered-crossing": [
+          "Tethered crossings",
+          "Cables or sinews organize spans between supports.",
+          "wire suspension rope tendons"
+        ]
+      }
+    },
+    "space": {
+      "label": "Open space",
+      "tags": {
+        "central-void": [
+          "Central void",
+          "Large scene-defining emptiness lies near the vertical centreline.",
+          "middle shaft atrium"
+        ],
+        "side-void": [
+          "Side void",
+          "Open space is clearly biased toward one edge.",
+          "one sided open flank"
+        ],
+        "open-underneath": [
+          "Open underneath",
+          "Substantial air or vacuum is visible beneath a major feature.",
+          "underwing lower overhung gap"
+        ],
+        "canopy": [
+          "Overhead canopy",
+          "A roof, hull or membrane encloses the scene from above.",
+          "ceiling overhang enclosed"
+        ],
+        "exterior-exposure": [
+          "Exposed exterior",
+          "Open external environment sits right against spaces or connectors.",
+          "vacuum atmospheric outside"
+        ],
+        "interior-expanse": [
+          "Interior expanse",
+          "An open void sits within a coherent enclosing structure or body.",
+          "inside chamber enclosed hollow"
+        ]
+      }
+    },
+    "fabric": {
+      "label": "Material",
+      "tags": {
+        "metal-framework": [
+          "Metal framework",
+          "Metal struts, trusses and gantry structure materially dominate.",
+          "steel scaffold rivets girders"
+        ],
+        "mechanical-plant": [
+          "Mechanical plant",
+          "Externalized hardware, cargo or processing apparatus defines the place.",
+          "factory foundry engine machinery"
+        ],
+        "exposed-rock": [
+          "Exposed rock",
+          "Bare geology forms much of the architecture or silhouette.",
+          "basalt stone asteroid mineral"
+        ],
+        "excavated-spaces": [
+          "Excavated spaces",
+          "Rooms were cut into or embedded within a solid mass.",
+          "carved rockcut cavities"
+        ],
+        "glazing": [
+          "Glazing",
+          "Transparent rooms, domes or communication windows are prominent.",
+          "windows glass transparent"
+        ],
+        "soft-membrane": [
+          "Soft membrane",
+          "Visibly organic, flexible tissue or wall sheaths.",
+          "flesh sinew bio organic tissue"
+        ],
+        "ribbed-structure": [
+          "Ribbed structure",
+          "Repeated ribs carry scale, whether technological or organic.",
+          "ribs skeletal arches girders"
+        ],
+        "luminous-flow": [
+          "Luminous flow",
+          "A continuous luminous current, channel or conduit is visible.",
+          "gold river stream energy fluid"
+        ],
+        "planted-pockets": [
+          "Planted pockets",
+          "Cultivated or naturally grouped plant-like masses occupy sheltered areas.",
+          "greenhouse trees gardens greenery"
+        ]
+      }
+    },
+    "mood": {
+      "label": "Atmosphere",
+      "tags": {
+        "warm-refuges": [
+          "Warm refuges",
+          "Small sheltered pockets of warm light stand against a larger colder/darker field.",
+          "cozy shelter alcove warm task light"
+        ],
+        "workaday": [
+          "Workaday",
+          "Livable utility, repair or service environment rather than grand spectacle.",
+          "industrial services dock mundane"
+        ],
+        "monumental": [
+          "Monumental",
+          "Strong scale contrast between tiny human-size details and vast forms.",
+          "vast giant megastructure"
+        ],
+        "ceremonial": [
+          "Ceremonial",
+          "Celebratory or grand focal spaces with pronounced lighting.",
+          "ballroom party hall gala"
+        ],
+        "weathered": [
+          "Weathered",
+          "Patched, irregular or visibly aged surfaces and hardware.",
+          "worn patina grit repair"
+        ],
+        "otherworldly-light": [
+          "Otherworldly light",
+          "Unusual scenic color and lighting drive the atmosphere.",
+          "bioluminescence accretion violet uncanny"
+        ],
+        "scenic-window": [
+          "Scenic window",
+          "A distinctive background view anchors a clearly framed opening.",
+          "planet black hole backdrop vista exterior"
+        ]
+      }
+    }
+  },
+  "items": [
+    {
+      "id": "O01",
+      "title": "Shipyard Spine",
+      "theme": "Orbital",
+      "description": "A hull on the left and a service spine on the right frame the crane well.",
+      "facets": {
+        "topology": [
+          "paired-masses",
+          "side-spine"
+        ],
+        "route": [
+          "cross-links",
+          "lift-column"
+        ],
+        "space": [
+          "central-void",
+          "exterior-exposure"
+        ],
+        "fabric": [
+          "metal-framework",
+          "mechanical-plant",
+          "ribbed-structure"
+        ],
+        "mood": [
+          "workaday",
+          "monumental"
+        ]
+      },
+      "source": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/O01-study.webp",
+        "width": 411,
+        "height": 620
+      },
+      "refined": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/O01-refined.webp",
+        "width": 1020,
+        "height": 1541
+      },
+      "thumb": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/O01-thumb-refined.webp",
+        "width": 328,
+        "height": 496
+      },
+      "provenance": {
+        "original_png_sha256": "a8af22d276d6c3de781e5adf14f4053dc8ac34e306c65a45f328252db9ef5b5d",
+        "refined_png_sha256": "b53c715bc78851c4ea80033f0ecf6e417bfaf1be54dee6ceac8bf046bc5b90cd",
+        "tags_basis": "visual study; movement concepts not engine-tested"
+      }
+    },
+    {
+      "id": "O02",
+      "title": "Freight Falls",
+      "theme": "Orbital",
+      "description": "Staggered stacks and small lift stops look into a deep freight shaft.",
+      "facets": {
+        "topology": [
+          "side-spine",
+          "stacked-pockets"
+        ],
+        "route": [
+          "lift-column",
+          "cross-links"
+        ],
+        "space": [
+          "side-void",
+          "exterior-exposure"
+        ],
+        "fabric": [
+          "metal-framework",
+          "mechanical-plant"
+        ],
+        "mood": [
+          "workaday",
+          "warm-refuges"
+        ]
+      },
+      "source": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/O02-study.webp",
+        "width": 407,
+        "height": 620
+      },
+      "refined": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/O02-refined.webp",
+        "width": 1016,
+        "height": 1548
+      },
+      "thumb": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/O02-thumb-refined.webp",
+        "width": 326,
+        "height": 496
+      },
+      "provenance": {
+        "original_png_sha256": "dd5ad7b2deeb27f87a9cb780b6673460a24ac6637e35fdcf897a8e17ec127378",
+        "refined_png_sha256": "3cf1fca2df0d973d569c32df353d3479f12d5d80003b64f204878d8938c0ebe1",
+        "tags_basis": "visual study; movement concepts not engine-tested"
+      }
+    },
+    {
+      "id": "O03",
+      "title": "Champagne Halo",
+      "theme": "Orbital",
+      "description": "An open party ring frames a layered warm venue and broad orbital view.",
+      "facets": {
+        "topology": [
+          "ring-enclosure",
+          "stacked-pockets"
+        ],
+        "route": [
+          "perimeter-ascent",
+          "cross-links",
+          "switchback"
+        ],
+        "space": [
+          "central-void",
+          "exterior-exposure"
+        ],
+        "fabric": [
+          "glazing",
+          "planted-pockets",
+          "metal-framework"
+        ],
+        "mood": [
+          "ceremonial",
+          "scenic-window",
+          "warm-refuges"
+        ]
+      },
+      "source": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/O03-study.webp",
+        "width": 410,
+        "height": 620
+      },
+      "refined": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/O03-refined.webp",
+        "width": 1020,
+        "height": 1542
+      },
+      "thumb": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/O03-thumb-refined.webp",
+        "width": 328,
+        "height": 496
+      },
+      "provenance": {
+        "original_png_sha256": "000e96e5988e0061b5fdd0ce10db3a96e9d031646f3e0cf1b1f741196442d818",
+        "refined_png_sha256": "34004b040e2bee4e6fb31cee5553f17adf785fd1e6a3935e227579b6787fe4db",
+        "tags_basis": "visual study; movement concepts not engine-tested"
+      }
+    },
+    {
+      "id": "O04",
+      "title": "Keel Clinic",
+      "theme": "Orbital",
+      "description": "An overhead hull caps a switchback strung across small service stages.",
+      "facets": {
+        "topology": [
+          "hanging-mass",
+          "paired-masses"
+        ],
+        "route": [
+          "switchback",
+          "cross-links"
+        ],
+        "space": [
+          "canopy",
+          "open-underneath",
+          "exterior-exposure"
+        ],
+        "fabric": [
+          "metal-framework",
+          "mechanical-plant"
+        ],
+        "mood": [
+          "workaday",
+          "monumental",
+          "scenic-window"
+        ]
+      },
+      "source": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/O04-study.webp",
+        "width": 411,
+        "height": 620
+      },
+      "refined": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/O04-refined.webp",
+        "width": 1020,
+        "height": 1541
+      },
+      "thumb": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/O04-thumb-refined.webp",
+        "width": 328,
+        "height": 496
+      },
+      "provenance": {
+        "original_png_sha256": "2393ae6719c1a098280b8214445ba00d12e2728cf408ade81ba5fd381dda783f",
+        "refined_png_sha256": "10a1b161a3d92a1a27842f51c6f8625db58ad8de60f3b1f278cf391d0af246de",
+        "tags_basis": "visual study; movement concepts not engine-tested"
+      }
+    },
+    {
+      "id": "O05",
+      "title": "Customs Ladder",
+      "theme": "Orbital",
+      "description": "Glass chambers and lifting gear mark a route between hanging blocks.",
+      "facets": {
+        "topology": [
+          "fragment-chain",
+          "stacked-pockets"
+        ],
+        "route": [
+          "lift-column",
+          "cross-links",
+          "side-return"
+        ],
+        "space": [
+          "central-void",
+          "open-underneath"
+        ],
+        "fabric": [
+          "glazing",
+          "mechanical-plant",
+          "metal-framework"
+        ],
+        "mood": [
+          "workaday",
+          "warm-refuges"
+        ]
+      },
+      "source": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/O05-study.webp",
+        "width": 407,
+        "height": 620
+      },
+      "refined": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/O05-refined.webp",
+        "width": 1016,
+        "height": 1548
+      },
+      "thumb": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/O05-thumb-refined.webp",
+        "width": 326,
+        "height": 496
+      },
+      "provenance": {
+        "original_png_sha256": "0015f791db3bb2a9f92c7969855cc8edb1cd27f905203402d17611b0d42afc91",
+        "refined_png_sha256": "ee3843ff94c358c3156d2ea7a80dbb17f3c56caf3cc2777f4133b56226fa7437",
+        "tags_basis": "visual study; movement concepts not engine-tested"
+      }
+    },
+    {
+      "id": "O06",
+      "title": "Penthouse Transfer",
+      "theme": "Orbital",
+      "description": "Twin towers linked at unequal heights open above a ship hangar.",
+      "facets": {
+        "topology": [
+          "paired-masses",
+          "side-spine"
+        ],
+        "route": [
+          "lift-column",
+          "cross-links",
+          "side-return"
+        ],
+        "space": [
+          "central-void",
+          "exterior-exposure"
+        ],
+        "fabric": [
+          "glazing",
+          "planted-pockets",
+          "metal-framework"
+        ],
+        "mood": [
+          "monumental",
+          "scenic-window",
+          "warm-refuges"
+        ]
+      },
+      "source": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/O06-study.webp",
+        "width": 410,
+        "height": 620
+      },
+      "refined": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/O06-refined.webp",
+        "width": 1020,
+        "height": 1542
+      },
+      "thumb": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/O06-thumb-refined.webp",
+        "width": 328,
+        "height": 496
+      },
+      "provenance": {
+        "original_png_sha256": "bcabb3094b295c74ebc2ecccf2327502995480c4320fe39eb1ff8d5ab9ae6076",
+        "refined_png_sha256": "d760370171f87d2ecb4fd5f31914302c3168b2b2a132955a5ebc1b1c9efe9889",
+        "tags_basis": "visual study; movement concepts not engine-tested"
+      }
+    },
+    {
+      "id": "O07",
+      "title": "Fuel Basilica",
+      "theme": "Orbital",
+      "description": "Tall refuelling rig and hanging ship offset the open service well.",
+      "facets": {
+        "topology": [
+          "paired-masses",
+          "hanging-mass"
+        ],
+        "route": [
+          "lift-column",
+          "cross-links",
+          "tethered-crossing"
+        ],
+        "space": [
+          "central-void",
+          "open-underneath",
+          "exterior-exposure"
+        ],
+        "fabric": [
+          "metal-framework",
+          "mechanical-plant"
+        ],
+        "mood": [
+          "workaday",
+          "monumental"
+        ]
+      },
+      "source": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/O07-study.webp",
+        "width": 411,
+        "height": 565
+      },
+      "refined": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/O07-refined.webp",
+        "width": 1069,
+        "height": 1471
+      },
+      "thumb": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/O07-thumb-refined.webp",
+        "width": 328,
+        "height": 451
+      },
+      "provenance": {
+        "original_png_sha256": "b2e92c4dbd013ba00fcfec7560ac2b316972ab028eaca8075136f67edf5e0374",
+        "refined_png_sha256": "10e977a798283a61ecbec8776db4f5cf796cba5f7cde6dec6e0d2b3744cd1b22",
+        "tags_basis": "visual study; movement concepts not engine-tested"
+      }
+    },
+    {
+      "id": "O08",
+      "title": "Underdeck Ball",
+      "theme": "Orbital",
+      "description": "A ballroom anchors a climb past tiny salons to an observatory, under a service ship.",
+      "facets": {
+        "topology": [
+          "hanging-mass",
+          "terraced-mass",
+          "stacked-pockets"
+        ],
+        "route": [
+          "switchback",
+          "lift-column",
+          "side-return"
+        ],
+        "space": [
+          "side-void",
+          "canopy",
+          "exterior-exposure"
+        ],
+        "fabric": [
+          "glazing",
+          "planted-pockets",
+          "metal-framework"
+        ],
+        "mood": [
+          "ceremonial",
+          "warm-refuges",
+          "scenic-window"
+        ]
+      },
+      "source": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/O08-study.webp",
+        "width": 408,
+        "height": 565
+      },
+      "refined": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/O08-refined.webp",
+        "width": 1066,
+        "height": 1476
+      },
+      "thumb": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/O08-thumb-refined.webp",
+        "width": 328,
+        "height": 454
+      },
+      "provenance": {
+        "original_png_sha256": "73c65ce0f0c90d552c0b4f549ea9e8c9efb20b807543a8e421ad513ffaacbd26",
+        "refined_png_sha256": "37597388a5a3a1b5305c81f08529058a48ce23f8394b19750b0e86ef5162f111",
+        "tags_basis": "visual study; movement concepts not engine-tested"
+      }
+    },
+    {
+      "id": "O09",
+      "title": "Parcel Cathedral",
+      "theme": "Orbital",
+      "description": "Trusses and staggered freight terraces break up a tall open bay.",
+      "facets": {
+        "topology": [
+          "stacked-pockets",
+          "side-spine"
+        ],
+        "route": [
+          "switchback",
+          "cross-links",
+          "lift-column"
+        ],
+        "space": [
+          "central-void",
+          "exterior-exposure"
+        ],
+        "fabric": [
+          "metal-framework",
+          "mechanical-plant"
+        ],
+        "mood": [
+          "workaday",
+          "monumental"
+        ]
+      },
+      "source": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/O09-study.webp",
+        "width": 411,
+        "height": 565
+      },
+      "refined": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/O09-refined.webp",
+        "width": 1069,
+        "height": 1471
+      },
+      "thumb": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/O09-thumb-refined.webp",
+        "width": 328,
+        "height": 451
+      },
+      "provenance": {
+        "original_png_sha256": "67256e15c4f7924c8377bdb8576b3b4a886d7cc8b99225d483e88103087fa3a7",
+        "refined_png_sha256": "d18669e6af50c76856eda4b4ebbe60023ad2528856dd17652c6b766b8d0d4ed0",
+        "tags_basis": "visual study; movement concepts not engine-tested"
+      }
+    },
+    {
+      "id": "O10",
+      "title": "Crew Greenhouse",
+      "theme": "Orbital",
+      "description": "Cultivated pockets climb through the narrow internal hollow of a hull.",
+      "facets": {
+        "topology": [
+          "large-core",
+          "stacked-pockets"
+        ],
+        "route": [
+          "lift-column",
+          "cross-links",
+          "switchback"
+        ],
+        "space": [
+          "central-void",
+          "interior-expanse",
+          "canopy"
+        ],
+        "fabric": [
+          "planted-pockets",
+          "glazing",
+          "metal-framework"
+        ],
+        "mood": [
+          "warm-refuges",
+          "workaday"
+        ]
+      },
+      "source": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/O10-study.webp",
+        "width": 411,
+        "height": 674
+      },
+      "refined": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/O10-refined.webp",
+        "width": 979,
+        "height": 1606
+      },
+      "thumb": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/O10-thumb-refined.webp",
+        "width": 302,
+        "height": 496
+      },
+      "provenance": {
+        "original_png_sha256": "38a2590dc0420e91b79801ea8561052607c89425982d20be9b7c1d3cd3562a15",
+        "refined_png_sha256": "ef902dae26460e01bf68d9cdb3e035d8e960d350778009392e6861d4293523ad",
+        "tags_basis": "visual study; movement concepts not engine-tested"
+      }
+    },
+    {
+      "id": "O11",
+      "title": "Launch Wake",
+      "theme": "Orbital",
+      "description": "Tapered walls mark the edges of a mostly empty launch trench.",
+      "facets": {
+        "topology": [
+          "paired-masses",
+          "terraced-mass"
+        ],
+        "route": [
+          "ledge-hop",
+          "switchback"
+        ],
+        "space": [
+          "central-void",
+          "exterior-exposure"
+        ],
+        "fabric": [
+          "metal-framework",
+          "mechanical-plant"
+        ],
+        "mood": [
+          "monumental",
+          "otherworldly-light"
+        ]
+      },
+      "source": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/O11-study.webp",
+        "width": 408,
+        "height": 674
+      },
+      "refined": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/O11-refined.webp",
+        "width": 975,
+        "height": 1613
+      },
+      "thumb": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/O11-thumb-refined.webp",
+        "width": 300,
+        "height": 496
+      },
+      "provenance": {
+        "original_png_sha256": "64223a5d3445b43961a71349da2eff7c24e787894a43c8d7058169127a379092",
+        "refined_png_sha256": "92bb7b53b5f0f4f466c61dd4ac30022428606f77632d8a3475257bc44ec3d6ef",
+        "tags_basis": "visual study; movement concepts not engine-tested"
+      }
+    },
+    {
+      "id": "O12",
+      "title": "Gravity Exchange",
+      "theme": "Orbital",
+      "description": "Round pods and service legs rise into a crowded little dance deck.",
+      "facets": {
+        "topology": [
+          "side-spine",
+          "stacked-pockets"
+        ],
+        "route": [
+          "lift-column",
+          "cross-links",
+          "switchback"
+        ],
+        "space": [
+          "side-void",
+          "exterior-exposure"
+        ],
+        "fabric": [
+          "glazing",
+          "metal-framework",
+          "mechanical-plant"
+        ],
+        "mood": [
+          "ceremonial",
+          "warm-refuges"
+        ]
+      },
+      "source": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/O12-study.webp",
+        "width": 411,
+        "height": 674
+      },
+      "refined": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/O12-refined.webp",
+        "width": 979,
+        "height": 1606
+      },
+      "thumb": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/O12-thumb-refined.webp",
+        "width": 302,
+        "height": 496
+      },
+      "provenance": {
+        "original_png_sha256": "d89e519ee61e798e61598e54b6de1a9338a4d61320178fe2094272f523803e26",
+        "refined_png_sha256": "31e1bbaad7c4cb55d0f42b9dba5f467a601034a413fda915dbb9bb0fe5148cea",
+        "tags_basis": "visual study; movement concepts not engine-tested"
+      }
+    },
+    {
+      "id": "A01",
+      "title": "Chain Market",
+      "theme": "Asteroid Islands",
+      "description": "Little built platforms hang on a spine opposite carved rock rooms.",
+      "facets": {
+        "topology": [
+          "paired-masses",
+          "fragment-chain"
+        ],
+        "route": [
+          "tethered-crossing",
+          "cross-links",
+          "ledge-hop"
+        ],
+        "space": [
+          "central-void",
+          "exterior-exposure"
+        ],
+        "fabric": [
+          "exposed-rock",
+          "metal-framework",
+          "excavated-spaces"
+        ],
+        "mood": [
+          "workaday",
+          "weathered",
+          "scenic-window"
+        ]
+      },
+      "source": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/A01-study.webp",
+        "width": 410,
+        "height": 619
+      },
+      "refined": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/A01-refined.webp",
+        "width": 1020,
+        "height": 1541
+      },
+      "thumb": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/A01-thumb-refined.webp",
+        "width": 328,
+        "height": 496
+      },
+      "provenance": {
+        "original_png_sha256": "2581bb9e529682c81cf21c1bb7f7760dad19a7121c7e5970936ff4a0ebc2ccc4",
+        "refined_png_sha256": "8800f9dc9322b6e46c16b4ba48447976686bbf51811af5929f675f5d04bedc22",
+        "tags_basis": "visual study; movement concepts not engine-tested"
+      }
+    },
+    {
+      "id": "A02",
+      "title": "Foundry Jaw",
+      "theme": "Asteroid Islands",
+      "description": "A split asteroid wraps a warm furnace and an open gap.",
+      "facets": {
+        "topology": [
+          "paired-masses",
+          "terraced-mass"
+        ],
+        "route": [
+          "switchback",
+          "cross-links",
+          "lift-column"
+        ],
+        "space": [
+          "central-void",
+          "exterior-exposure"
+        ],
+        "fabric": [
+          "exposed-rock",
+          "excavated-spaces",
+          "mechanical-plant"
+        ],
+        "mood": [
+          "workaday",
+          "weathered",
+          "warm-refuges"
+        ]
+      },
+      "source": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/A02-study.webp",
+        "width": 410,
+        "height": 619
+      },
+      "refined": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/A02-refined.webp",
+        "width": 1020,
+        "height": 1542
+      },
+      "thumb": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/A02-thumb-refined.webp",
+        "width": 328,
+        "height": 496
+      },
+      "provenance": {
+        "original_png_sha256": "c1f88bfe0f78edfb57ef7e0084d39855518fbea3e5a94eb680a8a29f54388c91",
+        "refined_png_sha256": "290fbffcc6ab7915c774da346e7675258b7da9d0d917fc726bdd0500954d4aaf",
+        "tags_basis": "visual study; movement concepts not engine-tested"
+      }
+    },
+    {
+      "id": "A03",
+      "title": "Lensing Terraces",
+      "theme": "Asteroid Islands",
+      "description": "Unequal rock shelves alternate across an open lensing backdrop.",
+      "facets": {
+        "topology": [
+          "fragment-chain",
+          "terraced-mass"
+        ],
+        "route": [
+          "ledge-hop",
+          "cross-links",
+          "switchback"
+        ],
+        "space": [
+          "central-void",
+          "exterior-exposure",
+          "open-underneath"
+        ],
+        "fabric": [
+          "exposed-rock",
+          "excavated-spaces",
+          "metal-framework"
+        ],
+        "mood": [
+          "warm-refuges",
+          "scenic-window",
+          "otherworldly-light"
+        ]
+      },
+      "source": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/A03-study.webp",
+        "width": 409,
+        "height": 619
+      },
+      "refined": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/A03-refined.webp",
+        "width": 1019,
+        "height": 1544
+      },
+      "thumb": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/A03-thumb-refined.webp",
+        "width": 327,
+        "height": 496
+      },
+      "provenance": {
+        "original_png_sha256": "967937beff8aa4354a26825ac85cd36a53d592115d2569e76b73de5fc96a45a5",
+        "refined_png_sha256": "f6cce42b9ad5dd94f601305f69b591d3739cc55f15f884940474cc1b2965b1b1",
+        "tags_basis": "visual study; movement concepts not engine-tested"
+      }
+    },
+    {
+      "id": "A04",
+      "title": "Sump Borough",
+      "theme": "Asteroid Islands",
+      "description": "A dense borough in a basal rock narrows into a slender service climb.",
+      "facets": {
+        "topology": [
+          "large-core",
+          "stacked-pockets"
+        ],
+        "route": [
+          "lift-column",
+          "switchback",
+          "ledge-hop"
+        ],
+        "space": [
+          "side-void",
+          "exterior-exposure"
+        ],
+        "fabric": [
+          "exposed-rock",
+          "excavated-spaces",
+          "metal-framework"
+        ],
+        "mood": [
+          "warm-refuges",
+          "workaday",
+          "weathered"
+        ]
+      },
+      "source": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/A04-study.webp",
+        "width": 410,
+        "height": 620
+      },
+      "refined": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/A04-refined.webp",
+        "width": 1020,
+        "height": 1542
+      },
+      "thumb": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/A04-thumb-refined.webp",
+        "width": 328,
+        "height": 496
+      },
+      "provenance": {
+        "original_png_sha256": "ae7163165342c2e801a17dea042597dd2bffd76f3d0a73025a2c38a3a1233163",
+        "refined_png_sha256": "86c5ad97941e1fa69436aa42cbbbbbf6a08a6e35214df2e07863c5d50704396c",
+        "tags_basis": "visual study; movement concepts not engine-tested"
+      }
+    },
+    {
+      "id": "A05",
+      "title": "Cable Slums",
+      "theme": "Asteroid Islands",
+      "description": "Short inhabited fragments hang across a loose network of utility spans.",
+      "facets": {
+        "topology": [
+          "fragment-chain",
+          "paired-masses"
+        ],
+        "route": [
+          "tethered-crossing",
+          "ledge-hop",
+          "cross-links"
+        ],
+        "space": [
+          "central-void",
+          "exterior-exposure",
+          "open-underneath"
+        ],
+        "fabric": [
+          "exposed-rock",
+          "metal-framework"
+        ],
+        "mood": [
+          "warm-refuges",
+          "weathered",
+          "otherworldly-light"
+        ]
+      },
+      "source": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/A05-study.webp",
+        "width": 410,
+        "height": 620
+      },
+      "refined": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/A05-refined.webp",
+        "width": 1020,
+        "height": 1542
+      },
+      "thumb": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/A05-thumb-refined.webp",
+        "width": 328,
+        "height": 496
+      },
+      "provenance": {
+        "original_png_sha256": "ee44e29c26017c6675b79f9a65b6ea700688bcb507f1b83b556e81eb6ffa6906",
+        "refined_png_sha256": "38fcd7c814ad6eef12688a35bf072a859a2aedafd39b64f2b6d193953e7564f3",
+        "tags_basis": "visual study; movement concepts not engine-tested"
+      }
+    },
+    {
+      "id": "A06",
+      "title": "Data Quarry",
+      "theme": "Asteroid Islands",
+      "description": "An excavated overhang shelters several small service islands underneath.",
+      "facets": {
+        "topology": [
+          "hanging-mass",
+          "fragment-chain"
+        ],
+        "route": [
+          "ledge-hop",
+          "tethered-crossing"
+        ],
+        "space": [
+          "open-underneath",
+          "canopy",
+          "exterior-exposure"
+        ],
+        "fabric": [
+          "exposed-rock",
+          "excavated-spaces",
+          "mechanical-plant"
+        ],
+        "mood": [
+          "workaday",
+          "scenic-window",
+          "monumental"
+        ]
+      },
+      "source": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/A06-study.webp",
+        "width": 409,
+        "height": 620
+      },
+      "refined": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/A06-refined.webp",
+        "width": 1018,
+        "height": 1544
+      },
+      "thumb": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/A06-thumb-refined.webp",
+        "width": 327,
+        "height": 496
+      },
+      "provenance": {
+        "original_png_sha256": "955d93dde9ce32786f53160e69752ee255cccc321e35d4667d0fe1206a523f7d",
+        "refined_png_sha256": "33076d8041041446414e64bb03550938aaeb7ceef446266b524367473f03427c",
+        "tags_basis": "visual study; movement concepts not engine-tested"
+      }
+    },
+    {
+      "id": "A07",
+      "title": "Counterweight City",
+      "theme": "Asteroid Islands",
+      "description": "A squat excavated block pushes against a thin, laddered service spine.",
+      "facets": {
+        "topology": [
+          "large-core",
+          "paired-masses",
+          "side-spine"
+        ],
+        "route": [
+          "cross-links",
+          "lift-column",
+          "tethered-crossing"
+        ],
+        "space": [
+          "side-void",
+          "open-underneath",
+          "exterior-exposure"
+        ],
+        "fabric": [
+          "exposed-rock",
+          "metal-framework",
+          "excavated-spaces",
+          "mechanical-plant"
+        ],
+        "mood": [
+          "weathered",
+          "monumental",
+          "warm-refuges",
+          "scenic-window"
+        ]
+      },
+      "source": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/A07-study.webp",
+        "width": 410,
+        "height": 620
+      },
+      "refined": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/A07-refined.webp",
+        "width": 1024,
+        "height": 1536
+      },
+      "thumb": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/A07-thumb-refined.webp",
+        "width": 328,
+        "height": 492
+      },
+      "provenance": {
+        "original_png_sha256": "7a3c0ddcb97502b9c19b9cbb6d0d2720e6867336609fd63f7b8db9055ac0879f",
+        "refined_png_sha256": "b074587471d9fbdc4fc59923c216185b080d51a106037e54be1438ee19e3a061",
+        "tags_basis": "visual study; movement concepts not engine-tested"
+      }
+    },
+    {
+      "id": "A08",
+      "title": "Smelter Necklace",
+      "theme": "Asteroid Islands",
+      "description": "Furnace outposts follow a loose oval of fragments with visible cross-spans.",
+      "facets": {
+        "topology": [
+          "ring-enclosure",
+          "fragment-chain"
+        ],
+        "route": [
+          "perimeter-ascent",
+          "cross-links",
+          "tethered-crossing",
+          "ledge-hop"
+        ],
+        "space": [
+          "central-void",
+          "exterior-exposure"
+        ],
+        "fabric": [
+          "exposed-rock",
+          "metal-framework",
+          "mechanical-plant"
+        ],
+        "mood": [
+          "otherworldly-light",
+          "weathered",
+          "warm-refuges"
+        ]
+      },
+      "source": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/A08-study.webp",
+        "width": 408,
+        "height": 620
+      },
+      "refined": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/A08-refined.webp",
+        "width": 1017,
+        "height": 1547
+      },
+      "thumb": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/A08-thumb-refined.webp",
+        "width": 326,
+        "height": 496
+      },
+      "provenance": {
+        "original_png_sha256": "4a62899143746b8a800233818bb6fb8cf8e360d79beaa7893ee976bbc9e72ac4",
+        "refined_png_sha256": "286388c9e7840ce59a86a97249a316962a263be8fd046dcbc1c761f23b9ed8c3",
+        "tags_basis": "visual study; movement concepts not engine-tested"
+      }
+    },
+    {
+      "id": "A09",
+      "title": "Tide Anchor",
+      "theme": "Asteroid Islands",
+      "description": "A thin cable rail links an upper platform to a tiered rock works below.",
+      "facets": {
+        "topology": [
+          "side-spine",
+          "terraced-mass"
+        ],
+        "route": [
+          "lift-column",
+          "tethered-crossing",
+          "cross-links"
+        ],
+        "space": [
+          "side-void",
+          "exterior-exposure"
+        ],
+        "fabric": [
+          "exposed-rock",
+          "excavated-spaces",
+          "mechanical-plant"
+        ],
+        "mood": [
+          "workaday",
+          "warm-refuges",
+          "scenic-window"
+        ]
+      },
+      "source": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/A09-study.webp",
+        "width": 410,
+        "height": 620
+      },
+      "refined": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/A09-refined.webp",
+        "width": 1020,
+        "height": 1542
+      },
+      "thumb": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/A09-thumb-refined.webp",
+        "width": 328,
+        "height": 496
+      },
+      "provenance": {
+        "original_png_sha256": "20d4bca4e7bcdb9668d998781cdf600b9000a41d16818ad5772a6bc10ddeda24",
+        "refined_png_sha256": "928397071ed82993e25acfd8ceb929102f964546ecdf3a48a4a863eb97d9ed88",
+        "tags_basis": "visual study; movement concepts not engine-tested"
+      }
+    },
+    {
+      "id": "A10",
+      "title": "Rim Laundries",
+      "theme": "Asteroid Islands",
+      "description": "Carved warm terraces step from a dense borough to isolated landings.",
+      "facets": {
+        "topology": [
+          "terraced-mass",
+          "fragment-chain"
+        ],
+        "route": [
+          "ledge-hop",
+          "switchback"
+        ],
+        "space": [
+          "side-void",
+          "exterior-exposure"
+        ],
+        "fabric": [
+          "exposed-rock",
+          "excavated-spaces",
+          "metal-framework"
+        ],
+        "mood": [
+          "warm-refuges",
+          "workaday",
+          "scenic-window"
+        ]
+      },
+      "source": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/A10-study.webp",
+        "width": 410,
+        "height": 620
+      },
+      "refined": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/A10-refined.webp",
+        "width": 1020,
+        "height": 1542
+      },
+      "thumb": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/A10-thumb-refined.webp",
+        "width": 328,
+        "height": 496
+      },
+      "provenance": {
+        "original_png_sha256": "4968da00e0c1e07957734f0e92641b4db24fe94190e63a9d278e8c5b3a4c7e6f",
+        "refined_png_sha256": "59da00fd4a2528c1f597d7b63da8e25906c1dc7490be5d1c97fc52f511a28c4c",
+        "tags_basis": "visual study; movement concepts not engine-tested"
+      }
+    },
+    {
+      "id": "A11",
+      "title": "Debris Viaduct",
+      "theme": "Asteroid Islands",
+      "description": "A long slanted industrial span contrasts with several lower stopovers.",
+      "facets": {
+        "topology": [
+          "paired-masses",
+          "fragment-chain"
+        ],
+        "route": [
+          "cross-links",
+          "ledge-hop",
+          "side-return"
+        ],
+        "space": [
+          "central-void",
+          "open-underneath",
+          "exterior-exposure"
+        ],
+        "fabric": [
+          "exposed-rock",
+          "mechanical-plant",
+          "metal-framework"
+        ],
+        "mood": [
+          "weathered",
+          "workaday",
+          "monumental"
+        ]
+      },
+      "source": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/A11-study.webp",
+        "width": 408,
+        "height": 620
+      },
+      "refined": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/A11-refined.webp",
+        "width": 1017,
+        "height": 1546
+      },
+      "thumb": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/A11-thumb-refined.webp",
+        "width": 326,
+        "height": 496
+      },
+      "provenance": {
+        "original_png_sha256": "f1cbeb3dd98b8f5041b589430b3507116aa842cd94a1703540fb209fd824e382",
+        "refined_png_sha256": "f35f0ce321b87175b3187fdf2301b43cb3568dd306e41348fd3bd51206660a89",
+        "tags_basis": "visual study; movement concepts not engine-tested"
+      }
+    },
+    {
+      "id": "A12",
+      "title": "Penumbra Reactor",
+      "theme": "Asteroid Islands",
+      "description": "Two offset rock districts leave an unusually large clear central gap.",
+      "facets": {
+        "topology": [
+          "paired-masses",
+          "side-spine"
+        ],
+        "route": [
+          "cross-links",
+          "ledge-hop"
+        ],
+        "space": [
+          "central-void",
+          "exterior-exposure"
+        ],
+        "fabric": [
+          "exposed-rock",
+          "excavated-spaces",
+          "mechanical-plant"
+        ],
+        "mood": [
+          "monumental",
+          "weathered",
+          "scenic-window"
+        ]
+      },
+      "source": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/A12-study.webp",
+        "width": 410,
+        "height": 620
+      },
+      "refined": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/A12-refined.webp",
+        "width": 1020,
+        "height": 1542
+      },
+      "thumb": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/A12-thumb-refined.webp",
+        "width": 328,
+        "height": 496
+      },
+      "provenance": {
+        "original_png_sha256": "9f0d431da33f6c8f1dba8e23a3f46220affd36c45fa7abe15ff3431126ec6713",
+        "refined_png_sha256": "1d9be23ce773c8b47c7f48d717b4db4f75adaecff172356ecb70f50f880c213c",
+        "tags_basis": "visual study; movement concepts not engine-tested"
+      }
+    },
+    {
+      "id": "X01",
+      "title": "Gut Estuary",
+      "theme": "Xenoinvivo",
+      "description": "Dry tissue shelves climb beside a low glowing stomach pool.",
+      "facets": {
+        "topology": [
+          "serpentine",
+          "stacked-pockets"
+        ],
+        "route": [
+          "ledge-hop",
+          "cross-links",
+          "switchback"
+        ],
+        "space": [
+          "central-void",
+          "interior-expanse"
+        ],
+        "fabric": [
+          "soft-membrane",
+          "luminous-flow",
+          "ribbed-structure"
+        ],
+        "mood": [
+          "warm-refuges",
+          "otherworldly-light"
+        ]
+      },
+      "source": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/X01-study.webp",
+        "width": 412,
+        "height": 620
+      },
+      "refined": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/X01-refined.webp",
+        "width": 1022,
+        "height": 1539
+      },
+      "thumb": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/X01-thumb-refined.webp",
+        "width": 328,
+        "height": 494
+      },
+      "provenance": {
+        "original_png_sha256": "b89eda7c6a621beef163c941c1bac7b7fdb02aa0a9da28626338e26dd45c35e9",
+        "refined_png_sha256": "fc82eea6c10098bb26f5988cad4470ab3b63d4946911cef9f09624d8df327452",
+        "tags_basis": "visual study; movement concepts not engine-tested"
+      }
+    },
+    {
+      "id": "X02",
+      "title": "Rib Cathedral",
+      "theme": "Xenoinvivo",
+      "description": "Repeated ribs frame a tall, clear chamber against small pocket landings.",
+      "facets": {
+        "topology": [
+          "side-spine",
+          "stacked-pockets"
+        ],
+        "route": [
+          "ledge-hop",
+          "lift-column"
+        ],
+        "space": [
+          "central-void",
+          "interior-expanse"
+        ],
+        "fabric": [
+          "soft-membrane",
+          "ribbed-structure"
+        ],
+        "mood": [
+          "monumental",
+          "otherworldly-light"
+        ]
+      },
+      "source": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/X02-study.webp",
+        "width": 408,
+        "height": 620
+      },
+      "refined": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/X02-refined.webp",
+        "width": 1016,
+        "height": 1547
+      },
+      "thumb": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/X02-thumb-refined.webp",
+        "width": 326,
+        "height": 496
+      },
+      "provenance": {
+        "original_png_sha256": "a0aa2d1274a55516d164d5c3a42117e8fece2dd3a2df49abd76ba03fba47f4a5",
+        "refined_png_sha256": "2712a03a6adc2e23a26400b83f01ce89ef1ddd050ee5def454fcb62da83c3270",
+        "tags_basis": "visual study; movement concepts not engine-tested"
+      }
+    },
+    {
+      "id": "X03",
+      "title": "Spiral Crop",
+      "theme": "Xenoinvivo",
+      "description": "An incomplete spiral grows round a narrow, relatively clear hollow.",
+      "facets": {
+        "topology": [
+          "serpentine",
+          "ring-enclosure"
+        ],
+        "route": [
+          "perimeter-ascent",
+          "switchback",
+          "side-return"
+        ],
+        "space": [
+          "central-void",
+          "interior-expanse"
+        ],
+        "fabric": [
+          "soft-membrane",
+          "ribbed-structure"
+        ],
+        "mood": [
+          "monumental",
+          "otherworldly-light"
+        ]
+      },
+      "source": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/X03-study.webp",
+        "width": 411,
+        "height": 620
+      },
+      "refined": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/X03-refined.webp",
+        "width": 1020,
+        "height": 1541
+      },
+      "thumb": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/X03-thumb-refined.webp",
+        "width": 328,
+        "height": 496
+      },
+      "provenance": {
+        "original_png_sha256": "cceb5f0986528c910524c86dde4baa6c0a79f6687f12bfa9a08c079e59288f31",
+        "refined_png_sha256": "960e8cebf7e4b6db4600492ee850183246e5d2c885f21dd29255795632cc8948",
+        "tags_basis": "visual study; movement concepts not engine-tested"
+      }
+    },
+    {
+      "id": "X04",
+      "title": "Gill Belfry",
+      "theme": "Xenoinvivo",
+      "description": "Rooted gill shelves and an opposing chamber leave an uneven open slot.",
+      "facets": {
+        "topology": [
+          "paired-masses",
+          "terraced-mass"
+        ],
+        "route": [
+          "ledge-hop",
+          "switchback"
+        ],
+        "space": [
+          "central-void",
+          "interior-expanse"
+        ],
+        "fabric": [
+          "soft-membrane",
+          "ribbed-structure"
+        ],
+        "mood": [
+          "otherworldly-light",
+          "warm-refuges"
+        ]
+      },
+      "source": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/X04-study.webp",
+        "width": 412,
+        "height": 621
+      },
+      "refined": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/X04-refined.webp",
+        "width": 1021,
+        "height": 1540
+      },
+      "thumb": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/X04-thumb-refined.webp",
+        "width": 328,
+        "height": 495
+      },
+      "provenance": {
+        "original_png_sha256": "35e6bf297dc0b53000dd5ca88643a7bf57c53b0b0268236c4dceb15bc36bf56b",
+        "refined_png_sha256": "e737caec7f11a61631c8f72c2fac8b4910b8d0fc988c8cd47be82f8f404c5afc",
+        "tags_basis": "visual study; movement concepts not engine-tested"
+      }
+    },
+    {
+      "id": "X05",
+      "title": "Pulse Ventricle",
+      "theme": "Xenoinvivo",
+      "description": "Sparse stepped arrivals face a warm, elastic chamber.",
+      "facets": {
+        "topology": [
+          "ring-enclosure",
+          "terraced-mass"
+        ],
+        "route": [
+          "perimeter-ascent",
+          "ledge-hop",
+          "side-return"
+        ],
+        "space": [
+          "central-void",
+          "interior-expanse"
+        ],
+        "fabric": [
+          "soft-membrane",
+          "luminous-flow"
+        ],
+        "mood": [
+          "monumental",
+          "otherworldly-light"
+        ]
+      },
+      "source": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/X05-study.webp",
+        "width": 408,
+        "height": 621
+      },
+      "refined": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/X05-refined.webp",
+        "width": 1016,
+        "height": 1548
+      },
+      "thumb": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/X05-thumb-refined.webp",
+        "width": 326,
+        "height": 496
+      },
+      "provenance": {
+        "original_png_sha256": "b3bd806fe1cf1d537dde5d3453c782f52a077b0592d977e5216ababdf94fef2c",
+        "refined_png_sha256": "e04b79112706941281477db8dab94259159509706f6f994ddde37e851b068b5b",
+        "tags_basis": "visual study; movement concepts not engine-tested"
+      }
+    },
+    {
+      "id": "X06",
+      "title": "Tendon Elevator",
+      "theme": "Xenoinvivo",
+      "description": "Large crossing tendons organize the climb around tiny wall platforms.",
+      "facets": {
+        "topology": [
+          "paired-masses",
+          "stacked-pockets"
+        ],
+        "route": [
+          "tethered-crossing",
+          "ledge-hop",
+          "cross-links"
+        ],
+        "space": [
+          "central-void",
+          "interior-expanse"
+        ],
+        "fabric": [
+          "soft-membrane",
+          "ribbed-structure"
+        ],
+        "mood": [
+          "monumental",
+          "otherworldly-light"
+        ]
+      },
+      "source": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/X06-study.webp",
+        "width": 411,
+        "height": 621
+      },
+      "refined": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/X06-refined.webp",
+        "width": 1020,
+        "height": 1541
+      },
+      "thumb": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/X06-thumb-refined.webp",
+        "width": 328,
+        "height": 496
+      },
+      "provenance": {
+        "original_png_sha256": "c3d4f3ca626d5a20a00e4d7948579d264f4b0e2dc3efef5ac07f2d88825316fa",
+        "refined_png_sha256": "54816a09ad1950ee0384c0cf4419425273a03313e6a2310c1ac654c42aeb057a",
+        "tags_basis": "visual study; movement concepts not engine-tested"
+      }
+    },
+    {
+      "id": "X07",
+      "title": "Cilia Cascades",
+      "theme": "Xenoinvivo",
+      "description": "Curved bands descend through a dark organ canal, with glowing pockets at edges.",
+      "facets": {
+        "topology": [
+          "serpentine",
+          "stacked-pockets"
+        ],
+        "route": [
+          "ledge-hop",
+          "cross-links"
+        ],
+        "space": [
+          "central-void",
+          "interior-expanse"
+        ],
+        "fabric": [
+          "soft-membrane",
+          "ribbed-structure"
+        ],
+        "mood": [
+          "warm-refuges",
+          "otherworldly-light"
+        ]
+      },
+      "source": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/X07-study.webp",
+        "width": 410,
+        "height": 620
+      },
+      "refined": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/X07-refined.webp",
+        "width": 1020,
+        "height": 1542
+      },
+      "thumb": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/X07-thumb-refined.webp",
+        "width": 328,
+        "height": 496
+      },
+      "provenance": {
+        "original_png_sha256": "1fb38011b970f1ac7be4ce24a2558f2c02b37569f0d5342c5c6090daa0b2c4ff",
+        "refined_png_sha256": "29187416ddcfe6dbf5528d7374a9f803ac7b21bbb63a9c446344e21414e5a711",
+        "tags_basis": "visual study; movement concepts not engine-tested"
+      }
+    },
+    {
+      "id": "X08",
+      "title": "Gas Bladder Docks",
+      "theme": "Xenoinvivo",
+      "description": "A thin overhead membrane covers irregular small alcoves beside a clear vent.",
+      "facets": {
+        "topology": [
+          "hanging-mass",
+          "stacked-pockets"
+        ],
+        "route": [
+          "ledge-hop",
+          "cross-links"
+        ],
+        "space": [
+          "side-void",
+          "canopy",
+          "interior-expanse"
+        ],
+        "fabric": [
+          "soft-membrane"
+        ],
+        "mood": [
+          "warm-refuges",
+          "monumental",
+          "otherworldly-light"
+        ]
+      },
+      "source": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/X08-study.webp",
+        "width": 406,
+        "height": 620
+      },
+      "refined": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/X08-refined.webp",
+        "width": 1014,
+        "height": 1550
+      },
+      "thumb": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/X08-thumb-refined.webp",
+        "width": 324,
+        "height": 496
+      },
+      "provenance": {
+        "original_png_sha256": "29d8be5c924a947896c870426923643748deea74947fbb4f092170a8394bfeb9",
+        "refined_png_sha256": "08b4047a5eef31f04dc374e94beecfd0ed2b64ce8f6752d06073b4faa2248871",
+        "tags_basis": "visual study; movement concepts not engine-tested"
+      }
+    },
+    {
+      "id": "X09",
+      "title": "Mineral Gizzard",
+      "theme": "Xenoinvivo",
+      "description": "Rounded material and closely packed folds fill the base beneath higher cavities.",
+      "facets": {
+        "topology": [
+          "large-core",
+          "honeycomb",
+          "stacked-pockets"
+        ],
+        "route": [
+          "switchback",
+          "ledge-hop"
+        ],
+        "space": [
+          "interior-expanse",
+          "canopy"
+        ],
+        "fabric": [
+          "soft-membrane",
+          "exposed-rock",
+          "ribbed-structure"
+        ],
+        "mood": [
+          "otherworldly-light",
+          "warm-refuges"
+        ]
+      },
+      "source": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/X09-study.webp",
+        "width": 410,
+        "height": 620
+      },
+      "refined": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/X09-refined.webp",
+        "width": 1020,
+        "height": 1542
+      },
+      "thumb": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/X09-thumb-refined.webp",
+        "width": 328,
+        "height": 496
+      },
+      "provenance": {
+        "original_png_sha256": "958917914972ced68bfa73e4cb26461f98c8c0d8dcb623b827c871e564bd8e13",
+        "refined_png_sha256": "18de08d34c0361b4e59ee2bf77d30418f06e1cdc64d432505783aa4ea2141cf0",
+        "tags_basis": "visual study; movement concepts not engine-tested"
+      }
+    },
+    {
+      "id": "X10",
+      "title": "Symbiont Cloister",
+      "theme": "Xenoinvivo",
+      "description": "A cellular wall of little shelters looks over a tall, quiet empty chamber.",
+      "facets": {
+        "topology": [
+          "honeycomb",
+          "side-spine"
+        ],
+        "route": [
+          "ledge-hop",
+          "perimeter-ascent"
+        ],
+        "space": [
+          "side-void",
+          "interior-expanse"
+        ],
+        "fabric": [
+          "soft-membrane",
+          "ribbed-structure"
+        ],
+        "mood": [
+          "warm-refuges",
+          "monumental",
+          "otherworldly-light"
+        ]
+      },
+      "source": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/X10-study.webp",
+        "width": 410,
+        "height": 621
+      },
+      "refined": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/X10-refined.webp",
+        "width": 1019,
+        "height": 1543
+      },
+      "thumb": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/X10-thumb-refined.webp",
+        "width": 328,
+        "height": 496
+      },
+      "provenance": {
+        "original_png_sha256": "a33baf9bbe0230f03ae6b28f2645a6e060ff942430b5b4642d54902bee459b3f",
+        "refined_png_sha256": "3f2027c1b614824d93c81e004fc4f80edffe832ca29390b35512547f4ceacb92",
+        "tags_basis": "visual study; movement concepts not engine-tested"
+      }
+    },
+    {
+      "id": "X11",
+      "title": "Peristaltic Stair",
+      "theme": "Xenoinvivo",
+      "description": "A luminous S-bend runs beside a dark chamber and a zigzag of tissue ledges.",
+      "facets": {
+        "topology": [
+          "serpentine",
+          "terraced-mass",
+          "side-spine"
+        ],
+        "route": [
+          "switchback",
+          "cross-links",
+          "side-return"
+        ],
+        "space": [
+          "central-void",
+          "interior-expanse"
+        ],
+        "fabric": [
+          "soft-membrane",
+          "ribbed-structure",
+          "luminous-flow"
+        ],
+        "mood": [
+          "warm-refuges",
+          "monumental",
+          "otherworldly-light"
+        ]
+      },
+      "source": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/X11-study.webp",
+        "width": 406,
+        "height": 621
+      },
+      "refined": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/X11-refined.webp",
+        "width": 1024,
+        "height": 1536
+      },
+      "thumb": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/X11-thumb-refined.webp",
+        "width": 328,
+        "height": 492
+      },
+      "provenance": {
+        "original_png_sha256": "d20579822b198ef831445b8585685cebcfd71785513faba0e134d22723501279",
+        "refined_png_sha256": "1b6bc4fdda00579fbcb00d7e0c23086e3321152ee629ef6f26a1daf27099e691",
+        "tags_basis": "visual study; movement concepts not engine-tested"
+      }
+    },
+    {
+      "id": "X12",
+      "title": "Belly of the Leviathan",
+      "theme": "Xenoinvivo",
+      "description": "Broad luminous chambers stack behind a tight wall-edge return.",
+      "facets": {
+        "topology": [
+          "stacked-pockets",
+          "side-spine"
+        ],
+        "route": [
+          "switchback",
+          "cross-links",
+          "side-return"
+        ],
+        "space": [
+          "central-void",
+          "interior-expanse"
+        ],
+        "fabric": [
+          "soft-membrane",
+          "ribbed-structure",
+          "luminous-flow"
+        ],
+        "mood": [
+          "monumental",
+          "otherworldly-light"
+        ]
+      },
+      "source": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/X12-study.webp",
+        "width": 410,
+        "height": 621
+      },
+      "refined": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/X12-refined.webp",
+        "width": 1019,
+        "height": 1543
+      },
+      "thumb": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/X12-thumb-refined.webp",
+        "width": 328,
+        "height": 496
+      },
+      "provenance": {
+        "original_png_sha256": "692a9887c0db340c7aec611d6b914737eda01b68b51dce0e947e5a3a2b553d5c",
+        "refined_png_sha256": "a5f741d3380f7fc0e8a86d4009259a54aead031371d08f3e9ba3088bce3f5b82",
+        "tags_basis": "visual study; movement concepts not engine-tested"
+      }
+    },
+    {
+      "id": "W01",
+      "title": "Lunar Tender",
+      "theme": "20th Century Spaceflight",
+      "description": "White lunar-lander servicing and a thin assembly tower above grey regolith.",
+      "facets": {
+        "topology": [
+          "paired-masses",
+          "side-spine"
+        ],
+        "route": [
+          "lift-column",
+          "cross-links"
+        ],
+        "space": [
+          "side-void",
+          "exterior-exposure"
+        ],
+        "fabric": [
+          "metal-framework",
+          "mechanical-plant"
+        ],
+        "mood": [
+          "workaday",
+          "monumental"
+        ]
+      },
+      "source": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W01-study.webp",
+        "width": 358,
+        "height": 720,
+        "label": "Sheet extraction",
+        "source_png_sha256": "4b365b9edaf4930ff262af8a632b7459f3427fe72413ce374ceea650d53d1173"
+      },
+      "refined": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W01-individual-refined.webp",
+        "width": 1024,
+        "height": 1536,
+        "label": "Individual → refinement",
+        "source_png_sha256": "cb7f42e02925183e92fbe75d1604adaff4eb92efc1ece9396537e13044c947a0"
+      },
+      "thumb": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W01-thumb-individual-refined.webp",
+        "width": 328,
+        "height": 492
+      },
+      "variants": [
+        {
+          "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W01-board-refined.webp",
+          "width": 884,
+          "height": 1779,
+          "label": "Sheet → refinement",
+          "source_png_sha256": "5822e848649b1258983cf14af00191fa764feddffbc2d42b1f1b50dcc1fa3c8f"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W01-individual.webp",
+          "width": 1024,
+          "height": 1536,
+          "label": "Individual high-res",
+          "source_png_sha256": "1489f5eabe970549213c86126108c296fd425b46a1be28d0b2874059d60771cd"
+        }
+      ],
+      "preferred": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W01-individual-refined.webp",
+        "width": 1024,
+        "height": 1536,
+        "label": "Individual → refinement",
+        "source_png_sha256": "cb7f42e02925183e92fbe75d1604adaff4eb92efc1ece9396537e13044c947a0"
+      },
+      "provenance": {
+        "tags_basis": "composition brief and representative visible study; variants can diverge",
+        "runs": {
+          "study": {
+            "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W01-study.webp",
+            "width": 358,
+            "height": 720,
+            "label": "Sheet extraction",
+            "source_png_sha256": "4b365b9edaf4930ff262af8a632b7459f3427fe72413ce374ceea650d53d1173"
+          },
+          "board-refined": {
+            "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W01-board-refined.webp",
+            "width": 884,
+            "height": 1779,
+            "label": "Sheet → refinement",
+            "source_png_sha256": "5822e848649b1258983cf14af00191fa764feddffbc2d42b1f1b50dcc1fa3c8f"
+          },
+          "individual": {
+            "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W01-individual.webp",
+            "width": 1024,
+            "height": 1536,
+            "label": "Individual high-res",
+            "source_png_sha256": "1489f5eabe970549213c86126108c296fd425b46a1be28d0b2874059d60771cd"
+          },
+          "individual-refined": {
+            "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W01-individual-refined.webp",
+            "width": 1024,
+            "height": 1536,
+            "label": "Individual → refinement",
+            "source_png_sha256": "cb7f42e02925183e92fbe75d1604adaff4eb92efc1ece9396537e13044c947a0"
+          }
+        }
+      }
+    },
+    {
+      "id": "W02",
+      "title": "Capsule Stack",
+      "theme": "20th Century Spaceflight",
+      "description": "A slender service gantry around a white capsule and tall launch hardware.",
+      "facets": {
+        "topology": [
+          "paired-masses",
+          "side-spine"
+        ],
+        "route": [
+          "lift-column",
+          "switchback"
+        ],
+        "space": [
+          "central-void",
+          "exterior-exposure"
+        ],
+        "fabric": [
+          "metal-framework",
+          "mechanical-plant"
+        ],
+        "mood": [
+          "workaday",
+          "monumental"
+        ]
+      },
+      "source": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W02-study.webp",
+        "width": 346,
+        "height": 720,
+        "label": "Sheet extraction",
+        "source_png_sha256": "1492550bb98b13733bcca2378bd466acd3dfdaca7b5d4d62a1758e574a96297b"
+      },
+      "refined": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W02-individual-refined.webp",
+        "width": 1024,
+        "height": 1536,
+        "label": "Individual → refinement",
+        "source_png_sha256": "099a853d628cc4020e7f21969c5212f9ce703f24be43485cec0c01e81c8873af"
+      },
+      "thumb": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W02-thumb-individual-refined.webp",
+        "width": 328,
+        "height": 492
+      },
+      "variants": [
+        {
+          "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W02-board-refined.webp",
+          "width": 869,
+          "height": 1810,
+          "label": "Sheet → refinement",
+          "source_png_sha256": "87008968adfd6530849472e50ca58c1987997697faa53a3225006bf8f67ad726"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W02-individual.webp",
+          "width": 1024,
+          "height": 1536,
+          "label": "Individual high-res",
+          "source_png_sha256": "9880f16e63778471503a854eaadbe8f58999b089e8192d0ca82725f49539855e"
+        }
+      ],
+      "preferred": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W02-individual-refined.webp",
+        "width": 1024,
+        "height": 1536,
+        "label": "Individual → refinement",
+        "source_png_sha256": "099a853d628cc4020e7f21969c5212f9ce703f24be43485cec0c01e81c8873af"
+      },
+      "provenance": {
+        "tags_basis": "composition brief and representative visible study; variants can diverge",
+        "runs": {
+          "study": {
+            "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W02-study.webp",
+            "width": 346,
+            "height": 720,
+            "label": "Sheet extraction",
+            "source_png_sha256": "1492550bb98b13733bcca2378bd466acd3dfdaca7b5d4d62a1758e574a96297b"
+          },
+          "board-refined": {
+            "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W02-board-refined.webp",
+            "width": 869,
+            "height": 1810,
+            "label": "Sheet → refinement",
+            "source_png_sha256": "87008968adfd6530849472e50ca58c1987997697faa53a3225006bf8f67ad726"
+          },
+          "individual": {
+            "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W02-individual.webp",
+            "width": 1024,
+            "height": 1536,
+            "label": "Individual high-res",
+            "source_png_sha256": "9880f16e63778471503a854eaadbe8f58999b089e8192d0ca82725f49539855e"
+          },
+          "individual-refined": {
+            "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W02-individual-refined.webp",
+            "width": 1024,
+            "height": 1536,
+            "label": "Individual → refinement",
+            "source_png_sha256": "099a853d628cc4020e7f21969c5212f9ce703f24be43485cec0c01e81c8873af"
+          }
+        }
+      }
+    },
+    {
+      "id": "W03",
+      "title": "Cargo Cylinder",
+      "theme": "20th Century Spaceflight",
+      "description": "Pale cargo modules arranged around a conspicuous open transfer bay.",
+      "facets": {
+        "topology": [
+          "paired-masses",
+          "stacked-pockets"
+        ],
+        "route": [
+          "cross-links",
+          "lift-column"
+        ],
+        "space": [
+          "central-void",
+          "exterior-exposure"
+        ],
+        "fabric": [
+          "metal-framework",
+          "mechanical-plant"
+        ],
+        "mood": [
+          "workaday"
+        ]
+      },
+      "source": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W03-study.webp",
+        "width": 359,
+        "height": 720,
+        "label": "Sheet extraction",
+        "source_png_sha256": "5071d7ee3c05815ea24953976b0df144e7a35ce07c68e773c14d081878f0adbc"
+      },
+      "refined": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W03-individual-refined.webp",
+        "width": 1024,
+        "height": 1536,
+        "label": "Individual → refinement",
+        "source_png_sha256": "66022d207d06d4077c9f82b9de35e05d97887eee08cfe7c2fb480724a05faf1b"
+      },
+      "thumb": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W03-thumb-individual-refined.webp",
+        "width": 328,
+        "height": 492
+      },
+      "variants": [
+        {
+          "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W03-board-refined.webp",
+          "width": 885,
+          "height": 1777,
+          "label": "Sheet → refinement",
+          "source_png_sha256": "807e1be85400348d81ec9320ca9a56bd46542a4e436613857b3f2aaec2bd521e"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W03-individual.webp",
+          "width": 1024,
+          "height": 1536,
+          "label": "Individual high-res",
+          "source_png_sha256": "4dc847d17657814b31aea90748008aa0bb0f6fbc4cdf55e63f6624ba54c8d867"
+        }
+      ],
+      "preferred": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W03-individual-refined.webp",
+        "width": 1024,
+        "height": 1536,
+        "label": "Individual → refinement",
+        "source_png_sha256": "66022d207d06d4077c9f82b9de35e05d97887eee08cfe7c2fb480724a05faf1b"
+      },
+      "provenance": {
+        "tags_basis": "composition brief and representative visible study; variants can diverge",
+        "runs": {
+          "study": {
+            "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W03-study.webp",
+            "width": 359,
+            "height": 720,
+            "label": "Sheet extraction",
+            "source_png_sha256": "5071d7ee3c05815ea24953976b0df144e7a35ce07c68e773c14d081878f0adbc"
+          },
+          "board-refined": {
+            "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W03-board-refined.webp",
+            "width": 885,
+            "height": 1777,
+            "label": "Sheet → refinement",
+            "source_png_sha256": "807e1be85400348d81ec9320ca9a56bd46542a4e436613857b3f2aaec2bd521e"
+          },
+          "individual": {
+            "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W03-individual.webp",
+            "width": 1024,
+            "height": 1536,
+            "label": "Individual high-res",
+            "source_png_sha256": "4dc847d17657814b31aea90748008aa0bb0f6fbc4cdf55e63f6624ba54c8d867"
+          },
+          "individual-refined": {
+            "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W03-individual-refined.webp",
+            "width": 1024,
+            "height": 1536,
+            "label": "Individual → refinement",
+            "source_png_sha256": "66022d207d06d4077c9f82b9de35e05d97887eee08cfe7c2fb480724a05faf1b"
+          }
+        }
+      }
+    },
+    {
+      "id": "W04",
+      "title": "Polar Survey Station",
+      "theme": "20th Century Spaceflight",
+      "description": "Near-white habitat modules step along a craggy grey lunar shoulder.",
+      "facets": {
+        "topology": [
+          "terraced-mass",
+          "stacked-pockets"
+        ],
+        "route": [
+          "switchback",
+          "cross-links",
+          "ledge-hop"
+        ],
+        "space": [
+          "side-void",
+          "exterior-exposure"
+        ],
+        "fabric": [
+          "exposed-rock",
+          "excavated-spaces",
+          "metal-framework"
+        ],
+        "mood": [
+          "workaday",
+          "monumental"
+        ]
+      },
+      "source": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W04-study.webp",
+        "width": 358,
+        "height": 708,
+        "label": "Sheet extraction",
+        "source_png_sha256": "12a6333135b15f905b764151652b90963adadc2c1d1a7c169279642eb6b71bd4"
+      },
+      "refined": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W04-individual-refined.webp",
+        "width": 1024,
+        "height": 1536,
+        "label": "Individual → refinement",
+        "source_png_sha256": "bea60dc582c06e80f4805bd18cbb3327a5b6c2dd8402fa1f47185b7446629d08"
+      },
+      "thumb": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W04-thumb-individual-refined.webp",
+        "width": 328,
+        "height": 492
+      },
+      "variants": [
+        {
+          "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W04-board-refined.webp",
+          "width": 891,
+          "height": 1765,
+          "label": "Sheet → refinement",
+          "source_png_sha256": "96e0d1613a5d145abfe86349d3200bba66f358f5f8a3195ca01614cec097ffa8"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W04-individual.webp",
+          "width": 1024,
+          "height": 1536,
+          "label": "Individual high-res",
+          "source_png_sha256": "86a9ebb84ce16bd9e55757d76314110a5b94fa4647951f202493beb0b02d3d94"
+        }
+      ],
+      "preferred": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W04-individual-refined.webp",
+        "width": 1024,
+        "height": 1536,
+        "label": "Individual → refinement",
+        "source_png_sha256": "bea60dc582c06e80f4805bd18cbb3327a5b6c2dd8402fa1f47185b7446629d08"
+      },
+      "provenance": {
+        "tags_basis": "composition brief and representative visible study; variants can diverge",
+        "runs": {
+          "study": {
+            "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W04-study.webp",
+            "width": 358,
+            "height": 708,
+            "label": "Sheet extraction",
+            "source_png_sha256": "12a6333135b15f905b764151652b90963adadc2c1d1a7c169279642eb6b71bd4"
+          },
+          "board-refined": {
+            "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W04-board-refined.webp",
+            "width": 891,
+            "height": 1765,
+            "label": "Sheet → refinement",
+            "source_png_sha256": "96e0d1613a5d145abfe86349d3200bba66f358f5f8a3195ca01614cec097ffa8"
+          },
+          "individual": {
+            "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W04-individual.webp",
+            "width": 1024,
+            "height": 1536,
+            "label": "Individual high-res",
+            "source_png_sha256": "86a9ebb84ce16bd9e55757d76314110a5b94fa4647951f202493beb0b02d3d94"
+          },
+          "individual-refined": {
+            "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W04-individual-refined.webp",
+            "width": 1024,
+            "height": 1536,
+            "label": "Individual → refinement",
+            "source_png_sha256": "bea60dc582c06e80f4805bd18cbb3327a5b6c2dd8402fa1f47185b7446629d08"
+          }
+        }
+      }
+    },
+    {
+      "id": "W05",
+      "title": "Airlock Ladder",
+      "theme": "20th Century Spaceflight",
+      "description": "Small white pressure compartments stand out against the open sky along a thin service rack.",
+      "facets": {
+        "topology": [
+          "side-spine",
+          "stacked-pockets"
+        ],
+        "route": [
+          "lift-column",
+          "ledge-hop"
+        ],
+        "space": [
+          "side-void",
+          "exterior-exposure"
+        ],
+        "fabric": [
+          "metal-framework",
+          "mechanical-plant"
+        ],
+        "mood": [
+          "workaday",
+          "monumental"
+        ]
+      },
+      "source": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W05-study.webp",
+        "width": 346,
+        "height": 708,
+        "label": "Sheet extraction",
+        "source_png_sha256": "f345b02e1146fa4fa79233b9b8d8fb044c019c72c93c62c97a30ebd17f5c2c60"
+      },
+      "refined": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W05-individual-refined.webp",
+        "width": 1024,
+        "height": 1536,
+        "label": "Individual → refinement",
+        "source_png_sha256": "ba6538f1b1c162300eced645e0ab595a61d6be38c8a7edf961440fa0073b0d9e"
+      },
+      "thumb": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W05-thumb-individual-refined.webp",
+        "width": 328,
+        "height": 492
+      },
+      "variants": [
+        {
+          "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W05-board-refined.webp",
+          "width": 876,
+          "height": 1795,
+          "label": "Sheet → refinement",
+          "source_png_sha256": "8ab3b1a4d8d9d546b6f6ae4810093bd7aa03f2657595a65c031f6044a7fdd8b9"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W05-individual.webp",
+          "width": 1024,
+          "height": 1536,
+          "label": "Individual high-res",
+          "source_png_sha256": "d46ab1aef16968c3fc5c843e9fc7fbf390a5f31b150926e0c9e191a5898f4532"
+        }
+      ],
+      "preferred": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W05-individual-refined.webp",
+        "width": 1024,
+        "height": 1536,
+        "label": "Individual → refinement",
+        "source_png_sha256": "ba6538f1b1c162300eced645e0ab595a61d6be38c8a7edf961440fa0073b0d9e"
+      },
+      "provenance": {
+        "tags_basis": "composition brief and representative visible study; variants can diverge",
+        "runs": {
+          "study": {
+            "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W05-study.webp",
+            "width": 346,
+            "height": 708,
+            "label": "Sheet extraction",
+            "source_png_sha256": "f345b02e1146fa4fa79233b9b8d8fb044c019c72c93c62c97a30ebd17f5c2c60"
+          },
+          "board-refined": {
+            "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W05-board-refined.webp",
+            "width": 876,
+            "height": 1795,
+            "label": "Sheet → refinement",
+            "source_png_sha256": "8ab3b1a4d8d9d546b6f6ae4810093bd7aa03f2657595a65c031f6044a7fdd8b9"
+          },
+          "individual": {
+            "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W05-individual.webp",
+            "width": 1024,
+            "height": 1536,
+            "label": "Individual high-res",
+            "source_png_sha256": "d46ab1aef16968c3fc5c843e9fc7fbf390a5f31b150926e0c9e191a5898f4532"
+          },
+          "individual-refined": {
+            "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W05-individual-refined.webp",
+            "width": 1024,
+            "height": 1536,
+            "label": "Individual → refinement",
+            "source_png_sha256": "ba6538f1b1c162300eced645e0ab595a61d6be38c8a7edf961440fa0073b0d9e"
+          }
+        }
+      }
+    },
+    {
+      "id": "W06",
+      "title": "Orbital Workshop",
+      "theme": "20th Century Spaceflight",
+      "description": "A maintenance chain runs among a white shuttle hull and its support stages.",
+      "facets": {
+        "topology": [
+          "hanging-mass",
+          "stacked-pockets"
+        ],
+        "route": [
+          "switchback",
+          "cross-links"
+        ],
+        "space": [
+          "canopy",
+          "open-underneath",
+          "exterior-exposure"
+        ],
+        "fabric": [
+          "metal-framework",
+          "mechanical-plant"
+        ],
+        "mood": [
+          "workaday",
+          "monumental"
+        ]
+      },
+      "source": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W06-study.webp",
+        "width": 359,
+        "height": 708,
+        "label": "Sheet extraction",
+        "source_png_sha256": "ab1095864fefa3626ba4e83e0034864f539abe1148f9b9cae2ab48db357cfb82"
+      },
+      "refined": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W06-individual-refined.webp",
+        "width": 1024,
+        "height": 1536,
+        "label": "Individual → refinement",
+        "source_png_sha256": "6b9b22c4034c0db337b9630da56008fc1f38bbee23fe2512fb7a8023288143ad"
+      },
+      "thumb": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W06-thumb-individual-refined.webp",
+        "width": 328,
+        "height": 492
+      },
+      "variants": [
+        {
+          "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W06-board-refined.webp",
+          "width": 893,
+          "height": 1761,
+          "label": "Sheet → refinement",
+          "source_png_sha256": "88ed2e4dfedcc1f8ef40977ca915876b2d3d391f5a3e5aac1b26587440b63f9f"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W06-individual.webp",
+          "width": 1024,
+          "height": 1536,
+          "label": "Individual high-res",
+          "source_png_sha256": "6d8af3a77622f248ed1fda322018635c6d6e5e201d4fd95d5648e9a75b2b93e2"
+        }
+      ],
+      "preferred": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W06-individual-refined.webp",
+        "width": 1024,
+        "height": 1536,
+        "label": "Individual → refinement",
+        "source_png_sha256": "6b9b22c4034c0db337b9630da56008fc1f38bbee23fe2512fb7a8023288143ad"
+      },
+      "provenance": {
+        "tags_basis": "composition brief and representative visible study; variants can diverge",
+        "runs": {
+          "study": {
+            "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W06-study.webp",
+            "width": 359,
+            "height": 708,
+            "label": "Sheet extraction",
+            "source_png_sha256": "ab1095864fefa3626ba4e83e0034864f539abe1148f9b9cae2ab48db357cfb82"
+          },
+          "board-refined": {
+            "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W06-board-refined.webp",
+            "width": 893,
+            "height": 1761,
+            "label": "Sheet → refinement",
+            "source_png_sha256": "88ed2e4dfedcc1f8ef40977ca915876b2d3d391f5a3e5aac1b26587440b63f9f"
+          },
+          "individual": {
+            "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W06-individual.webp",
+            "width": 1024,
+            "height": 1536,
+            "label": "Individual high-res",
+            "source_png_sha256": "6d8af3a77622f248ed1fda322018635c6d6e5e201d4fd95d5648e9a75b2b93e2"
+          },
+          "individual-refined": {
+            "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W06-individual-refined.webp",
+            "width": 1024,
+            "height": 1536,
+            "label": "Individual → refinement",
+            "source_png_sha256": "6b9b22c4034c0db337b9630da56008fc1f38bbee23fe2512fb7a8023288143ad"
+          }
+        }
+      }
+    },
+    {
+      "id": "W07",
+      "title": "Solar Hinge Bay",
+      "theme": "20th Century Spaceflight",
+      "description": "A canted solar wing and white truss face a tall opposite lift support.",
+      "facets": {
+        "topology": [
+          "paired-masses",
+          "side-spine"
+        ],
+        "route": [
+          "cross-links",
+          "lift-column"
+        ],
+        "space": [
+          "central-void",
+          "exterior-exposure"
+        ],
+        "fabric": [
+          "metal-framework",
+          "mechanical-plant"
+        ],
+        "mood": [
+          "workaday"
+        ]
+      },
+      "source": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W07-study.webp",
+        "width": 334,
+        "height": 689,
+        "label": "Sheet extraction",
+        "source_png_sha256": "5557cb9529261fdbfe574f5c01d918e990680694ae2fb76c724e17ff4ac56a1d"
+      },
+      "refined": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W07-individual-refined.webp",
+        "width": 1024,
+        "height": 1536,
+        "label": "Individual → refinement",
+        "source_png_sha256": "b8e97f6abb79444071834732937dee79b73a537cc2ad764b6f20da3920fd22b1"
+      },
+      "thumb": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W07-thumb-individual-refined.webp",
+        "width": 328,
+        "height": 492
+      },
+      "variants": [
+        {
+          "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W07-board-refined.webp",
+          "width": 873,
+          "height": 1802,
+          "label": "Sheet → refinement",
+          "source_png_sha256": "d34b462edc1e0ef7c6b0d7870ca4efe23acd07af2511807a0e1cffd025dedb8a"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W07-individual.webp",
+          "width": 1024,
+          "height": 1536,
+          "label": "Individual high-res",
+          "source_png_sha256": "2a3670039ddd1ccd36ff1f92ca04e4874a62961d309739531939d2a94c923d0f"
+        }
+      ],
+      "preferred": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W07-individual-refined.webp",
+        "width": 1024,
+        "height": 1536,
+        "label": "Individual → refinement",
+        "source_png_sha256": "b8e97f6abb79444071834732937dee79b73a537cc2ad764b6f20da3920fd22b1"
+      },
+      "provenance": {
+        "tags_basis": "composition brief and representative visible study; variants can diverge",
+        "runs": {
+          "study": {
+            "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W07-study.webp",
+            "width": 334,
+            "height": 689,
+            "label": "Sheet extraction",
+            "source_png_sha256": "5557cb9529261fdbfe574f5c01d918e990680694ae2fb76c724e17ff4ac56a1d"
+          },
+          "board-refined": {
+            "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W07-board-refined.webp",
+            "width": 873,
+            "height": 1802,
+            "label": "Sheet → refinement",
+            "source_png_sha256": "d34b462edc1e0ef7c6b0d7870ca4efe23acd07af2511807a0e1cffd025dedb8a"
+          },
+          "individual": {
+            "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W07-individual.webp",
+            "width": 1024,
+            "height": 1536,
+            "label": "Individual high-res",
+            "source_png_sha256": "2a3670039ddd1ccd36ff1f92ca04e4874a62961d309739531939d2a94c923d0f"
+          },
+          "individual-refined": {
+            "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W07-individual-refined.webp",
+            "width": 1024,
+            "height": 1536,
+            "label": "Individual → refinement",
+            "source_png_sha256": "b8e97f6abb79444071834732937dee79b73a537cc2ad764b6f20da3920fd22b1"
+          }
+        }
+      }
+    },
+    {
+      "id": "W08",
+      "title": "Quarantine Transfer",
+      "theme": "20th Century Spaceflight",
+      "description": "Two unequal banks of white rooms are separated by a sparse transfer slot.",
+      "facets": {
+        "topology": [
+          "paired-masses",
+          "stacked-pockets"
+        ],
+        "route": [
+          "cross-links",
+          "lift-column"
+        ],
+        "space": [
+          "central-void",
+          "exterior-exposure"
+        ],
+        "fabric": [
+          "metal-framework",
+          "glazing"
+        ],
+        "mood": [
+          "workaday"
+        ]
+      },
+      "source": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W08-study.webp",
+        "width": 336,
+        "height": 689,
+        "label": "Sheet extraction",
+        "source_png_sha256": "42c90f6616b6a1a9e995bf9154a2d8da66bf8761b263ee130908eca37724d072"
+      },
+      "refined": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W08-individual-refined.webp",
+        "width": 1024,
+        "height": 1536,
+        "label": "Individual → refinement",
+        "source_png_sha256": "ab3c623fe1a6176deb6a64976ea76d19febc699d935d21a1b18ed32368c504d9"
+      },
+      "thumb": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W08-thumb-individual-refined.webp",
+        "width": 328,
+        "height": 492
+      },
+      "variants": [
+        {
+          "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W08-board-refined.webp",
+          "width": 876,
+          "height": 1796,
+          "label": "Sheet → refinement",
+          "source_png_sha256": "7013b4b7b078b14370aad6ff392575f51ced88429df70ea7139e2c103aa1dd92"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W08-individual.webp",
+          "width": 1024,
+          "height": 1536,
+          "label": "Individual high-res",
+          "source_png_sha256": "9a1a9437063f9bb4d22324747e266a2edb6c17666328089a7e698932e303f135"
+        }
+      ],
+      "preferred": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W08-individual-refined.webp",
+        "width": 1024,
+        "height": 1536,
+        "label": "Individual → refinement",
+        "source_png_sha256": "ab3c623fe1a6176deb6a64976ea76d19febc699d935d21a1b18ed32368c504d9"
+      },
+      "provenance": {
+        "tags_basis": "composition brief and representative visible study; variants can diverge",
+        "runs": {
+          "study": {
+            "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W08-study.webp",
+            "width": 336,
+            "height": 689,
+            "label": "Sheet extraction",
+            "source_png_sha256": "42c90f6616b6a1a9e995bf9154a2d8da66bf8761b263ee130908eca37724d072"
+          },
+          "board-refined": {
+            "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W08-board-refined.webp",
+            "width": 876,
+            "height": 1796,
+            "label": "Sheet → refinement",
+            "source_png_sha256": "7013b4b7b078b14370aad6ff392575f51ced88429df70ea7139e2c103aa1dd92"
+          },
+          "individual": {
+            "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W08-individual.webp",
+            "width": 1024,
+            "height": 1536,
+            "label": "Individual high-res",
+            "source_png_sha256": "9a1a9437063f9bb4d22324747e266a2edb6c17666328089a7e698932e303f135"
+          },
+          "individual-refined": {
+            "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W08-individual-refined.webp",
+            "width": 1024,
+            "height": 1536,
+            "label": "Individual → refinement",
+            "source_png_sha256": "ab3c623fe1a6176deb6a64976ea76d19febc699d935d21a1b18ed32368c504d9"
+          }
+        }
+      }
+    },
+    {
+      "id": "W09",
+      "title": "Sample Return Well",
+      "theme": "20th Century Spaceflight",
+      "description": "A thin route steps around a dark, tall recovery well.",
+      "facets": {
+        "topology": [
+          "paired-masses",
+          "terraced-mass"
+        ],
+        "route": [
+          "lift-column",
+          "perimeter-ascent",
+          "switchback"
+        ],
+        "space": [
+          "central-void",
+          "exterior-exposure"
+        ],
+        "fabric": [
+          "metal-framework",
+          "exposed-rock",
+          "mechanical-plant"
+        ],
+        "mood": [
+          "workaday",
+          "monumental"
+        ]
+      },
+      "source": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W09-study.webp",
+        "width": 334,
+        "height": 689,
+        "label": "Sheet extraction",
+        "source_png_sha256": "5eebf04ef802a2175a0e9859399c5200d110d188b39eda75a4d41c4fcb792baa"
+      },
+      "refined": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W09-individual-refined.webp",
+        "width": 1024,
+        "height": 1536,
+        "label": "Individual → refinement",
+        "source_png_sha256": "7c7e705535160d3aa2a1265231b1a1d9b08b59e8f8bd460d151ebc0daa023925"
+      },
+      "thumb": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W09-thumb-individual-refined.webp",
+        "width": 328,
+        "height": 492
+      },
+      "variants": [
+        {
+          "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W09-board-refined.webp",
+          "width": 873,
+          "height": 1802,
+          "label": "Sheet → refinement",
+          "source_png_sha256": "85a248f00ef87b336b03eb835c9cfab05c440e4b2ad9eab0db40bfcd56e89359"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W09-individual.webp",
+          "width": 1024,
+          "height": 1536,
+          "label": "Individual high-res",
+          "source_png_sha256": "42a04b1fb9385919bbbab1e32abcfcb2d38df1722332e69daf2937fea8977c26"
+        }
+      ],
+      "preferred": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W09-individual-refined.webp",
+        "width": 1024,
+        "height": 1536,
+        "label": "Individual → refinement",
+        "source_png_sha256": "7c7e705535160d3aa2a1265231b1a1d9b08b59e8f8bd460d151ebc0daa023925"
+      },
+      "provenance": {
+        "tags_basis": "composition brief and representative visible study; variants can diverge",
+        "runs": {
+          "study": {
+            "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W09-study.webp",
+            "width": 334,
+            "height": 689,
+            "label": "Sheet extraction",
+            "source_png_sha256": "5eebf04ef802a2175a0e9859399c5200d110d188b39eda75a4d41c4fcb792baa"
+          },
+          "board-refined": {
+            "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W09-board-refined.webp",
+            "width": 873,
+            "height": 1802,
+            "label": "Sheet → refinement",
+            "source_png_sha256": "85a248f00ef87b336b03eb835c9cfab05c440e4b2ad9eab0db40bfcd56e89359"
+          },
+          "individual": {
+            "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W09-individual.webp",
+            "width": 1024,
+            "height": 1536,
+            "label": "Individual high-res",
+            "source_png_sha256": "42a04b1fb9385919bbbab1e32abcfcb2d38df1722332e69daf2937fea8977c26"
+          },
+          "individual-refined": {
+            "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W09-individual-refined.webp",
+            "width": 1024,
+            "height": 1536,
+            "label": "Individual → refinement",
+            "source_png_sha256": "7c7e705535160d3aa2a1265231b1a1d9b08b59e8f8bd460d151ebc0daa023925"
+          }
+        }
+      }
+    },
+    {
+      "id": "W10",
+      "title": "Med Bay Annex",
+      "theme": "20th Century Spaceflight",
+      "description": "White stacked rooms on one side face a slim set of transfer landings.",
+      "facets": {
+        "topology": [
+          "side-spine",
+          "stacked-pockets"
+        ],
+        "route": [
+          "cross-links",
+          "lift-column"
+        ],
+        "space": [
+          "side-void",
+          "exterior-exposure"
+        ],
+        "fabric": [
+          "metal-framework",
+          "glazing"
+        ],
+        "mood": [
+          "workaday"
+        ]
+      },
+      "source": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W10-study.webp",
+        "width": 334,
+        "height": 836,
+        "label": "Sheet extraction",
+        "source_png_sha256": "4959f3d5c52873bddf876823b7a7fdf24e36a1ae9ef22ffab4287115a6e4e74b"
+      },
+      "refined": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W10-individual-refined.webp",
+        "width": 1024,
+        "height": 1536,
+        "label": "Individual → refinement",
+        "source_png_sha256": "64cbeeeb12ba2956f6ec8de6322e94959fe3559f85303c7ead751a362451a28d"
+      },
+      "thumb": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W10-thumb-individual-refined.webp",
+        "width": 328,
+        "height": 492
+      },
+      "variants": [
+        {
+          "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W10-board-refined.webp",
+          "width": 793,
+          "height": 1984,
+          "label": "Sheet → refinement",
+          "source_png_sha256": "ed7acc63b7722315ac79789bee72e1ae5f4c5b31fd0a96d87b25c927d5b1d08c"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W10-individual.webp",
+          "width": 1024,
+          "height": 1536,
+          "label": "Individual high-res",
+          "source_png_sha256": "7d4467c520cdba16ca2f0206bbb40acb575d8eee73a3d9be563ff230cb13e990"
+        }
+      ],
+      "preferred": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W10-individual-refined.webp",
+        "width": 1024,
+        "height": 1536,
+        "label": "Individual → refinement",
+        "source_png_sha256": "64cbeeeb12ba2956f6ec8de6322e94959fe3559f85303c7ead751a362451a28d"
+      },
+      "provenance": {
+        "tags_basis": "composition brief and representative visible study; variants can diverge",
+        "runs": {
+          "study": {
+            "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W10-study.webp",
+            "width": 334,
+            "height": 836,
+            "label": "Sheet extraction",
+            "source_png_sha256": "4959f3d5c52873bddf876823b7a7fdf24e36a1ae9ef22ffab4287115a6e4e74b"
+          },
+          "board-refined": {
+            "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W10-board-refined.webp",
+            "width": 793,
+            "height": 1984,
+            "label": "Sheet → refinement",
+            "source_png_sha256": "ed7acc63b7722315ac79789bee72e1ae5f4c5b31fd0a96d87b25c927d5b1d08c"
+          },
+          "individual": {
+            "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W10-individual.webp",
+            "width": 1024,
+            "height": 1536,
+            "label": "Individual high-res",
+            "source_png_sha256": "7d4467c520cdba16ca2f0206bbb40acb575d8eee73a3d9be563ff230cb13e990"
+          },
+          "individual-refined": {
+            "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W10-individual-refined.webp",
+            "width": 1024,
+            "height": 1536,
+            "label": "Individual → refinement",
+            "source_png_sha256": "64cbeeeb12ba2956f6ec8de6322e94959fe3559f85303c7ead751a362451a28d"
+          }
+        }
+      }
+    },
+    {
+      "id": "W11",
+      "title": "Orbital Hygiene Block",
+      "theme": "20th Century Spaceflight",
+      "description": "Pale utility rooms and large ducts stand next to a steep external return stair.",
+      "facets": {
+        "topology": [
+          "side-spine",
+          "stacked-pockets"
+        ],
+        "route": [
+          "switchback",
+          "side-return"
+        ],
+        "space": [
+          "side-void",
+          "exterior-exposure"
+        ],
+        "fabric": [
+          "metal-framework",
+          "mechanical-plant"
+        ],
+        "mood": [
+          "workaday"
+        ]
+      },
+      "source": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W11-study.webp",
+        "width": 336,
+        "height": 836,
+        "label": "Sheet extraction",
+        "source_png_sha256": "36c5fdc279dc7db8d14c9c94bc8c48724f3b91b487d7caf474fbe57cac002ba9"
+      },
+      "refined": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W11-individual-refined.webp",
+        "width": 1024,
+        "height": 1536,
+        "label": "Individual → refinement",
+        "source_png_sha256": "f274778578c244259b6d63746a6b1679b1d8098eb036eaf1cdf6892e38b49070"
+      },
+      "thumb": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W11-thumb-individual-refined.webp",
+        "width": 328,
+        "height": 492
+      },
+      "variants": [
+        {
+          "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W11-board-refined.webp",
+          "width": 794,
+          "height": 1979,
+          "label": "Sheet → refinement",
+          "source_png_sha256": "3fa9e8b04115239cfed5213585e99489ec20a5072c4bf809f96c21c9d446e16d"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W11-individual.webp",
+          "width": 1024,
+          "height": 1536,
+          "label": "Individual high-res",
+          "source_png_sha256": "c0cee73da722e435ce3612c20d3914a7e3796f947bb367dffb1506ff974b6471"
+        }
+      ],
+      "preferred": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W11-individual-refined.webp",
+        "width": 1024,
+        "height": 1536,
+        "label": "Individual → refinement",
+        "source_png_sha256": "f274778578c244259b6d63746a6b1679b1d8098eb036eaf1cdf6892e38b49070"
+      },
+      "provenance": {
+        "tags_basis": "composition brief and representative visible study; variants can diverge",
+        "runs": {
+          "study": {
+            "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W11-study.webp",
+            "width": 336,
+            "height": 836,
+            "label": "Sheet extraction",
+            "source_png_sha256": "36c5fdc279dc7db8d14c9c94bc8c48724f3b91b487d7caf474fbe57cac002ba9"
+          },
+          "board-refined": {
+            "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W11-board-refined.webp",
+            "width": 794,
+            "height": 1979,
+            "label": "Sheet → refinement",
+            "source_png_sha256": "3fa9e8b04115239cfed5213585e99489ec20a5072c4bf809f96c21c9d446e16d"
+          },
+          "individual": {
+            "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W11-individual.webp",
+            "width": 1024,
+            "height": 1536,
+            "label": "Individual high-res",
+            "source_png_sha256": "c0cee73da722e435ce3612c20d3914a7e3796f947bb367dffb1506ff974b6471"
+          },
+          "individual-refined": {
+            "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W11-individual-refined.webp",
+            "width": 1024,
+            "height": 1536,
+            "label": "Individual → refinement",
+            "source_png_sha256": "f274778578c244259b6d63746a6b1679b1d8098eb036eaf1cdf6892e38b49070"
+          }
+        }
+      }
+    },
+    {
+      "id": "W12",
+      "title": "Observation Crown",
+      "theme": "20th Century Spaceflight",
+      "description": "A white astronomical dome caps staggered, glazed service stages.",
+      "facets": {
+        "topology": [
+          "side-spine",
+          "terraced-mass"
+        ],
+        "route": [
+          "switchback",
+          "lift-column",
+          "side-return"
+        ],
+        "space": [
+          "side-void",
+          "exterior-exposure"
+        ],
+        "fabric": [
+          "metal-framework",
+          "glazing"
+        ],
+        "mood": [
+          "scenic-window",
+          "monumental"
+        ]
+      },
+      "source": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W12-study.webp",
+        "width": 334,
+        "height": 836,
+        "label": "Sheet extraction",
+        "source_png_sha256": "62f04a43ee90b890bbc3c6fcfeb75c9889b36b2a2a3d059ce8c2f62caafda311"
+      },
+      "refined": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W12-individual-refined.webp",
+        "width": 1024,
+        "height": 1536,
+        "label": "Individual → refinement",
+        "source_png_sha256": "8324ba8225e679d981d0e2290429cb8bf14bf158e0326676ac7dfae1ca5b18f0"
+      },
+      "thumb": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W12-thumb-individual-refined.webp",
+        "width": 328,
+        "height": 492
+      },
+      "variants": [
+        {
+          "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W12-board-refined.webp",
+          "width": 793,
+          "height": 1984,
+          "label": "Sheet → refinement",
+          "source_png_sha256": "78243ff624a70e3ef706a687f01d1c441b56604208eea5a1109e656ce5c0c100"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W12-individual.webp",
+          "width": 1024,
+          "height": 1536,
+          "label": "Individual high-res",
+          "source_png_sha256": "354f45ca7ba50029ca6462dd80e3be512fa32398e0e7f2c1f3d60928d600cf40"
+        }
+      ],
+      "preferred": {
+        "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W12-individual-refined.webp",
+        "width": 1024,
+        "height": 1536,
+        "label": "Individual → refinement",
+        "source_png_sha256": "8324ba8225e679d981d0e2290429cb8bf14bf158e0326676ac7dfae1ca5b18f0"
+      },
+      "provenance": {
+        "tags_basis": "composition brief and representative visible study; variants can diverge",
+        "runs": {
+          "study": {
+            "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W12-study.webp",
+            "width": 334,
+            "height": 836,
+            "label": "Sheet extraction",
+            "source_png_sha256": "62f04a43ee90b890bbc3c6fcfeb75c9889b36b2a2a3d059ce8c2f62caafda311"
+          },
+          "board-refined": {
+            "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W12-board-refined.webp",
+            "width": 793,
+            "height": 1984,
+            "label": "Sheet → refinement",
+            "source_png_sha256": "78243ff624a70e3ef706a687f01d1c441b56604208eea5a1109e656ce5c0c100"
+          },
+          "individual": {
+            "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W12-individual.webp",
+            "width": 1024,
+            "height": 1536,
+            "label": "Individual high-res",
+            "source_png_sha256": "354f45ca7ba50029ca6462dd80e3be512fa32398e0e7f2c1f3d60928d600cf40"
+          },
+          "individual-refined": {
+            "url": "https://raw.githubusercontent.com/techrote/dotsandmaps/5441bc3f308f800f88c910f1ce5abef76ff28249/gallery/assets/W12-individual-refined.webp",
+            "width": 1024,
+            "height": 1536,
+            "label": "Individual → refinement",
+            "source_png_sha256": "8324ba8225e679d981d0e2290429cb8bf14bf158e0326676ac7dfae1ca5b18f0"
+          }
+        }
+      }
+    }
+  ]
+}

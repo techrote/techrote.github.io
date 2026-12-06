@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Browse CyberSand portrait map studies by shared layout, traversal, space, materials and atmosphere.">
+<meta name="color-scheme" content="dark">
+<title>Portrait Atlas · Dot Sandmaps</title>
+<link rel="stylesheet" href="atlas.css">
+<script defer src="data/catalogue.js"></script><script defer src="atlas.js"></script>
+</head>
+<body>
+<header class="masthead"><a href="./" class="brand">DOT SANDMAPS</a><span>CYBERSAND / CONCEPT ARCHIVE</span></header>
+<main>
+<section class="hero">
+<div><p class="eyebrow">VERTICAL ENVIRONMENTS</p><h1>Portrait Atlas</h1><p class="lede">Starship service decks, black-hole settlements, the quiet chambers of living megafauna, and a white-hardware spaceflight study.</p></div>
+<div class="hero-stats"><strong id="total-stat"></strong><span>portrait studies</span><strong id="refined-stat"></strong><span>individual refinements</span></div>
+</section>
+<section class="filters" aria-label="Gallery filters">
+<div class="controls">
+<label class="search">Search concepts <input id="search" type="search" placeholder="Try “O08”, “alcove”, or “bridges”"></label>
+<label>Collection <select id="theme"><option value="">All collections</option></select></label>
+<label>Show <select id="mode"><option value="refined">Refinement when available</option><option value="source">Original studies</option></select></label>
+</div>
+<div id="facets" class="facets"></div>
+<div class="filter-footer"><p class="help">Tags combine across themes. Within each group, choose any match; across groups, every group must match.</p><button id="clear" type="button">Reset filters</button></div>
+</section>
+<section aria-label="Portrait concepts">
+<div class="results-head"><p id="result-count" aria-live="polite"></p><button id="compare-open" disabled type="button">Compare <span id="compare-count">0</span>/2</button></div>
+<div class="grid" id="grid"></div>
+<p id="empty" hidden>No concepts match those filters. Try keeping one route or material filter and clearing the rest.</p>
+</section>
+<section class="footer"><p>ImageGen concept art, not native STRATA saves. Full-size gallery images are WebP browsing copies with no resolution reduction. Routes and connections are visual design cues, not evidence of playability.</p><p><a href="data/catalogue.json">Catalogue JSON</a> · <a href="data/tags.json">Tag definitions</a> · <a href="https://github.com/techrote/dotsandmaps">Workshop repository</a></p></section>
+</main>
+<dialog id="viewer"><div class="dialog-head"><h2 id="viewer-title">Concept view</h2><button type="button" id="close-dialog">Close</button></div><div id="dialog-content"></div></dialog>
+<noscript>This filterable atlas requires JavaScript. The catalogue JSON is available above.</noscript>
+</body></html>
