@@ -1,6 +1,7 @@
 "use strict";
 (() => {
   const {items,tag_vocabulary:voc}=window.PORTRAIT_ATLAS;
+  const backroomIds=new Set(["O06","O08","O10","A07","A08","A09","X08","X10","X11","W06","W09","W12"]);
   const $=id=>document.getElementById(id), elt=(tag,cls,text)=>{
     const node=document.createElement(tag);
     if(cls)node.className=cls;if(text!=null)node.textContent=text;
@@ -141,6 +142,10 @@
       if(x.variants?.length&&list.length===1)info.append(btn("Compare workflows","",()=>workflowGrid(x)));
       if(x.variants?.length)info.append(elt("p","run-note","The two branches use the same brief but are independent generations. Tags describe layout cues and can vary between versions."));
       info.append(download);
+      if(backroomIds.has(x.id)){
+        const jump=elt("a","","Open layers in Backrooms");jump.href="backrooms/?scene="+encodeURIComponent(x.id);
+        const jumpRow=elt("p","run-note");jumpRow.append(jump);info.append(jumpRow);
+      }
       for(const f of states){const p=elt("p");p.append(elt("strong","",f.label+": "),document.createTextNode(x.facets[f.key].map(k=>flat[k].t[0]).join(", ")));info.append(p);}
       state(chosen(x));if(list.length===1)body.append(image,info);else{image.append(info);body.append(image);}
     }
