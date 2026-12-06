@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><title>Cutting Room · Counterweight City</title><link rel="stylesheet" href="cutting.css"><script defer src="cutting.js"></script></head>
+<body><header><a href="../"><strong>DOT SANDMAPS</strong></a><nav><a href="../">Portrait Atlas</a><a href="../backrooms/?scene=A07">Backrooms · A07</a></nav></header>
+<main><section class="mast"><p class="label">CUTTING ROOM / SECTION 01</p><h1>Counterweight City</h1><p class="intro">The stone façade hides a working building. Walk a marker in from the bridge to see what opens up.</p></section>
+<div class="work"><section class="stage" aria-label="Interactive artwork">
+<div class="stack" id="stack">
+<img src="https://raw.githubusercontent.com/techrote/dotsandmaps/298520cb1993bb6039d0e5f4ce4ddb152f9c3cf0/gallery/cutting-room/media/base.webp" alt="Counterweight City: a stone fortress beside a village tower, linked by bridges against a black hole" width="1024" height="1536">
+<img src="https://raw.githubusercontent.com/techrote/dotsandmaps/298520cb1993bb6039d0e5f4ce4ddb152f9c3cf0/gallery/cutting-room/media/interior.webp" class="plate" alt="" width="1024" height="1536">
+<img src="https://raw.githubusercontent.com/techrote/dotsandmaps/298520cb1993bb6039d0e5f4ce4ddb152f9c3cf0/gallery/cutting-room/media/facade.webp" class="plate" alt="" width="1024" height="1536" id="facade">
+<svg class="overlay" viewBox="0 0 1024 1536" aria-hidden="true">
+<g id="guides" hidden><polygon id="zonePath"/><polyline id="routePath"/><g id="landmarks"></g></g>
+<circle id="pawn" r="10" cx="0" cy="0"/>
+</svg></div>
+<div class="caption"><span>A07 / registered cutaway</span><span id="modeCaption">FAÇADE CLOSED</span></div>
+</section>
+<aside><section class="card"><p class="label">01 / FAÇADE</p><h2>Look through the skin</h2>
+<div class="buttons" id="modes" aria-label="Façade controls"><button type="button" data-mode="closed">Exterior</button><button type="button" data-mode="open">Cutaway</button><button type="button" data-mode="auto" aria-pressed="true">Auto reveal</button></div>
+<label for="progress">Scrub the walk-in <output for="progress" id="percent">0%</output></label><input type="range" id="progress" min="0" max="100" step="0.1" value="0"><button type="button" id="run">Play walkthrough</button>
+<p id="location" role="status">Outside at the bridge.</p>
+<label class="check"><input type="checkbox" id="show"> Show route &amp; reveal zone</label>
+</section>
+<section class="card"><p class="label">02 / INTERIOR STUDY</p><h2>From freight to refuge</h2><ol><li>Top bridge → receiving gallery</li><li>Service shaft → counterweight hall</li><li>Lower deck → mess and bunks</li><li>Return stair → middle bridge</li></ol><p>The face stays separate from the interior. In CyberSand it would hide only for a viewpoint under the shell, with the actual floors and apertures still present.</p></section>
+<section class="card"><p class="label">03 / HANDOFF</p><p>Gallery simulation only. The route is an authoring guide, not collision, and the interior is a registered ImageGen art study rather than a Workbench save.</p><a id="sourceLink" href="https://github.com/techrote/dotsandmaps/tree/main/gallery/cutting-room">Source, plate data and reveal geometry</a></section></aside>
+</div></main>
+</body></html>

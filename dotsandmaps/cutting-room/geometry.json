@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "scene": "A07 Counterweight City",
+  "canvas_px": [1024,1536],
+  "origin": "top-left, +x right, +y down",
+  "cut_polygon_px": [[167,333],[187,304],[244,304],[248,321],[590,321],[626,330],[645,344],[690,349],[708,381],[708,436],[699,480],[670,495],[670,662],[705,678],[709,765],[676,772],[675,947],[643,980],[173,977],[153,950],[156,371]],
+  "reveal_polygon_px": [[174,328],[632,337],[691,354],[690,972],[167,972]],
+  "route": [
+    {"px":[827,407],"label":"Upper bridge"},
+    {"px":[708,408],"label":"Upper gate approach"},
+    {"px":[662,409],"label":"Upper gate"},
+    {"px":[659,461],"label":"Proposed gate landing connection"},
+    {"px":[553,465],"label":"Freight receiving gallery"},
+    {"px":[210,465],"label":"Left service shaft"},
+    {"px":[210,732],"label":"Counterweight hall landing"},
+    {"px":[307,732],"label":"Under the hoist"},
+    {"px":[255,805],"label":"Bunk deck stair"},
+    {"px":[550,805],"label":"Bunks"},
+    {"px":[608,869],"label":"Mess stair"},
+    {"px":[581,903],"label":"Mess and refuge"},
+    {"px":[608,869],"label":"Returning via the mess stair"},
+    {"px":[550,805],"label":"Returning via the bunk deck"},
+    {"px":[255,805],"label":"Returning via the west stair"},
+    {"px":[307,732],"label":"Counterweight hall walkway"},
+    {"px":[652,733],"label":"Middle gate"},
+    {"px":[704,738],"label":"Middle bridge approach"},
+    {"px":[830,740],"label":"Middle bridge"}
+  ],
+  "qualification": "Pixel-space concept guide; not tested against a CyberSand mover or collision."
+}
