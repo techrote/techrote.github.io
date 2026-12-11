@@ -10,15 +10,19 @@ Exact selected source commit, tree, canonical input digest, standalone SHA-256 a
 
 Reproduce it in the canonical checkout with `node xenocean-src/build.mjs`, then verify with `node xenocean-src/build.mjs --check`. Copy only the resulting `xenocean-v6.html` here and update the provenance record. Normal builds need Node only. The file contains its scene assets and needs no backend or network access.
 
+## Checkpoint 6 — intermediate preview only
+
+The preview now carries the exact checkpoint 6 HTML from canonical commit `4117b5790dd4fd74564fc6c02a8664a3c1dde0e5`, independently checksum-verified from the [exhibition artifact](https://github.com/techrote/xenocean/actions/runs/48862165304/artifacts/16563264354). Source reproduction and exhibition packaging passed. Both browser jobs failed the authored Colonial Gardens grazing witness; subsequent witnesses did not run. Engineering donor 004-A and final integration are outstanding. Do not promote this preview or interpret it as a completed qualification. The hosted-style and file-origin preview checks must be repeated on the selected final bytes.
+
 ## Product
 
-The candidate retains all fifteen v4 worlds and sixteen Critter Cove companions and adds eight original habitats and four native species. It starts in Kelp Cathedral. Bounded organism intelligence, actual liquid sensing/feedback, conservative sediment exchange, resource-sensitive behaviour, native dry colonies, and a controllable optical pass share the existing simulation and collision authority.
+The candidate retains all fifteen v4 worlds and sixteen Critter Cove companions and adds eight original habitats and four native species. It starts in Kelp Cathedral. Bounded organism intelligence, actual liquid sensing/feedback, conservative sediment exchange, resource-sensitive behaviour, native dry colonies, five native submerged growth forms, and an optional clean exhibition mode share the existing simulation and collision authority.
 
 The Warframe-inspired v5 edition remains a historical investigative comparison. Its content module is not included or required by v6. Useful engineering ideas have been implemented in reusable canonical modules.
 
-Use **SCENES** for the 23-world catalogue and **LIVING** for inspection, actual independent controls and comparisons. **All controls** and **L → ENV** preserve the existing laboratory. The new scene previews are captured from the running application; the retained Critter Cove preview remains clearly labelled as a source-sprite illustration.
+Use **SCENES** for the 23-world catalogue and **LIVING** for inspection, actual independent controls and comparisons. **EXHIBIT** offers safe observation, auto-hiding controls, optional fullscreen and gradual lighting. **All controls** and **L → ENV** preserve the existing laboratory. The new scene previews are captured from the running application; the retained Critter Cove preview remains clearly labelled as a source-sprite illustration.
 
-See the [owner testing guide](https://github.com/techrote/xenocean/blob/integration/living-environment-renaissance-002/docs/living-002/OWNER-GUIDE.md), [implementation report](https://github.com/techrote/xenocean/blob/integration/living-environment-renaissance-002/docs/living-002/REPORT.md), and [source provenance](https://github.com/techrote/xenocean/blob/integration/living-environment-renaissance-002/docs/living-002/PROVENANCE.md).
+See the [owner testing guide](https://github.com/techrote/xenocean/blob/integration/living-environment-renaissance-002/docs/living-003/OWNER-GUIDE.md), [implementation report](https://github.com/techrote/xenocean/blob/integration/living-environment-renaissance-002/docs/living-002/REPORT.md), and [source provenance](https://github.com/techrote/xenocean/blob/integration/living-environment-renaissance-002/docs/living-002/PROVENANCE.md).
 
 ## Publication gates
 

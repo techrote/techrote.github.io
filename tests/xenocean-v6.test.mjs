@@ -61,6 +61,14 @@ try{
       await page.keyboard.press('Escape');
       const run=await page.evaluate(()=>{const E=XO.ENV,b=E.tick;XO.paused=false;for(let i=0;i<180;i++)XO.step();XO.paused=true;XO.render();return {ticks:E.tick-b,actors:XO.crActors.length,finite:XO.crActors.every(c=>Number.isFinite(c.x+c.y+c.vx+c.vy)),physics:E.modules.livingPhysics.snapshot()};});
       assert.equal(run.ticks,180);assert.equal(run.finite,true);assert.ok(run.physics.liquidWrites>0);
+      await page.getByRole('button',{name:'EXHIBIT',exact:true}).click();
+      const exhibit=await page.evaluate(()=>({state:XO.ENV.modules.exhibition.snapshot(),grid:[XO.W,XO.H],autoFit:XO.P.autoFit,disco:XO.ENV.features.disco}));
+      assert.equal(exhibit.state.active,true);assert.equal(exhibit.autoFit,0);assert.equal(exhibit.disco,false);
+      await page.setViewportSize({width:1024,height:768});
+      assert.deepEqual(await page.evaluate(()=>[XO.W,XO.H]),exhibit.grid,'exhibition resize must retain native grid');
+      await page.keyboard.press('Escape');
+      assert.equal(await page.evaluate(()=>XO.ENV.modules.exhibition.snapshot().active),false);
+      await page.setViewportSize({width:1440,height:900});
       await page.waitForTimeout(60);await page.screenshot({path:'screenshots/xenocean-v6/'+engine+'-'+mode+'.png'});
       assert.deepEqual(external,[],'offline product requested external resources');
       evidence.rows.push({mode,boot,run,external});console.log('PASS '+engine+' '+mode+' identity, catalogue, controls, actual simulation and no external requests');

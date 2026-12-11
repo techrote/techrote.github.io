@@ -2,10 +2,10 @@
   "product": "Xenocean v6 / Living Worlds",
   "disposition": "Experimental / Draft / HOLD",
   "sourceRepository": "techrote/xenocean",
-  "sourceCommit": "65182dd2b673127d4bf46f8dad3f0f97363ef71b",
-  "sourceTree": "04cac0d4c7f36decd548eca0acf3b65d406c6577",
-  "sourceDigest": "90850e963934d2daf4006bb2c5756263942d125ca98802370f12c737aaf467b8",
-  "htmlSha256": "0cb7696452eeaab85cdaa9f830f509755224307276b24fc92b7734aa2cc88447",
+  "sourceCommit": "4117b5790dd4fd74564fc6c02a8664a3c1dde0e5",
+  "sourceTree": "c92a7fb1b118c40b9afb5cca39bd41b5ee3c4328",
+  "sourceDigest": "d95fd8e6040b0427c25b696198bf3978f66aad7d01495118e3a028bfc2111a56",
+  "htmlSha256": "449d66947645b571a7470ad239c7e860f91d9a306774935e8f45b96eb1a4fc32",
   "publicationBase": "88ab97ea37efbcad9959256d2ddd7cdbbe1f4595",
   "legacySha256": {
     "xenocean.html": "4f179abdecf0ae4de7d068fd63d79152a40ff6fb84f59a5280deeb6958580e83",
@@ -14,5 +14,17 @@
     "xenocean-v4.html": "05793371c78a89aef88dfd904242d37cc9cc0ba4d276f560ee29c73953b83624",
     "xenocean-v5.html": "d1f25bfaf64892990d262bfbde19f984b63ef4953210a8cf11b6224c61a019c2"
   },
-  "recipe": "Copy canonical generated xenocean-v6.html byte-for-byte; never edit its implementation in this repository."
+  "recipe": "Copy canonical generated xenocean-v6.html byte-for-byte; never edit its implementation in this repository.",
+  "standaloneGitBlob": "7eec8c0d316b7278a94a34167354a4ee6c1ade50",
+  "qualification": {
+    "status": "INTERMEDIATE / HOLD",
+    "sourceRun": "https://github.com/techrote/xenocean/actions/runs/48862165304",
+    "exhibitionEvaluator": "https://github.com/techrote/xenocean/actions/runs/48862165304/artifacts/16563264354",
+    "sourceAndEvaluator": "PASS",
+    "exhibitionEvaluatorJob": "PASS",
+    "chromium": "FAIL — authored grazing in Colonial Gardens",
+    "firefox": "FAIL — authored grazing in Colonial Gardens",
+    "remainingWitnesses": "Not reached after authored grazing failure; rerun independently on combined candidate",
+    "physicalGpu": "Not qualified"
+  }
 }
