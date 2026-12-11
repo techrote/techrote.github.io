@@ -1,0 +1,1307 @@
+{
+  "revision": "f3444f32bd0faa855bf49df677c2a8a22b5f9a86",
+  "items": [
+    {
+      "id": "batches/orbital-approach/es-002-the-buried-lock.png",
+      "title": "The Buried Lock",
+      "category": "Concept",
+      "image": "batches/orbital-approach/es-002-the-buried-lock.png",
+      "blob": "241d033ebe60544202474afa8199f770c0c6ed74",
+      "source": "batches/orbital-approach/es-002-the-buried-lock.png",
+      "date": "",
+      "tags": [
+        "open vacuum",
+        "threshold",
+        "ceramic",
+        "industrial archaeology",
+        "warm refuge"
+      ],
+      "summary": "An EVA gantry crosses a frost-rimmed breach into a later pressure lock.",
+      "dim": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "id": "batches/orbital-approach/es-001-chain-of-dry-berths.png",
+      "title": "Chain of Dry Berths",
+      "category": "Concept",
+      "image": "batches/orbital-approach/es-001-chain-of-dry-berths.png",
+      "blob": "2bc62fd2bc269ddc9de1390834b13eaa4c31c92a",
+      "source": "batches/orbital-approach/es-001-chain-of-dry-berths.png",
+      "date": "",
+      "tags": [
+        "open vacuum",
+        "long spine",
+        "ceramic",
+        "industrial archaeology",
+        "cold exterior"
+      ],
+      "summary": "A broken drydock arc carries an amber service spine above an exposed shuttle approach.",
+      "dim": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "id": "batches/interior-districts/es-004-the-fossil-exchange.png",
+      "title": "The Fossil Exchange",
+      "category": "Concept",
+      "image": "batches/interior-districts/es-004-the-fossil-exchange.png",
+      "blob": "9c22fae5485a5a45710b3fd0bc0170c0da867886",
+      "source": "batches/interior-districts/es-004-the-fossil-exchange.png",
+      "date": "",
+      "tags": [
+        "parallel routes",
+        "suspended span",
+        "biomechanical",
+        "reclaimed habitat",
+        "warm refuge"
+      ],
+      "summary": "A patched greenhouse spans composite ribs above a sealed transit bridge.",
+      "dim": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "id": "batches/interior-districts/es-003-thermal-choir.png",
+      "title": "Thermal Choir",
+      "category": "Concept",
+      "image": "batches/interior-districts/es-003-thermal-choir.png",
+      "blob": "262b588d8a682061802a83a6db727a8fc6a3b575",
+      "source": "batches/interior-districts/es-003-thermal-choir.png",
+      "date": "",
+      "tags": [
+        "parallel routes",
+        "vertical connector",
+        "industrial archaeology",
+        "cold exterior",
+        "warm refuge"
+      ],
+      "summary": "Two levels of catwalks cut across frost-covered radiator blades and an amber service lift.",
+      "dim": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "id": "experiments/layer-separation/2026-12-11T1920Z-glass-sluice-silica",
+      "title": "The Glass Sluice · torn silica layer",
+      "category": "Layer separation",
+      "image": "experiments/layer-separation/2026-12-11T1920Z-glass-sluice-silica/proof.jpg",
+      "blob": "d4cdd1c880d0701ae54572511137631de6383ece",
+      "source": "experiments/layer-separation/2026-12-11T1920Z-glass-sluice-silica/README.md",
+      "date": "2026-12-11 19:20 UTC",
+      "tags": [
+        "true alpha",
+        "fractured silica",
+        "false-tint risk",
+        "fixed-view",
+        "needs registration",
+        "needs backing"
+      ],
+      "summary": "Register the three tear witnesses independently and restore dark vacuum only behind the source web; retain the stationary scaffold.",
+      "dim": null
+    },
+    {
+      "id": "batches/ongoing-concepts/2026-12-11T1910Z-wickhouse",
+      "title": "The Wickhouse",
+      "category": "Concept",
+      "image": "batches/ongoing-concepts/2026-12-11T1910Z-wickhouse/the-wickhouse.png",
+      "blob": "6e7378b4e8cd8a6419271aaf3bbc54502b56d2b5",
+      "source": "batches/ongoing-concepts/2026-12-11T1910Z-wickhouse/README.md",
+      "date": "2026-12-11 19:10 UTC",
+      "tags": [
+        "side-on",
+        "habitation pocket",
+        "water recovery",
+        "curved stone stair",
+        "textile",
+        "woven cutout",
+        "glazed ceramic",
+        "living capillary wall",
+        "shallow water"
+      ],
+      "summary": "The left door, cobble strip and right stair make a clear lower-to-upper traversal sequence that doesn't need catwalks.",
+      "dim": [
+        1672,
+        941
+      ]
+    },
+    {
+      "id": "batches/ongoing-concepts/2026-12-11T1900Z-glass-sluice",
+      "title": "The Glass Sluice",
+      "category": "Concept",
+      "image": "batches/ongoing-concepts/2026-12-11T1900Z-glass-sluice/the-glass-sluice.png",
+      "blob": "114efabea64150548087dc6d336d11d2ee3a8a1b",
+      "source": "batches/ongoing-concepts/2026-12-11T1900Z-glass-sluice/README.md",
+      "date": "2026-12-11 19:00 UTC",
+      "tags": [
+        "broadside flight",
+        "orbital salvage",
+        "hollow glass",
+        "warm oxide",
+        "split route",
+        "narrow upper exits",
+        "pierced sheet",
+        "deep negative space"
+      ],
+      "summary": "The floating slag crescent splits the playplane rather than merely framing it.",
+      "dim": [
+        1774,
+        887
+      ]
+    },
+    {
+      "id": "experiments/swap-validation/2026-12-11T1850Z-quiet-seam-hidden-iris",
+      "title": "The Quiet Seam · iris backing / door cover order test",
+      "category": "Swap validation",
+      "image": "experiments/swap-validation/2026-12-11T1850Z-quiet-seam-hidden-iris/four-states.jpg",
+      "blob": "cac08bfc6c3587953ff8e61235933b460c83db09",
+      "source": "experiments/swap-validation/2026-12-11T1850Z-quiet-seam-hidden-iris/README.md",
+      "date": "2026-12-11 18:50 UTC",
+      "tags": [],
+      "summary": "Choose one complete backing first, then draw the leaf once if present.",
+      "dim": null
+    },
+    {
+      "id": "experiments/layer-variations/2026-12-11T1840Z-quiet-seam-inspection-iris",
+      "title": "The Quiet Seam · secondary inspection iris",
+      "category": "Layer variation",
+      "image": "experiments/layer-variations/2026-12-11T1840Z-quiet-seam-inspection-iris/before-after.jpg",
+      "blob": "0b53effc4acd9214a34558e0b5115ae55181b8db",
+      "source": "experiments/layer-variations/2026-12-11T1840Z-quiet-seam-inspection-iris/README.md",
+      "date": "2026-12-11 18:40 UTC",
+      "tags": [
+        "backing swap",
+        "mechanical archaeology",
+        "inspection port",
+        "fixed view",
+        "contained patch",
+        "no visible route"
+      ],
+      "summary": "A closed, four-bladed inspection iris distinguishes a service destination from an empty recess without implying a walkable exit.",
+      "dim": null
+    },
+    {
+      "id": "experiments/backing-recovery/2026-12-11T1830Z-quiet-seam-recess",
+      "title": "The Quiet Seam · clean door recess",
+      "category": "Backing recovery",
+      "image": "experiments/backing-recovery/2026-12-11T1830Z-quiet-seam-recess/proof.jpg",
+      "blob": "abe631d857e512fe26a969d376784737602ed70e",
+      "source": "experiments/backing-recovery/2026-12-11T1830Z-quiet-seam-recess/README.md",
+      "date": "2026-12-11 18:30 UTC",
+      "tags": [
+        "backing-recovery",
+        "fixed-view",
+        "pressure door",
+        "threshold",
+        "source preservation",
+        "rgb recess",
+        "true-alpha witness"
+      ],
+      "summary": "ImageGen supplied a 1152×1366 RGB recess donor; the existing frame was redrawn incidentally.",
+      "dim": null
+    },
+    {
+      "id": "experiments/layer-separation/2026-12-11T1820Z-quiet-seam-door-leaf",
+      "title": "The Quiet Seam · removable door leaf",
+      "category": "Layer separation",
+      "image": "experiments/layer-separation/2026-12-11T1820Z-quiet-seam-door-leaf/comparison.jpg",
+      "blob": "da25533fc43932e1690d6518279d16f41133878a",
+      "source": "experiments/layer-separation/2026-12-11T1820Z-quiet-seam-door-leaf/README.md",
+      "date": "2026-12-11 18:20 UTC",
+      "tags": [
+        "true alpha",
+        "pressure door",
+        "fixed camera",
+        "opaque leaf",
+        "brass handle",
+        "needs registration",
+        "needs backing"
+      ],
+      "summary": "Reuse source colour and manually register the leaf edge and brass grip for identity; generate only the exposed jamb recess under the existing leaf and separate the contact shadow.",
+      "dim": null
+    },
+    {
+      "id": "batches/ongoing-concepts/2026-12-11T1810Z-quiet-seam",
+      "title": "The Quiet Seam",
+      "category": "Concept",
+      "image": "batches/ongoing-concepts/2026-12-11T1810Z-quiet-seam/the-quiet-seam.png",
+      "blob": "1d8c141e84896c816fb173f8789e1ae80f8d2874",
+      "source": "batches/ongoing-concepts/2026-12-11T1810Z-quiet-seam/README.md",
+      "date": "2026-12-11 18:10 UTC",
+      "tags": [
+        "side-on",
+        "habitat threshold",
+        "inhabited pocket",
+        "pressure door",
+        "recessed floor",
+        "bone porcelain",
+        "warm to cold",
+        "optional near floor edge"
+      ],
+      "summary": "The amber shelter and blue dock read as separate conditions with the green slab as the stop cue.",
+      "dim": [
+        1672,
+        941
+      ]
+    },
+    {
+      "id": "batches/ongoing-concepts/2026-12-11T1800Z-mooring-loom",
+      "title": "The Mooring Loom",
+      "category": "Concept",
+      "image": "batches/ongoing-concepts/2026-12-11T1800Z-mooring-loom/the-mooring-loom.png",
+      "blob": "773cd836a5cd1ee960858a5bb5d655070385cd49",
+      "source": "batches/ongoing-concepts/2026-12-11T1800Z-mooring-loom/README.md",
+      "date": "2026-12-11 18:00 UTC",
+      "tags": [
+        "side-on",
+        "2d flight",
+        "orbital archaeology",
+        "open vacuum",
+        "broad turning envelope",
+        "counterweight",
+        "ragged tether",
+        "round inlet",
+        "hard silhouette",
+        "chalk textile",
+        "deep negative space"
+      ],
+      "summary": "The broad central bay gives the craft room to accelerate or turn.",
+      "dim": [
+        1774,
+        887
+      ]
+    },
+    {
+      "id": "experiments/layer-variations/2026-12-11T1740Z-last-fitting-press-release",
+      "title": "The Last Fitting · raised press shoe",
+      "category": "Layer variation",
+      "image": "experiments/layer-variations/2026-12-11T1740Z-last-fitting-press-release/comparison.jpg",
+      "blob": "c74ff3b7ce2bc5fe283262cb385808c16559fc2e",
+      "source": "experiments/layer-variations/2026-12-11T1740Z-last-fitting-press-release/README.md",
+      "date": "2026-12-11 17:40 UTC",
+      "tags": [
+        "orbital workshop",
+        "bellows",
+        "moving shoe",
+        "dwell pose",
+        "textile",
+        "patch-local reconstruction"
+      ],
+      "summary": "Separate bellows and shoe against one neutral plaster backing, align axis and top fitting with independent witnesses, and carry garment contact shadow as a dependent local state.",
+      "dim": null
+    },
+    {
+      "id": "batches/ongoing-concepts/2026-12-11T1710Z-last-fitting",
+      "title": "The Last Fitting",
+      "category": "Concept",
+      "image": "batches/ongoing-concepts/2026-12-11T1710Z-last-fitting/the-last-fitting.png",
+      "blob": "1644c94caeee51c40e76edd00ad586854de862fa",
+      "source": "batches/ongoing-concepts/2026-12-11T1710Z-last-fitting/README.md",
+      "date": "2026-12-11 17:10 UTC",
+      "tags": [
+        "orbital interior",
+        "workshop",
+        "side-on",
+        "matte textile",
+        "machine close-up",
+        "bellows",
+        "two thresholds",
+        "horizontal circulation"
+      ],
+      "summary": "Two contrasting arches open at the same level onto an unobstructed rubber floor, with the working bench set back.",
+      "dim": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "id": "batches/ongoing-concepts/2026-12-11T1700Z-salt-palimpsest",
+      "title": "ES-022 · The Salt Palimpsest",
+      "category": "Concept",
+      "image": "batches/ongoing-concepts/2026-12-11T1700Z-salt-palimpsest/the-salt-palimpsest.png",
+      "blob": "966565fca27277145478af430159ee469cc5037f",
+      "source": "batches/ongoing-concepts/2026-12-11T1700Z-salt-palimpsest/README.md",
+      "date": "2026-12-11 17:00 UTC",
+      "tags": [
+        "interior cavern",
+        "salt crust",
+        "basalt",
+        "repurposed cold store",
+        "wide landscape",
+        "near optic",
+        "walkable-looking causeway",
+        "blocked upper recess"
+      ],
+      "summary": "A dark swept floor strip curls out to the lit right passage with a warm tool niche near its edge.",
+      "dim": [
+        1774,
+        887
+      ]
+    },
+    {
+      "id": "experiments/swap-validation/2026-12-11T1650Z-borrowed-air-state-order",
+      "title": "The Borrowed Air · independently switchable light and screen",
+      "category": "Swap validation",
+      "image": "experiments/swap-validation/2026-12-11T1650Z-borrowed-air-state-order/comparison.jpg",
+      "blob": "f4165f581a2771686019864c6fee8734280f0560",
+      "source": "experiments/swap-validation/2026-12-11T1650Z-borrowed-air-state-order/README.md",
+      "date": "2026-12-11 16:50 UTC",
+      "tags": [
+        "mesh",
+        "layer order",
+        "local light state",
+        "reversible control",
+        "discrete toggle",
+        "no runtime"
+      ],
+      "summary": "The light belongs behind the perforated door.",
+      "dim": null
+    },
+    {
+      "id": "experiments/layer-variations/2026-12-11T1640Z-borrowed-air-standby",
+      "title": "The Borrowed Air · dryer standby",
+      "category": "Layer variation",
+      "image": "experiments/layer-variations/2026-12-11T1640Z-borrowed-air-standby/comparison.jpg",
+      "blob": "6f1e81f4ccb97dd02d11b9238fb5a1bc026b64e3",
+      "source": "experiments/layer-variations/2026-12-11T1640Z-borrowed-air-standby/README.md",
+      "date": "2026-12-11 16:40 UTC",
+      "tags": [
+        "orbital interior",
+        "local rgb patch",
+        "lit/standby",
+        "same screen",
+        "dependent spill",
+        "optical hotspot"
+      ],
+      "summary": "Validate the four independent state combinations and repeated toggles on one fixed camera.",
+      "dim": null
+    },
+    {
+      "id": "experiments/backing-recovery/2026-12-11T1630Z-borrowed-air-recess",
+      "title": "The Borrowed Air · dryer recess without the screen",
+      "category": "Backing recovery",
+      "image": "experiments/backing-recovery/2026-12-11T1630Z-borrowed-air-recess/comparison.jpg",
+      "blob": "f151233d1c0caf71dbc8de08035c2dcc3527aa9f",
+      "source": "experiments/backing-recovery/2026-12-11T1630Z-borrowed-air-recess/README.md",
+      "date": "2026-12-11 16:30 UTC",
+      "tags": [
+        "orbital interior",
+        "inset cabinet",
+        "translucent mesh",
+        "local backing recovery",
+        "cyan tube",
+        "fixed hinges",
+        "no runtime"
+      ],
+      "summary": "Keep the fixed backing and test a local tube/light treatment or a discrete screen reveal.",
+      "dim": null
+    },
+    {
+      "id": "experiments/layer-separation/2026-12-11T1620Z-borrowed-air-mesh",
+      "title": "The Borrowed Air · perforated dryer screen",
+      "category": "Layer separation",
+      "image": "experiments/layer-separation/2026-12-11T1620Z-borrowed-air-mesh/comparison.jpg",
+      "blob": "1e094411f756c00d1d97fac8d5772d8bf59b6db5",
+      "source": "experiments/layer-separation/2026-12-11T1620Z-borrowed-air-mesh/README.md",
+      "date": "2026-12-11 16:20 UTC",
+      "tags": [
+        "vestibule",
+        "human-scale",
+        "hard surface",
+        "fine mesh",
+        "true alpha",
+        "multiple coverage",
+        "perspective fit"
+      ],
+      "summary": "Make a shared clean recess containing the tube and continuous dark backing; preserve fixed barrels and reveal the far rim before trying a pose change.",
+      "dim": null
+    },
+    {
+      "id": "batches/ongoing-concepts/2026-12-11T1610Z-borrowed-air",
+      "title": "The Borrowed Air",
+      "category": "Concept",
+      "image": "batches/ongoing-concepts/2026-12-11T1610Z-borrowed-air/the-borrowed-air.png",
+      "blob": "8e774d2748c4cf8fa603f5e5c92398d48531cda9",
+      "source": "batches/ongoing-concepts/2026-12-11T1610Z-borrowed-air/README.md",
+      "date": "2026-12-11 16:10 UTC",
+      "tags": [
+        "interior",
+        "vestibule",
+        "first-person",
+        "human-scale",
+        "warm/cool",
+        "repaired-workwear",
+        "perforated insert",
+        "doorway"
+      ],
+      "summary": "The near jamb encloses the look-in view; the tiled path passes the left sink and arrives at the dark oval threshold beyond two short treads.",
+      "dim": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "id": "batches/ongoing-concepts/2026-12-11T1600Z-dry-meridian",
+      "title": "ES-021 · The Dry Meridian",
+      "category": "Concept",
+      "image": "batches/ongoing-concepts/2026-12-11T1600Z-dry-meridian/the-dry-meridian.png",
+      "blob": "56983394507aeec24abbd7f24acbe37292663824",
+      "source": "batches/ongoing-concepts/2026-12-11T1600Z-dry-meridian/README.md",
+      "date": "2026-12-11 16:00 UTC",
+      "tags": [
+        "orbital exterior",
+        "frost",
+        "tether",
+        "near profile",
+        "eva",
+        "maintenance route",
+        "ceramic guide",
+        "planet limb"
+      ],
+      "summary": "The two amber thresholds survive at overview scale.",
+      "dim": [
+        1774,
+        887
+      ]
+    },
+    {
+      "id": "experiments/swap-validation/2026-12-11T1550Z-second-sitting-hatch-states",
+      "title": "The Second Sitting · three hatch states",
+      "category": "Swap validation",
+      "image": "experiments/swap-validation/2026-12-11T1550Z-second-sitting-hatch-states/comparison.jpg",
+      "blob": "a1f598a464a4697cfcd859542715a162f15c7ea5",
+      "source": "experiments/swap-validation/2026-12-11T1550Z-second-sitting-hatch-states/README.md",
+      "date": "2026-12-11 15:50 UTC",
+      "tags": [
+        "orbital interior",
+        "fixed view",
+        "cutout swap",
+        "hit area",
+        "letterbox",
+        "whole-object target",
+        "no parallax"
+      ],
+      "summary": "Three source-pinned states use one reconstructed well and at most one visible lid: off, plain, and D-ring.",
+      "dim": null
+    },
+    {
+      "id": "experiments/layer-variations/2026-12-11T1540Z-second-sitting-lid-grip",
+      "title": "The Second Sitting · handle state",
+      "category": "Layer variation",
+      "image": "experiments/layer-variations/2026-12-11T1540Z-second-sitting-lid-grip/comparison.jpg",
+      "blob": "a7e3245a4759c5330ac030e77397606372a9f1d3",
+      "source": "experiments/layer-variations/2026-12-11T1540Z-second-sitting-lid-grip/README.md",
+      "date": "2026-12-11 15:40 UTC",
+      "tags": [
+        "orbital interior",
+        "interactive affordance",
+        "lid",
+        "registered canvas",
+        "common alpha",
+        "opaque prop",
+        "patch-local colour"
+      ],
+      "summary": "Display the base, lid and lid-with-grip against the same well with an authored hotspot; check readability at reduced viewport sizes.",
+      "dim": null
+    },
+    {
+      "id": "experiments/backing-recovery/2026-12-11T1530Z-second-sitting-hatch-off",
+      "title": "The Second Sitting · lid-off galley backing",
+      "category": "Backing recovery",
+      "image": "experiments/backing-recovery/2026-12-11T1530Z-second-sitting-hatch-off/comparison.jpg",
+      "blob": "800afb2255226587bedd595e02c963066ea0a519",
+      "source": "experiments/backing-recovery/2026-12-11T1530Z-second-sitting-hatch-off/README.md",
+      "date": "2026-12-11 15:30 UTC",
+      "tags": [
+        "orbital interior",
+        "hatch off",
+        "local inpaint",
+        "fixed hinge",
+        "faux depth",
+        "fixed camera",
+        "comparison"
+      ],
+      "summary": "ImageGen reconstructed the hidden half of the rim and shallow well, not the floor plan.",
+      "dim": null
+    },
+    {
+      "id": "experiments/layer-separation/2026-12-11T1520Z-second-sitting-hatch",
+      "title": "The Second Sitting · service-hatch cutout",
+      "category": "Layer separation",
+      "image": "experiments/layer-separation/2026-12-11T1520Z-second-sitting-hatch/comparison.jpg",
+      "blob": "f342db87974965cd4be2d492639f74c1a1ca931b",
+      "source": "experiments/layer-separation/2026-12-11T1520Z-second-sitting-hatch/README.md",
+      "date": "2026-12-11 15:20 UTC",
+      "tags": [
+        "orbital interior",
+        "adventure node",
+        "overhead",
+        "hatch",
+        "hard edge",
+        "fixed hinge",
+        "true alpha",
+        "occluded backing"
+      ],
+      "summary": "Next experiment: Recover the obscured well and floor locally, preserving visible pipe ends, rim and fixed barrels.",
+      "dim": null
+    },
+    {
+      "id": "batches/ongoing-concepts/2026-12-11T1510Z-second-sitting",
+      "title": "The Second Sitting",
+      "category": "Concept",
+      "image": "batches/ongoing-concepts/2026-12-11T1510Z-second-sitting/the-second-sitting.png",
+      "blob": "7ce5617bf9b97a9f2272340d2b770646739b5e18",
+      "source": "batches/ongoing-concepts/2026-12-11T1510Z-second-sitting/README.md",
+      "date": "2026-12-11 15:10 UTC",
+      "tags": [
+        "orbital interior",
+        "inhabited",
+        "steep overhead",
+        "galley",
+        "repaired shell",
+        "amber light",
+        "communal table",
+        "service hatch",
+        "adventure node"
+      ],
+      "summary": "Enter from the lower-left threshold, round the crescent bench to find the upper-right exit, or stop and inspect the floor hatch.",
+      "dim": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "id": "batches/ongoing-concepts/2026-12-11T1500Z-countermoor",
+      "title": "ES-020 · The Countermoor",
+      "category": "Concept",
+      "image": "batches/ongoing-concepts/2026-12-11T1500Z-countermoor/the-countermoor.png",
+      "blob": "c251aaa65368ec3faa48451f403b6e6520086743",
+      "source": "batches/ongoing-concepts/2026-12-11T1500Z-countermoor/README.md",
+      "date": "2026-12-11 15:00 UTC",
+      "tags": [
+        "orbital-exterior, boarding, docking, salvage, vacuum, ceramic, copper, hinged-machinery, wide-landscape, side-on-oblique"
+      ],
+      "summary": "An old magnetic capture cradle is still being worked around.",
+      "dim": [
+        1774,
+        887
+      ]
+    },
+    {
+      "id": "experiments/swap-validation/2026-12-11T1450Z-violet-weir-coupled-transition",
+      "title": "Violet Weir: couple a fall to its pool response",
+      "category": "Swap validation",
+      "image": "experiments/swap-validation/2026-12-11T1450Z-violet-weir-coupled-transition/comparison.jpg",
+      "blob": "de7715c6e7d4bafa1b3378dc8c8b9cd3d1f90f0e",
+      "source": "experiments/swap-validation/2026-12-11T1450Z-violet-weir-coupled-transition/README.md",
+      "date": "2026-12-11 14:50 UTC",
+      "tags": [],
+      "summary": "ES-019 · 14:50 UTC · Tags: dependent layer, fixed-view switch, round-trip, staggered fade, negative control..",
+      "dim": null
+    },
+    {
+      "id": "experiments/layer-variations/2026-12-11T1440Z-violet-weir-surface-response",
+      "title": "Violet Weir: the pool answers the fall",
+      "category": "Layer variation",
+      "image": "experiments/layer-variations/2026-12-11T1440Z-violet-weir-surface-response/comparison.jpg",
+      "blob": "2552cc76a4bedc5cb4beedbe17cbbc3026bd8cd1",
+      "source": "experiments/layer-variations/2026-12-11T1440Z-violet-weir-surface-response/README.md",
+      "date": "2026-12-11 14:40 UTC",
+      "tags": [],
+      "summary": "ES-019 · 14:40 UTC · Tags: dependent FX, splash contact, broken reflection, partial alpha, fixed-view state..",
+      "dim": null
+    },
+    {
+      "id": "experiments/backing-recovery/2026-12-11T1430Z-violet-weir-fall-off",
+      "title": "Violet Weir: close one fall without changing its neighbours",
+      "category": "Backing recovery",
+      "image": "experiments/backing-recovery/2026-12-11T1430Z-violet-weir-fall-off/comparison.jpg",
+      "blob": "d80923946832879435cede254f067bc34ba88beb",
+      "source": "experiments/backing-recovery/2026-12-11T1430Z-violet-weir-fall-off/README.md",
+      "date": "2026-12-11 14:30 UTC",
+      "tags": [],
+      "summary": "ES-019 · 14:30 UTC · Tags: local backing, waterfall off-state, reflection removal, fixed camera, ceramic and pool seam..",
+      "dim": null
+    },
+    {
+      "id": "experiments/layer-separation/2026-12-11T1420Z-violet-weir-condensate",
+      "title": "Violet Weir: one condensate sheet",
+      "category": "Layer separation",
+      "image": "experiments/layer-separation/2026-12-11T1420Z-violet-weir-condensate/comparison.jpg",
+      "blob": "2e1fc7e7cdad39b4e30a6bf5c7eef10e5bf2437d",
+      "source": "experiments/layer-separation/2026-12-11T1420Z-violet-weir-condensate/README.md",
+      "date": "2026-12-11 14:20 UTC",
+      "tags": [],
+      "summary": "ES-019 · 14:20 UTC · Tags: visual FX, water, separated filaments, thin coverage, fixed view, backplate pending..",
+      "dim": null
+    },
+    {
+      "id": "batches/ongoing-concepts/2026-12-11T1410Z-inversion-clinic",
+      "title": "The Inversion Clinic",
+      "category": "Concept",
+      "image": "batches/ongoing-concepts/2026-12-11T1410Z-inversion-clinic/the-inversion-clinic.png",
+      "blob": "1b77763c839a7edd6a709c40c604e9565d3abcde",
+      "source": "batches/ongoing-concepts/2026-12-11T1410Z-inversion-clinic/README.md",
+      "date": "2026-12-11 14:10 UTC",
+      "tags": [
+        "interior",
+        "clinic",
+        "repurposed compartment",
+        "continuous ramp",
+        "jade tile",
+        "wired glass",
+        "fixed track",
+        "obsolete axis"
+      ],
+      "summary": "The warm russet route sweeps from the near cutaway edge to the lit far-right door.",
+      "dim": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "id": "batches/ongoing-concepts/2026-12-11T1400Z-violet-weir",
+      "title": "ES-019 · The Violet Weir",
+      "category": "Concept",
+      "image": "batches/ongoing-concepts/2026-12-11T1400Z-violet-weir/es-019-the-violet-weir.png",
+      "blob": "319679415ce7e3208cd941895b65325a61201b39",
+      "source": "batches/ongoing-concepts/2026-12-11T1400Z-violet-weir/README.md",
+      "date": "2026-12-11 14:00 UTC",
+      "tags": [
+        "interior",
+        "water recovery",
+        "terraced ceramics",
+        "violet",
+        "high-water route",
+        "thin condensate curtains",
+        "handwheel",
+        "contact shadow"
+      ],
+      "summary": "Concept composite · 1672 × 941 RGB PNG · 3,054,340 bytes.",
+      "dim": [
+        1672,
+        941
+      ]
+    },
+    {
+      "id": "experiments/swap-validation/2026-12-11T1350Z-cartographers-wake-transmission",
+      "title": "Cartographer’s Wake: closed, clear and translucent controls",
+      "category": "Swap validation",
+      "image": "experiments/swap-validation/2026-12-11T1350Z-cartographers-wake-transmission/comparison.jpg",
+      "blob": "9b6faeb7ed4d35276da74490ae31b33585cf021a",
+      "source": "experiments/swap-validation/2026-12-11T1350Z-cartographers-wake-transmission/README.md",
+      "date": "2026-12-11 13:50 UTC",
+      "tags": [],
+      "summary": "ES-017 · 13:50 UTC · Tags: cutout, partial opacity, fixed-view swap, moving background check, matte QA..",
+      "dim": null
+    },
+    {
+      "id": "experiments/layer-variations/2026-12-11T1340Z-white-keel-yard-crane-folded",
+      "title": "White Keel Yard: folded hoist state",
+      "category": "Layer variation",
+      "image": "experiments/layer-variations/2026-12-11T1340Z-white-keel-yard-crane-folded/comparison.jpg",
+      "blob": "51101bbef5987e9e74b5a28fb6434504fbe7de4b",
+      "source": "experiments/layer-variations/2026-12-11T1340Z-white-keel-yard-crane-folded/README.md",
+      "date": "2026-12-11 13:40 UTC",
+      "tags": [],
+      "summary": "13:40 UTC · ES-018 · Tags: movable silhouette, hydraulic linkage, fixed shoe contacts, layered RGBA, common backing..",
+      "dim": null
+    },
+    {
+      "id": "experiments/backing-recovery/2026-12-11T1330Z-white-keel-yard-crane-off",
+      "title": "White Keel Yard: local crane-off backing",
+      "category": "Backing recovery",
+      "image": "experiments/backing-recovery/2026-12-11T1330Z-white-keel-yard-crane-off/comparison.jpg",
+      "blob": "60457e6cacb4f43a806a3e5c2d42f201dec5536b",
+      "source": "experiments/backing-recovery/2026-12-11T1330Z-white-keel-yard-crane-off/README.md",
+      "date": "2026-12-11 13:30 UTC",
+      "tags": [],
+      "summary": "ES-018 · 13:30 UTC · Tags: hull ceramic, local backing, cast-shadow removal, contact reveal, fixed framing..",
+      "dim": null
+    },
+    {
+      "id": "experiments/layer-separation/2026-12-11T1320Z-white-keel-yard-crane",
+      "title": "White Keel Yard: hoist silhouette and cable",
+      "category": "Layer separation",
+      "image": "experiments/layer-separation/2026-12-11T1320Z-white-keel-yard-crane/comparison.jpg",
+      "blob": "faea501c2c45114b2913f365224bb58b8abf5e96",
+      "source": "experiments/layer-separation/2026-12-11T1320Z-white-keel-yard-crane/README.md",
+      "date": "2026-12-11 13:20 UTC",
+      "tags": [],
+      "summary": "ES-018 · 13:20 UTC · Tags: external hull, crane, fine tension wires, true alpha, contact alignment, separately baked shadow..",
+      "dim": null
+    },
+    {
+      "id": "batches/ongoing-concepts/2026-12-11T1310Z-low-bell-bunks",
+      "title": "The Low-Bell Bunks",
+      "category": "Concept",
+      "image": "batches/ongoing-concepts/2026-12-11T1310Z-low-bell-bunks/the-low-bell-bunks.png",
+      "blob": "fb77a361dc2f1bff569caa848b27f284df9863d4",
+      "source": "batches/ongoing-concepts/2026-12-11T1310Z-low-bell-bunks/README.md",
+      "date": "2026-12-11 13:10 UTC",
+      "tags": [
+        "interior",
+        "lived-in pocket",
+        "clear stairs",
+        "domestic archaeology",
+        "textile occluder",
+        "terracotta",
+        "retrofit galley",
+        "warm light well"
+      ],
+      "summary": "From the pressure hatch, climb the deliberate diagonal to the upper bunk or stay at floor level to reach the galley and lower bunk.",
+      "dim": [
+        1774,
+        887
+      ]
+    },
+    {
+      "id": "batches/ongoing-concepts/2026-12-11T1300Z-white-keel-yard",
+      "title": "ES-018 · The White Keel Yard",
+      "category": "Concept",
+      "image": "batches/ongoing-concepts/2026-12-11T1300Z-white-keel-yard/es-018-the-white-keel-yard.png",
+      "blob": "4e15aa33b17e7414382ae316daa03446d3fdb475",
+      "source": "batches/ongoing-concepts/2026-12-11T1300Z-white-keel-yard/README.md",
+      "date": "2026-12-11 13:00 UTC",
+      "tags": [
+        "external hull",
+        "thermal armour",
+        "oblique",
+        "chalk ceramic",
+        "daylight",
+        "truss reveal",
+        "eva service route",
+        "cargo crane",
+        "cast shadow"
+      ],
+      "summary": "Concept composite · 1672 × 941 RGB PNG · 3,642,711 bytes.",
+      "dim": [
+        1672,
+        941
+      ]
+    },
+    {
+      "id": "experiments/swap-validation/2026-12-11T1250Z-brine-fixed-coverage",
+      "title": "Brine Conservatory: fixed-coverage frost transition",
+      "category": "Swap validation",
+      "image": "experiments/swap-validation/2026-12-11T1250Z-brine-fixed-coverage/comparison.jpg",
+      "blob": "a00ee987fcee443b55cb3b1894ec10cc0d1954ec",
+      "source": "experiments/swap-validation/2026-12-11T1250Z-brine-fixed-coverage/README.md",
+      "date": "2026-12-11 12:50 UTC",
+      "tags": [],
+      "summary": "ES-016 · 12:50 UTC · Tags: material swap, coverage, straight alpha, weathering, halo check..",
+      "dim": null
+    },
+    {
+      "id": "experiments/layer-variations/2026-12-11T1240Z-cartographers-wake-smoke-filter",
+      "title": "The Cartographer’s Wake: smoked survey filter",
+      "category": "Layer variation",
+      "image": "experiments/layer-variations/2026-12-11T1240Z-cartographers-wake-smoke-filter/comparison.jpg",
+      "blob": "e167c6336aa8d9099e9f9bb1fe490302d88041ac",
+      "source": "experiments/layer-variations/2026-12-11T1240Z-cartographers-wake-smoke-filter/README.md",
+      "date": "2026-12-11 12:40 UTC",
+      "tags": [],
+      "summary": "Study: Fixed-view material and translucency swap, not a runtime scene.",
+      "dim": null
+    },
+    {
+      "id": "experiments/layer-separation/2026-12-11T1220Z-cartographers-wake-tripod",
+      "title": "The Cartographer’s Wake · Optical tripod separation",
+      "category": "Layer separation",
+      "image": "experiments/layer-separation/2026-12-11T1220Z-cartographers-wake-tripod/comparison.jpg",
+      "blob": "fd3069f5f59112fc17afe0710ad0e25155f4f595",
+      "source": "experiments/layer-separation/2026-12-11T1220Z-cartographers-wake-tripod/README.md",
+      "date": "2026-12-11 12:20 UTC",
+      "tags": [],
+      "summary": "use the donor as a shape reference only, align frame and feet, then test an independent glass-only plate or a visibly open replacement cell over a contrasting marker.",
+      "dim": null
+    },
+    {
+      "id": "batches/ongoing-concepts/2026-12-11T1200Z-cartographers-wake",
+      "title": "ES-017 · The Cartographer’s Wake",
+      "category": "Concept",
+      "image": "batches/ongoing-concepts/2026-12-11T1200Z-cartographers-wake/es-017-the-cartographers-wake.png",
+      "blob": "f6cf710983fbca4777ac88a328c0fc6f90511440",
+      "source": "batches/ongoing-concepts/2026-12-11T1200Z-cartographers-wake/README.md",
+      "date": "2026-12-11 12:00 UTC",
+      "tags": [],
+      "summary": "Concept composite · 1752 × 897 RGB PNG · 2,808,769 bytes.",
+      "dim": [
+        1752,
+        897
+      ]
+    },
+    {
+      "id": "experiments/layer-variations/2026-12-11T1140Z-brine-conservatory-frost",
+      "title": "The Brine Conservatory · Salt-frost frond",
+      "category": "Layer variation",
+      "image": "experiments/layer-variations/2026-12-11T1140Z-brine-conservatory-frost/comparison.jpg",
+      "blob": "10181e80da0e937e4eaba079f0906091f8c2e3fa",
+      "source": "experiments/layer-variations/2026-12-11T1140Z-brine-conservatory-frost/README.md",
+      "date": "2026-12-11 11:40 UTC",
+      "tags": [],
+      "summary": "11:40 UTC · ES-016 · material state swap, coverage preservation, translucent branch edges, unchanged pot..",
+      "dim": null
+    },
+    {
+      "id": "experiments/layer-separation/2026-12-11T1120Z-brine-conservatory-frond",
+      "title": "The Brine Conservatory · Frond separation",
+      "category": "Layer separation",
+      "image": "experiments/layer-separation/2026-12-11T1120Z-brine-conservatory-frond/comparison.jpg",
+      "blob": "53b6fa9be00a2a47646f9d799f49cd7ebe2f3764",
+      "source": "experiments/layer-separation/2026-12-11T1120Z-brine-conservatory-frond/README.md",
+      "date": "2026-12-11 11:20 UTC",
+      "tags": [],
+      "summary": "The pot and branches extract as a genuine RGBA asset with open gaps; pale and dark mattes show the fine silhouettes.",
+      "dim": null
+    },
+    {
+      "id": "batches/ongoing-concepts/2026-12-11T1100Z-brine-conservatory",
+      "title": "ES-016 · The Brine Conservatory",
+      "category": "Concept",
+      "image": "batches/ongoing-concepts/2026-12-11T1100Z-brine-conservatory/es-016-the-brine-conservatory.png",
+      "blob": "8a386f227353ff4cfb8044ccb775edaa4f2bc5f4",
+      "source": "batches/ongoing-concepts/2026-12-11T1100Z-brine-conservatory/README.md",
+      "date": "2026-12-11 11:00 UTC",
+      "tags": [],
+      "summary": "Concept composite · 1536 × 1024 RGB PNG · 3,530,435 bytes.",
+      "dim": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "id": "experiments/layer-variations/2026-12-11T1040Z-quiet-aperture-yoke-off",
+      "title": "The Quiet Aperture · Reversible yoke removal",
+      "category": "Layer variation",
+      "image": "experiments/layer-variations/2026-12-11T1040Z-quiet-aperture-yoke-off/comparison.jpg",
+      "blob": "2d93a02f7c66a9fc5068107c9ff60a5c6e5579cf",
+      "source": "experiments/layer-variations/2026-12-11T1040Z-quiet-aperture-yoke-off/README.md",
+      "date": "2026-12-11 10:40 UTC",
+      "tags": [],
+      "summary": "10:40 UTC · ES-015 · removal patch, cast shadow, original handrail, fixed-camera layer toggle..",
+      "dim": null
+    },
+    {
+      "id": "experiments/layer-separation/2026-12-11T1020Z-quiet-aperture-yoke",
+      "title": "The Quiet Aperture · Calibration-yoke separation",
+      "category": "Layer separation",
+      "image": "experiments/layer-separation/2026-12-11T1020Z-quiet-aperture-yoke/comparison.jpg",
+      "blob": "7dbd30ead5f52fa243a15a4a5f4078361170cb20",
+      "source": "experiments/layer-separation/2026-12-11T1020Z-quiet-aperture-yoke/README.md",
+      "date": "2026-12-11 10:20 UTC",
+      "tags": [],
+      "summary": "10:20 UTC · ES-015 · foreground occluder, open silhouette, ceramic shoes, copper rail crossing..",
+      "dim": null
+    },
+    {
+      "id": "batches/ongoing-concepts/2026-12-11T1000Z-quiet-aperture",
+      "title": "ES-015 · The Quiet Aperture",
+      "category": "Concept",
+      "image": "batches/ongoing-concepts/2026-12-11T1000Z-quiet-aperture/es-015-the-quiet-aperture.png",
+      "blob": "b9002a52160a3700402f00602b71f8ab5340455b",
+      "source": "batches/ongoing-concepts/2026-12-11T1000Z-quiet-aperture/README.md",
+      "date": "2026-12-11 10:00 UTC",
+      "tags": [],
+      "summary": "separate the rust-red calibration yoke at approximately x=[285,718), y=[607,854), preserving its centre opening, mounting eyes, two shoes and the crescent-shaped underside.",
+      "dim": [
+        1774,
+        887
+      ]
+    },
+    {
+      "id": "experiments/layer-variations/2026-12-11T0940Z-chalk-exchange-windbreak",
+      "title": "The Chalk Exchange · Removable windbreak",
+      "category": "Layer variation",
+      "image": "experiments/layer-variations/2026-12-11T0940Z-chalk-exchange-windbreak/comparison.jpg",
+      "blob": "0f739eb5833436cec8f42dfa4237f828883580a8",
+      "source": "experiments/layer-variations/2026-12-11T0940Z-chalk-exchange-windbreak/README.md",
+      "date": "2026-12-11 09:40 UTC",
+      "tags": [],
+      "summary": "09:40 UTC · ES-014 · fabric repair, foreground applique, wire occlusion, fixed-camera layer toggle..",
+      "dim": null
+    },
+    {
+      "id": "experiments/layer-separation/2026-12-11T0920Z-chalk-exchange-wire-screen",
+      "title": "The Chalk Exchange · Wire-screen separation",
+      "category": "Layer separation",
+      "image": "experiments/layer-separation/2026-12-11T0920Z-chalk-exchange-wire-screen/comparison.jpg",
+      "blob": "b1f1ceeaa8b328e72a1afea0ca445182be166ea2",
+      "source": "experiments/layer-separation/2026-12-11T0920Z-chalk-exchange-wire-screen/README.md",
+      "date": "2026-12-11 09:20 UTC",
+      "tags": [],
+      "summary": "compare a blank perforated screen with an optional cloth windbreak on fixed backing, or use an offline moving marker to test grid and rim separately.",
+      "dim": null
+    },
+    {
+      "id": "batches/ongoing-concepts/2026-12-11T0900Z-chalk-exchange",
+      "title": "ES-014 · The Chalk Exchange",
+      "category": "Concept",
+      "image": "batches/ongoing-concepts/2026-12-11T0900Z-chalk-exchange/es-014-the-chalk-exchange.png",
+      "blob": "24ac401a4050b4d0eb8b5b55785371e40fb9e261",
+      "source": "batches/ongoing-concepts/2026-12-11T0900Z-chalk-exchange/README.md",
+      "date": "2026-12-11 09:00 UTC",
+      "tags": [],
+      "summary": "isolate the wire screen, frame and feet at the original camera, not the bowls or bags.",
+      "dim": [
+        1672,
+        941
+      ]
+    },
+    {
+      "id": "experiments/layer-variations/2026-12-11T0840Z-breath-cistern-retracted-hem",
+      "title": "The Breath Cistern · Retracted hem",
+      "category": "Layer variation",
+      "image": "experiments/layer-variations/2026-12-11T0840Z-breath-cistern-retracted-hem/comparison.jpg",
+      "blob": "ca5b966a7aacc59865630c87cb02eb1248ca78f3",
+      "source": "experiments/layer-variations/2026-12-11T0840Z-breath-cistern-retracted-hem/README.md",
+      "date": "2026-12-11 08:40 UTC",
+      "tags": [],
+      "summary": "for a genuine two-state layer, match a common backing behind the union of the original and retracted silhouettes.",
+      "dim": null
+    },
+    {
+      "id": "experiments/layer-separation/2026-12-11T0820Z-breath-cistern-membrane",
+      "title": "The Breath Cistern · Torn flap separation",
+      "category": "Layer separation",
+      "image": "experiments/layer-separation/2026-12-11T0820Z-breath-cistern-membrane/comparison.jpg",
+      "blob": "ef41da43dac5c43e8e3a7c9db0b1e84eed66dc53",
+      "source": "experiments/layer-separation/2026-12-11T0820Z-breath-cistern-membrane/README.md",
+      "date": "2026-12-11 08:20 UTC",
+      "tags": [],
+      "summary": "instead of compositing the loose cutout back into the canopy, test a bounded slack-versus-retracted hem edit from the original.",
+      "dim": null
+    },
+    {
+      "id": "batches/ongoing-concepts/2026-12-11T0800Z-breath-cistern",
+      "title": "ES-013 · The Breath Cistern",
+      "category": "Concept",
+      "image": "batches/ongoing-concepts/2026-12-11T0800Z-breath-cistern/es-013-the-breath-cistern.png",
+      "blob": "1a6a284befced3a431f6ebadcaf2a28e76cc3a30",
+      "source": "batches/ongoing-concepts/2026-12-11T0800Z-breath-cistern/README.md",
+      "date": "2026-12-11 08:00 UTC",
+      "tags": [],
+      "summary": "split a small lower torn flap first.",
+      "dim": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "id": "experiments/layer-variations/2026-12-11T0740Z-pale-mirror-tilt",
+      "title": "The Pale Switchyard · Narrower tilt",
+      "category": "Layer variation",
+      "image": "experiments/layer-variations/2026-12-11T0740Z-pale-mirror-tilt/comparison.jpg",
+      "blob": "09fba4fcf6191fa3e0460230919694bb2bf44346",
+      "source": "experiments/layer-variations/2026-12-11T0740Z-pale-mirror-tilt/README.md",
+      "date": "2026-12-11 07:40 UTC",
+      "tags": [],
+      "summary": "build one sky-matched backing patch that can be held constant for both poses, isolate the alternate leaf in true alpha, and compare both over the same backing and under a light matte.",
+      "dim": null
+    },
+    {
+      "id": "experiments/layer-separation/2026-12-11T0720Z-pale-second-mirror",
+      "title": "The Pale Switchyard · Second mirror leaf",
+      "category": "Layer separation",
+      "image": "experiments/layer-separation/2026-12-11T0720Z-pale-second-mirror/comparison.jpg",
+      "blob": "1c89fd5c563b3ae9a264652bed3a3f6d04b8a0dd",
+      "source": "experiments/layer-separation/2026-12-11T0720Z-pale-second-mirror/README.md",
+      "date": "2026-12-11 07:20 UTC",
+      "tags": [],
+      "summary": "use the original as the fixed surround, build the local sky-and-saddle region only, and compare a slightly narrower tilt with the same pivot.",
+      "dim": null
+    },
+    {
+      "id": "batches/ongoing-concepts/2026-12-11T0700Z-pale-switchyard",
+      "title": "ES-012 · The Pale Switchyard",
+      "category": "Concept",
+      "image": "batches/ongoing-concepts/2026-12-11T0700Z-pale-switchyard/es-012-the-pale-switchyard.png",
+      "blob": "693e5b3c9eed627a68fc006f6d7f79df3b1fbf60",
+      "source": "batches/ongoing-concepts/2026-12-11T0700Z-pale-switchyard/README.md",
+      "date": "2026-12-11 07:00 UTC",
+      "tags": [],
+      "summary": "separate the fully in-frame second mirror leaf, keeping the circular pivot behind it at the same source-space anchor.",
+      "dim": [
+        1672,
+        941
+      ]
+    },
+    {
+      "id": "experiments/layer-variations/2026-12-11T0640Z-spool-slack-tether",
+      "title": "The Spool Parish · Slack tether span",
+      "category": "Layer variation",
+      "image": "experiments/layer-variations/2026-12-11T0640Z-spool-slack-tether/comparison.jpg",
+      "blob": "fbed62206932a3d8d87e29c43cabe6f6defa0692",
+      "source": "experiments/layer-variations/2026-12-11T0640Z-spool-slack-tether/README.md",
+      "date": "2026-12-11 06:40 UTC",
+      "tags": [],
+      "summary": "isolate this short slack span on clean alpha, retain both exact source attachment leads, and check for matte halos against both dark truss and bright cage before any in-engine swap..",
+      "dim": null
+    },
+    {
+      "id": "experiments/layer-separation/2026-12-11T0620Z-spool-upper-tether",
+      "title": "The Spool Parish · Upper hand tether",
+      "category": "Layer separation",
+      "image": "experiments/layer-separation/2026-12-11T0620Z-spool-upper-tether/comparison.jpg",
+      "blob": "e7f202f14101eed328aea7e9f05c4d3b3ce323d8",
+      "source": "experiments/layer-separation/2026-12-11T0620Z-spool-upper-tether/README.md",
+      "date": "2026-12-11 06:20 UTC",
+      "tags": [],
+      "summary": "keep the left knot, central cage node and hub mount fixed, and vary only a short middle span.",
+      "dim": null
+    },
+    {
+      "id": "batches/ongoing-concepts/2026-12-11T0600Z-spool-parish",
+      "title": "ES-011 · The Spool Parish",
+      "category": "Concept",
+      "image": "batches/ongoing-concepts/2026-12-11T0600Z-spool-parish/es-011-the-spool-parish.png",
+      "blob": "1429f4f2bb93142f56088e0688dee241ef6591b8",
+      "source": "batches/ongoing-concepts/2026-12-11T0600Z-spool-parish/README.md",
+      "date": "2026-12-11 06:00 UTC",
+      "tags": [],
+      "summary": "separate the upper line and hand loops before the clipped bottom occluder.",
+      "dim": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "id": "experiments/layer-variations/2026-12-11T0540Z-fallow-drum-relocation",
+      "title": "The Fallow Anchor · Alternate ballast position",
+      "category": "Layer variation",
+      "image": "experiments/layer-variations/2026-12-11T0540Z-fallow-drum-relocation/comparison.jpg",
+      "blob": "b4cb627af4b7d90bf2a238512992577498fc3d33",
+      "source": "experiments/layer-variations/2026-12-11T0540Z-fallow-drum-relocation/README.md",
+      "date": "2026-12-11 05:40 UTC",
+      "tags": [],
+      "summary": "for continuous motion, use a fixed source-matched cutout and move it by transform over an exact localized fill.",
+      "dim": null
+    },
+    {
+      "id": "experiments/layer-separation/2026-12-11T0520Z-fallow-near-drum",
+      "title": "The Fallow Anchor · Near ballast drum",
+      "category": "Layer separation",
+      "image": "experiments/layer-separation/2026-12-11T0520Z-fallow-near-drum/comparison.jpg",
+      "blob": "fe3be1a9c44a5f57a4dc1deb670ecfa71ea5f17b",
+      "source": "experiments/layer-separation/2026-12-11T0520Z-fallow-near-drum/README.md",
+      "date": "2026-12-11 05:20 UTC",
+      "tags": [],
+      "summary": "05:20 UTC · ES-010 · free EVA, detachable obstacle, black vacuum, charcoal compound, emissive bands..",
+      "dim": null
+    },
+    {
+      "id": "batches/ongoing-concepts/2026-12-11T0500Z-fallow-anchor",
+      "title": "ES-010 · The Fallow Anchor",
+      "category": "Concept",
+      "image": "batches/ongoing-concepts/2026-12-11T0500Z-fallow-anchor/es-010-the-fallow-anchor.png",
+      "blob": "d41b96e18f1ddadab349aa1255f067cb872944b0",
+      "source": "batches/ongoing-concepts/2026-12-11T0500Z-fallow-anchor/README.md",
+      "date": "2026-12-11 05:00 UTC",
+      "tags": [],
+      "summary": "the two amber-lit hatches clearly bookend the crossing without arrows or a conventional walkway.",
+      "dim": [
+        1672,
+        941
+      ]
+    },
+    {
+      "id": "experiments/layer-variations/2026-12-11T0440Z-littoral-sample-stair-surge",
+      "title": "The Littoral Engine · Sample stair surge",
+      "category": "Layer variation",
+      "image": "experiments/layer-variations/2026-12-11T0440Z-littoral-sample-stair-surge/comparison.jpg",
+      "blob": "7438fce5610baac2abf4959ab4233f40701851db",
+      "source": "experiments/layer-variations/2026-12-11T0440Z-littoral-sample-stair-surge/README.md",
+      "date": "2026-12-11 04:40 UTC",
+      "tags": [],
+      "summary": "separate contact foam and reflection as independently timed FX before attempting continuous motion.",
+      "dim": null
+    },
+    {
+      "id": "experiments/layer-separation/2026-12-11T0420Z-littoral-near-rim",
+      "title": "The Littoral Engine · Left near rim",
+      "category": "Layer separation",
+      "image": "experiments/layer-separation/2026-12-11T0420Z-littoral-near-rim/comparison.jpg",
+      "blob": "c780ce8dc7ba3b89c545081a51d7fb655d4e5dfb",
+      "source": "experiments/layer-separation/2026-12-11T0420Z-littoral-near-rim/README.md",
+      "date": "2026-12-11 04:20 UTC",
+      "tags": [],
+      "summary": "for a bounded waterline test, leave the source rim parked and use a separate mask around the stair waterline.",
+      "dim": null
+    },
+    {
+      "id": "batches/ongoing-concepts/2026-12-11T0400Z-littoral-engine",
+      "title": "ES-009 · The Littoral Engine",
+      "category": "Concept",
+      "image": "batches/ongoing-concepts/2026-12-11T0400Z-littoral-engine/es-009-the-littoral-engine.png",
+      "blob": "973e7bbc4802a1fc3b07eb2c174deb96087dd266",
+      "source": "batches/ongoing-concepts/2026-12-11T0400Z-littoral-engine/README.md",
+      "date": "2026-12-11 04:00 UTC",
+      "tags": [],
+      "summary": "the scale contrast from the lamps and hand tools to the deep-time filter column feels inhabited rather than monumental for its own sake.",
+      "dim": [
+        1672,
+        941
+      ]
+    },
+    {
+      "id": "experiments/layer-variations/2026-12-11T0340Z-orrery-vermilion-repair",
+      "title": "Tattered Orrery · Vermilion repair",
+      "category": "Layer variation",
+      "image": "experiments/layer-variations/2026-12-11T0340Z-orrery-vermilion-repair/comparison.jpg",
+      "blob": "4e5824d3794fae3cd21618b497f8d713ab869499",
+      "source": "experiments/layer-variations/2026-12-11T0340Z-orrery-vermilion-repair/README.md",
+      "date": "2026-12-11 03:40 UTC",
+      "tags": [],
+      "summary": "This is a reversible colour/material variation on an existing cutout, not a new sail, backing, or registered scene.",
+      "dim": null
+    },
+    {
+      "id": "experiments/layer-separation/2026-12-11T0320Z-tattered-orrery-sail",
+      "title": "Tattered Orrery · Cobalt-patched sail separation",
+      "category": "Layer separation",
+      "image": "experiments/layer-separation/2026-12-11T0320Z-tattered-orrery-sail/comparison.jpg",
+      "blob": "5d07e25cb5aafc0c11845f1cfcbb3b31f3dbaf97",
+      "source": "experiments/layer-separation/2026-12-11T0320Z-tattered-orrery-sail/README.md",
+      "date": "2026-12-11 03:20 UTC",
+      "tags": [],
+      "summary": "03:20 UTC layer study.",
+      "dim": null
+    },
+    {
+      "id": "batches/ongoing-concepts/2026-12-11T0300Z-tattered-orrery",
+      "title": "ES-008 · The Tattered Orrery",
+      "category": "Concept",
+      "image": "batches/ongoing-concepts/2026-12-11T0300Z-tattered-orrery/es-008-the-tattered-orrery.png",
+      "blob": "9e3a2d133d1c64e1011d5c9b8cfd45b90e8b32fe",
+      "source": "batches/ongoing-concepts/2026-12-11T0300Z-tattered-orrery/README.md",
+      "date": "2026-12-11 03:00 UTC",
+      "tags": [],
+      "summary": "the pressure hatch opens directly onto the deck; the winch island is a clear split and rejoin, with a cart for scale.",
+      "dim": [
+        1672,
+        941
+      ]
+    },
+    {
+      "id": "experiments/layer-variations/2026-12-11T0240Z-gyre-eclipse",
+      "title": "The Gyre Reliquary · eclipse through the aperture",
+      "category": "Layer variation",
+      "image": "experiments/layer-variations/2026-12-11T0240Z-gyre-eclipse/comparison.jpg",
+      "blob": "0ede1843b5561ec141f24fa01b6b3f5dc30fdee3",
+      "source": "experiments/layer-variations/2026-12-11T0240Z-gyre-eclipse/README.md",
+      "date": "2026-12-11 02:40 UTC",
+      "tags": [],
+      "summary": "The eclipse feels deeper and leaves attention on the pale maintenance apron.",
+      "dim": null
+    },
+    {
+      "id": "experiments/layer-separation/2026-12-11T0220Z-thaw-register-lift",
+      "title": "The Thaw Register · independent rail capsule",
+      "category": "Layer separation",
+      "image": "experiments/layer-separation/2026-12-11T0220Z-thaw-register-lift/preview.jpg",
+      "blob": "19d94470b3a04be1764144eaf1e5d6c4864bcb74",
+      "source": "experiments/layer-separation/2026-12-11T0220Z-thaw-register-lift/README.md",
+      "date": "2026-12-11 02:20 UTC",
+      "tags": [],
+      "summary": "the elevated pose reads immediately as the same cabin moving along fixed rails.",
+      "dim": null
+    },
+    {
+      "id": "batches/ongoing-concepts/2026-12-11T0200Z-thaw-register",
+      "title": "ES-007 · The Thaw Register",
+      "category": "Concept",
+      "image": "batches/ongoing-concepts/2026-12-11T0200Z-thaw-register/es-007-the-thaw-register.png",
+      "blob": "2571b2c7fd9346a4f18963a4184e91e172cf048a",
+      "source": "batches/ongoing-concepts/2026-12-11T0200Z-thaw-register/README.md",
+      "date": "2026-12-11 02:00 UTC",
+      "tags": [],
+      "summary": "!Vertical orbital recovery shaft, stair terraces and a slab of blue ice.",
+      "dim": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "id": "experiments/layer-variations/2026-12-11T0140Z-fossil-exchange-refuge",
+      "title": "Fossil Exchange · add a pressure refuge without moving the bridge ends",
+      "category": "Layer variation",
+      "image": "experiments/layer-variations/2026-12-11T0140Z-fossil-exchange-refuge/comparison.jpg",
+      "blob": "6a3dd4cd28013d4bd71f8b7d9bdf88123796a910",
+      "source": "experiments/layer-variations/2026-12-11T0140Z-fossil-exchange-refuge/README.md",
+      "date": "2026-12-11 01:40 UTC",
+      "tags": [],
+      "summary": "The breached bridge gains a small ceramic pressure refuge and a teal pilot lamp in one bay.",
+      "dim": null
+    },
+    {
+      "id": "experiments/layer-separation/2026-12-11T0120Z-gyre-cables",
+      "title": "Gyre Reliquary · overhead cable separation",
+      "category": "Layer separation",
+      "image": "experiments/layer-separation/2026-12-11T0120Z-gyre-cables/cables.rgba.png",
+      "blob": "b25ec1c6af729c6b69eb96e1ff2462d9342940f3",
+      "source": "experiments/layer-separation/2026-12-11T0120Z-gyre-cables/README.md",
+      "date": "2026-12-11 01:20 UTC",
+      "tags": [],
+      "summary": "| Output | Dimensions | Git blob |\n|---|---|---|\n| Cable overlay | 1672 × 941 RGBA | b25ec1c6af729c6b69eb96e1ff2462d9342940f3 |\n| Raw backing study | 1671 × 941 RGB | 2d4a3c69c6d76b7b158d363a7e0205a4f75fd093 |\n| Registration comparison | 780 × 715 JPEG | ea69a8359118e315a4879da14f44f3d1f34",
+      "dim": null
+    },
+    {
+      "id": "batches/ongoing-concepts/2026-12-11T0100Z-gyre-reliquary",
+      "title": "ES-006 · The Gyre Reliquary",
+      "category": "Concept",
+      "image": "batches/ongoing-concepts/2026-12-11T0100Z-gyre-reliquary/es-006-the-gyre-reliquary.png",
+      "blob": "33f9c970420b8ad5bc32761ce8db85fe545f49f8",
+      "source": "batches/ongoing-concepts/2026-12-11T0100Z-gyre-reliquary/README.md",
+      "date": "2026-12-11 01:00 UTC",
+      "tags": [],
+      "summary": "!High-oblique orbital flywheel, with service apron and curved footway wrapping a sump.",
+      "dim": [
+        1672,
+        941
+      ]
+    },
+    {
+      "id": "experiments/layer-variations/2026-12-11T0040Z-fossil-exchange-bridge-breach",
+      "title": "The Fossil Exchange: exposed transit bay",
+      "category": "Layer variation",
+      "image": "experiments/layer-variations/2026-12-11T0040Z-fossil-exchange-bridge-breach/comparison.jpg",
+      "blob": "662c46a5c7a5cc1edffbf4e1f998b07b4fb8e5bb",
+      "source": "experiments/layer-variations/2026-12-11T0040Z-fossil-exchange-bridge-breach/README.md",
+      "date": "2026-12-11 00:40 UTC",
+      "tags": [],
+      "summary": "Swap only the lower bridge.",
+      "dim": null
+    },
+    {
+      "id": "experiments/layer-separation/2026-12-11T0020Z-fossil-exchange",
+      "title": "The Fossil Exchange: lower transit bridge separation",
+      "category": "Layer separation",
+      "image": "experiments/layer-separation/2026-12-11T0020Z-fossil-exchange/comparison.jpg",
+      "blob": "1481fd1185d214b5b56c9d54e799fa84145db723",
+      "source": "experiments/layer-separation/2026-12-11T0020Z-fossil-exchange/README.md",
+      "date": "2026-12-11 00:20 UTC",
+      "tags": [],
+      "summary": "Study: a removable foreground bridge over a repaired backing plate.",
+      "dim": null
+    },
+    {
+      "id": "batches/ongoing-concepts/2026-12-11T0000Z-null-archive",
+      "title": "ES-005 · The Null Archive",
+      "category": "Concept",
+      "image": "batches/ongoing-concepts/2026-12-11T0000Z-null-archive/es-005-null-archive.png",
+      "blob": "706877a3719e717da023589e4839de822657de13",
+      "source": "batches/ongoing-concepts/2026-12-11T0000Z-null-archive/README.md",
+      "date": "2026-12-11 00:00 UTC",
+      "tags": [],
+      "summary": "Concept composite · 1536 × 1024 PNG · ImageGen.",
+      "dim": [
+        1536,
+        1024
+      ]
+    }
+  ]
+}
