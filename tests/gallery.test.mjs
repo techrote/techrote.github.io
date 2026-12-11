@@ -68,10 +68,10 @@ try {
   try {
     await page.goto(origin + '/', {waitUntil:'domcontentloaded'});
     const cards = await page.locator('article.card h3').allTextContents();
-    assert.equal(cards.length, 21);
+    assert.equal(cards.length, 23);
     assert.deepEqual(cards.filter(t => /^Xenocean/.test(t)), [
       'Xenocean / Xenoflora Lab', 'Xenocean v2 / Player Mode', 'Xenocean v3 / Worlds',
-      'Xenocean v4 / Critter Cove', 'Xenocean v5 / Fishing Worlds'
+      'Xenocean v4 / Critter Cove', 'Xenocean v5 / Fishing Worlds', 'Xenocean v6 / Living Worlds'
     ]);
     const fishing = page.locator('article.card').filter({has: page.locator('h3', {hasText: 'Xenocean v5 / Fishing Worlds'})});
     assert.equal(await fishing.count(), 1);
@@ -129,7 +129,7 @@ try {
     }
     assert.deepEqual(fishingErrors,[]);
   } finally {await fishing.close();}
-  console.log('PASS homepage, all five Xenocean tiles, v5 boot and nine social/liquid scene witnesses, plus 4 discrete hidden gallery entries');
+  console.log('PASS homepage, all six Xenocean tiles, v5 boot and nine social/liquid scene witnesses, plus 4 discrete hidden gallery entries');
 } finally {
   await browser.close();
   await new Promise(ok => server.close(ok));

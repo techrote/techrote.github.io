@@ -16,6 +16,9 @@ on:
       - 'salvage-apparatus/**'
       - 'salvage-arcade/**'
       - 'tests/gallery.test.mjs'
+      - 'tests/xenocean-v6.test.mjs'
+      - 'xenocean-v6.html'
+      - 'docs/xenocean-v6*'
       - '.github/workflows/gallery-qa.yml'
       - '.github/workflows/pages-preview.yml'
   push:
@@ -34,6 +37,9 @@ on:
       - 'salvage-apparatus/**'
       - 'salvage-arcade/**'
       - 'tests/gallery.test.mjs'
+      - 'tests/xenocean-v6.test.mjs'
+      - 'xenocean-v6.html'
+      - 'docs/xenocean-v6*'
       - '.github/workflows/gallery-qa.yml'
       - '.github/workflows/pages-preview.yml'
   workflow_dispatch:
@@ -61,3 +67,30 @@ jobs:
           path: screenshots/groupjects/
           if-no-files-found: ignore
           retention-days: 14
+
+  xenocean-v6:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [chromium, firefox]
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '24'
+      - run: npm install --no-save --no-package-lock playwright@1.56.1
+      - run: npx playwright install --with-deps ${{ matrix.engine }}
+      - name: Verify canonical copy and exercise offline and hosted evaluator
+        run: node tests/xenocean-v6.test.mjs ${{ matrix.engine == 'firefox' && '--firefox' || '' }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: xenocean-v6-${{ matrix.engine }}
+          path: |
+            xenocean-v6.html
+            docs/xenocean-v6*
+            screenshots/xenocean-v6/
+          if-no-files-found: error
+          retention-days: 30
