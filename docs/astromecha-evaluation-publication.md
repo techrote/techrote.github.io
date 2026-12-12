@@ -27,3 +27,15 @@ After Pages deployment, verify the actual public URL in a real browser,
 check the displayed and loaded source identity and real backend, and retain
 that distinct live evidence. GitHub repository commit or Pages deployment
 alone is not proof of playable execution.
+
+## Automated review-branch staging
+
+The dedicated workflow `.github/workflows/stage-astromecha.yml` accepts a reviewed
+request at `.github/astromecha-evaluation-request.json` containing the full source
+commit, tree and successful Web qualification run ID. It refuses a failed or
+mismatched run. It prefers exact artifact transfer; if cross-repository artifact
+permissions deny it, it checks out the identical revision and independently
+rebuilds and qualifies both browsers before staging. Collection runs without
+write permission; only the stage job can push the scoped IO review branch.
+Review the resulting IO PR and verify actual Pages execution before calling
+the evaluator live. The workflow never merges or changes the ASTROMECHA repo.
