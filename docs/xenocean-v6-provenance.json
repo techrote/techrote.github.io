@@ -2,10 +2,10 @@
   "product": "Xenocean v6 / Living Worlds",
   "disposition": "Experimental / Draft / HOLD",
   "sourceRepository": "techrote/xenocean",
-  "sourceCommit": "1ffd2d7bb67b4673008c8f4697361860602193ad",
-  "sourceTree": "ec5c0dc5a90117519b68c7c9da1ed7756a69d7b7",
-  "sourceDigest": "213e8b97ad61b0bf18b40d85f8bc9800d888133992afb8c23a9909d98e59d600",
-  "htmlSha256": "ea4dda9e0ee5d3ebd8b79236c7e708b76a4a9a3106a210f1fb3aa2153c86ba00",
+  "sourceCommit": "bf45cfb361315c4bf58bc6efdae78abc1c4787cb",
+  "sourceTree": "ea86353669b9f72d3ead2beaf2d1e2fe1e89a885",
+  "sourceDigest": "6fea044a1e107e340298302d4a4e8a6f2db774865a422497ea2f57d80aa4f19b",
+  "htmlSha256": "ca07dca2439e9f5011dc881a8a7dd480ccd2d2a1b01142c346185a5da4bfada6",
   "publicationBase": "88ab97ea37efbcad9959256d2ddd7cdbbe1f4595",
   "legacySha256": {
     "xenocean.html": "4f179abdecf0ae4de7d068fd63d79152a40ff6fb84f59a5280deeb6958580e83",
@@ -15,16 +15,18 @@
     "xenocean-v5.html": "d1f25bfaf64892990d262bfbde19f984b63ef4953210a8cf11b6224c61a019c2"
   },
   "recipe": "Copy canonical generated xenocean-v6.html byte-for-byte; never edit its implementation in this repository.",
-  "standaloneGitBlob": "e915964c8fd895df4b19751bf8f7963d70e17a64",
+  "standaloneGitBlob": "5b0920788fb6cd4e253fdc72553302d531adb17f",
   "qualification": {
-    "status": "COMBINED CANDIDATE / HOLD — exact-head CI in progress",
-    "sourceRun": "https://github.com/techrote/xenocean/actions/runs/48922365962",
-    "reconciliationRun": "https://github.com/techrote/xenocean/actions/runs/48922365938",
-    "recoveryRun": "https://github.com/techrote/xenocean/actions/runs/48922365943",
-    "selectedEngineeringSource": "dd72df2bff006b1900f230aa75cb7d0f963ce90e",
-    "engineeringEvidenceHead": "a3d002476e1f36948982d2a0823f4b462eb3955b",
-    "donorQualification": "All three campaigns PASS on each engineering identity; canonical build inputs and HTML blobs identical to selected donor",
-    "donorExhibitionEvaluator": "https://github.com/techrote/xenocean/actions/runs/48902170662/artifacts/16583363729",
+    "status": "005-A SURFACE CORRECTION / HOLD — local reproducibility and targeted Chromium regression PASS; fresh hosted CI running",
+    "sourceRun": "https://github.com/techrote/xenocean/actions/runs/48925319640",
+    "reconciliationRun": "https://github.com/techrote/xenocean/actions/runs/48925319653",
+    "recoveryRun": "https://github.com/techrote/xenocean/actions/runs/48925319639",
+    "previousFullyQualifiedCommit": "1ffd2d7bb67b4673008c8f4697361860602193ad",
+    "previousLivingWorlds": "https://github.com/techrote/xenocean/actions/runs/48922365962",
+    "previousReconciliation": "https://github.com/techrote/xenocean/actions/runs/48922365938",
+    "previousRecovery": "https://github.com/techrote/xenocean/actions/runs/48922365943",
+    "previousPublication": "https://github.com/techrote/techrote.github.io/actions/runs/48922456053",
+    "targetedEvidence": "https://github.com/techrote/xenocean/blob/bf45cfb361315c4bf58bc6efdae78abc1c4787cb/docs/living-004/005-A-SURFACE-CORRECTION.md",
     "physicalGpu": "Not qualified"
   }
 }
