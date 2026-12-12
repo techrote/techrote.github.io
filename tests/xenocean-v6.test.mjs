@@ -13,7 +13,7 @@ assert.equal(digest('xenocean-v6.html'),manifest.htmlSha256,'canonical standalon
 for(const [file,sha]of Object.entries(manifest.legacySha256))assert.equal(digest(file),sha,'historical edition changed: '+file);
 const html=fs.readFileSync('xenocean-v6.html','utf8');
 const identity=JSON.parse(html.match(/globalThis\.XO_PRODUCT=Object\.freeze\((.*?)\);/)[1]);
-assert.equal(identity.sourceDigest,manifest.sourceDigest);assert.equal(identity.defaultScene,'living-kelp-cathedral');
+assert.equal(identity.sourceDigest,manifest.sourceDigest);assert.equal(identity.defaultScene,'living-plasma-grove');
 assert.equal(identity.disposition,'Experimental / Draft / HOLD');
 const engine=process.argv.includes('--firefox')?'firefox':'chromium';
 const pw=createRequire(path.join(process.env.XO_PLAYWRIGHT||root,'loader.cjs'))('playwright');
@@ -44,12 +44,12 @@ try{
       const boot=await page.evaluate(()=>({scene:XO.ENV.scene.id,product:XO.product,ids:XO.ENV.modules.scenes.list().map(s=>s.id),
         reducedFlash:XO.ENV.features.reducedFlash,disco:XO.ENV.features.disco,warframe:!!XO.ENV.modules.warframeHabitats,
         originalSpecies:XO.ENV.modules.livingSpecies.ids,physics:XO.ENV.modules.livingPhysics.isActive(),organisms:XO.ENV.modules.organisms.isActive()}));
-      assert.equal(boot.scene,'living-kelp-cathedral');assert.equal(boot.ids.length,23);assert.equal(boot.ids.filter(s=>s.startsWith('living-')).length,8);
+      assert.equal(boot.scene,'living-plasma-grove');assert.equal(boot.ids.length,24);assert.equal(boot.ids.filter(s=>s.startsWith('living-')).length,9);
       assert.ok(boot.ids.includes('aquatic-critter-cove')&&boot.ids.includes('lua-crustdust'));assert.equal(boot.warframe,false);
       assert.equal(boot.originalSpecies.length,4);assert.equal(boot.reducedFlash,true);assert.equal(boot.disco,false);
       assert.equal(boot.product.sourceDigest,manifest.sourceDigest);assert.ok(boot.physics&&boot.organisms);
       await page.locator('#xu-scenes').click();
-      await page.waitForFunction(()=>[...document.querySelectorAll('#xo-scene-controls img')].length===23&&[...document.querySelectorAll('#xo-scene-controls img')].every(i=>i.complete&&i.naturalWidth>0));
+      await page.waitForFunction(()=>[...document.querySelectorAll('#xo-scene-controls img')].length===24&&[...document.querySelectorAll('#xo-scene-controls img')].every(i=>i.complete&&i.naturalWidth>0));
       await page.getByRole('button',{name:'Load Kelp Cathedral',exact:true}).click();
       await page.locator('#xu-living').click();
       await page.locator('#xo-living-enabled').uncheck();
