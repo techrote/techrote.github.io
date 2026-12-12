@@ -1,0 +1,136 @@
+name: Stage qualified ASTROMECHA evaluator
+
+on:
+  push:
+    branches: ["platform/astromecha-web-evaluation-001"]
+    paths: [".github/astromecha-evaluation-request.json"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: astromecha-io-stage-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    if: github.ref == 'refs/heads/platform/astromecha-web-evaluation-001'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Authenticate requested source and successful Web CI
+        id: source
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          request=.github/astromecha-evaluation-request.json
+          sha=$(jq -er '.commit | select(test("^[0-9a-f]{40}$"))' "$request")
+          tree=$(jq -er '.tree | select(test("^[0-9a-f]{40}$"))' "$request")
+          run=$(jq -er '.run | numbers | tostring | select(test("^[0-9]+$"))' "$request")
+          mkdir -p "$RUNNER_TEMP/astromecha-collect"
+          gh api "repos/techrote/astromecha/actions/runs/$run" > "$RUNNER_TEMP/astromecha-collect/source-run.json" || curl -fsSL "https://api.github.com/repos/techrote/astromecha/actions/runs/$run" > "$RUNNER_TEMP/astromecha-collect/source-run.json"
+          jq -e --arg sha "$sha" '.head_sha == $sha and .status == "completed" and .conclusion == "success" and .name == "ASTROMECHA Web export and actual browser qualification" and .head_repository.full_name == "techrote/astromecha"' "$RUNNER_TEMP/astromecha-collect/source-run.json"
+          printf 'commit=%s\ntree=%s\nrun=%s\n' "$sha" "$tree" "$run" >> "$GITHUB_OUTPUT"
+      - name: Retrieve exact source-matched qualified payload
+        id: transfer
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SHA: ${{ steps.source.outputs.commit }}
+          RUN_ID: ${{ steps.source.outputs.run }}
+        run: |
+          set -euo pipefail
+          dest="$RUNNER_TEMP/astromecha-collect"
+          if gh run download "$RUN_ID" -R techrote/astromecha -n "ASTROMECHA-Web-export-UNQUALIFIED-$SHA" -D "$dest/export" &&
+             gh run download "$RUN_ID" -R techrote/astromecha -n "ASTROMECHA-Web-chromium-evidence-$SHA" -D "$dest/chromium" &&
+             gh run download "$RUN_ID" -R techrote/astromecha -n "ASTROMECHA-Web-firefox-evidence-$SHA" -D "$dest/firefox"; then
+            echo "transferred=true" >> "$GITHUB_OUTPUT"
+            echo '{"method":"exact_source_CI_artifact_transfer"}' > "$dest/collection.json"
+          else
+            rm -rf "$dest/export" "$dest/chromium" "$dest/firefox"
+            echo "transferred=false" >> "$GITHUB_OUTPUT"
+            echo "Artifact access unavailable; re-export and qualify exact source in a clean checkout."
+          fi
+      - uses: actions/checkout@v4
+        if: steps.transfer.outputs.transferred != 'true'
+        with:
+          repository: techrote/astromecha
+          ref: ${{ steps.source.outputs.commit }}
+          path: astromecha-source
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Independent rebuild and qualification if artifact access is unavailable
+        if: steps.transfer.outputs.transferred != 'true'
+        working-directory: astromecha-source
+        shell: bash
+        env:
+          SHA: ${{ steps.source.outputs.commit }}
+          TREE: ${{ steps.source.outputs.tree }}
+          LIBGL_ALWAYS_SOFTWARE: "1"
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$SHA"
+          test "$(git rev-parse HEAD^{tree})" = "$TREE"
+          dest="$RUNNER_TEMP/astromecha-collect"
+          python tools/astromecha/package_web.py --output "$dest/export" --cache "$RUNNER_TEMP/astromecha-toolchain"
+          python -m pip install playwright==1.66.0
+          python -m playwright install --with-deps chromium firefox
+          for browser in chromium firefox; do
+            xvfb-run -a python tools/astromecha/web/qualify.py --site "$dest/export/site" --output "$dest/$browser" --browser "$browser"
+          done
+          echo '{"method":"independent_exact_source_rebuild_and_browser_qualification"}' > "$dest/collection.json"
+      - name: Retain collection and all evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: astromecha-io-collection
+          path: ${{ runner.temp }}/astromecha-collect/
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 30
+
+  stage:
+    needs: collect
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/download-artifact@v4
+        with:
+          name: astromecha-io-collection
+          path: ${{ runner.temp }}/astromecha-collect
+      - name: Verify, stage and select only the scoped immutable experimental payload
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = "refs/heads/platform/astromecha-web-evaluation-001"
+          request=.github/astromecha-evaluation-request.json
+          sha=$(jq -er '.commit' "$request")
+          tree=$(jq -er '.tree' "$request")
+          run=$(jq -er '.run' "$request")
+          dest="$RUNNER_TEMP/astromecha-collect"
+          python .github/scripts/stage-astromecha-evaluation.py --io . --site "$dest/export/site" --chromium "$dest/chromium" --firefox "$dest/firefox" --commit "$sha" --tree "$tree" --source-run "$run" --select
+          cp "$dest/collection.json" "astromecha/evidence/$sha/collection.json"
+          git add -f "astromecha/builds/$sha" "astromecha/evidence/$sha" astromecha/evaluation/index.html astromecha/evaluation/selection.json index.html directory.html
+          git diff --cached --stat
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git diff --cached --quiet && exit 0
+          git commit -m "Stage qualified experimental ASTROMECHA evaluator $sha"
+          git push origin HEAD:refs/heads/platform/astromecha-web-evaluation-001

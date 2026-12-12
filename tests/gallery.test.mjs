@@ -68,7 +68,18 @@ try {
   try {
     await page.goto(origin + '/', {waitUntil:'domcontentloaded'});
     const cards = await page.locator('article.card h3').allTextContents();
-    assert.equal(cards.length, 23);
+    assert.equal(cards.length, 24);
+    assert.equal(cards.filter(t => t === 'ASTROMECHA').length, 1);
+    const astromecha = page.locator('#astromecha-evaluator');
+    assert.equal(await astromecha.getByRole('link', {name:'PLAY EVALUATOR'}).getAttribute('href'), 'astromecha/evaluation/');
+    const selectionResponse = await page.request.get(origin + '/astromecha/evaluation/selection.json');
+    assert.equal(selectionResponse.status(), 200);
+    const selection = await selectionResponse.json();
+    assert.match(selection.source, /^[0-9a-f]{40}$/);
+    const build = await page.request.get(origin + '/astromecha/builds/' + selection.source + '/build.json');
+    assert.equal(build.status(), 200);
+    assert.equal((await build.json()).commit, selection.source);
+    assert.equal((await page.request.get(origin + '/astromecha/evaluation/')).status(), 200);
     assert.deepEqual(cards.filter(t => /^Xenocean/.test(t)), [
       'Xenocean / Xenoflora Lab', 'Xenocean v2 / Player Mode', 'Xenocean v3 / Worlds',
       'Xenocean v4 / Critter Cove', 'Xenocean v5 / Fishing Worlds', 'Xenocean v6 / Living Worlds'

@@ -1,0 +1,10 @@
+{
+  "build": "../builds/a00f12ead806594a924a041309519d0175f00865/",
+  "disposition": "EXPERIMENTAL_DRAFT_HOLD",
+  "live_deployment": "VERIFY_SEPARATELY",
+  "owner_hardware_acceptance": "NOT_RUN",
+  "qualification": "INITIAL_BROWSER_GATES_PASS",
+  "source": "a00f12ead806594a924a041309519d0175f00865",
+  "source_run": 49010184552,
+  "tree": "daf1df79c5fc4e35c578b319a3876f22b6d2a4e4"
+}

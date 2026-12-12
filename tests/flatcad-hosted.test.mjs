@@ -50,7 +50,8 @@ try {
 
   await page.goto(origin + '/', { waitUntil: 'domcontentloaded' });
   const cards = page.locator('article.card');
-  assert.equal(await cards.count(), 23);
+  assert.equal(await cards.count(), 24);
+  assert.equal(await cards.filter({has: page.locator('h3', {hasText: /^ASTROMECHA$/})}).count(), 1);
   const cad = cards.filter({has: page.locator('h3', {hasText: 'flatCAD'})});
   assert.equal(await cad.count(), 1, 'There must be exactly one flatCAD tile');
   await cad.locator('a[href="flatcad/"]').click();
