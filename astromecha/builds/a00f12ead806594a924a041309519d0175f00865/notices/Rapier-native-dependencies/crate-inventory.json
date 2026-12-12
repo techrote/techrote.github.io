@@ -1,0 +1,4683 @@
+[
+  {
+    "name": "aho-corasick",
+    "version": "1.1.5",
+    "archive_url": "https://static.crates.io/crates/aho-corasick/aho-corasick-1.1.5.crate",
+    "archive_sha256": "c982642fa9e8606056828ee9a8505737230110bb1099153c79efe865c59d12ba",
+    "archive_bytes": 184315,
+    "archive_path": "source-archives/aho-corasick-1.1.5.crate",
+    "license_expression": "Unlicense OR MIT",
+    "license_identifiers": [
+      "MIT",
+      "Unlicense"
+    ],
+    "authors_as_declared": [
+      "Andrew Gallant <jamslam@gmail.com>"
+    ],
+    "repository": "https://github.com/BurntSushi/aho-corasick",
+    "vcs": {
+      "git": {
+        "sha1": "5178060ce73d91938f8582d0360e3be031380440"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/aho-corasick-1.1.5/COPYING",
+        "sha256": "01c266bced4a434da0051174d6bee16a4c82cf634e2679b6155d40d75012390f",
+        "origin": "authenticated_crate",
+        "source_path": "COPYING"
+      },
+      {
+        "path": "original-notices/aho-corasick-1.1.5/LICENSE-MIT",
+        "sha256": "0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "allocator-api2",
+    "version": "0.2.21",
+    "archive_url": "https://static.crates.io/crates/allocator-api2/allocator-api2-0.2.21.crate",
+    "archive_sha256": "683d7910e743518b0e34f1186f92494becacb047c7b6bf616c96772180fef923",
+    "archive_bytes": 63622,
+    "archive_path": "source-archives/allocator-api2-0.2.21.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "Zakarum <zaq.dev@icloud.com>"
+    ],
+    "repository": "https://github.com/zakarumych/allocator-api2",
+    "vcs": {
+      "git": {
+        "sha1": "63cd7fcc2f8854b5821c7054d026e8a4647acde1"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/allocator-api2-0.2.21/LICENSE-APACHE",
+        "sha256": "20fe7b00e904ed690e3b9fd6073784d3fc428141dbd10b81c01fd143d0797f58",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/allocator-api2-0.2.21/LICENSE-MIT",
+        "sha256": "36516aefdc84c5d5a1e7485425913a22dbda69eb1930c5e84d6ae4972b5194b9",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "approx",
+    "version": "0.5.1",
+    "archive_url": "https://static.crates.io/crates/approx/approx-0.5.1.crate",
+    "archive_sha256": "cab112f0a86d568ea0e627cc1d6be74a1e9cd55214684db5561995f6dad897c6",
+    "archive_bytes": 15100,
+    "archive_path": "source-archives/approx-0.5.1.crate",
+    "license_expression": "Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0"
+    ],
+    "authors_as_declared": [
+      "Brendan Zabarauskas <bjzaba@yahoo.com.au>"
+    ],
+    "repository": "https://github.com/brendanzab/approx",
+    "vcs": {
+      "git": {
+        "sha1": "13fcbc78dcda4d0136de07c36a7979d545f08e38"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/approx-0.5.1/LICENSE",
+        "sha256": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "arrayvec",
+    "version": "0.7.8",
+    "archive_url": "https://static.crates.io/crates/arrayvec/arrayvec-0.7.8.crate",
+    "archive_sha256": "d3fb67a6e08acf24fdeccbac2cb6ac4305825bd1f117462e0e6f2f193345ad56",
+    "archive_bytes": 33260,
+    "archive_path": "source-archives/arrayvec-0.7.8.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "bluss"
+    ],
+    "repository": "https://github.com/bluss/arrayvec",
+    "vcs": {
+      "git": {
+        "sha1": "0cb664cf505844348538230479b0040b44f3faf1"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/arrayvec-0.7.8/LICENSE-APACHE",
+        "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/arrayvec-0.7.8/LICENSE-MIT",
+        "sha256": "4da95ec4ecb65b738d470b7d762894ad9c97da93e6cbfb18b570fc2c96f4b871",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "autocfg",
+    "version": "1.5.1",
+    "archive_url": "https://static.crates.io/crates/autocfg/autocfg-1.5.1.crate",
+    "archive_sha256": "f2032f911046de80f0a198e0901378627c33f59ea0ac00e363d481118bd70a53",
+    "archive_bytes": 18911,
+    "archive_path": "source-archives/autocfg-1.5.1.crate",
+    "license_expression": "Apache-2.0 OR MIT",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "Josh Stone <cuviper@gmail.com>"
+    ],
+    "repository": "https://github.com/cuviper/autocfg",
+    "vcs": {
+      "git": {
+        "sha1": "2799b09c24e6632f8e653c5cd8fc303e85a906ba"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/autocfg-1.5.1/LICENSE-APACHE",
+        "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/autocfg-1.5.1/LICENSE-MIT",
+        "sha256": "27995d58ad5c1145c1a8cd86244ce844886958a35eb2b78c6b772748669999ac",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "bincode",
+    "version": "1.3.3",
+    "archive_url": "https://static.crates.io/crates/bincode/bincode-1.3.3.crate",
+    "archive_sha256": "b1f45e9417d87227c7a56d22e471c6206462cba514c7590c09aff4cf6d1ddcad",
+    "archive_bytes": 28958,
+    "archive_path": "source-archives/bincode-1.3.3.crate",
+    "license_expression": "MIT",
+    "license_identifiers": [
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "Ty Overby <ty@pre-alpha.com>",
+      "Francesco Mazzoli <f@mazzo.li>",
+      "David Tolnay <dtolnay@gmail.com>",
+      "Zoey Riordan <zoey@dos.cafe>"
+    ],
+    "repository": "https://github.com/servo/bincode",
+    "vcs": {
+      "git": {
+        "sha1": "c44b5e364e7084cdbabf9f94b63a3c7f32b8fb68"
+      }
+    },
+    "notices": [
+      {
+        "path": "original-notices/bincode-1.3.3/LICENSE.md",
+        "sha256": "237710d4c9dd8eb7fead2c9c433be493a878f547d1093812feff43d18abe5896",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE.md"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "bitflags",
+    "version": "2.13.2",
+    "archive_url": "https://static.crates.io/crates/bitflags/bitflags-2.13.2.crate",
+    "archive_sha256": "3ded4057c258ba199e2d26386d3af3780957ecaee6c4ef4041c6b4b8b97c0b06",
+    "archive_bytes": 51678,
+    "archive_path": "source-archives/bitflags-2.13.2.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "The Rust Project Developers"
+    ],
+    "repository": "https://github.com/bitflags/bitflags",
+    "vcs": {
+      "git": {
+        "sha1": "80ce9b545acb0bd42150695fc351889cac1d8eb4"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/bitflags-2.13.2/LICENSE-APACHE",
+        "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/bitflags-2.13.2/LICENSE-MIT",
+        "sha256": "6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "bumpalo",
+    "version": "3.20.3",
+    "archive_url": "https://static.crates.io/crates/bumpalo/bumpalo-3.20.3.crate",
+    "archive_sha256": "72f5acc6cb2ba439de613abc23857ec3d78374d8ed5ac84e9d11336e87da8649",
+    "archive_bytes": 98671,
+    "archive_path": "source-archives/bumpalo-3.20.3.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "Nick Fitzgerald <fitzgen@gmail.com>"
+    ],
+    "repository": "https://github.com/fitzgen/bumpalo",
+    "vcs": {
+      "git": {
+        "sha1": "84654ace6be4444da3ff102a0a0af3b38c4df4fb"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/bumpalo-3.20.3/LICENSE-APACHE",
+        "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/bumpalo-3.20.3/LICENSE-MIT",
+        "sha256": "65f94e99ddaf4f5d1782a6dae23f35d4293a9a01444a13135a6887017d353cee",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "bytemuck",
+    "version": "1.25.2",
+    "archive_url": "https://static.crates.io/crates/bytemuck/bytemuck-1.25.2.crate",
+    "archive_sha256": "95832e849adfb21180ccb6826a99da14e5d266ae5c2e668e1602cf234f153797",
+    "archive_bytes": 54075,
+    "archive_path": "source-archives/bytemuck-1.25.2.crate",
+    "license_expression": "Zlib OR Apache-2.0 OR MIT",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT",
+      "Zlib"
+    ],
+    "authors_as_declared": [
+      "Lokathor <zefria@gmail.com>"
+    ],
+    "repository": "https://github.com/Lokathor/bytemuck",
+    "vcs": {
+      "git": {
+        "sha1": "f363643e951a7ac9e4b9921de982f2b0918902e3"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/bytemuck-1.25.2/LICENSE-APACHE",
+        "sha256": "e3ba223bb1423f0aad8c3dfce0fe3148db48926d41e6fbc3afbbf5ff9e1c89cb",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/bytemuck-1.25.2/LICENSE-MIT",
+        "sha256": "9df9ba60a11af705f2e451b53762686e615d86f76b169cf075c3237730dbd7e2",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      },
+      {
+        "path": "original-notices/bytemuck-1.25.2/LICENSE-ZLIB",
+        "sha256": "84b34dd7608f7fb9b17bd588a6bf392bf7de504e2716f024a77d89f1b145a151",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-ZLIB"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "byteorder",
+    "version": "1.5.0",
+    "archive_url": "https://static.crates.io/crates/byteorder/byteorder-1.5.0.crate",
+    "archive_sha256": "1fd0f2584146f6f2ef48085050886acf353beff7305ebd1ae69500e27c67f64b",
+    "archive_bytes": 23288,
+    "archive_path": "source-archives/byteorder-1.5.0.crate",
+    "license_expression": "Unlicense OR MIT",
+    "license_identifiers": [
+      "MIT",
+      "Unlicense"
+    ],
+    "authors_as_declared": [
+      "Andrew Gallant <jamslam@gmail.com>"
+    ],
+    "repository": "https://github.com/BurntSushi/byteorder",
+    "vcs": {
+      "git": {
+        "sha1": "ec068eefa042d494475db125c4b034bd8e9e34dd"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/byteorder-1.5.0/COPYING",
+        "sha256": "01c266bced4a434da0051174d6bee16a4c82cf634e2679b6155d40d75012390f",
+        "origin": "authenticated_crate",
+        "source_path": "COPYING"
+      },
+      {
+        "path": "original-notices/byteorder-1.5.0/LICENSE-MIT",
+        "sha256": "0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "cfg-if",
+    "version": "1.0.5",
+    "archive_url": "https://static.crates.io/crates/cfg-if/cfg-if-1.0.5.crate",
+    "archive_sha256": "4e7648175b45a9a48536d676f68d918270699102aa8dab5496df06904c914600",
+    "archive_bytes": 9578,
+    "archive_path": "source-archives/cfg-if-1.0.5.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "Alex Crichton <alex@alexcrichton.com>"
+    ],
+    "repository": "https://github.com/rust-lang/cfg-if",
+    "vcs": {
+      "git": {
+        "sha1": "8b0a2b0fc1fa3b3741b9e72895f390cf499fe36f"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/cfg-if-1.0.5/LICENSE-APACHE",
+        "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/cfg-if-1.0.5/LICENSE-MIT",
+        "sha256": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "crossbeam-deque",
+    "version": "0.8.8",
+    "archive_url": "https://static.crates.io/crates/crossbeam-deque/crossbeam-deque-0.8.8.crate",
+    "archive_sha256": "622f3fc73690be383c7214310406f28a90e6edeadc3cea882f9d71e495b9711a",
+    "archive_bytes": 24634,
+    "archive_path": "source-archives/crossbeam-deque-0.8.8.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [],
+    "repository": "https://github.com/crossbeam-rs/crossbeam",
+    "vcs": {
+      "git": {
+        "sha1": "2920c984290229ab4e0ca0452ef09e48a82063f3"
+      },
+      "path_in_vcs": "crossbeam-deque"
+    },
+    "notices": [
+      {
+        "path": "original-notices/crossbeam-deque-0.8.8/LICENSE-APACHE",
+        "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/crossbeam-deque-0.8.8/LICENSE-MIT",
+        "sha256": "5734ed989dfca1f625b40281ee9f4530f91b2411ec01cb748223e7eb87e201ab",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "crossbeam-epoch",
+    "version": "0.9.21",
+    "archive_url": "https://static.crates.io/crates/crossbeam-epoch/crossbeam-epoch-0.9.21.crate",
+    "archive_sha256": "dc74980687109a3b14c72fd458107bf0baa1da1a1a805e178d15501ba9b86d9d",
+    "archive_bytes": 47936,
+    "archive_path": "source-archives/crossbeam-epoch-0.9.21.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [],
+    "repository": "https://github.com/crossbeam-rs/crossbeam",
+    "vcs": {
+      "git": {
+        "sha1": "2920c984290229ab4e0ca0452ef09e48a82063f3"
+      },
+      "path_in_vcs": "crossbeam-epoch"
+    },
+    "notices": [
+      {
+        "path": "original-notices/crossbeam-epoch-0.9.21/LICENSE-APACHE",
+        "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/crossbeam-epoch-0.9.21/LICENSE-MIT",
+        "sha256": "5734ed989dfca1f625b40281ee9f4530f91b2411ec01cb748223e7eb87e201ab",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "crossbeam-utils",
+    "version": "0.8.23",
+    "archive_url": "https://static.crates.io/crates/crossbeam-utils/crossbeam-utils-0.8.23.crate",
+    "archive_sha256": "a31eee39dddec8330830986fcd7625edb5a24ec90ea038215273bbc3adb08ac6",
+    "archive_bytes": 47174,
+    "archive_path": "source-archives/crossbeam-utils-0.8.23.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [],
+    "repository": "https://github.com/crossbeam-rs/crossbeam",
+    "vcs": {
+      "git": {
+        "sha1": "2920c984290229ab4e0ca0452ef09e48a82063f3"
+      },
+      "path_in_vcs": "crossbeam-utils"
+    },
+    "notices": [
+      {
+        "path": "original-notices/crossbeam-utils-0.8.23/LICENSE-APACHE",
+        "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/crossbeam-utils-0.8.23/LICENSE-MIT",
+        "sha256": "5734ed989dfca1f625b40281ee9f4530f91b2411ec01cb748223e7eb87e201ab",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "downcast-rs",
+    "version": "2.0.2",
+    "archive_url": "https://static.crates.io/crates/downcast-rs/downcast-rs-2.0.2.crate",
+    "archive_sha256": "117240f60069e65410b3ae1bb213295bd828f707b5bec6596a1afc8793ce0cbc",
+    "archive_bytes": 12730,
+    "archive_path": "source-archives/downcast-rs-2.0.2.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [],
+    "repository": "https://github.com/marcianx/downcast-rs",
+    "vcs": {
+      "git": {
+        "sha1": "d30dcb42084251a20017eb45215957bf18fb7db5"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/downcast-rs-2.0.2/LICENSE-APACHE",
+        "sha256": "8173d5c29b4f956d532781d2b86e4e30f83e6b7878dce18c919451d6ba707c90",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/downcast-rs-2.0.2/LICENSE-MIT",
+        "sha256": "fb252fecf98d9af8f1d9201c5860319a514f5a8a24700dc84fc6ea287a7a4958",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "either",
+    "version": "1.19.0",
+    "archive_url": "https://static.crates.io/crates/either/either-1.19.0.crate",
+    "archive_sha256": "0e9c71c2167ca323c882b99918929403426e2373ea17242ff5653e0d5e1058be",
+    "archive_bytes": 22501,
+    "archive_path": "source-archives/either-1.19.0.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [],
+    "repository": "https://github.com/rayon-rs/either",
+    "vcs": {
+      "git": {
+        "sha1": "1e4326df5972eb4a0ced66cb3b67fa0c5aca8493"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/either-1.19.0/LICENSE-APACHE",
+        "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/either-1.19.0/LICENSE-MIT",
+        "sha256": "7576269ea71f767b99297934c0b2367532690f8c4badc695edf8e04ab6a1e545",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "ena",
+    "version": "0.14.4",
+    "archive_url": "https://static.crates.io/crates/ena/ena-0.14.4.crate",
+    "archive_sha256": "eabffdaee24bd1bf95c5ef7cec31260444317e72ea56c4c91750e8b7ee58d5f1",
+    "archive_bytes": 23421,
+    "archive_path": "source-archives/ena-0.14.4.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "Niko Matsakis <niko@alum.mit.edu>"
+    ],
+    "repository": "https://github.com/rust-lang/ena",
+    "vcs": {
+      "git": {
+        "sha1": "2fd6662ed68516a9fe8e4b35324db01b1f6e09d9"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/ena-0.14.4/LICENSE-APACHE",
+        "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/ena-0.14.4/LICENSE-MIT",
+        "sha256": "0621878e61f0d0fda054bcbe02df75192c28bde1ecc8289cbd86aeba2dd72720",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "equivalent",
+    "version": "1.0.3",
+    "archive_url": "https://static.crates.io/crates/equivalent/equivalent-1.0.3.crate",
+    "archive_sha256": "00d174d5400e5e8fd687ad1049e2f578285fa914201b1af7e8b112a4546bd826",
+    "archive_bytes": 7495,
+    "archive_path": "source-archives/equivalent-1.0.3.crate",
+    "license_expression": "Apache-2.0 OR MIT",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [],
+    "repository": "https://github.com/indexmap-rs/equivalent",
+    "vcs": {
+      "git": {
+        "sha1": "4ee88130bd4ab3229e785533da2af641be22deac"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/equivalent-1.0.3/LICENSE-APACHE",
+        "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/equivalent-1.0.3/LICENSE-MIT",
+        "sha256": "7365cc8878a1d7ce155a58c4ca09c3d7a6be413efa5334a80ea842912b669349",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "fnv",
+    "version": "1.0.7",
+    "archive_url": "https://static.crates.io/crates/fnv/fnv-1.0.7.crate",
+    "archive_sha256": "3f9eec918d3f24069decb9af1554cad7c880e2da24a9afd88aca000531ab82c1",
+    "archive_bytes": 11266,
+    "archive_path": "source-archives/fnv-1.0.7.crate",
+    "license_expression": "Apache-2.0 / MIT",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "Alex Crichton <alex@alexcrichton.com>"
+    ],
+    "repository": "https://github.com/servo/rust-fnv",
+    "vcs": {
+      "git": {
+        "sha1": "4b4784ebfd3332dc61f0640764d6f1140e03a9ab"
+      }
+    },
+    "notices": [
+      {
+        "path": "original-notices/fnv-1.0.7/LICENSE-APACHE",
+        "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/fnv-1.0.7/LICENSE-MIT",
+        "sha256": "65fdb6c76cd61612070c066eec9ecdb30ee74fb27859d0d9af58b9f499fd0c3e",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "foldhash",
+    "version": "0.2.0",
+    "archive_url": "https://static.crates.io/crates/foldhash/foldhash-0.2.0.crate",
+    "archive_sha256": "77ce24cb58228fbb8aa041425bb1050850ac19177686ea6e0f41a70416f56fdb",
+    "archive_bytes": 23329,
+    "archive_path": "source-archives/foldhash-0.2.0.crate",
+    "license_expression": "Zlib",
+    "license_identifiers": [
+      "Zlib"
+    ],
+    "authors_as_declared": [
+      "Orson Peters <orsonpeters@gmail.com>"
+    ],
+    "repository": "https://github.com/orlp/foldhash",
+    "vcs": {
+      "git": {
+        "sha1": "8f878c636fda9c9e93384824ea45e06d03f009f5"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/foldhash-0.2.0/LICENSE",
+        "sha256": "b1181a40b2a7b25cf66fd01481713bc1005df082c53ef73e851e55071b102744",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "futures-core",
+    "version": "0.3.34",
+    "archive_url": "https://static.crates.io/crates/futures-core/futures-core-0.3.34.crate",
+    "archive_sha256": "92d699e522242e69e3003b94ecc1f960f3a5e015aa7c5d7486e65ad01dd94f5e",
+    "archive_bytes": 14692,
+    "archive_path": "source-archives/futures-core-0.3.34.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [],
+    "repository": "https://github.com/rust-lang/futures-rs",
+    "vcs": {
+      "git": {
+        "sha1": "705e6b5c0f06535b1aac1cb1989a172b3d45be8c"
+      },
+      "path_in_vcs": "futures-core"
+    },
+    "notices": [
+      {
+        "path": "original-notices/futures-core-0.3.34/LICENSE-APACHE",
+        "sha256": "275c491d6d1160553c32fd6127061d7f9606c3ea25abfad6ca3f6ed088785427",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/futures-core-0.3.34/LICENSE-MIT",
+        "sha256": "6652c868f35dfe5e8ef636810a4e576b9d663f3a17fb0f5613ad73583e1b88fd",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "futures-task",
+    "version": "0.3.34",
+    "archive_url": "https://static.crates.io/crates/futures-task/futures-task-0.3.34.crate",
+    "archive_sha256": "cd417de3d1d015fc3bfd2b1ea46dfc7bab72ef86f1cc7cc9c78e728b34a6d1fd",
+    "archive_bytes": 11376,
+    "archive_path": "source-archives/futures-task-0.3.34.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [],
+    "repository": "https://github.com/rust-lang/futures-rs",
+    "vcs": {
+      "git": {
+        "sha1": "705e6b5c0f06535b1aac1cb1989a172b3d45be8c"
+      },
+      "path_in_vcs": "futures-task"
+    },
+    "notices": [
+      {
+        "path": "original-notices/futures-task-0.3.34/LICENSE-APACHE",
+        "sha256": "275c491d6d1160553c32fd6127061d7f9606c3ea25abfad6ca3f6ed088785427",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/futures-task-0.3.34/LICENSE-MIT",
+        "sha256": "6652c868f35dfe5e8ef636810a4e576b9d663f3a17fb0f5613ad73583e1b88fd",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "futures-util",
+    "version": "0.3.34",
+    "archive_url": "https://static.crates.io/crates/futures-util/futures-util-0.3.34.crate",
+    "archive_sha256": "0d50a92467f8ba5dd6e3ee5d4bd04d73ab2e4e1c44474a0674821dfce14b79bc",
+    "archive_bytes": 169782,
+    "archive_path": "source-archives/futures-util-0.3.34.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [],
+    "repository": "https://github.com/rust-lang/futures-rs",
+    "vcs": {
+      "git": {
+        "sha1": "705e6b5c0f06535b1aac1cb1989a172b3d45be8c"
+      },
+      "path_in_vcs": "futures-util"
+    },
+    "notices": [
+      {
+        "path": "original-notices/futures-util-0.3.34/LICENSE-APACHE",
+        "sha256": "275c491d6d1160553c32fd6127061d7f9606c3ea25abfad6ca3f6ed088785427",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/futures-util-0.3.34/LICENSE-MIT",
+        "sha256": "6652c868f35dfe5e8ef636810a4e576b9d663f3a17fb0f5613ad73583e1b88fd",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "gdextension-api",
+    "version": "0.5.1",
+    "archive_url": "https://static.crates.io/crates/gdextension-api/gdextension-api-0.5.1.crate",
+    "archive_sha256": "3489a9e7463353467db3cfe3eb12de31c9b6200e4f928bde4959bf5db5b31d2f",
+    "archive_bytes": 8533514,
+    "archive_path": "source-archives/gdextension-api-0.5.1.crate",
+    "license_expression": "MPL-2.0",
+    "license_identifiers": [
+      "MPL-2.0"
+    ],
+    "authors_as_declared": [],
+    "repository": "https://github.com/godot-rust/gdext",
+    "vcs": {
+      "git": {
+        "sha1": "3a0f8c3db2157974b18e14acb1d082ea4b6dcf5c"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [],
+    "repository_mapping_proof": null,
+    "standard_text_only": true,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "generational-arena",
+    "version": "0.2.9",
+    "archive_url": "https://static.crates.io/crates/generational-arena/generational-arena-0.2.9.crate",
+    "archive_sha256": "877e94aff08e743b651baaea359664321055749b398adff8740a7399af7796e7",
+    "archive_bytes": 21409,
+    "archive_path": "source-archives/generational-arena-0.2.9.crate",
+    "license_expression": "MPL-2.0",
+    "license_identifiers": [
+      "MPL-2.0"
+    ],
+    "authors_as_declared": [
+      "Nick Fitzgerald <fitzgen@gmail.com>"
+    ],
+    "repository": "https://github.com/fitzgen/generational-arena",
+    "vcs": {
+      "git": {
+        "sha1": "6dbc29e573aa192a2c7ae9c7f968eb8853311294"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/generational-arena-0.2.9/LICENSE",
+        "sha256": "1f256ecad192880510e84ad60474eab7589218784b9a50bc7ceee34c2b91f1d5",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "glam",
+    "version": "0.30.10",
+    "archive_url": "https://static.crates.io/crates/glam/glam-0.30.10.crate",
+    "archive_sha256": "19fc433e8437a212d1b6f1e68c7824af3aed907da60afa994e7f542d18d12aa9",
+    "archive_bytes": 773605,
+    "archive_path": "source-archives/glam-0.30.10.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "Cameron Hart <cameron.hart@gmail.com>"
+    ],
+    "repository": "https://github.com/bitshifter/glam-rs",
+    "vcs": {
+      "git": {
+        "sha1": "990737c58c8c6f4315a4ad09806aa55aa141a503"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/glam-0.30.10/LICENSE-APACHE",
+        "sha256": "be33ddb87a30fd321ab100e2d922cba512e50ec7a63d8e62e5bfc0798dd4b585",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/glam-0.30.10/LICENSE-MIT",
+        "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "glam",
+    "version": "0.31.1",
+    "archive_url": "https://static.crates.io/crates/glam/glam-0.31.1.crate",
+    "archive_sha256": "556f6b2ea90b8d15a74e0e7bb41671c9bdf38cd9f78c284d750b9ce58a2b5be7",
+    "archive_bytes": 829131,
+    "archive_path": "source-archives/glam-0.31.1.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "Cameron Hart <cameron.hart@gmail.com>"
+    ],
+    "repository": "https://github.com/bitshifter/glam-rs",
+    "vcs": {
+      "git": {
+        "sha1": "2f54355b7ecb4670685f103a9742747784af90e4"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/glam-0.31.1/LICENSE-APACHE",
+        "sha256": "be33ddb87a30fd321ab100e2d922cba512e50ec7a63d8e62e5bfc0798dd4b585",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/glam-0.31.1/LICENSE-MIT",
+        "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "glam",
+    "version": "0.32.1",
+    "archive_url": "https://static.crates.io/crates/glam/glam-0.32.1.crate",
+    "archive_sha256": "f70749695b063ecbf6b62949ccccde2e733ec3ecbbd71d467dca4e5c6c97cca0",
+    "archive_bytes": 830817,
+    "archive_path": "source-archives/glam-0.32.1.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "Cameron Hart <cameron.hart@gmail.com>"
+    ],
+    "repository": "https://github.com/bitshifter/glam-rs",
+    "vcs": {
+      "git": {
+        "sha1": "e8ed32dcd0232b8078b2be91d6fd8f3b99c28842"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/glam-0.32.1/LICENSE-APACHE",
+        "sha256": "be33ddb87a30fd321ab100e2d922cba512e50ec7a63d8e62e5bfc0798dd4b585",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/glam-0.32.1/LICENSE-MIT",
+        "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "glam",
+    "version": "0.33.12",
+    "archive_url": "https://static.crates.io/crates/glam/glam-0.33.12.crate",
+    "archive_sha256": "37bfe73dc8ec21f54d181e5a60554327ec3f1c600c455a75ccbfc65d2106a6c4",
+    "archive_bytes": 833998,
+    "archive_path": "source-archives/glam-0.33.12.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [],
+    "repository": "https://github.com/bitshifter/glam-rs",
+    "vcs": {
+      "git": {
+        "sha1": "e7d680ed34c051cfa8741f76821628a925161280"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/glam-0.33.12/LICENSE-APACHE",
+        "sha256": "be33ddb87a30fd321ab100e2d922cba512e50ec7a63d8e62e5bfc0798dd4b585",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/glam-0.33.12/LICENSE-MIT",
+        "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "glamx",
+    "version": "0.3.1",
+    "archive_url": "https://static.crates.io/crates/glamx/glamx-0.3.1.crate",
+    "archive_sha256": "28d74079318e3a077bd3d15faa90fde24fa37bb9f157f92f853e6019a15fd413",
+    "archive_bytes": 28827,
+    "archive_path": "source-archives/glamx-0.3.1.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "S\u00e9bastien Crozet <developer@crozet.re>"
+    ],
+    "repository": "https://github.com/dimforge/glamx",
+    "vcs": {
+      "git": {
+        "sha1": "f530eef5be6a009d29499d1d8919b4f1bee19477"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/glamx-0.3.1/LICENSE-APACHE",
+        "sha256": "be33ddb87a30fd321ab100e2d922cba512e50ec7a63d8e62e5bfc0798dd4b585",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/glamx-0.3.1/LICENSE-MIT",
+        "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "godot",
+    "version": "0.5.5",
+    "archive_url": "https://static.crates.io/crates/godot/godot-0.5.5.crate",
+    "archive_sha256": "e21dfe3a0c8c253cb293a4f915f2359fdb4cf45a4d0557cb1841ea99aae4edfb",
+    "archive_bytes": 17953,
+    "archive_path": "source-archives/godot-0.5.5.crate",
+    "license_expression": "MPL-2.0",
+    "license_identifiers": [
+      "MPL-2.0"
+    ],
+    "authors_as_declared": [
+      "Bromeon",
+      "godot-rust contributors"
+    ],
+    "repository": "https://github.com/godot-rust/gdext",
+    "vcs": {
+      "git": {
+        "sha1": "e7b3a4a7dc9678a5502dc8432c258c702ff89429"
+      },
+      "path_in_vcs": "godot"
+    },
+    "notices": [
+      {
+        "path": "original-notices/godot-0.5.5/upstream/License.txt",
+        "sha256": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172",
+        "origin": "upstream_crate_vcs_commit",
+        "url": "https://raw.githubusercontent.com/godot-rust/gdext/e7b3a4a7dc9678a5502dc8432c258c702ff89429/License.txt",
+        "commit": "e7b3a4a7dc9678a5502dc8432c258c702ff89429",
+        "git_blob_sha1_observed": "ee6256cdb62a765749a71aae3abea32884301cd1"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "godot-bindings",
+    "version": "0.5.5",
+    "archive_url": "https://static.crates.io/crates/godot-bindings/godot-bindings-0.5.5.crate",
+    "archive_sha256": "7ce6fed360f27cc44ee188246880bb842cdb96bf13aec1d0ec31cccfa50b1cf6",
+    "archive_bytes": 13177,
+    "archive_path": "source-archives/godot-bindings-0.5.5.crate",
+    "license_expression": "MPL-2.0",
+    "license_identifiers": [
+      "MPL-2.0"
+    ],
+    "authors_as_declared": [],
+    "repository": "https://github.com/godot-rust/gdext",
+    "vcs": {
+      "git": {
+        "sha1": "e7b3a4a7dc9678a5502dc8432c258c702ff89429"
+      },
+      "path_in_vcs": "godot-bindings"
+    },
+    "notices": [
+      {
+        "path": "original-notices/godot-bindings-0.5.5/upstream/License.txt",
+        "sha256": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172",
+        "origin": "upstream_crate_vcs_commit",
+        "url": "https://raw.githubusercontent.com/godot-rust/gdext/e7b3a4a7dc9678a5502dc8432c258c702ff89429/License.txt",
+        "commit": "e7b3a4a7dc9678a5502dc8432c258c702ff89429",
+        "git_blob_sha1_observed": "ee6256cdb62a765749a71aae3abea32884301cd1"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "godot-cell",
+    "version": "0.5.5",
+    "archive_url": "https://static.crates.io/crates/godot-cell/godot-cell-0.5.5.crate",
+    "archive_sha256": "edc4695597110f27de8f0adbdf3afd01692e3596cc89de2aaa2a42d31b93bfc4",
+    "archive_bytes": 17533,
+    "archive_path": "source-archives/godot-cell-0.5.5.crate",
+    "license_expression": "MPL-2.0",
+    "license_identifiers": [
+      "MPL-2.0"
+    ],
+    "authors_as_declared": [],
+    "repository": "https://github.com/godot-rust/gdext",
+    "vcs": {
+      "git": {
+        "sha1": "e7b3a4a7dc9678a5502dc8432c258c702ff89429"
+      },
+      "path_in_vcs": "godot-cell"
+    },
+    "notices": [
+      {
+        "path": "original-notices/godot-cell-0.5.5/upstream/License.txt",
+        "sha256": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172",
+        "origin": "upstream_crate_vcs_commit",
+        "url": "https://raw.githubusercontent.com/godot-rust/gdext/e7b3a4a7dc9678a5502dc8432c258c702ff89429/License.txt",
+        "commit": "e7b3a4a7dc9678a5502dc8432c258c702ff89429",
+        "git_blob_sha1_observed": "ee6256cdb62a765749a71aae3abea32884301cd1"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "godot-codegen",
+    "version": "0.5.5",
+    "archive_url": "https://static.crates.io/crates/godot-codegen/godot-codegen-0.5.5.crate",
+    "archive_sha256": "08409103fba47d9cb5b64dcb0b679b06ba3153d9c96d5e918bb97f065d553c60",
+    "archive_bytes": 160387,
+    "archive_path": "source-archives/godot-codegen-0.5.5.crate",
+    "license_expression": "MPL-2.0",
+    "license_identifiers": [
+      "MPL-2.0"
+    ],
+    "authors_as_declared": [],
+    "repository": "https://github.com/godot-rust/gdext",
+    "vcs": {
+      "git": {
+        "sha1": "e7b3a4a7dc9678a5502dc8432c258c702ff89429"
+      },
+      "path_in_vcs": "godot-codegen"
+    },
+    "notices": [
+      {
+        "path": "original-notices/godot-codegen-0.5.5/upstream/License.txt",
+        "sha256": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172",
+        "origin": "upstream_crate_vcs_commit",
+        "url": "https://raw.githubusercontent.com/godot-rust/gdext/e7b3a4a7dc9678a5502dc8432c258c702ff89429/License.txt",
+        "commit": "e7b3a4a7dc9678a5502dc8432c258c702ff89429",
+        "git_blob_sha1_observed": "ee6256cdb62a765749a71aae3abea32884301cd1"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "godot-core",
+    "version": "0.5.5",
+    "archive_url": "https://static.crates.io/crates/godot-core/godot-core-0.5.5.crate",
+    "archive_sha256": "40ab630dbc7ce797f09eda29025ebadab1b700778c988ad19c47bddc51874a90",
+    "archive_bytes": 463353,
+    "archive_path": "source-archives/godot-core-0.5.5.crate",
+    "license_expression": "MPL-2.0",
+    "license_identifiers": [
+      "MPL-2.0"
+    ],
+    "authors_as_declared": [],
+    "repository": "https://github.com/godot-rust/gdext",
+    "vcs": {
+      "git": {
+        "sha1": "e7b3a4a7dc9678a5502dc8432c258c702ff89429"
+      },
+      "path_in_vcs": "godot-core"
+    },
+    "notices": [
+      {
+        "path": "original-notices/godot-core-0.5.5/upstream/License.txt",
+        "sha256": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172",
+        "origin": "upstream_crate_vcs_commit",
+        "url": "https://raw.githubusercontent.com/godot-rust/gdext/e7b3a4a7dc9678a5502dc8432c258c702ff89429/License.txt",
+        "commit": "e7b3a4a7dc9678a5502dc8432c258c702ff89429",
+        "git_blob_sha1_observed": "ee6256cdb62a765749a71aae3abea32884301cd1"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "godot-ffi",
+    "version": "0.5.5",
+    "archive_url": "https://static.crates.io/crates/godot-ffi/godot-ffi-0.5.5.crate",
+    "archive_sha256": "18c296047c042d74828b2cb2e71bbadd22dd4ff98346c696b6c0a4a5decbf57f",
+    "archive_bytes": 43850,
+    "archive_path": "source-archives/godot-ffi-0.5.5.crate",
+    "license_expression": "MPL-2.0",
+    "license_identifiers": [
+      "MPL-2.0"
+    ],
+    "authors_as_declared": [],
+    "repository": "https://github.com/godot-rust/gdext",
+    "vcs": {
+      "git": {
+        "sha1": "e7b3a4a7dc9678a5502dc8432c258c702ff89429"
+      },
+      "path_in_vcs": "godot-ffi"
+    },
+    "notices": [
+      {
+        "path": "original-notices/godot-ffi-0.5.5/upstream/License.txt",
+        "sha256": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172",
+        "origin": "upstream_crate_vcs_commit",
+        "url": "https://raw.githubusercontent.com/godot-rust/gdext/e7b3a4a7dc9678a5502dc8432c258c702ff89429/License.txt",
+        "commit": "e7b3a4a7dc9678a5502dc8432c258c702ff89429",
+        "git_blob_sha1_observed": "ee6256cdb62a765749a71aae3abea32884301cd1"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "godot-macros",
+    "version": "0.5.5",
+    "archive_url": "https://static.crates.io/crates/godot-macros/godot-macros-0.5.5.crate",
+    "archive_sha256": "c9ffca7ec0dfad5885a96b3819b3dafc1014c36d2931464f96d9ab0bee87b52e",
+    "archive_bytes": 103348,
+    "archive_path": "source-archives/godot-macros-0.5.5.crate",
+    "license_expression": "MPL-2.0",
+    "license_identifiers": [
+      "MPL-2.0"
+    ],
+    "authors_as_declared": [],
+    "repository": "https://github.com/godot-rust/gdext",
+    "vcs": {
+      "git": {
+        "sha1": "e7b3a4a7dc9678a5502dc8432c258c702ff89429"
+      },
+      "path_in_vcs": "godot-macros"
+    },
+    "notices": [
+      {
+        "path": "original-notices/godot-macros-0.5.5/upstream/License.txt",
+        "sha256": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172",
+        "origin": "upstream_crate_vcs_commit",
+        "url": "https://raw.githubusercontent.com/godot-rust/gdext/e7b3a4a7dc9678a5502dc8432c258c702ff89429/License.txt",
+        "commit": "e7b3a4a7dc9678a5502dc8432c258c702ff89429",
+        "git_blob_sha1_observed": "ee6256cdb62a765749a71aae3abea32884301cd1"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "hash32",
+    "version": "0.3.1",
+    "archive_url": "https://static.crates.io/crates/hash32/hash32-0.3.1.crate",
+    "archive_sha256": "47d60b12902ba28e2730cd37e95b8c9223af2808df9e902d4df49588d1470606",
+    "archive_bytes": 10273,
+    "archive_path": "source-archives/hash32-0.3.1.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "Jorge Aparicio <jorge@japaric.io>"
+    ],
+    "repository": "https://github.com/japaric/hash32",
+    "vcs": {
+      "git": {
+        "sha1": "d44eb33a01be4582669d9a1fa3f7c58455a21de9"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/hash32-0.3.1/LICENSE-APACHE",
+        "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/hash32-0.3.1/LICENSE-MIT",
+        "sha256": "c986bcdb83103d4ddf58aeb7b5302359782e54dc4eea14a0cc27c62dcbd50729",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "hashbrown",
+    "version": "0.16.1",
+    "archive_url": "https://static.crates.io/crates/hashbrown/hashbrown-0.16.1.crate",
+    "archive_sha256": "841d1cc9bed7f9236f321df977030373f4a4163ae1a7dbfe1a51a2c1a51d9100",
+    "archive_bytes": 147785,
+    "archive_path": "source-archives/hashbrown-0.16.1.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "Amanieu d'Antras <amanieu@gmail.com>"
+    ],
+    "repository": "https://github.com/rust-lang/hashbrown",
+    "vcs": {
+      "git": {
+        "sha1": "1876e4f02708b93903d55ef598f68e82a826518f"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/hashbrown-0.16.1/LICENSE-APACHE",
+        "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/hashbrown-0.16.1/LICENSE-MIT",
+        "sha256": "ff8f68cb076caf8cefe7a6430d4ac086ce6af2ca8ce2c4e5a2004d4552ef52a2",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "hashbrown",
+    "version": "0.17.1",
+    "archive_url": "https://static.crates.io/crates/hashbrown/hashbrown-0.17.1.crate",
+    "archive_sha256": "ed5909b6e89a2db4456e54cd5f673791d7eca6732202bbf2a9cc504fe2f9b84a",
+    "archive_bytes": 155512,
+    "archive_path": "source-archives/hashbrown-0.17.1.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [],
+    "repository": "https://github.com/rust-lang/hashbrown",
+    "vcs": {
+      "git": {
+        "sha1": "c62a63a61b7caf2de8f9ecb7b06a66b0ab6bdf3d"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/hashbrown-0.17.1/LICENSE-APACHE",
+        "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/hashbrown-0.17.1/LICENSE-MIT",
+        "sha256": "ff8f68cb076caf8cefe7a6430d4ac086ce6af2ca8ce2c4e5a2004d4552ef52a2",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "heapless",
+    "version": "0.8.0",
+    "archive_url": "https://static.crates.io/crates/heapless/heapless-0.8.0.crate",
+    "archive_sha256": "0bfb9eb618601c89945a70e254898da93b13be0388091d42117462b265bb3fad",
+    "archive_bytes": 77802,
+    "archive_path": "source-archives/heapless-0.8.0.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "Jorge Aparicio <jorge@japaric.io>",
+      "Per Lindgren <per.lindgren@ltu.se>",
+      "Emil Fresk <emil.fresk@gmail.com>"
+    ],
+    "repository": "https://github.com/rust-embedded/heapless",
+    "vcs": {
+      "git": {
+        "sha1": "9feb6647225316e9022f3ebdd63ab0c2380edeb8"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/heapless-0.8.0/LICENSE-APACHE",
+        "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/heapless-0.8.0/LICENSE-MIT",
+        "sha256": "035e70219855119df4273b3c5b97543ae82e0dd60c520416e759107c602f651b",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "heck",
+    "version": "0.5.0",
+    "archive_url": "https://static.crates.io/crates/heck/heck-0.5.0.crate",
+    "archive_sha256": "2304e00983f87ffb38b55b444b5e3b60a884b5d30c0fca7d82fe33449bbe55ea",
+    "archive_bytes": 11517,
+    "archive_path": "source-archives/heck-0.5.0.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [],
+    "repository": "https://github.com/withoutboats/heck",
+    "vcs": {
+      "git": {
+        "sha1": "070693322aee7c5c7fbee7c9964bf8d7d3a29c96"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/heck-0.5.0/LICENSE-APACHE",
+        "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/heck-0.5.0/LICENSE-MIT",
+        "sha256": "7b63ecd5f1902af1b63729947373683c32745c16a10e8e6292e2e2dcd7e90ae0",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "hermit-abi",
+    "version": "0.5.3",
+    "archive_url": "https://static.crates.io/crates/hermit-abi/hermit-abi-0.5.3.crate",
+    "archive_sha256": "e17592d60ebacc7d5e169f4663c5f84f9161cc90328abcfe8456f41e4dfcb284",
+    "archive_bytes": 17458,
+    "archive_path": "source-archives/hermit-abi-0.5.3.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [],
+    "repository": "https://github.com/hermit-os/hermit-rs",
+    "vcs": {
+      "git": {
+        "sha1": "c0b97d12a2f1f65610ba84e6f23fbb69fc70c0f7"
+      },
+      "path_in_vcs": "hermit-abi"
+    },
+    "notices": [
+      {
+        "path": "original-notices/hermit-abi-0.5.3/LICENSE-APACHE",
+        "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/hermit-abi-0.5.3/LICENSE-MIT",
+        "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "indexmap",
+    "version": "2.14.2",
+    "archive_url": "https://static.crates.io/crates/indexmap/indexmap-2.14.2.crate",
+    "archive_sha256": "cc4e190f5d26ca7051642629da2c52fc03bde85a03197c99408dcd291734c855",
+    "archive_bytes": 103014,
+    "archive_path": "source-archives/indexmap-2.14.2.crate",
+    "license_expression": "Apache-2.0 OR MIT",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [],
+    "repository": "https://github.com/indexmap-rs/indexmap",
+    "vcs": {
+      "git": {
+        "sha1": "41a870887c4c77adf665886e63df08f406bfe37a"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/indexmap-2.14.2/LICENSE-APACHE",
+        "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/indexmap-2.14.2/LICENSE-MIT",
+        "sha256": "ecc269ef87fd38a1d98e30bfac9ba964a9dbd9315c3770fed98d4d7cb5882055",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "itertools",
+    "version": "0.13.0",
+    "archive_url": "https://static.crates.io/crates/itertools/itertools-0.13.0.crate",
+    "archive_sha256": "413ee7dfc52ee1a4949ceeb7dbc8a33f2d6c088194d9f922fb8318faf1f01186",
+    "archive_bytes": 146261,
+    "archive_path": "source-archives/itertools-0.13.0.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "bluss"
+    ],
+    "repository": "https://github.com/rust-itertools/itertools",
+    "vcs": {
+      "git": {
+        "sha1": "d5084d15e959b85d89a49e5cd33ad6267bc541a3"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/itertools-0.13.0/LICENSE-APACHE",
+        "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/itertools-0.13.0/LICENSE-MIT",
+        "sha256": "7576269ea71f767b99297934c0b2367532690f8c4badc695edf8e04ab6a1e545",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "itertools",
+    "version": "0.14.0",
+    "archive_url": "https://static.crates.io/crates/itertools/itertools-0.14.0.crate",
+    "archive_sha256": "2b192c782037fadd9cfa75548310488aabdbf3d2da73885b31bd0abd03351285",
+    "archive_bytes": 152715,
+    "archive_path": "source-archives/itertools-0.14.0.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "bluss"
+    ],
+    "repository": "https://github.com/rust-itertools/itertools",
+    "vcs": {
+      "git": {
+        "sha1": "a015a6831525ee1637df747d3f530a627d9741bf"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/itertools-0.14.0/LICENSE-APACHE",
+        "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/itertools-0.14.0/LICENSE-MIT",
+        "sha256": "7576269ea71f767b99297934c0b2367532690f8c4badc695edf8e04ab6a1e545",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "itoa",
+    "version": "1.0.18",
+    "archive_url": "https://static.crates.io/crates/itoa/itoa-1.0.18.crate",
+    "archive_sha256": "8f42a60cbdf9a97f5d2305f08a87dc4e09308d1276d28c869c684d7777685682",
+    "archive_bytes": 15935,
+    "archive_path": "source-archives/itoa-1.0.18.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "David Tolnay <dtolnay@gmail.com>"
+    ],
+    "repository": "https://github.com/dtolnay/itoa",
+    "vcs": {
+      "git": {
+        "sha1": "af77385d0daf4d0e949e81f2588be2e44f69f086"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/itoa-1.0.18/LICENSE-APACHE",
+        "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/itoa-1.0.18/LICENSE-MIT",
+        "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "js-sys",
+    "version": "0.3.107",
+    "archive_url": "https://static.crates.io/crates/js-sys/js-sys-0.3.107.crate",
+    "archive_sha256": "8dc09d2154098bbf4ef54eab6b117a3c24cbbffe94046b16ee6d6d4510584d3a",
+    "archive_bytes": 136092,
+    "archive_path": "source-archives/js-sys-0.3.107.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "The wasm-bindgen Developers"
+    ],
+    "repository": "https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/js-sys",
+    "vcs": {
+      "git": {
+        "sha1": "c93b8ae848d4d9e6beaeaf9516e18a7cadd818a2"
+      },
+      "path_in_vcs": "crates/js-sys"
+    },
+    "notices": [
+      {
+        "path": "original-notices/js-sys-0.3.107/LICENSE-APACHE",
+        "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/js-sys-0.3.107/LICENSE-MIT",
+        "sha256": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "libc",
+    "version": "0.2.191",
+    "archive_url": "https://static.crates.io/crates/libc/libc-0.2.191.crate",
+    "archive_sha256": "65cd87c9a6d60536580b316ad985726104730a5151c99845f2490428ef91240a",
+    "archive_bytes": 855401,
+    "archive_path": "source-archives/libc-0.2.191.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [],
+    "repository": "https://github.com/rust-lang/libc",
+    "vcs": {
+      "git": {
+        "sha1": "ccc2ff4aaab962f7fde7b8edda7379c045b1ca12"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/libc-0.2.191/LICENSE-APACHE",
+        "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/libc-0.2.191/LICENSE-MIT",
+        "sha256": "123a331b5dbf04c30097fa43b8f858bc85df671fe776de498d01f3d6b7c1f69e",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "libm",
+    "version": "0.2.16",
+    "archive_url": "https://static.crates.io/crates/libm/libm-0.2.16.crate",
+    "archive_sha256": "b6d2cec3eae94f9f509c767b45932f1ada8350c4bdb85af2fcab4a3c14807981",
+    "archive_bytes": 164243,
+    "archive_path": "source-archives/libm-0.2.16.crate",
+    "license_expression": "MIT",
+    "license_identifiers": [
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "Alex Crichton <alex@alexcrichton.com>",
+      "Amanieu d'Antras <amanieu@gmail.com>",
+      "Jorge Aparicio <japaricious@gmail.com>",
+      "Trevor Gross <tg@trevorgross.com>"
+    ],
+    "repository": "https://github.com/rust-lang/compiler-builtins",
+    "vcs": {
+      "git": {
+        "sha1": "dfd2203a4d6110820ad7bb65cafe1bf331a03a3d"
+      },
+      "path_in_vcs": "libm"
+    },
+    "notices": [
+      {
+        "path": "original-notices/libm-0.2.16/LICENSE.txt",
+        "sha256": "3823dda7cf046602f4b4e77ec8e227863dc4736037cc85bb33d9f19febe16bb7",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE.txt"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "litrs",
+    "version": "1.0.1",
+    "archive_url": "https://static.crates.io/crates/litrs/litrs-1.0.1.crate",
+    "archive_sha256": "4744e383959f0db86ede514b809b1c53251889093803c05267acc7d4e7030d70",
+    "archive_bytes": 47449,
+    "archive_path": "source-archives/litrs-1.0.1.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "Lukas Kalbertodt <lukas.kalbertodt@gmail.com>"
+    ],
+    "repository": "https://github.com/LukasKalbertodt/litrs",
+    "vcs": {
+      "git": {
+        "sha1": "510d5d778413d51da7d11f8e498d27bba86739e1"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/litrs-1.0.1/LICENSE-APACHE",
+        "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/litrs-1.0.1/LICENSE-MIT",
+        "sha256": "7dc1552e88f49132cb358b1b962fc5e79fa42d70bcbb88c526d33e45b8e98036",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "log",
+    "version": "0.4.35",
+    "archive_url": "https://static.crates.io/crates/log/log-0.4.35.crate",
+    "archive_sha256": "5d15f86d12da44cd8d4ec3c73984537eb7f4cadcb9776a575a0a8a05ca11005c",
+    "archive_bytes": 54093,
+    "archive_path": "source-archives/log-0.4.35.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "The Rust Project Developers"
+    ],
+    "repository": "https://github.com/rust-lang/log",
+    "vcs": {
+      "git": {
+        "sha1": "a46450ba763280c29d35b53aa8ad0ff1fc1d78d0"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/log-0.4.35/LICENSE-APACHE",
+        "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/log-0.4.35/LICENSE-MIT",
+        "sha256": "6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "markdown",
+    "version": "1.0.0",
+    "archive_url": "https://static.crates.io/crates/markdown/markdown-1.0.0.crate",
+    "archive_sha256": "a5cab8f2cadc416a82d2e783a1946388b31654d391d1c7d92cc1f03e295b1deb",
+    "archive_bytes": 219012,
+    "archive_path": "source-archives/markdown-1.0.0.crate",
+    "license_expression": "MIT",
+    "license_identifiers": [
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "Titus Wormer <tituswormer@gmail.com>"
+    ],
+    "repository": "https://github.com/wooorm/markdown-rs",
+    "vcs": {
+      "git": {
+        "sha1": "1506572f9b406431402928f3a8b3df0b4ae2d8f5"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/markdown-1.0.0/license",
+        "sha256": "e620971c29d750df627f71f4e629618ef8fcbbea134ab95b344fc0c1a757cad1",
+        "origin": "authenticated_crate",
+        "source_path": "license"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "matrixmultiply",
+    "version": "0.3.11",
+    "archive_url": "https://static.crates.io/crates/matrixmultiply/matrixmultiply-0.3.11.crate",
+    "archive_sha256": "3f607c237553f086e7043417a51df26b2eb899d3caff94e6a67592ff992fedc7",
+    "archive_bytes": 51167,
+    "archive_path": "source-archives/matrixmultiply-0.3.11.crate",
+    "license_expression": "MIT/Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "bluss",
+      "R. Janis Goldschmidt"
+    ],
+    "repository": "https://github.com/bluss/matrixmultiply/",
+    "vcs": {
+      "git": {
+        "sha1": "07f968c20e0df41e3fd694e9c47ef5368ec9eee1"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/matrixmultiply-0.3.11/LICENSE-APACHE",
+        "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/matrixmultiply-0.3.11/LICENSE-MIT",
+        "sha256": "792d075c7bad6dac258a44e799eb64cbf465e24d9932d27669be08c5ec957e27",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "memchr",
+    "version": "2.8.3",
+    "archive_url": "https://static.crates.io/crates/memchr/memchr-2.8.3.crate",
+    "archive_sha256": "cf8baf1c55e62ffcace7a9f06f4bd9cd3f0c4beb022d3b367256b91b87513d98",
+    "archive_bytes": 99165,
+    "archive_path": "source-archives/memchr-2.8.3.crate",
+    "license_expression": "Unlicense OR MIT",
+    "license_identifiers": [
+      "MIT",
+      "Unlicense"
+    ],
+    "authors_as_declared": [
+      "Andrew Gallant <jamslam@gmail.com>",
+      "bluss"
+    ],
+    "repository": "https://github.com/BurntSushi/memchr",
+    "vcs": {
+      "git": {
+        "sha1": "5fdb40c054e1fff359a2f7bdf7f87a13b34b465d"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/memchr-2.8.3/COPYING",
+        "sha256": "01c266bced4a434da0051174d6bee16a4c82cf634e2679b6155d40d75012390f",
+        "origin": "authenticated_crate",
+        "source_path": "COPYING"
+      },
+      {
+        "path": "original-notices/memchr-2.8.3/LICENSE-MIT",
+        "sha256": "0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "nalgebra",
+    "version": "0.35.0",
+    "archive_url": "https://static.crates.io/crates/nalgebra/nalgebra-0.35.0.crate",
+    "archive_sha256": "adc43a60c217b0c6ff46e47f26911015ad8d2e5a8be1af668c67e370d99a4346",
+    "archive_bytes": 396463,
+    "archive_path": "source-archives/nalgebra-0.35.0.crate",
+    "license_expression": "Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0"
+    ],
+    "authors_as_declared": [
+      "S\u00e9bastien Crozet <developer@crozet.re>"
+    ],
+    "repository": "https://github.com/dimforge/nalgebra",
+    "vcs": {
+      "git": {
+        "sha1": "5f927f6c821d0ced07a0e086e5f37251cab2a8c3"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/nalgebra-0.35.0/LICENSE",
+        "sha256": "ceacfa4d7fa67df64ab09a56fe248c50a3bfc9bc00374d69bd74ad763b14b89c",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "nalgebra-macros",
+    "version": "0.3.0",
+    "archive_url": "https://static.crates.io/crates/nalgebra-macros/nalgebra-macros-0.3.0.crate",
+    "archive_sha256": "973e7178a678cfd059ccec50887658d482ce16b0aa9da3888ddeab5cd5eb4889",
+    "archive_bytes": 13091,
+    "archive_path": "source-archives/nalgebra-macros-0.3.0.crate",
+    "license_expression": "Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0"
+    ],
+    "authors_as_declared": [
+      "Andreas Longva",
+      "S\u00e9bastien Crozet <developer@crozet.re>"
+    ],
+    "repository": "https://github.com/dimforge/nalgebra",
+    "vcs": {
+      "git": {
+        "sha1": "631064a3bcdf0b307f23ab0853b8dadad52a7d37",
+        "dirty": true
+      },
+      "path_in_vcs": "nalgebra-macros"
+    },
+    "notices": [
+      {
+        "path": "original-notices/nalgebra-macros-0.3.0/LICENSE",
+        "sha256": "ceacfa4d7fa67df64ab09a56fe248c50a3bfc9bc00374d69bd74ad763b14b89c",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "nanoserde",
+    "version": "0.2.1",
+    "archive_url": "https://static.crates.io/crates/nanoserde/nanoserde-0.2.1.crate",
+    "archive_sha256": "a36fb3a748a4c9736ed7aeb5f2dfc99665247f1ce306abbddb2bf0ba2ac530a4",
+    "archive_bytes": 33579,
+    "archive_path": "source-archives/nanoserde-0.2.1.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "makepad <info@makepad.nl>",
+      "Fedor <not.fl3@gmail.com>"
+    ],
+    "repository": "https://github.com/not-fl3/nanoserde",
+    "vcs": {
+      "git": {
+        "sha1": "85623c43b0876c23797c6046c8dea18dafa4e7ae"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/nanoserde-0.2.1/LICENSE-APACHE",
+        "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/nanoserde-0.2.1/LICENSE-MIT",
+        "sha256": "7ba57659687d080189c3f520bc032919d62f45270cbb84977560fa7ab6b24eee",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "nanoserde-derive",
+    "version": "0.2.1",
+    "archive_url": "https://static.crates.io/crates/nanoserde-derive/nanoserde-derive-0.2.1.crate",
+    "archive_sha256": "a846cbc04412cf509efcd8f3694b114fc700a035fb5a37f21517f9fb019f1ebc",
+    "archive_bytes": 16246,
+    "archive_path": "source-archives/nanoserde-derive-0.2.1.crate",
+    "license_expression": "MIT",
+    "license_identifiers": [
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "Makepad <info@makepad.nl>",
+      "Fedor <not.fl3@gmail.com>"
+    ],
+    "repository": "",
+    "vcs": {
+      "git": {
+        "sha1": "85623c43b0876c23797c6046c8dea18dafa4e7ae"
+      },
+      "path_in_vcs": "derive"
+    },
+    "notices": [
+      {
+        "path": "original-notices/nanoserde-derive-0.2.1/upstream/LICENSE-MIT",
+        "sha256": "7ba57659687d080189c3f520bc032919d62f45270cbb84977560fa7ab6b24eee",
+        "origin": "pinned_repository_mapping_at_authenticated_crate_vcs",
+        "url": "https://raw.githubusercontent.com/not-fl3/nanoserde/85623c43b0876c23797c6046c8dea18dafa4e7ae/LICENSE-MIT",
+        "commit": "85623c43b0876c23797c6046c8dea18dafa4e7ae",
+        "git_blob_sha1_observed": "7a9ca30ff27a00e1c70edfae7afbede45828b5d1"
+      }
+    ],
+    "repository_mapping_proof": {
+      "repository": "not-fl3/nanoserde",
+      "commit_from_authenticated_crate": "85623c43b0876c23797c6046c8dea18dafa4e7ae",
+      "path_in_vcs": "derive",
+      "manifest_url": "https://raw.githubusercontent.com/not-fl3/nanoserde/85623c43b0876c23797c6046c8dea18dafa4e7ae/derive/Cargo.toml",
+      "manifest_path": "provenance/nanoserde-derive-0.2.1/derive/Cargo.toml",
+      "manifest_sha256": "aca3f2d2f3123de4b34d56c3343826c3a844f79aadf782409cd78a4ae4b8384f",
+      "manifest_git_blob_sha1": "b53cc4d1ce73fd635d1c303df1729e8540dc3e54",
+      "release_metadata_witness_commit": "85623c43b0876c23797c6046c8dea18dafa4e7ae"
+    },
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "num-bigint",
+    "version": "0.4.8",
+    "archive_url": "https://static.crates.io/crates/num-bigint/num-bigint-0.4.8.crate",
+    "archive_sha256": "c89e69e7e0f03bea5ef08013795c25018e101932225a656383bd384495ecc367",
+    "archive_bytes": 109961,
+    "archive_path": "source-archives/num-bigint-0.4.8.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "The Rust Project Developers"
+    ],
+    "repository": "https://github.com/rust-num/num-bigint",
+    "vcs": {
+      "git": {
+        "sha1": "65330056d6c00def4c6cda78c87453f4c2a76913"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/num-bigint-0.4.8/LICENSE-APACHE",
+        "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/num-bigint-0.4.8/LICENSE-MIT",
+        "sha256": "6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "num-complex",
+    "version": "0.4.6",
+    "archive_url": "https://static.crates.io/crates/num-complex/num-complex-0.4.6.crate",
+    "archive_sha256": "73f88a1307638156682bada9d7604135552957b7818057dcef22705b4d509495",
+    "archive_bytes": 30352,
+    "archive_path": "source-archives/num-complex-0.4.6.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "The Rust Project Developers"
+    ],
+    "repository": "https://github.com/rust-num/num-complex",
+    "vcs": {
+      "git": {
+        "sha1": "91fdc06356c0c868cb88b5a180859023c57e6e50"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/num-complex-0.4.6/LICENSE-APACHE",
+        "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/num-complex-0.4.6/LICENSE-MIT",
+        "sha256": "6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "num-derive",
+    "version": "0.5.1",
+    "archive_url": "https://static.crates.io/crates/num-derive/num-derive-0.5.1.crate",
+    "archive_sha256": "e4e98dc3b890f6c23a0f9d3d491a2823d0dea0fa656302a13dd225fa924112a8",
+    "archive_bytes": 15779,
+    "archive_path": "source-archives/num-derive-0.5.1.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "The Rust Project Developers"
+    ],
+    "repository": "https://github.com/rust-num/num-derive",
+    "vcs": {
+      "git": {
+        "sha1": "2f73ee84281877c71a262d2e6e9f9097ad308306"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/num-derive-0.5.1/LICENSE-APACHE",
+        "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/num-derive-0.5.1/LICENSE-MIT",
+        "sha256": "6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "num-integer",
+    "version": "0.1.47",
+    "archive_url": "https://static.crates.io/crates/num-integer/num-integer-0.1.47.crate",
+    "archive_sha256": "7ce2d95d4b3734dc35aa2f45e1aa22cd416814592a4f9d9205e11affd5b8e10b",
+    "archive_bytes": 23502,
+    "archive_path": "source-archives/num-integer-0.1.47.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "The Rust Project Developers"
+    ],
+    "repository": "https://github.com/rust-num/num-integer",
+    "vcs": {
+      "git": {
+        "sha1": "765fd9b3eb9397471d41b9f613e530f6d9d6383f"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/num-integer-0.1.47/LICENSE-APACHE",
+        "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/num-integer-0.1.47/LICENSE-MIT",
+        "sha256": "6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "num-rational",
+    "version": "0.4.2",
+    "archive_url": "https://static.crates.io/crates/num-rational/num-rational-0.4.2.crate",
+    "archive_sha256": "f83d14da390562dca69fc84082e73e548e1ad308d24accdedd2720017cb37824",
+    "archive_bytes": 28159,
+    "archive_path": "source-archives/num-rational-0.4.2.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "The Rust Project Developers"
+    ],
+    "repository": "https://github.com/rust-num/num-rational",
+    "vcs": {
+      "git": {
+        "sha1": "4d55ad22ac86ebbc4cb45d79a956e4a1f7af57d1"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/num-rational-0.4.2/LICENSE-APACHE",
+        "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/num-rational-0.4.2/LICENSE-MIT",
+        "sha256": "6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "num-traits",
+    "version": "0.2.19",
+    "archive_url": "https://static.crates.io/crates/num-traits/num-traits-0.2.19.crate",
+    "archive_sha256": "071dfc062690e90b734c0b2273ce72ad0ffa95f0c74596bc250dcfd960262841",
+    "archive_bytes": 51631,
+    "archive_path": "source-archives/num-traits-0.2.19.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "The Rust Project Developers"
+    ],
+    "repository": "https://github.com/rust-num/num-traits",
+    "vcs": {
+      "git": {
+        "sha1": "7ec3d41d39b28190ec1d42db38021107b3951f3a"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/num-traits-0.2.19/LICENSE-APACHE",
+        "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/num-traits-0.2.19/LICENSE-MIT",
+        "sha256": "6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "num_cpus",
+    "version": "1.17.0",
+    "archive_url": "https://static.crates.io/crates/num_cpus/num_cpus-1.17.0.crate",
+    "archive_sha256": "91df4bbde75afed763b708b7eee1e8e7651e02d97f6d5dd763e89367e957b23b",
+    "archive_bytes": 15874,
+    "archive_path": "source-archives/num_cpus-1.17.0.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "Sean McArthur <sean@seanmonstar.com>"
+    ],
+    "repository": "https://github.com/seanmonstar/num_cpus",
+    "vcs": {
+      "git": {
+        "sha1": "342af76b486335e5a955c7314fc96cd104e7a17b"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/num_cpus-1.17.0/LICENSE-APACHE",
+        "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/num_cpus-1.17.0/LICENSE-MIT",
+        "sha256": "391a5396cec6230bfabd4ef4eb2350eb895bc5efce377a2218f5702ed020d3e3",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "ordered-float",
+    "version": "5.5.1",
+    "archive_url": "https://static.crates.io/crates/ordered-float/ordered-float-5.5.1.crate",
+    "archive_sha256": "7f59006ce1e204c30956638535b74d317bca99477b9356dfaec54c37f6f600ab",
+    "archive_bytes": 34709,
+    "archive_path": "source-archives/ordered-float-5.5.1.crate",
+    "license_expression": "MIT",
+    "license_identifiers": [
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "Jonathan Reem <jonathan.reem@gmail.com>",
+      "Matt Brubeck <mbrubeck@limpet.net>"
+    ],
+    "repository": "https://github.com/reem/rust-ordered-float",
+    "vcs": {
+      "git": {
+        "sha1": "d0ff7fb107c734fd8c43725e4e2f201b657b6288"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/ordered-float-5.5.1/LICENSE-MIT",
+        "sha256": "f7715d38a3fa1b4ac97c5729740752505a39cb92ee83ab5b102aeb5eaa7cdea4",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "parry2d",
+    "version": "0.31.1",
+    "archive_url": "https://static.crates.io/crates/parry2d/parry2d-0.31.1.crate",
+    "archive_sha256": "fe1ba500175e957aaa27ddc92290ec8ff503d73331365443660816d6302e2a31",
+    "archive_bytes": 635094,
+    "archive_path": "source-archives/parry2d-0.31.1.crate",
+    "license_expression": "Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0"
+    ],
+    "authors_as_declared": [
+      "S\u00e9bastien Crozet <developer@crozet.re>"
+    ],
+    "repository": "https://github.com/dimforge/parry",
+    "vcs": {
+      "git": {
+        "sha1": "3383f51cbbe9af70565427e7a66c605e1557c1fc",
+        "dirty": true
+      },
+      "path_in_vcs": "crates/parry2d"
+    },
+    "notices": [
+      {
+        "path": "original-notices/parry2d-0.31.1/upstream/LICENSE",
+        "sha256": "ceacfa4d7fa67df64ab09a56fe248c50a3bfc9bc00374d69bd74ad763b14b89c",
+        "origin": "upstream_crate_vcs_commit",
+        "url": "https://raw.githubusercontent.com/dimforge/parry/3383f51cbbe9af70565427e7a66c605e1557c1fc/LICENSE",
+        "commit": "3383f51cbbe9af70565427e7a66c605e1557c1fc",
+        "git_blob_sha1_observed": "97f4383a35a48ddd50566a879e836491d2fe9b75"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "parry2d-f64",
+    "version": "0.31.1",
+    "archive_url": "https://static.crates.io/crates/parry2d-f64/parry2d-f64-0.31.1.crate",
+    "archive_sha256": "4f0d7c5731bcbff3cefdca822e64693f9654598377475030f25946a3417be856",
+    "archive_bytes": 584130,
+    "archive_path": "source-archives/parry2d-f64-0.31.1.crate",
+    "license_expression": "Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0"
+    ],
+    "authors_as_declared": [
+      "S\u00e9bastien Crozet <developer@crozet.re>"
+    ],
+    "repository": "https://github.com/dimforge/parry",
+    "vcs": {
+      "git": {
+        "sha1": "3383f51cbbe9af70565427e7a66c605e1557c1fc",
+        "dirty": true
+      },
+      "path_in_vcs": "crates/parry2d-f64"
+    },
+    "notices": [
+      {
+        "path": "original-notices/parry2d-f64-0.31.1/upstream/LICENSE",
+        "sha256": "ceacfa4d7fa67df64ab09a56fe248c50a3bfc9bc00374d69bd74ad763b14b89c",
+        "origin": "upstream_crate_vcs_commit",
+        "url": "https://raw.githubusercontent.com/dimforge/parry/3383f51cbbe9af70565427e7a66c605e1557c1fc/LICENSE",
+        "commit": "3383f51cbbe9af70565427e7a66c605e1557c1fc",
+        "git_blob_sha1_observed": "97f4383a35a48ddd50566a879e836491d2fe9b75"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "parry3d",
+    "version": "0.31.1",
+    "archive_url": "https://static.crates.io/crates/parry3d/parry3d-0.31.1.crate",
+    "archive_sha256": "7b626edc0b497dba4bdf6e1e0797895294ed9f61dac2bd28cb5d34d37ad2ca7e",
+    "archive_bytes": 681886,
+    "archive_path": "source-archives/parry3d-0.31.1.crate",
+    "license_expression": "Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0"
+    ],
+    "authors_as_declared": [
+      "S\u00e9bastien Crozet <developer@crozet.re>"
+    ],
+    "repository": "https://github.com/dimforge/parry",
+    "vcs": {
+      "git": {
+        "sha1": "3383f51cbbe9af70565427e7a66c605e1557c1fc",
+        "dirty": true
+      },
+      "path_in_vcs": "crates/parry3d"
+    },
+    "notices": [
+      {
+        "path": "original-notices/parry3d-0.31.1/upstream/LICENSE",
+        "sha256": "ceacfa4d7fa67df64ab09a56fe248c50a3bfc9bc00374d69bd74ad763b14b89c",
+        "origin": "upstream_crate_vcs_commit",
+        "url": "https://raw.githubusercontent.com/dimforge/parry/3383f51cbbe9af70565427e7a66c605e1557c1fc/LICENSE",
+        "commit": "3383f51cbbe9af70565427e7a66c605e1557c1fc",
+        "git_blob_sha1_observed": "97f4383a35a48ddd50566a879e836491d2fe9b75"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "parry3d-f64",
+    "version": "0.31.1",
+    "archive_url": "https://static.crates.io/crates/parry3d-f64/parry3d-f64-0.31.1.crate",
+    "archive_sha256": "ffb9e04261f1783d8f66f36767b2b73132a63c9b30b12a5ed47e1faa240f7591",
+    "archive_bytes": 584588,
+    "archive_path": "source-archives/parry3d-f64-0.31.1.crate",
+    "license_expression": "Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0"
+    ],
+    "authors_as_declared": [
+      "S\u00e9bastien Crozet <developer@crozet.re>"
+    ],
+    "repository": "https://github.com/dimforge/parry",
+    "vcs": {
+      "git": {
+        "sha1": "3383f51cbbe9af70565427e7a66c605e1557c1fc",
+        "dirty": true
+      },
+      "path_in_vcs": "crates/parry3d-f64"
+    },
+    "notices": [
+      {
+        "path": "original-notices/parry3d-f64-0.31.1/upstream/LICENSE",
+        "sha256": "ceacfa4d7fa67df64ab09a56fe248c50a3bfc9bc00374d69bd74ad763b14b89c",
+        "origin": "upstream_crate_vcs_commit",
+        "url": "https://raw.githubusercontent.com/dimforge/parry/3383f51cbbe9af70565427e7a66c605e1557c1fc/LICENSE",
+        "commit": "3383f51cbbe9af70565427e7a66c605e1557c1fc",
+        "git_blob_sha1_observed": "97f4383a35a48ddd50566a879e836491d2fe9b75"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "pin-project-lite",
+    "version": "0.2.17",
+    "archive_url": "https://static.crates.io/crates/pin-project-lite/pin-project-lite-0.2.17.crate",
+    "archive_sha256": "a89322df9ebe1c1578d689c92318e070967d1042b512afbe49518723f4e6d5cd",
+    "archive_bytes": 31034,
+    "archive_path": "source-archives/pin-project-lite-0.2.17.crate",
+    "license_expression": "Apache-2.0 OR MIT",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [],
+    "repository": "https://github.com/taiki-e/pin-project-lite",
+    "vcs": {
+      "git": {
+        "sha1": "3bdf763446aa78f90e3bdac1ef583e014832ab4c"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/pin-project-lite-0.2.17/LICENSE-APACHE",
+        "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/pin-project-lite-0.2.17/LICENSE-MIT",
+        "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "proc-macro2",
+    "version": "1.0.107",
+    "archive_url": "https://static.crates.io/crates/proc-macro2/proc-macro2-1.0.107.crate",
+    "archive_sha256": "985e7ec9bb745e6ce6535b544d84d6cd6f7ad8bd711c398938ae983b91a766d9",
+    "archive_bytes": 59588,
+    "archive_path": "source-archives/proc-macro2-1.0.107.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "David Tolnay <dtolnay@gmail.com>",
+      "Alex Crichton <alex@alexcrichton.com>"
+    ],
+    "repository": "https://github.com/dtolnay/proc-macro2",
+    "vcs": {
+      "git": {
+        "sha1": "ed8a5497669cd63db33bf24646f261b012bbbc4a"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/proc-macro2-1.0.107/LICENSE-APACHE",
+        "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/proc-macro2-1.0.107/LICENSE-MIT",
+        "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "profiling",
+    "version": "1.0.18",
+    "archive_url": "https://static.crates.io/crates/profiling/profiling-1.0.18.crate",
+    "archive_sha256": "3d595e54a326bc53c1c197b32d295e14b169e3cfeaa8dc82b529f947fba6bcf5",
+    "archive_bytes": 11931,
+    "archive_path": "source-archives/profiling-1.0.18.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "Philip Degarmo <aclysma@gmail.com>"
+    ],
+    "repository": "https://github.com/aclysma/profiling",
+    "vcs": {
+      "git": {
+        "sha1": "8271551172eb6fa4cba47369aedd93790c623df9"
+      },
+      "path_in_vcs": "profiling"
+    },
+    "notices": [
+      {
+        "path": "original-notices/profiling-1.0.18/upstream/LICENSE-MIT",
+        "sha256": "c8167fdeeed46d3f244d3f85c5bf998ce889343691c32be2c61a8bc4b5c08333",
+        "origin": "upstream_crate_vcs_commit",
+        "url": "https://raw.githubusercontent.com/aclysma/profiling/8271551172eb6fa4cba47369aedd93790c623df9/LICENSE-MIT",
+        "commit": "8271551172eb6fa4cba47369aedd93790c623df9",
+        "git_blob_sha1_observed": "6a84e059ad8b43e03c2b06bc2af4dc1d8442808d"
+      },
+      {
+        "path": "original-notices/profiling-1.0.18/upstream/LICENSE-APACHE",
+        "sha256": "10d30a673cd5e9349bdc02aeb48f14b3386d27d0da32df8f0a555d4aa16aa551",
+        "origin": "upstream_crate_vcs_commit",
+        "url": "https://raw.githubusercontent.com/aclysma/profiling/8271551172eb6fa4cba47369aedd93790c623df9/LICENSE-APACHE",
+        "commit": "8271551172eb6fa4cba47369aedd93790c623df9",
+        "git_blob_sha1_observed": "139dce95d473c201a8561ef17536314d8b8cda65"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "profiling-procmacros",
+    "version": "1.0.18",
+    "archive_url": "https://static.crates.io/crates/profiling-procmacros/profiling-procmacros-1.0.18.crate",
+    "archive_sha256": "4488a4a36b9a4ba6b9334a32a39971f77c1436ec82c38707bce707699cc3bbcb",
+    "archive_bytes": 6333,
+    "archive_path": "source-archives/profiling-procmacros-1.0.18.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "Philip Degarmo <aclysma@gmail.com>"
+    ],
+    "repository": "https://github.com/aclysma/profiling",
+    "vcs": {
+      "git": {
+        "sha1": "8271551172eb6fa4cba47369aedd93790c623df9"
+      },
+      "path_in_vcs": "profiling-procmacros"
+    },
+    "notices": [
+      {
+        "path": "original-notices/profiling-procmacros-1.0.18/upstream/LICENSE-MIT",
+        "sha256": "c8167fdeeed46d3f244d3f85c5bf998ce889343691c32be2c61a8bc4b5c08333",
+        "origin": "upstream_crate_vcs_commit",
+        "url": "https://raw.githubusercontent.com/aclysma/profiling/8271551172eb6fa4cba47369aedd93790c623df9/LICENSE-MIT",
+        "commit": "8271551172eb6fa4cba47369aedd93790c623df9",
+        "git_blob_sha1_observed": "6a84e059ad8b43e03c2b06bc2af4dc1d8442808d"
+      },
+      {
+        "path": "original-notices/profiling-procmacros-1.0.18/upstream/LICENSE-APACHE",
+        "sha256": "10d30a673cd5e9349bdc02aeb48f14b3386d27d0da32df8f0a555d4aa16aa551",
+        "origin": "upstream_crate_vcs_commit",
+        "url": "https://raw.githubusercontent.com/aclysma/profiling/8271551172eb6fa4cba47369aedd93790c623df9/LICENSE-APACHE",
+        "commit": "8271551172eb6fa4cba47369aedd93790c623df9",
+        "git_blob_sha1_observed": "139dce95d473c201a8561ef17536314d8b8cda65"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "quote",
+    "version": "1.0.47",
+    "archive_url": "https://static.crates.io/crates/quote/quote-1.0.47.crate",
+    "archive_sha256": "1fbf4db142a473a8d80c26bbf18454ed458bf8d26c8219c331daecfdbd079001",
+    "archive_bytes": 31622,
+    "archive_path": "source-archives/quote-1.0.47.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "David Tolnay <dtolnay@gmail.com>"
+    ],
+    "repository": "https://github.com/dtolnay/quote",
+    "vcs": {
+      "git": {
+        "sha1": "723dcb47d3f0ddc896e17287c8a8d3f2ea2317d5"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/quote-1.0.47/LICENSE-APACHE",
+        "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/quote-1.0.47/LICENSE-MIT",
+        "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "rapier2d",
+    "version": "0.36.1",
+    "archive_url": "https://static.crates.io/crates/rapier2d/rapier2d-0.36.1.crate",
+    "archive_sha256": "b73d84c8e78f4fbd46fb5c800bbdb15cad6ef2bd517de6a4d31fe60edd838f8d",
+    "archive_bytes": 796697,
+    "archive_path": "source-archives/rapier2d-0.36.1.crate",
+    "license_expression": "Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0"
+    ],
+    "authors_as_declared": [
+      "S\u00e9bastien Crozet <sebcrozet@dimforge.com>"
+    ],
+    "repository": "https://github.com/dimforge/rapier",
+    "vcs": {
+      "git": {
+        "sha1": "475caa3ff4646fd9a796b67d14116256f4962bc7",
+        "dirty": true
+      },
+      "path_in_vcs": "crates/rapier2d"
+    },
+    "notices": [
+      {
+        "path": "original-notices/rapier2d-0.36.1/upstream/LICENSE",
+        "sha256": "ceacfa4d7fa67df64ab09a56fe248c50a3bfc9bc00374d69bd74ad763b14b89c",
+        "origin": "upstream_crate_vcs_commit",
+        "url": "https://raw.githubusercontent.com/dimforge/rapier/475caa3ff4646fd9a796b67d14116256f4962bc7/LICENSE",
+        "commit": "475caa3ff4646fd9a796b67d14116256f4962bc7",
+        "git_blob_sha1_observed": "97f4383a35a48ddd50566a879e836491d2fe9b75"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "rapier2d-f64",
+    "version": "0.36.1",
+    "archive_url": "https://static.crates.io/crates/rapier2d-f64/rapier2d-f64-0.36.1.crate",
+    "archive_sha256": "a44772074d1310f0639ec43400559ee5c675c443d0ea9967fe988292ded0136c",
+    "archive_bytes": 711346,
+    "archive_path": "source-archives/rapier2d-f64-0.36.1.crate",
+    "license_expression": "Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0"
+    ],
+    "authors_as_declared": [
+      "S\u00e9bastien Crozet <sebcrozet@dimforge.com>"
+    ],
+    "repository": "https://github.com/dimforge/rapier",
+    "vcs": {
+      "git": {
+        "sha1": "475caa3ff4646fd9a796b67d14116256f4962bc7",
+        "dirty": true
+      },
+      "path_in_vcs": "crates/rapier2d-f64"
+    },
+    "notices": [
+      {
+        "path": "original-notices/rapier2d-f64-0.36.1/upstream/LICENSE",
+        "sha256": "ceacfa4d7fa67df64ab09a56fe248c50a3bfc9bc00374d69bd74ad763b14b89c",
+        "origin": "upstream_crate_vcs_commit",
+        "url": "https://raw.githubusercontent.com/dimforge/rapier/475caa3ff4646fd9a796b67d14116256f4962bc7/LICENSE",
+        "commit": "475caa3ff4646fd9a796b67d14116256f4962bc7",
+        "git_blob_sha1_observed": "97f4383a35a48ddd50566a879e836491d2fe9b75"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "rapier3d",
+    "version": "0.36.1",
+    "archive_url": "https://static.crates.io/crates/rapier3d/rapier3d-0.36.1.crate",
+    "archive_sha256": "033e2edc815d61ab97bd74ed5d1cbea5ebe575218774a7cfedbd3551f0033317",
+    "archive_bytes": 872641,
+    "archive_path": "source-archives/rapier3d-0.36.1.crate",
+    "license_expression": "Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0"
+    ],
+    "authors_as_declared": [
+      "S\u00e9bastien Crozet <sebcrozet@dimforge.com>"
+    ],
+    "repository": "https://github.com/dimforge/rapier",
+    "vcs": {
+      "git": {
+        "sha1": "475caa3ff4646fd9a796b67d14116256f4962bc7",
+        "dirty": true
+      },
+      "path_in_vcs": "crates/rapier3d"
+    },
+    "notices": [
+      {
+        "path": "original-notices/rapier3d-0.36.1/upstream/LICENSE",
+        "sha256": "ceacfa4d7fa67df64ab09a56fe248c50a3bfc9bc00374d69bd74ad763b14b89c",
+        "origin": "upstream_crate_vcs_commit",
+        "url": "https://raw.githubusercontent.com/dimforge/rapier/475caa3ff4646fd9a796b67d14116256f4962bc7/LICENSE",
+        "commit": "475caa3ff4646fd9a796b67d14116256f4962bc7",
+        "git_blob_sha1_observed": "97f4383a35a48ddd50566a879e836491d2fe9b75"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "rapier3d-f64",
+    "version": "0.36.1",
+    "archive_url": "https://static.crates.io/crates/rapier3d-f64/rapier3d-f64-0.36.1.crate",
+    "archive_sha256": "f4588855e9c5451702147b5c6ddff4d93887f1e59c9504b6ac3571818f6ec3d2",
+    "archive_bytes": 712284,
+    "archive_path": "source-archives/rapier3d-f64-0.36.1.crate",
+    "license_expression": "Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0"
+    ],
+    "authors_as_declared": [
+      "S\u00e9bastien Crozet <sebcrozet@dimforge.com>"
+    ],
+    "repository": "https://github.com/dimforge/rapier",
+    "vcs": {
+      "git": {
+        "sha1": "475caa3ff4646fd9a796b67d14116256f4962bc7",
+        "dirty": true
+      },
+      "path_in_vcs": "crates/rapier3d-f64"
+    },
+    "notices": [
+      {
+        "path": "original-notices/rapier3d-f64-0.36.1/upstream/LICENSE",
+        "sha256": "ceacfa4d7fa67df64ab09a56fe248c50a3bfc9bc00374d69bd74ad763b14b89c",
+        "origin": "upstream_crate_vcs_commit",
+        "url": "https://raw.githubusercontent.com/dimforge/rapier/475caa3ff4646fd9a796b67d14116256f4962bc7/LICENSE",
+        "commit": "475caa3ff4646fd9a796b67d14116256f4962bc7",
+        "git_blob_sha1_observed": "97f4383a35a48ddd50566a879e836491d2fe9b75"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "rawpointer",
+    "version": "0.2.1",
+    "archive_url": "https://static.crates.io/crates/rawpointer/rawpointer-0.2.1.crate",
+    "archive_sha256": "60a357793950651c4ed0f3f52338f53b2f809f32d83a07f72909fa13e4c6c1e3",
+    "archive_bytes": 7490,
+    "archive_path": "source-archives/rawpointer-0.2.1.crate",
+    "license_expression": "MIT/Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "bluss"
+    ],
+    "repository": "https://github.com/bluss/rawpointer/",
+    "vcs": {
+      "git": {
+        "sha1": "e4f5800e86acc8cb610430a3f361977480e2b0a6"
+      }
+    },
+    "notices": [
+      {
+        "path": "original-notices/rawpointer-0.2.1/LICENSE-APACHE",
+        "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/rawpointer-0.2.1/LICENSE-MIT",
+        "sha256": "7576269ea71f767b99297934c0b2367532690f8c4badc695edf8e04ab6a1e545",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "rayon",
+    "version": "1.12.0",
+    "archive_url": "https://static.crates.io/crates/rayon/rayon-1.12.0.crate",
+    "archive_sha256": "fb39b166781f92d482534ef4b4b1b2568f42613b53e5b6c160e24cfbfa30926d",
+    "archive_bytes": 183391,
+    "archive_path": "source-archives/rayon-1.12.0.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [],
+    "repository": "https://github.com/rayon-rs/rayon",
+    "vcs": {
+      "git": {
+        "sha1": "c9ced185ae3508246a9eb70c8407a1199bb1b77f"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/rayon-1.12.0/LICENSE-APACHE",
+        "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/rayon-1.12.0/LICENSE-MIT",
+        "sha256": "0621878e61f0d0fda054bcbe02df75192c28bde1ecc8289cbd86aeba2dd72720",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "rayon-core",
+    "version": "1.13.0",
+    "archive_url": "https://static.crates.io/crates/rayon-core/rayon-core-1.13.0.crate",
+    "archive_sha256": "22e18b0f0062d30d4230b2e85ff77fdfe4326feb054b9783a3460d8435c8ab91",
+    "archive_bytes": 73151,
+    "archive_path": "source-archives/rayon-core-1.13.0.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [],
+    "repository": "https://github.com/rayon-rs/rayon",
+    "vcs": {
+      "git": {
+        "sha1": "7af20d7692d5decbcb4adcaa079cd607e3e50814"
+      },
+      "path_in_vcs": "rayon-core"
+    },
+    "notices": [
+      {
+        "path": "original-notices/rayon-core-1.13.0/LICENSE-APACHE",
+        "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/rayon-core-1.13.0/LICENSE-MIT",
+        "sha256": "0621878e61f0d0fda054bcbe02df75192c28bde1ecc8289cbd86aeba2dd72720",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "regex",
+    "version": "1.13.1",
+    "archive_url": "https://static.crates.io/crates/regex/regex-1.13.1.crate",
+    "archive_sha256": "f020237b6c8eed93db2e2cb53c00c60a8e1bc73da7d073199a1180401450218d",
+    "archive_bytes": 157118,
+    "archive_path": "source-archives/regex-1.13.1.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "The Rust Project Developers",
+      "Andrew Gallant <jamslam@gmail.com>"
+    ],
+    "repository": "https://github.com/rust-lang/regex",
+    "vcs": {
+      "git": {
+        "sha1": "2b527599eb9eea0dcc288c704584f242f26a5c61"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/regex-1.13.1/LICENSE-APACHE",
+        "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/regex-1.13.1/LICENSE-MIT",
+        "sha256": "6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "regex-automata",
+    "version": "0.4.18",
+    "archive_url": "https://static.crates.io/crates/regex-automata/regex-automata-0.4.18.crate",
+    "archive_sha256": "ad8553b9b26413251cbf30e620595c7a41b3887f03da04579c0e6b0d6a06b4b2",
+    "archive_bytes": 628707,
+    "archive_path": "source-archives/regex-automata-0.4.18.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "The Rust Project Developers",
+      "Andrew Gallant <jamslam@gmail.com>"
+    ],
+    "repository": "https://github.com/rust-lang/regex",
+    "vcs": {
+      "git": {
+        "sha1": "e6ad938198e68339a593f85d228f2d44cb54718f"
+      },
+      "path_in_vcs": "regex-automata"
+    },
+    "notices": [
+      {
+        "path": "original-notices/regex-automata-0.4.18/LICENSE-APACHE",
+        "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/regex-automata-0.4.18/LICENSE-MIT",
+        "sha256": "6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "regex-syntax",
+    "version": "0.8.11",
+    "archive_url": "https://static.crates.io/crates/regex-syntax/regex-syntax-0.8.11.crate",
+    "archive_sha256": "d6f6ff9a378485b298a5286656da665ba74413d36db0979633275d2e708145d4",
+    "archive_bytes": 359055,
+    "archive_path": "source-archives/regex-syntax-0.8.11.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "The Rust Project Developers",
+      "Andrew Gallant <jamslam@gmail.com>"
+    ],
+    "repository": "https://github.com/rust-lang/regex",
+    "vcs": {
+      "git": {
+        "sha1": "140167995737fa11dfe11b8af8b9aa143b790b4e"
+      },
+      "path_in_vcs": "regex-syntax"
+    },
+    "notices": [
+      {
+        "path": "original-notices/regex-syntax-0.8.11/LICENSE-APACHE",
+        "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/regex-syntax-0.8.11/LICENSE-MIT",
+        "sha256": "6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      },
+      {
+        "path": "original-notices/regex-syntax-0.8.11/src/unicode_tables/LICENSE-UNICODE",
+        "sha256": "74db5baf44a41b1000312c673544b3374e4198af5605c7f9080a402cec42cfa3",
+        "origin": "authenticated_crate",
+        "source_path": "src/unicode_tables/LICENSE-UNICODE"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "robust",
+    "version": "1.2.0",
+    "archive_url": "https://static.crates.io/crates/robust/robust-1.2.0.crate",
+    "archive_sha256": "4e27ee8bb91ca0adcf0ecb116293afa12d393f9c2b9b9cd54d33e8078fe19839",
+    "archive_bytes": 476487,
+    "archive_path": "source-archives/robust-1.2.0.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "The Spade Developers",
+      "The GeoRust Developers"
+    ],
+    "repository": "https://github.com/georust/robust",
+    "vcs": {
+      "git": {
+        "sha1": "654f34cb8cdb3ae21bf59ef3472f92652942cd74"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/robust-1.2.0/LICENSE-APACHE",
+        "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/robust-1.2.0/LICENSE-MIT",
+        "sha256": "ddb606a4226673241b8dedb155a25b271178d028a2bf74c90ee47fe495f4d9bc",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "rstar",
+    "version": "0.13.1",
+    "archive_url": "https://static.crates.io/crates/rstar/rstar-0.13.1.crate",
+    "archive_sha256": "90e7279515baf3838062fa9c495a408bc2f3abbf9cd2ac8c2d4108b90fa29b89",
+    "archive_bytes": 56398,
+    "archive_path": "source-archives/rstar-0.13.1.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "Stefan Altmayer <stoeoef@gmail.com>",
+      "The Georust Developers <mods@georust.org>"
+    ],
+    "repository": "https://github.com/georust/rstar",
+    "vcs": {
+      "git": {
+        "sha1": "72ca121d1c0f835e1a3bb975d45fd1b115da1b95"
+      },
+      "path_in_vcs": "rstar"
+    },
+    "notices": [
+      {
+        "path": "original-notices/rstar-0.13.1/upstream/LICENSE-MIT",
+        "sha256": "9b3a76c27bac8f3e0ff2d1f64f65941c50310ae3ff69318cea230bd4a36822c5",
+        "origin": "upstream_crate_vcs_commit",
+        "url": "https://raw.githubusercontent.com/georust/rstar/72ca121d1c0f835e1a3bb975d45fd1b115da1b95/LICENSE-MIT",
+        "commit": "72ca121d1c0f835e1a3bb975d45fd1b115da1b95",
+        "git_blob_sha1_observed": "c2ddafbb7dbb8d8d667ef6acb0c38cda8f03fbd4"
+      },
+      {
+        "path": "original-notices/rstar-0.13.1/upstream/LICENSE-APACHE",
+        "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "origin": "upstream_crate_vcs_commit",
+        "url": "https://raw.githubusercontent.com/georust/rstar/72ca121d1c0f835e1a3bb975d45fd1b115da1b95/LICENSE-APACHE",
+        "commit": "72ca121d1c0f835e1a3bb975d45fd1b115da1b95",
+        "git_blob_sha1_observed": "16fe87b06e802f094b3fbb0894b137bca2b16ef1"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "rustversion",
+    "version": "1.0.23",
+    "archive_url": "https://static.crates.io/crates/rustversion/rustversion-1.0.23.crate",
+    "archive_sha256": "cf54715a573b99ac80df0bc206da022bcd442c974952c7b9720069370852e21f",
+    "archive_bytes": 21013,
+    "archive_path": "source-archives/rustversion-1.0.23.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "David Tolnay <dtolnay@gmail.com>"
+    ],
+    "repository": "https://github.com/dtolnay/rustversion",
+    "vcs": {
+      "git": {
+        "sha1": "3a7c76605450b9a7299c6502a421909de9126a59"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/rustversion-1.0.23/LICENSE-APACHE",
+        "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/rustversion-1.0.23/LICENSE-MIT",
+        "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "safe_arch",
+    "version": "1.2.0",
+    "archive_url": "https://static.crates.io/crates/safe_arch/safe_arch-1.2.0.crate",
+    "archive_sha256": "42c6efa15875e6ecb39ca61fb0b0c1a40b84fac5a5ffe71eef7d1000c8eb3f5f",
+    "archive_bytes": 92112,
+    "archive_path": "source-archives/safe_arch-1.2.0.crate",
+    "license_expression": "Zlib OR Apache-2.0 OR MIT",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT",
+      "Zlib"
+    ],
+    "authors_as_declared": [
+      "Lokathor <zefria@gmail.com>"
+    ],
+    "repository": "https://github.com/Lokathor/safe_arch",
+    "vcs": {
+      "git": {
+        "sha1": "d45ee8c53c38fdddee2eade0a5ddef1a3c677b4c"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/safe_arch-1.2.0/LICENSE-APACHE.md",
+        "sha256": "e3ba223bb1423f0aad8c3dfce0fe3148db48926d41e6fbc3afbbf5ff9e1c89cb",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE.md"
+      },
+      {
+        "path": "original-notices/safe_arch-1.2.0/LICENSE-MIT.md",
+        "sha256": "e57011537d230b14e790f6666dc00816f7b371ebbd7da8a12491e51086fec278",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT.md"
+      },
+      {
+        "path": "original-notices/safe_arch-1.2.0/LICENSE-ZLIB.md",
+        "sha256": "c43b9a9b1387ed53d2c49263838261129a010e280e3a174a792242c3e2c98db9",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-ZLIB.md"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "salva2d",
+    "version": "0.11.0",
+    "archive_url": "https://static.crates.io/crates/salva2d/salva2d-0.11.0.crate",
+    "archive_sha256": "550117e1edacde32accefc04d671aa0d85c7341b29bb92e821a7a9e27baa9c50",
+    "archive_bytes": 81541,
+    "archive_path": "source-archives/salva2d-0.11.0.crate",
+    "license_expression": "Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0"
+    ],
+    "authors_as_declared": [
+      "S\u00e9bastien Crozet <developer@crozet.re>"
+    ],
+    "repository": "https://github.com/dimforge/salva",
+    "vcs": {
+      "git": {
+        "sha1": "34eda88e559248f21e4dbbb5894a7df997d16fb3",
+        "dirty": true
+      },
+      "path_in_vcs": "build/salva2d"
+    },
+    "notices": [
+      {
+        "path": "original-notices/salva2d-0.11.0/upstream/LICENSE",
+        "sha256": "ceacfa4d7fa67df64ab09a56fe248c50a3bfc9bc00374d69bd74ad763b14b89c",
+        "origin": "upstream_crate_vcs_commit",
+        "url": "https://raw.githubusercontent.com/dimforge/salva/34eda88e559248f21e4dbbb5894a7df997d16fb3/LICENSE",
+        "commit": "34eda88e559248f21e4dbbb5894a7df997d16fb3",
+        "git_blob_sha1_observed": "97f4383a35a48ddd50566a879e836491d2fe9b75"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "salva2d-f64",
+    "version": "0.11.0",
+    "archive_url": "https://static.crates.io/crates/salva2d-f64/salva2d-f64-0.11.0.crate",
+    "archive_sha256": "645b39ec3d37e0056b8af7f8d90578aa02e8efff1922a5245f57a03cfe0f640c",
+    "archive_bytes": 81647,
+    "archive_path": "source-archives/salva2d-f64-0.11.0.crate",
+    "license_expression": "Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0"
+    ],
+    "authors_as_declared": [
+      "S\u00e9bastien Crozet <developer@crozet.re>"
+    ],
+    "repository": "https://github.com/dimforge/salva",
+    "vcs": {
+      "git": {
+        "sha1": "34eda88e559248f21e4dbbb5894a7df997d16fb3",
+        "dirty": true
+      },
+      "path_in_vcs": "build/salva2d-f64"
+    },
+    "notices": [
+      {
+        "path": "original-notices/salva2d-f64-0.11.0/upstream/LICENSE",
+        "sha256": "ceacfa4d7fa67df64ab09a56fe248c50a3bfc9bc00374d69bd74ad763b14b89c",
+        "origin": "upstream_crate_vcs_commit",
+        "url": "https://raw.githubusercontent.com/dimforge/salva/34eda88e559248f21e4dbbb5894a7df997d16fb3/LICENSE",
+        "commit": "34eda88e559248f21e4dbbb5894a7df997d16fb3",
+        "git_blob_sha1_observed": "97f4383a35a48ddd50566a879e836491d2fe9b75"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "salva3d",
+    "version": "0.11.0",
+    "archive_url": "https://static.crates.io/crates/salva3d/salva3d-0.11.0.crate",
+    "archive_sha256": "eafa2f5ef8a60d288ddee7ba939ca2433064edb23a84b3545ed4fb818cd22ded",
+    "archive_bytes": 81687,
+    "archive_path": "source-archives/salva3d-0.11.0.crate",
+    "license_expression": "Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0"
+    ],
+    "authors_as_declared": [
+      "S\u00e9bastien Crozet <developer@crozet.re>"
+    ],
+    "repository": "https://github.com/dimforge/salva",
+    "vcs": {
+      "git": {
+        "sha1": "34eda88e559248f21e4dbbb5894a7df997d16fb3",
+        "dirty": true
+      },
+      "path_in_vcs": "build/salva3d"
+    },
+    "notices": [
+      {
+        "path": "original-notices/salva3d-0.11.0/upstream/LICENSE",
+        "sha256": "ceacfa4d7fa67df64ab09a56fe248c50a3bfc9bc00374d69bd74ad763b14b89c",
+        "origin": "upstream_crate_vcs_commit",
+        "url": "https://raw.githubusercontent.com/dimforge/salva/34eda88e559248f21e4dbbb5894a7df997d16fb3/LICENSE",
+        "commit": "34eda88e559248f21e4dbbb5894a7df997d16fb3",
+        "git_blob_sha1_observed": "97f4383a35a48ddd50566a879e836491d2fe9b75"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "salva3d-f64",
+    "version": "0.11.0",
+    "archive_url": "https://static.crates.io/crates/salva3d-f64/salva3d-f64-0.11.0.crate",
+    "archive_sha256": "6082c96f131e3a50b63d85824e5037136581918f31410522f601ee722bcdf82f",
+    "archive_bytes": 81766,
+    "archive_path": "source-archives/salva3d-f64-0.11.0.crate",
+    "license_expression": "Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0"
+    ],
+    "authors_as_declared": [
+      "S\u00e9bastien Crozet <developer@crozet.re>"
+    ],
+    "repository": "https://github.com/dimforge/salva",
+    "vcs": {
+      "git": {
+        "sha1": "34eda88e559248f21e4dbbb5894a7df997d16fb3",
+        "dirty": true
+      },
+      "path_in_vcs": "build/salva3d-f64"
+    },
+    "notices": [
+      {
+        "path": "original-notices/salva3d-f64-0.11.0/upstream/LICENSE",
+        "sha256": "ceacfa4d7fa67df64ab09a56fe248c50a3bfc9bc00374d69bd74ad763b14b89c",
+        "origin": "upstream_crate_vcs_commit",
+        "url": "https://raw.githubusercontent.com/dimforge/salva/34eda88e559248f21e4dbbb5894a7df997d16fb3/LICENSE",
+        "commit": "34eda88e559248f21e4dbbb5894a7df997d16fb3",
+        "git_blob_sha1_observed": "97f4383a35a48ddd50566a879e836491d2fe9b75"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "serde",
+    "version": "1.0.229",
+    "archive_url": "https://static.crates.io/crates/serde/serde-1.0.229.crate",
+    "archive_sha256": "4148590afebada386688f18773da617792bf2ef03ffc1e4cbd2b1d45b023e0ba",
+    "archive_bytes": 83669,
+    "archive_path": "source-archives/serde-1.0.229.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "Erick Tryzelaar <erick.tryzelaar@gmail.com>",
+      "David Tolnay <dtolnay@gmail.com>"
+    ],
+    "repository": "https://github.com/serde-rs/serde",
+    "vcs": {
+      "git": {
+        "sha1": "7fc3b4c30c94f73a96ebd1553f2b090d928fc3a8"
+      },
+      "path_in_vcs": "serde"
+    },
+    "notices": [
+      {
+        "path": "original-notices/serde-1.0.229/LICENSE-APACHE",
+        "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/serde-1.0.229/LICENSE-MIT",
+        "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "serde_arrays",
+    "version": "0.2.0",
+    "archive_url": "https://static.crates.io/crates/serde_arrays/serde_arrays-0.2.0.crate",
+    "archive_sha256": "94a16b99c5ea4fe3daccd14853ad260ec00ea043b2708d1fd1da3106dcd8d9df",
+    "archive_bytes": 11341,
+    "archive_path": "source-archives/serde_arrays-0.2.0.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "Travis Veazey <travisvz@gmail.com>"
+    ],
+    "repository": "https://github.com/Kromey/serde_arrays",
+    "vcs": {
+      "git": {
+        "sha1": "7bb443b16a710cdd4f3925429518221e04359b0e"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/serde_arrays-0.2.0/COPYRIGHT",
+        "sha256": "1fe2be9825c4477c6e246b0310543c0b98b497a4b53f58d15dd8367d88a69109",
+        "origin": "authenticated_crate",
+        "source_path": "COPYRIGHT"
+      },
+      {
+        "path": "original-notices/serde_arrays-0.2.0/LICENSE-APACHE",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/serde_arrays-0.2.0/LICENSE-MIT",
+        "sha256": "62e090ea82fd7f7fecce434b6ae2eb51680cc6288fb0f2620d0fab4b13cea236",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "serde_core",
+    "version": "1.0.229",
+    "archive_url": "https://static.crates.io/crates/serde_core/serde_core-1.0.229.crate",
+    "archive_sha256": "67dca2c9c51e58a4791a4b1ed58308b39c64224d349a935ab5039aa360942a48",
+    "archive_bytes": 63100,
+    "archive_path": "source-archives/serde_core-1.0.229.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "Erick Tryzelaar <erick.tryzelaar@gmail.com>",
+      "David Tolnay <dtolnay@gmail.com>"
+    ],
+    "repository": "https://github.com/serde-rs/serde",
+    "vcs": {
+      "git": {
+        "sha1": "7fc3b4c30c94f73a96ebd1553f2b090d928fc3a8"
+      },
+      "path_in_vcs": "serde_core"
+    },
+    "notices": [
+      {
+        "path": "original-notices/serde_core-1.0.229/LICENSE-APACHE",
+        "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/serde_core-1.0.229/LICENSE-MIT",
+        "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "serde_derive",
+    "version": "1.0.229",
+    "archive_url": "https://static.crates.io/crates/serde_derive/serde_derive-1.0.229.crate",
+    "archive_sha256": "e7a5d71263a5a7d47b41f6b3f06ba276f10cc18b0931f1799f710578e2309348",
+    "archive_bytes": 59864,
+    "archive_path": "source-archives/serde_derive-1.0.229.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "Erick Tryzelaar <erick.tryzelaar@gmail.com>",
+      "David Tolnay <dtolnay@gmail.com>"
+    ],
+    "repository": "https://github.com/serde-rs/serde",
+    "vcs": {
+      "git": {
+        "sha1": "7fc3b4c30c94f73a96ebd1553f2b090d928fc3a8"
+      },
+      "path_in_vcs": "serde_derive"
+    },
+    "notices": [
+      {
+        "path": "original-notices/serde_derive-1.0.229/LICENSE-APACHE",
+        "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/serde_derive-1.0.229/LICENSE-MIT",
+        "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "serde_json",
+    "version": "1.0.154",
+    "archive_url": "https://static.crates.io/crates/serde_json/serde_json-1.0.154.crate",
+    "archive_sha256": "e7e9cc8b1b85264074fbcc02a88680c4096b1e47df8f739dceb03bf482f04bd6",
+    "archive_bytes": 158079,
+    "archive_path": "source-archives/serde_json-1.0.154.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [],
+    "repository": "https://github.com/serde-rs/json",
+    "vcs": {
+      "git": {
+        "sha1": "20572a6d066958542d79cdd6cf1a7cd9f0c8e1f8"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/serde_json-1.0.154/LICENSE-APACHE",
+        "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/serde_json-1.0.154/LICENSE-MIT",
+        "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "simba",
+    "version": "0.10.2",
+    "archive_url": "https://static.crates.io/crates/simba/simba-0.10.2.crate",
+    "archive_sha256": "f1a7200d82ff1c7b4235efd12f11e2537a402c91cf83a5cb97ce80eef787fde7",
+    "archive_bytes": 59795,
+    "archive_path": "source-archives/simba-0.10.2.crate",
+    "license_expression": "Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0"
+    ],
+    "authors_as_declared": [
+      "sebcrozet <developer@crozet.re>"
+    ],
+    "repository": "https://github.com/dimforge/simba",
+    "vcs": {
+      "git": {
+        "sha1": "16a77ffd653f5842028c53681460e20386428966"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/simba-0.10.2/LICENSE",
+        "sha256": "ceacfa4d7fa67df64ab09a56fe248c50a3bfc9bc00374d69bd74ad763b14b89c",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "slab",
+    "version": "0.4.12",
+    "archive_url": "https://static.crates.io/crates/slab/slab-0.4.12.crate",
+    "archive_sha256": "0c790de23124f9ab44544d7ac05d60440adc586479ce501c1d6d7da3cd8c9cf5",
+    "archive_bytes": 19080,
+    "archive_path": "source-archives/slab-0.4.12.crate",
+    "license_expression": "MIT",
+    "license_identifiers": [
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "Carl Lerche <me@carllerche.com>"
+    ],
+    "repository": "https://github.com/tokio-rs/slab",
+    "vcs": {
+      "git": {
+        "sha1": "a1e4346070a48c936d808de75191dee5d01e433c"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/slab-0.4.12/LICENSE",
+        "sha256": "8ce0830173fdac609dfb4ea603fdc002c2f4af0dc9b1a005653f5da9cf534b18",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "smallvec",
+    "version": "1.16.5",
+    "archive_url": "https://static.crates.io/crates/smallvec/smallvec-1.16.5.crate",
+    "archive_sha256": "149309498a5f7334b12ddae0cad8aba81ce785fe91755068867e017cf98fee46",
+    "archive_bytes": 34819,
+    "archive_path": "source-archives/smallvec-1.16.5.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "The Servo Project Developers"
+    ],
+    "repository": "https://github.com/servo/rust-smallvec",
+    "vcs": {
+      "git": {
+        "sha1": "6e900059c51b7c0f5580e13e9e215a50b6be9d27"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/smallvec-1.16.5/LICENSE-APACHE",
+        "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/smallvec-1.16.5/LICENSE-MIT",
+        "sha256": "0b28172679e0009b655da42797c03fd163a3379d5cfa67ba1f1655e974a2a1a9",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "spade",
+    "version": "2.15.1",
+    "archive_url": "https://static.crates.io/crates/spade/spade-2.15.1.crate",
+    "archive_sha256": "9699399fd9349b00b184f5635b074f9ec93afffef30c853f8c875b32c0f8c7fa",
+    "archive_bytes": 499736,
+    "archive_path": "source-archives/spade-2.15.1.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "Stefan Altmayer <stoeoef@gmail.com>"
+    ],
+    "repository": "https://github.com/Stoeoef/spade",
+    "vcs": {
+      "git": {
+        "sha1": "c8befc96bbbc1898a89cb19f9f3104a848936374"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/spade-2.15.1/LICENSE-APACHE",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/spade-2.15.1/LICENSE-MIT",
+        "sha256": "fc1a4c9482e823f450af4c85471ca6e58d1fd0b3bd0998be4547b1be4a5bc4af",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "stable_deref_trait",
+    "version": "1.2.1",
+    "archive_url": "https://static.crates.io/crates/stable_deref_trait/stable_deref_trait-1.2.1.crate",
+    "archive_sha256": "6ce2be8dc25455e1f91df71bfa12ad37d7af1092ae736f3a6cd0e37bc7810596",
+    "archive_bytes": 8186,
+    "archive_path": "source-archives/stable_deref_trait-1.2.1.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "Robert Grosse <n210241048576@gmail.com>"
+    ],
+    "repository": "https://github.com/storyyeller/stable_deref_trait",
+    "vcs": {
+      "git": {
+        "sha1": "30002b4228f7cdee309217b6bf6eee099dda0b00"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/stable_deref_trait-1.2.1/LICENSE-APACHE",
+        "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/stable_deref_trait-1.2.1/LICENSE-MIT",
+        "sha256": "5e05b024f653a5ce199e77cbbbd42fb5553562ec714b819421ed0c3e552a75d7",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "static_assertions",
+    "version": "1.1.0",
+    "archive_url": "https://static.crates.io/crates/static_assertions/static_assertions-1.1.0.crate",
+    "archive_sha256": "a2eb9349b6444b326872e140eb1cf5e7c522154d69e7a0ffb0fb81c06b37543f",
+    "archive_bytes": 18480,
+    "archive_path": "source-archives/static_assertions-1.1.0.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "Nikolai Vazquez"
+    ],
+    "repository": "https://github.com/nvzqz/static-assertions-rs",
+    "vcs": {
+      "git": {
+        "sha1": "18bc65a094d890fe1faa5d3ccb70f12b89eabf56"
+      }
+    },
+    "notices": [
+      {
+        "path": "original-notices/static_assertions-1.1.0/LICENSE-APACHE",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/static_assertions-1.1.0/LICENSE-MIT",
+        "sha256": "ea084a2373ebc1f0902c09266e7bf25a05ab3814c1805bb017ffa7308f90c061",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "syn",
+    "version": "2.0.119",
+    "archive_url": "https://static.crates.io/crates/syn/syn-2.0.119.crate",
+    "archive_sha256": "872831b642d1a07999a962a351ed35b955ea2cfc8f3862091e2a240a84f17297",
+    "archive_bytes": 307407,
+    "archive_path": "source-archives/syn-2.0.119.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "David Tolnay <dtolnay@gmail.com>"
+    ],
+    "repository": "https://github.com/dtolnay/syn",
+    "vcs": {
+      "git": {
+        "sha1": "3295f9e9841785ac88a5e558c884854d5fb7d67f"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/syn-2.0.119/LICENSE-APACHE",
+        "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/syn-2.0.119/LICENSE-MIT",
+        "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "syn",
+    "version": "3.0.9",
+    "archive_url": "https://static.crates.io/crates/syn/syn-3.0.9.crate",
+    "archive_sha256": "d78c8dee4c7bf0e14673097256fed6142ce9d3b85a408189d07482442145823b",
+    "archive_bytes": 313970,
+    "archive_path": "source-archives/syn-3.0.9.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "David Tolnay <dtolnay@gmail.com>"
+    ],
+    "repository": "https://github.com/dtolnay/syn",
+    "vcs": {
+      "git": {
+        "sha1": "7c44a5565b4421035101cc16184e9af08ab5fc77"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/syn-3.0.9/LICENSE-APACHE",
+        "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/syn-3.0.9/LICENSE-MIT",
+        "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "thiserror",
+    "version": "2.0.21",
+    "archive_url": "https://static.crates.io/crates/thiserror/thiserror-2.0.21.crate",
+    "archive_sha256": "09e52cb86a36cede5cb101bf8908837b3e4c6e5e59fe7fd85c23fb56200d189e",
+    "archive_bytes": 29021,
+    "archive_path": "source-archives/thiserror-2.0.21.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "David Tolnay <dtolnay@gmail.com>"
+    ],
+    "repository": "https://github.com/dtolnay/thiserror",
+    "vcs": {
+      "git": {
+        "sha1": "b1827ee06f81a7d7f954e676771e19a97f9f8e3b"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/thiserror-2.0.21/LICENSE-APACHE",
+        "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/thiserror-2.0.21/LICENSE-MIT",
+        "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "thiserror-impl",
+    "version": "2.0.21",
+    "archive_url": "https://static.crates.io/crates/thiserror-impl/thiserror-impl-2.0.21.crate",
+    "archive_sha256": "fe5197923287db20a58125f0bc85c062f7f2c892de97b18c356f9efb14b28524",
+    "archive_bytes": 21637,
+    "archive_path": "source-archives/thiserror-impl-2.0.21.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "David Tolnay <dtolnay@gmail.com>"
+    ],
+    "repository": "https://github.com/dtolnay/thiserror",
+    "vcs": {
+      "git": {
+        "sha1": "b1827ee06f81a7d7f954e676771e19a97f9f8e3b"
+      },
+      "path_in_vcs": "impl"
+    },
+    "notices": [
+      {
+        "path": "original-notices/thiserror-impl-2.0.21/LICENSE-APACHE",
+        "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/thiserror-impl-2.0.21/LICENSE-MIT",
+        "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "typenum",
+    "version": "1.20.1",
+    "archive_url": "https://static.crates.io/crates/typenum/typenum-1.20.1.crate",
+    "archive_sha256": "b6f5e870be6c3b371b77fe0ee0bafb859fa4964b4404c27de1d380043c4dda20",
+    "archive_bytes": 105479,
+    "archive_path": "source-archives/typenum-1.20.1.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [],
+    "repository": "https://github.com/paholg/typenum",
+    "vcs": {
+      "git": {
+        "sha1": "0db9a0f731981f29266b63586c29fa07e4477b1a"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/typenum-1.20.1/LICENSE",
+        "sha256": "db11fec9946737df39ca3898d9cd8c10ec6f6c3a884a6802b0ad0b81b4e8f23a",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE"
+      },
+      {
+        "path": "original-notices/typenum-1.20.1/LICENSE-APACHE",
+        "sha256": "516b24e051bf5630880ebbd55c40a25ce9552ebaf8970a53e8976eb70e522406",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/typenum-1.20.1/LICENSE-MIT",
+        "sha256": "a825bd853ab71619a4923d7b4311221427848070ff44d990da39b0b274c1683f",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "unicode-id",
+    "version": "0.3.7",
+    "archive_url": "https://static.crates.io/crates/unicode-id/unicode-id-0.3.7.crate",
+    "archive_sha256": "65dd75ab2d9d379dbe86d4059e91d8b5a6e7054865eaba1ddbfc7a817ff96392",
+    "archive_bytes": 18851,
+    "archive_path": "source-archives/unicode-id-0.3.7.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "Boshen <boshenc@gmail.com>",
+      "erick.tryzelaar <erick.tryzelaar@gmail.com>",
+      "kwantam <kwantam@gmail.com>",
+      "Manish Goregaokar <manishsmail@gmail.com>"
+    ],
+    "repository": "https://github.com/Boshen/unicode-id",
+    "vcs": {
+      "git": {
+        "sha1": "895ae394db0592afb91a1637945e5782fddcce69"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/unicode-id-0.3.7/COPYRIGHT",
+        "sha256": "23860c2a7b5d96b21569afedf033469bab9fe14a1b24a35068b8641c578ce24d",
+        "origin": "authenticated_crate",
+        "source_path": "COPYRIGHT"
+      },
+      {
+        "path": "original-notices/unicode-id-0.3.7/LICENSE-APACHE",
+        "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/unicode-id-0.3.7/LICENSE-MIT",
+        "sha256": "7b63ecd5f1902af1b63729947373683c32745c16a10e8e6292e2e2dcd7e90ae0",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "unicode-ident",
+    "version": "1.0.27",
+    "archive_url": "https://static.crates.io/crates/unicode-ident/unicode-ident-1.0.27.crate",
+    "archive_sha256": "a2c754d6c33795a1c324727428e5a7dedb5b06195f9890bdbcba760d3e246563",
+    "archive_bytes": 48807,
+    "archive_path": "source-archives/unicode-ident-1.0.27.crate",
+    "license_expression": "(MIT OR Apache-2.0) AND Unicode-3.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT",
+      "Unicode-3.0"
+    ],
+    "authors_as_declared": [
+      "David Tolnay <dtolnay@gmail.com>"
+    ],
+    "repository": "https://github.com/dtolnay/unicode-ident",
+    "vcs": {
+      "git": {
+        "sha1": "c1ac3afb721f3cea6527bc2255340a04d0de3ca0"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/unicode-ident-1.0.27/LICENSE-APACHE",
+        "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/unicode-ident-1.0.27/LICENSE-MIT",
+        "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      },
+      {
+        "path": "original-notices/unicode-ident-1.0.27/LICENSE-UNICODE",
+        "sha256": "f7db81051789b729fea528a63ec4c938fdcb93d9d61d97dc8cc2e9df6d47f2a1",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-UNICODE"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "venial",
+    "version": "0.6.1",
+    "archive_url": "https://static.crates.io/crates/venial/venial-0.6.1.crate",
+    "archive_sha256": "9a42528baceab6c7784446df2a10f4185078c39bf73dc614f154353f1a6b1229",
+    "archive_bytes": 41408,
+    "archive_path": "source-archives/venial-0.6.1.crate",
+    "license_expression": "MIT",
+    "license_identifiers": [
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "Olivier Faure <olivier.cj.faure@gmail.com>"
+    ],
+    "repository": "https://github.com/PoignardAzur/venial",
+    "vcs": {
+      "git": {
+        "sha1": "df59840788194882cd1cf0da516fa2a285c0b260"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/venial-0.6.1/LICENSE",
+        "sha256": "c307673606c3635bcbc4e03a52a06eb9e04c7fd8ffa1649d715388da6ce5512a",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "wasm-bindgen",
+    "version": "0.2.130",
+    "archive_url": "https://static.crates.io/crates/wasm-bindgen/wasm-bindgen-0.2.130.crate",
+    "archive_sha256": "a0181c14ddd6c7b8b0b0132a5f1ea2f32be0d893cd3ea97b6e3b28886b8a3d1c",
+    "archive_bytes": 81643,
+    "archive_path": "source-archives/wasm-bindgen-0.2.130.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "The wasm-bindgen Developers"
+    ],
+    "repository": "https://github.com/wasm-bindgen/wasm-bindgen",
+    "vcs": {
+      "git": {
+        "sha1": "c93b8ae848d4d9e6beaeaf9516e18a7cadd818a2"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/wasm-bindgen-0.2.130/LICENSE-APACHE",
+        "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/wasm-bindgen-0.2.130/LICENSE-MIT",
+        "sha256": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "wasm-bindgen-macro",
+    "version": "0.2.130",
+    "archive_url": "https://static.crates.io/crates/wasm-bindgen-macro/wasm-bindgen-macro-0.2.130.crate",
+    "archive_sha256": "6e931a02a39abdbf66966fc35902b5ed58344750a70885bed4ebb3d8eaf28ed9",
+    "archive_bytes": 9626,
+    "archive_path": "source-archives/wasm-bindgen-macro-0.2.130.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "The wasm-bindgen Developers"
+    ],
+    "repository": "https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/macro",
+    "vcs": {
+      "git": {
+        "sha1": "c93b8ae848d4d9e6beaeaf9516e18a7cadd818a2"
+      },
+      "path_in_vcs": "crates/macro"
+    },
+    "notices": [
+      {
+        "path": "original-notices/wasm-bindgen-macro-0.2.130/LICENSE-APACHE",
+        "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/wasm-bindgen-macro-0.2.130/LICENSE-MIT",
+        "sha256": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "wasm-bindgen-macro-support",
+    "version": "0.2.130",
+    "archive_url": "https://static.crates.io/crates/wasm-bindgen-macro-support/wasm-bindgen-macro-support-0.2.130.crate",
+    "archive_sha256": "2ca4b54280e455bd831e33a6b8e734baf432fe63fbc35c42ac14ce67a043a53a",
+    "archive_bytes": 128711,
+    "archive_path": "source-archives/wasm-bindgen-macro-support-0.2.130.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "The wasm-bindgen Developers"
+    ],
+    "repository": "https://github.com/wasm-bindgen/wasm-bindgen/tree/main/crates/macro-support",
+    "vcs": {
+      "git": {
+        "sha1": "c93b8ae848d4d9e6beaeaf9516e18a7cadd818a2"
+      },
+      "path_in_vcs": "crates/macro-support"
+    },
+    "notices": [
+      {
+        "path": "original-notices/wasm-bindgen-macro-support-0.2.130/LICENSE-APACHE",
+        "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/wasm-bindgen-macro-support-0.2.130/LICENSE-MIT",
+        "sha256": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "wasm-bindgen-shared",
+    "version": "0.2.130",
+    "archive_url": "https://static.crates.io/crates/wasm-bindgen-shared/wasm-bindgen-shared-0.2.130.crate",
+    "archive_sha256": "3b1f9c3798725016c6ee5f2f57869ec0831e8bbc0ab0310a86e787e97f41389e",
+    "archive_bytes": 13698,
+    "archive_path": "source-archives/wasm-bindgen-shared-0.2.130.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "The wasm-bindgen Developers"
+    ],
+    "repository": "https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/shared",
+    "vcs": {
+      "git": {
+        "sha1": "c93b8ae848d4d9e6beaeaf9516e18a7cadd818a2"
+      },
+      "path_in_vcs": "crates/shared"
+    },
+    "notices": [
+      {
+        "path": "original-notices/wasm-bindgen-shared-0.2.130/LICENSE-APACHE",
+        "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/wasm-bindgen-shared-0.2.130/LICENSE-MIT",
+        "sha256": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "web-time",
+    "version": "1.1.0",
+    "archive_url": "https://static.crates.io/crates/web-time/web-time-1.1.0.crate",
+    "archive_sha256": "5a6580f308b1fad9207618087a65c04e7a10bc77e02c8e84e9b00dd4b12fa0bb",
+    "archive_bytes": 18026,
+    "archive_path": "source-archives/web-time-1.1.0.crate",
+    "license_expression": "MIT OR Apache-2.0",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "authors_as_declared": [],
+    "repository": "https://github.com/daxpedda/web-time",
+    "vcs": {
+      "git": {
+        "sha1": "2d200ded30bbcab66f6a4bfa277ac546685728db"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/web-time-1.1.0/LICENSE-APACHE",
+        "sha256": "54a744942eb3fa63a74d8d359989ed6962c04f3f10ff20cfa08ff8aa7efbe4e6",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE"
+      },
+      {
+        "path": "original-notices/web-time-1.1.0/LICENSE-MIT",
+        "sha256": "f428305bbf2e70fbd807af0f3c7ac1b7acfb95311640f451e9d2e48db6d7e96b",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "which",
+    "version": "8.0.6",
+    "archive_url": "https://static.crates.io/crates/which/which-8.0.6.crate",
+    "archive_sha256": "bae2f2b2b816647a1cab1acc91f5bd20812d53cb344382635ec2181940c8034f",
+    "archive_bytes": 29053,
+    "archive_path": "source-archives/which-8.0.6.crate",
+    "license_expression": "MIT",
+    "license_identifiers": [
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "Harry Fei <tiziyuanfang@gmail.com>, Jacob Kiesel <jake@bitcrafters.co>"
+    ],
+    "repository": "https://github.com/harryfei/which-rs.git",
+    "vcs": {
+      "git": {
+        "sha1": "17fde4abb85f24d39954b012067c14f9f809ed27"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/which-8.0.6/LICENSE.txt",
+        "sha256": "0041560f5d419c30e1594567f3b7ac2bc078ff6a68f437e0348ba85d9cf99112",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE.txt"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "wide",
+    "version": "1.7.1",
+    "archive_url": "https://static.crates.io/crates/wide/wide-1.7.1.crate",
+    "archive_sha256": "d920ac99c3c8edce110cb8d07dbb324d6d026011dce85b1e9355b70f0adacc4f",
+    "archive_bytes": 209737,
+    "archive_path": "source-archives/wide-1.7.1.crate",
+    "license_expression": "Zlib OR Apache-2.0 OR MIT",
+    "license_identifiers": [
+      "Apache-2.0",
+      "MIT",
+      "Zlib"
+    ],
+    "authors_as_declared": [
+      "Lokathor <zefria@gmail.com>"
+    ],
+    "repository": "https://github.com/Lokathor/wide",
+    "vcs": {
+      "git": {
+        "sha1": "a0519073776eb89579b8e12c6c7689df13f93c53"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/wide-1.7.1/LICENSE-APACHE.txt",
+        "sha256": "d64ac6ba60c7352115244dcfcb46c24f934603dd92e64835beafe7631c485abc",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-APACHE.txt"
+      },
+      {
+        "path": "original-notices/wide-1.7.1/LICENSE-MIT.txt",
+        "sha256": "69c62cda6938d510467c134dc0b5c83fb9c8ca847b9cd9d9d2fe9ab427c82100",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT.txt"
+      },
+      {
+        "path": "original-notices/wide-1.7.1/LICENSE-ZLIB.txt",
+        "sha256": "3c6921f3dfec0bed0cfa2d632616edd7380a875c8ad76c7b23dc59892259f62c",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-ZLIB.txt"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  },
+  {
+    "name": "zmij",
+    "version": "1.0.23",
+    "archive_url": "https://static.crates.io/crates/zmij/zmij-1.0.23.crate",
+    "archive_sha256": "29666d0abbfad1e3dc4dcf6144730dd3a3ab225bbbdac83319345b1b44ccfc1b",
+    "archive_bytes": 28612,
+    "archive_path": "source-archives/zmij-1.0.23.crate",
+    "license_expression": "MIT",
+    "license_identifiers": [
+      "MIT"
+    ],
+    "authors_as_declared": [
+      "David Tolnay <dtolnay@gmail.com>"
+    ],
+    "repository": "https://github.com/dtolnay/zmij",
+    "vcs": {
+      "git": {
+        "sha1": "7b7cc48b58028e8af7be87e94c0c1c8936f1a57c"
+      },
+      "path_in_vcs": ""
+    },
+    "notices": [
+      {
+        "path": "original-notices/zmij-1.0.23/LICENSE-MIT",
+        "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+        "origin": "authenticated_crate",
+        "source_path": "LICENSE-MIT"
+      }
+    ],
+    "repository_mapping_proof": null,
+    "standard_text_only": false,
+    "covered_source": "Complete original checksum-authenticated crate archive is included."
+  }
+]

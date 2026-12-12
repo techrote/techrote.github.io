@@ -1,0 +1,966 @@
+{
+  ".gitattributes": {
+    "bytes": 206,
+    "sha256": "7122ff83246a1ac9857045871e3e77ce524ac31d97db9342d6b13eb3aa90dbd0"
+  },
+  ".github/workflows/astromecha-evaluator.yml": {
+    "bytes": 1741,
+    "sha256": "fc87f1b6fdec581e0df1b258c494f6c893a21f07b5d661aba3930a02d1ab9a21"
+  },
+  ".github/workflows/astromecha-web.yml": {
+    "bytes": 3800,
+    "sha256": "3e7def2e6530f54cbcd3d9d13798d1bf57406999e660d5722899fd45ecf6ec47"
+  },
+  ".github/workflows/recover-source.yml": {
+    "bytes": 12083,
+    "sha256": "5195538507735a5f3f482ad6feeda8e197383f66b55cf174827f245ae31cb064"
+  },
+  ".gitignore": {
+    "bytes": 424,
+    "sha256": "1545827deb7187bff1a17fe6fdbccaa969567d36e8786c6e637b399a197c4f15"
+  },
+  "000PLAY.bat": {
+    "bytes": 234,
+    "sha256": "f4de508762aaf3760c6aafcad04ad15fb115bbe103ec2246b61df439e7802ecd"
+  },
+  "000PLAY.sh": {
+    "bytes": 107,
+    "sha256": "067af9fb34bce447c05228780f2dff91a617d284a2ac9bb1a9d2726c746fc6ac"
+  },
+  "AGENTS.md": {
+    "bytes": 1383,
+    "sha256": "39fcd47d1dced927918cf48a270000c048bbf83ab887ca2a0794831e4557f32a"
+  },
+  "CONTRIBUTING.md": {
+    "bytes": 252,
+    "sha256": "f705df97fd073bec65b33248ca3e286908ff01d161e57bfa8849930df21b3def"
+  },
+  "LICENSE_STATUS.md": {
+    "bytes": 840,
+    "sha256": "7c3721554bd3709de41f5f27db344453424469c82b829f3ea25d4d76a906b4df"
+  },
+  "README.md": {
+    "bytes": 5218,
+    "sha256": "d4137bb09723198d4d4d0b819928df722b1f26b8b429bbb59ac1fe38df804d0c"
+  },
+  "THIRD_PARTY_NOTICES.md": {
+    "bytes": 947,
+    "sha256": "d7dc2b0cf5ac2e031b5e112b8a8c46e361d1470eb7b4700b2e5832f9e521f81c"
+  },
+  "addons/README.md": {
+    "bytes": 170,
+    "sha256": "e900685c4baccb5c73a43cdd1dd676a6de73a790112013c57a83f9727373572c"
+  },
+  "addons/rapier/LICENSE.Rapier.txt": {
+    "bytes": 1102,
+    "sha256": "b876a61b43cc648b56428d56a484784a88d4231809e4d7f4fd8dbdb6772400e8"
+  },
+  "addons/rapier/dependencies.physical.lock.json": {
+    "bytes": 5605,
+    "sha256": "c8e59d66333b19a60481344b84b0d17350fef5796b92442ca65906847a769dcc"
+  },
+  "addons/rapier/license-sources.lock.json": {
+    "bytes": 140257,
+    "sha256": "20395df99803c1a7722049a1bde806a7b2a1082c0fd9f118490a92e3a5e0c5ee"
+  },
+  "art_source/README.md": {
+    "bytes": 185,
+    "sha256": "ee80754cf7cdad87ae3b80eb6d4473a7bb63b1a9386c1c6c9e940c6a59abb217"
+  },
+  "content/README.md": {
+    "bytes": 195,
+    "sha256": "324d00a0fd5d92eeb8b96a90174c67576c0b2fd29d90e790477716e9ae458394"
+  },
+  "core/README.md": {
+    "bytes": 168,
+    "sha256": "bbdd340e78a6aa579af38950ca76d27827c7bcc64afd4ae362ce68312d1d3c88"
+  },
+  "core/contracts/foundation_contracts.gd": {
+    "bytes": 1161,
+    "sha256": "35bbb978f9c622a5dbde7c7920e48da14244d794ce00b376e3138d772da724f5"
+  },
+  "core/physics_domains/backend_identity.gd": {
+    "bytes": 1381,
+    "sha256": "37e58cd04bbc8b634cb74e22629d0ebf7ca303a635e437cecda2c5a4e403d352"
+  },
+  "core/physics_domains/body_adapter.gd": {
+    "bytes": 10175,
+    "sha256": "1547c9a3b1e8f0db137526eab1d57e49ef2bbf901265c71721709c5a67cd51c8"
+  },
+  "core/physics_domains/domain_coordinator.gd": {
+    "bytes": 25958,
+    "sha256": "2b5df5be0acc1be92580ffb50b6a83d2d35e2db96f71b676d514199d824023d8"
+  },
+  "core/physics_domains/physical_units.gd": {
+    "bytes": 6757,
+    "sha256": "01beac85dc61381167c42b08a27ad8f02e7a773532e7769a0ad19f8f4a6cde45"
+  },
+  "core/physics_domains/pose_history.gd": {
+    "bytes": 4613,
+    "sha256": "02db62e0427ee3b78f5beeea5248a3a5cdae15336ef5d2d77d4cbd542abb9bcf"
+  },
+  "core/physics_domains/reference_frame.gd": {
+    "bytes": 4995,
+    "sha256": "c0275eca9b27756a4384166da1ce35e26b145e98ac96bdcc8042335d9a072777"
+  },
+  "dependencies.lock.json": {
+    "bytes": 2078,
+    "sha256": "89b5fff68eb1a366ee31535d566e6fb089f42bd85a5bc949e5659b002a770fb3"
+  },
+  "docs/architecture/ES-FOUNDATION-000.md": {
+    "bytes": 3372,
+    "sha256": "5cdac901ecb7e0b21555d9c8e28891e8e61e15e15eaf86fbec7e665ab1f97d06"
+  },
+  "docs/architecture/contracts.md": {
+    "bytes": 3627,
+    "sha256": "43d495de1378886ee695950efe1f89cbf6e45038cf91db01e6088c81fdd998e0"
+  },
+  "docs/architecture/layered-environments.md": {
+    "bytes": 2585,
+    "sha256": "cb0777e136dfc84d3587a9e59ba8261c3a2df7a69d7bac1e88579539905b241b"
+  },
+  "docs/astromecha/assets-blender-integration.md": {
+    "bytes": 6206,
+    "sha256": "de33a61504196abe19a67f76fdc171967f108dec48733bac1cc385c64c9de3dc"
+  },
+  "docs/astromecha/asteroid-architecture.md": {
+    "bytes": 9848,
+    "sha256": "21f779d59c7cf19d0477f74c1c703e3973968e6d464f5d4f1015993dc359637c"
+  },
+  "docs/astromecha/asteroid-native-inertia-unsorted-observation.json": {
+    "bytes": 17061,
+    "sha256": "4c699652815a0a5a68696777f574d49db199c4afc81c040182a25979104e1295"
+  },
+  "docs/astromecha/asteroid-native-observation-boundary.md": {
+    "bytes": 3162,
+    "sha256": "7933eb1d660a6376ccfae3bfe4d959bcfc20f10c0b6834f7d12852859f29816e"
+  },
+  "docs/astromecha/controls-and-first-flight.md": {
+    "bytes": 9813,
+    "sha256": "05fba811d662e66806112e2b2a01c7fff634f8baf9a13062e7e0fdbb7184f416"
+  },
+  "docs/astromecha/controls-presentation-evidence.json": {
+    "bytes": 7319,
+    "sha256": "a1dbd71d385d056cf25931f28d6082b356919fcd2fd50420c2c50747244866fa"
+  },
+  "docs/astromecha/controls-recoil-tuning.json": {
+    "bytes": 9316,
+    "sha256": "f8e21434860cbdb653e12f56a720588a406b95dc6caf3015520eb4f97711ca0b"
+  },
+  "docs/astromecha/flight-angular-control-observation.json": {
+    "bytes": 5240,
+    "sha256": "c371ec1518abfbcb6165b8b9b308ae3803b61a5d126b24ae488ccf4db1e5c6a6"
+  },
+  "docs/astromecha/flight-architecture.md": {
+    "bytes": 12407,
+    "sha256": "d4821f1df382229f0b78a0fdf58098a8db51919bc5abba48976a39c0779bf551"
+  },
+  "docs/astromecha/flight-collision-working-tree.json": {
+    "bytes": 9066,
+    "sha256": "1f8ec2a0db984601f1673733e3e8523bce531cd51ca41d08c8d084cc7fbcb5fc"
+  },
+  "docs/astromecha/flight-initial-adverse-evidence.json": {
+    "bytes": 4754,
+    "sha256": "0f61116dfc8bc7848f22a18a6917d7d9d7696c0986c77d46073d67ce41056c83"
+  },
+  "docs/astromecha/flight-qualified-working-tree.json": {
+    "bytes": 6493,
+    "sha256": "266abdc31db4794d06ab8d2b529192be03c6416995ace9b27ceea69fbd836ce7"
+  },
+  "docs/astromecha/owner-guide.md": {
+    "bytes": 7495,
+    "sha256": "b2356c879ad11a89366648762028b8ff17d15fba8c117761e5eca7a887d4a552"
+  },
+  "docs/astromecha/qualification.md": {
+    "bytes": 7288,
+    "sha256": "24f74c0878d9e8e26f6455d2bb1ad6037f1a15e308239fc4b3c4871ac3ecf0fe"
+  },
+  "docs/astromecha/web-evaluation.md": {
+    "bytes": 2729,
+    "sha256": "8c97d9ee30032df9e801f630f835bb5f553d120f1f501bfc15987c8690c07dfc"
+  },
+  "docs/design/ASTROMECHA-000.md": {
+    "bytes": 1540,
+    "sha256": "2edcaacfc7f6472f4f56b26eb9e7056b29d329f5eadcbed92ab71e8956c3ab97"
+  },
+  "docs/design/ASTROMECHA-001-contracts.md": {
+    "bytes": 4608,
+    "sha256": "3b6a1ff0fd89eafeb0c41c3dff0c5265574c911644bc7decf180e5901c365719"
+  },
+  "docs/design/ES-DESIGN-001.md": {
+    "bytes": 4206,
+    "sha256": "b8dfa0e14bf1cbd20093d72766c4f36ee8aad5c07528658f76cc54e75524f977"
+  },
+  "docs/development/parallel-foundation.md": {
+    "bytes": 4486,
+    "sha256": "477e55b4251dd616db33c2a8e7ca144b8fe8acef2782a885e923fcc2e39b173b"
+  },
+  "docs/evidence/ES-FOUNDATION-000.md": {
+    "bytes": 1206,
+    "sha256": "2f0d321087ed78c1e5cb44f96292795bbc5ce5b9c434ea9214b51e9ea764a456"
+  },
+  "docs/physics/README.md": {
+    "bytes": 12049,
+    "sha256": "b06e417809f6e315c52d741043a1b56d603e053b10de8f272b6fdd6f602bb09a"
+  },
+  "docs/physics/actors-coordinate-boundary.md": {
+    "bytes": 3271,
+    "sha256": "6668ca0f3e990709498887d6fad5fddf0268ded0880bc1a8eb338c0e54eb3654"
+  },
+  "docs/physics/actors-donor-provenance.json": {
+    "bytes": 3963,
+    "sha256": "a8c33b6ec8efae96f73cd96c5e8b17b8e465ab29b29c2ceb65cb1690d3328c56"
+  },
+  "docs/physics/actors-lab-gravity-review.md": {
+    "bytes": 1884,
+    "sha256": "17199ccc9acab454d68edd15144fb1f87edfb7dc5a3d3d12cb3a7752d62716ac"
+  },
+  "docs/physics/actors-recovery-status.json": {
+    "bytes": 2379,
+    "sha256": "be08788b7f421d7857d3b0ad32b8992994dd2e71fa21008582028f53c6483e5f"
+  },
+  "docs/physics/actors-support-angular-investigation.md": {
+    "bytes": 19961,
+    "sha256": "cf7b8b1b9f0e51549a501c4e33109adcda656274bb5b0cad85e4029ab4f0765d"
+  },
+  "docs/physics/actors-support-exchange-experiment.md": {
+    "bytes": 1190,
+    "sha256": "b3e931b7ae881617480a9cea23c9c45a2283277e3ba0d5331ceb3866b105c9ff"
+  },
+  "docs/physics/actors.md": {
+    "bytes": 23169,
+    "sha256": "439d9f223b77810798c56eb0e8745eb1fd6e7e58624ded53760d0cd4bc0786b1"
+  },
+  "docs/physics/delivery-index.json": {
+    "bytes": 7736,
+    "sha256": "9c38850e8ffb9a001e195abb14dcd2239c8c26d950c27c56a2b11b0ce48351e8"
+  },
+  "docs/physics/donor-intake-closure.md": {
+    "bytes": 3941,
+    "sha256": "7f4e8890f4b51fd10d09740a8b5d0b446dde3b35be8752c7f2aefd7aa4ae773a"
+  },
+  "docs/physics/engine-collision-recovery-report.md": {
+    "bytes": 8412,
+    "sha256": "58c97e6f8fff908db3bff3c60baf56b6fc79da72e7282e593c7f594c80c94c1d"
+  },
+  "docs/physics/engine-qualification.md": {
+    "bytes": 7243,
+    "sha256": "1a69a1f9b218f8cfc7eb127512a1f049e227d58e47444a4c626c71cfb8ed262f"
+  },
+  "docs/physics/evidence/500300-selected-evaluator.json": {
+    "bytes": 4285,
+    "sha256": "c1b3ec2ad627836659c0b00ddf25cf1f35b09a491e27d8cf275f6b92f311fb47"
+  },
+  "docs/physics/evidence/518fdd-selected-evaluator.json": {
+    "bytes": 9007,
+    "sha256": "d8d4ccc99383af6666a39819dd483a47abac96e1b8b1879a1f5feba38c9554be"
+  },
+  "docs/physics/evidence/57654-rendered-review.json": {
+    "bytes": 2220,
+    "sha256": "da939d3e3525293f9479b7df0b227484aacaea291e9ebcc6f57be89610ada2f2"
+  },
+  "docs/physics/evidence/a93d8aa-qualified-runtime.json": {
+    "bytes": 15798,
+    "sha256": "977ea565e2968db0b4c05eb8bc4ed5185d48e69d24c48c61b95d830df9ebe37a"
+  },
+  "docs/physics/evidence/actors-0be4f57-both-platforms.json": {
+    "bytes": 265756,
+    "sha256": "a4d001edfea57c0af58fc7f29a645a6fc941b8227b80c8663f71fe60c39f7d85"
+  },
+  "docs/physics/evidence/actors-57654da-both-platforms.json": {
+    "bytes": 278373,
+    "sha256": "3447791dd41a7ae610ca5a11e9c9eaeeebce7a355b9189cb595c286d73c3ca0b"
+  },
+  "docs/physics/evidence/actors-612490-both-platforms.json": {
+    "bytes": 72151,
+    "sha256": "8bc3902df83a63bee40456c1f1283e424d0f88fa8a9f7805c3566eea1b8e10ba"
+  },
+  "docs/physics/evidence/actors-a93d8aa-both-platforms.json": {
+    "bytes": 286524,
+    "sha256": "2c2d9f9a584afc44867bf74b82a8bd211e496c71c3943d1fb3083a73d8307109"
+  },
+  "docs/physics/evidence/actors-a93d8aa-process-stall.json": {
+    "bytes": 17496,
+    "sha256": "954a804093faf4b5551e564ae60d5112250989ba5ef0417c8883c4618ad52ffb"
+  },
+  "docs/physics/evidence/actors-beb369-both-platforms.json": {
+    "bytes": 197733,
+    "sha256": "90690364b138abda479b6b6f13242b597c8dc6f2272985882ebcbab8f34c452f"
+  },
+  "docs/physics/evidence/actors-e220-linux472.json": {
+    "bytes": 29265,
+    "sha256": "352c6da1b9aba39b8fa80a790c7b677c05c3f1a438f51015230926fc9b77d829"
+  },
+  "docs/physics/evidence/actors-e220-windows472.json": {
+    "bytes": 29377,
+    "sha256": "25847ab61da6eab552c0870cdf5fc3c06d8fa96bfd790e692a6542bac5865e90"
+  },
+  "docs/physics/evidence/actors-evidence-index-reconstruction-historical.json": {
+    "bytes": 4703,
+    "sha256": "4e540b36a499aff342699b47c00128e4c5fcc3a01becdfcaf6092ed1fdcdba1b"
+  },
+  "docs/physics/evidence/actors-evidence-index.json": {
+    "bytes": 10369,
+    "sha256": "60b20864454e335cc43f9a723bae7d32cce6afd7e22006cc0e9487fb9fec71be"
+  },
+  "docs/physics/evidence/beb3691-rendered-review.json": {
+    "bytes": 3923,
+    "sha256": "3d6c87f779a94a968da60ce064375dc71224f01d3ce3f2681dd1fa15e0c75f9f"
+  },
+  "docs/physics/evidence/collision/recovery-provenance.json": {
+    "bytes": 929,
+    "sha256": "3dd84e1fb4107ae89c1843a71eb516c30bfeac4159633c990274c55474e4679a"
+  },
+  "docs/physics/evidence/domains-a93d8aa-both-platforms.json": {
+    "bytes": 245856,
+    "sha256": "bf8ef2b3d24fc329ad6c449466b3d46bec6bf081ce21cbcdf9552d8d0c84d135"
+  },
+  "docs/physics/evidence/donor-intake-live.json": {
+    "bytes": 6968,
+    "sha256": "d11176c7d2740e8dba3c41a44bd0820bf1fecd512f3f0aea8319060f05a20f15"
+  },
+  "docs/physics/evidence/godot-48-editor-incompatibility.json": {
+    "bytes": 1506,
+    "sha256": "a345aa83f333695c4fab01d9c73c42b27272007694ccef2adc0e6b3f830843ec"
+  },
+  "docs/physics/evidence/native-ccd-controls-9490.json": {
+    "bytes": 346206,
+    "sha256": "9abbec8adc73aedfa01e2be328a848ebeb258f46d170d2aa0486e6ce4f180eb5"
+  },
+  "docs/physics/evidence/native-ccd-hit-gate-24ff.json": {
+    "bytes": 294142,
+    "sha256": "6bccb763f51e40fb294463c59c698ab4ba852506c1d51f2e14cb66dbd95ef09c"
+  },
+  "docs/physics/evidence/native-momentum-c139cd8.json": {
+    "bytes": 482276,
+    "sha256": "d92a805a47613a579289b31a5106e6ad70c75e012aa7a6388d7e652d57754dce"
+  },
+  "docs/physics/evidence/spacecraft/500300-functional.json": {
+    "bytes": 15164,
+    "sha256": "6eef7dc13782d49dc68770269a7f410bb9b80d3c05ae58178c5daec4769eb7fe"
+  },
+  "docs/physics/evidence/spacecraft/518fdd-functional-scaling.json": {
+    "bytes": 50016,
+    "sha256": "c5b49f2f2c963fbb571d85bfb0bde549e5e0151dd2ff12957b99932818314d41"
+  },
+  "docs/physics/integration.md": {
+    "bytes": 8484,
+    "sha256": "c011a1b1b32130383ded908507b5d8d33c6a77ba45ef980dba1fb2c1822390d1"
+  },
+  "docs/physics/mission-report.md": {
+    "bytes": 16853,
+    "sha256": "5e6eb36b2cc38ea3a59fb4737a15bd87e99f96ffd7ec2646e71f580676ae8287"
+  },
+  "docs/physics/nanoserde-notice-recovery.md": {
+    "bytes": 2268,
+    "sha256": "82467e9dda684cbcb47091710fdbd65cfaa89a08d65d28e941fd10e8a24340d2"
+  },
+  "docs/physics/native-admission-boundaries.md": {
+    "bytes": 2495,
+    "sha256": "da38bf8bb0948fdaf0a5558c66dba3cbde449c83a3bc619f033eb858f670bfac"
+  },
+  "docs/physics/native-ccd-experiment-001.md": {
+    "bytes": 21735,
+    "sha256": "93729fc74b384f6098dd18371d0edda6e700b47d6e6276d6921325cb9fc8c4dc"
+  },
+  "docs/physics/native-momentum-probe-001.md": {
+    "bytes": 9529,
+    "sha256": "4d4671aaaffa746bc98f3e4b38f17102db5dc06fe9aa98391731408229f669fe"
+  },
+  "docs/physics/owner-evaluation.md": {
+    "bytes": 8457,
+    "sha256": "6abb1b8fbf47394672bddc0a496b6cfd3564e2e8d91fd3f8300e84a6024fa89f"
+  },
+  "docs/physics/physical-observation-boundary.md": {
+    "bytes": 3214,
+    "sha256": "fdf8a4df1e8283c09e5a22fab2336338518d114a5a52d05c3949bed31f01b2d1"
+  },
+  "docs/physics/pose-publication-boundary.md": {
+    "bytes": 1673,
+    "sha256": "0c3d422b4229f8e2f32d7126573ee130876bdc1b010b433390944175814c65de"
+  },
+  "docs/physics/recovery/capture-precision-and-input-fixtures.md": {
+    "bytes": 3460,
+    "sha256": "2ae977e9474ff59a5de2263dcd661c12cbe37b54549fc2d34400c0d0e91a31b6"
+  },
+  "docs/physics/recovery/combined-source-inventory.json": {
+    "bytes": 12234,
+    "sha256": "744d2ab27170375ae174cddbc65848957acfa2b52ab5c18ae33a67c07c842195"
+  },
+  "docs/physics/recovery/cumulative-reconstruction.json": {
+    "bytes": 749,
+    "sha256": "bb5a58bda202da1995b046a189a8234bad198756c027c7ac4ad045b257632d51"
+  },
+  "docs/physics/recovery/executor-interruption-001.json": {
+    "bytes": 5178,
+    "sha256": "e7b14ce6ea741fc8c4f829dcf7f74a732d0937b79c4f3659570ee49c70caaaf1"
+  },
+  "docs/physics/recovery/native-mass-publication-failure.json": {
+    "bytes": 3325,
+    "sha256": "6b5e777c6ae2925d35addd9f9982a1098674a9a788bbd172aea3e57e3e4ac6c6"
+  },
+  "docs/physics/recovery/native-rapier-source-identity.json": {
+    "bytes": 3031,
+    "sha256": "df216fe4dd16e005f938bd11965c354192cb30d273fe1bb62c069211b58af58d"
+  },
+  "docs/physics/recovery/qualification-revision-002.json": {
+    "bytes": 1070,
+    "sha256": "666967fb96842d054550df019b3af3be1e354fdcc56f512b75363c5bee3c54b7"
+  },
+  "docs/physics/recovery/spacecraft-ccd-contact-review.json": {
+    "bytes": 58902,
+    "sha256": "efe5be8083ac7c6b6a63bb23d6a35323c05b3d6df9eb6f0fa35ee3e0658dfa0b"
+  },
+  "docs/physics/recovery/spacecraft-ccd-contact-review.md": {
+    "bytes": 7082,
+    "sha256": "8f2e6de89e5c22064c493beb713250270119fc27d93d2c74f0d06d72fb180d41"
+  },
+  "docs/physics/recovery/spacecraft-ccd-source-review.md": {
+    "bytes": 4104,
+    "sha256": "2a614337d33eeb5121d74da556e621695974e9dfe1ed435b0f1307cb9634337d"
+  },
+  "docs/physics/recovery/spacecraft-reconstruction.md": {
+    "bytes": 3647,
+    "sha256": "fc5e68bc8508e37750fba3acd0d54e2cc4e2be32a3d4c4820ee882681098f3f6"
+  },
+  "docs/physics/recovery/stage-configuration-v2.md": {
+    "bytes": 2717,
+    "sha256": "e91050c5bf69824c067ac189b628956d6583dc7657e235b0b4cca8eec20f833d"
+  },
+  "docs/physics/recovery/stage-import-metadata-failure.json": {
+    "bytes": 1002,
+    "sha256": "e0ce08c003a88b825f0dd08194dc97a5e15b156ef9c993bda98dce302bd28051"
+  },
+  "docs/physics/shape-transfer-admission.md": {
+    "bytes": 1900,
+    "sha256": "e850803006423c45787a0287f27db8c0ac93e3e10f9e0317f8cd03e8ff383bcd"
+  },
+  "docs/physics/spacecraft-laboratory.md": {
+    "bytes": 7840,
+    "sha256": "1c26fa503b3477d085ea9158380e05ecfd9243ca48aa3dc01f7a1f349370dac7"
+  },
+  "docs/physics/spacecraft.md": {
+    "bytes": 28180,
+    "sha256": "c84bfac67d81189646fc958ea787fc086814d52a450a991056e6d6d6c9bd4806"
+  },
+  "docs/physics/transfer-contract.md": {
+    "bytes": 9694,
+    "sha256": "c3a969886c3eaf5696e828d2fabedbd68763680f9957ad381156f9c4c1d2530d"
+  },
+  "docs/provenance/astromecha-001-overlay.json": {
+    "bytes": 667,
+    "sha256": "eeb3aa95b5740d282c82cf6d28ff64e9fd57c1be053609197525f838b6e24f96"
+  },
+  "docs/provenance/source-import.json": {
+    "bytes": 44519,
+    "sha256": "d455c0782b0304149ec60167cf06760ab5e510cc81276044ffd478f67a8090a6"
+  },
+  "docs/provenance/upstream/.github/workflows/foundation.yml": {
+    "bytes": 559,
+    "sha256": "64d7d03df1abcf65dada60ac1ec8c865d538ad6cb20323530184d2d5ffb93d1d"
+  },
+  "docs/provenance/upstream/.github/workflows/physical-foundation.yml": {
+    "bytes": 4065,
+    "sha256": "e8e9eaa8dff6e85f3a47b6cb831145fee93ce49b3b24e317ca4e96ea0875577e"
+  },
+  "docs/provenance/upstream/AGENTS.md": {
+    "bytes": 2298,
+    "sha256": "b58ddd4f56fa90ad50cbf2be0679ed1fb61fb8b00d7ccfa82b4f8247f80691cd"
+  },
+  "docs/provenance/upstream/CONTRIBUTING.md": {
+    "bytes": 757,
+    "sha256": "0b13c3ac15edb4f15b471ef8f9a85277a1e2ee36d5ed5c97b0df46b8e20e3aeb"
+  },
+  "docs/provenance/upstream/README.md": {
+    "bytes": 2669,
+    "sha256": "55bc69e87bfaf04272ede95fa69881b5fabfcafe58ff1b6b93112979cb01a9aa"
+  },
+  "docs/provenance/upstream/project.godot": {
+    "bytes": 585,
+    "sha256": "172097557243725072b0a1e8dd6ab01150fb3aaf970e85d5efdc8aaeec5696e1"
+  },
+  "docs/provenance/upstream/recovered.gitignore": {
+    "bytes": 371,
+    "sha256": "fee0726de842d0a9d431d4d90385f4b4cec6d97c865a004f903e521392218a9c"
+  },
+  "docs/research/cybersand-donors.md": {
+    "bytes": 2017,
+    "sha256": "b2973ef2a1fe5be8ea3183cfe2310a1ac3708e126237d4c0c027e020f14e6381"
+  },
+  "gameplay/README.md": {
+    "bytes": 170,
+    "sha256": "608cf900aa09492cb9561da51d951a24e8a173a08c3fc335c8317f6590b4ad20"
+  },
+  "gameplay/actors/actor_input.gd": {
+    "bytes": 4028,
+    "sha256": "ac54c1fbf075966902487000e6a1687291ea3e469d9d11a32af194816ae25aa5"
+  },
+  "gameplay/actors/actor_session.gd": {
+    "bytes": 7213,
+    "sha256": "da45e7235e4c5cc07330a6378ee2c77bdad0b67509973a7d655613b9134e6fa1"
+  },
+  "gameplay/actors/astronaut_2d.gd": {
+    "bytes": 29273,
+    "sha256": "386b39b895976b138b20c6da0aa474186cc0c3453fd2c1a205d634d32d5de1c1"
+  },
+  "gameplay/actors/astronaut_3d.gd": {
+    "bytes": 27496,
+    "sha256": "7d2ff2d084239b6586366023fae67eab124a46531b32c7311bbbb805f15dd6cc"
+  },
+  "gameplay/actors/astronaut_motor.gd": {
+    "bytes": 6717,
+    "sha256": "e192ca066f6ea58a828032d86cf9756772ef65b30af459e904b5f5504316e27a"
+  },
+  "gameplay/actors/control_profile.gd": {
+    "bytes": 1604,
+    "sha256": "6e96fb3fb8a6ded93895f9b657396d34eee60799be4e1e467f8884c79f935317"
+  },
+  "gameplay/actors/experimental/mass_publication_2d.gd": {
+    "bytes": 1565,
+    "sha256": "610e7d41c31e8a7d99d73d229129cc59f435ff6f864514f45694ac0ba616c9e0"
+  },
+  "gameplay/actors/experimental/mass_publication_3d.gd": {
+    "bytes": 1598,
+    "sha256": "0777f6c668a8251102bfcde55c3182d0087d3ce9eee1e5dde064cca84e6873b2"
+  },
+  "gameplay/actors/experimental/support_exchange_2d.gd": {
+    "bytes": 31959,
+    "sha256": "f7eec205c6c4f143a2c2a9746ded9582f7d6b8bc8a96bb88479cc0a19ecfa0b3"
+  },
+  "gameplay/actors/experimental/support_exchange_3d.gd": {
+    "bytes": 30151,
+    "sha256": "a96d7dc29c4f49722643929f89d982dc4469afac5ebcc4f6250b98b56f5e9909"
+  },
+  "gameplay/astromecha/flight/handling_profiles.gd": {
+    "bytes": 5089,
+    "sha256": "690646eb13740644fbd1f696e49afcf6a3aa31134a4b250fd50d2c2cfa6e53ca"
+  },
+  "gameplay/astromecha/flight/mecha_body.gd": {
+    "bytes": 12978,
+    "sha256": "afaefdab560062895cdcfb556caa1c5953f7cb9428a9739e58f4279ba564fa1f"
+  },
+  "gameplay/astromecha/flight/thruster_system.gd": {
+    "bytes": 12866,
+    "sha256": "e21f16d36a74dc1aa0f8bf1795cb497adf6efce9be3794351be0b520157205b1"
+  },
+  "gameplay/astromecha/world/asteroid_body.gd": {
+    "bytes": 9877,
+    "sha256": "4b81ade50db3e830d0f2f1005b13f6f178c25992e1945427b4f58da76aeead3a"
+  },
+  "gameplay/astromecha/world/asteroid_field.gd": {
+    "bytes": 23337,
+    "sha256": "9d6b647a92087571a0cbf1ddaed5fb7caa3e15375f642258f744d0d7cc14e865"
+  },
+  "gameplay/astromecha/world/fracture_geometry.gd": {
+    "bytes": 15181,
+    "sha256": "6757dd26c0cfead54133db1a5e2cbf6e91c75fb904322ab1a59f0dbc2bc23ef2"
+  },
+  "gameplay/equipment/physical_tether.gd": {
+    "bytes": 3069,
+    "sha256": "8351d05188503d0faba7dd1c455ac99cff6f79bf883ba236430a911c492c486b"
+  },
+  "gameplay/spacecraft/crew_payload.gd": {
+    "bytes": 9948,
+    "sha256": "6864bbc6fc3636f4bc31ed1a1f09cebf95be79f9bf201fe4612ec54c9122c599"
+  },
+  "gameplay/spacecraft/mechanical_hatch.gd": {
+    "bytes": 7027,
+    "sha256": "b48c274f6bdaebd2ae721f819be5e04ae6c1754bcdd8cafbd2985e3be494914c"
+  },
+  "gameplay/spacecraft/mechanical_links.gd": {
+    "bytes": 15837,
+    "sha256": "392c1e5145c538a58f8d7c4cb7df9091d8db7501f6ba93b1fe321da38e715af3"
+  },
+  "gameplay/spacecraft/spacecraft_body_2d.gd": {
+    "bytes": 18126,
+    "sha256": "7639bd37107b05c0e9cb2bfa06b320ca0b4779b8f4e22c45569667822e481170"
+  },
+  "gameplay/spacecraft/spacecraft_body_3d.gd": {
+    "bytes": 25943,
+    "sha256": "bb55fcecbe0ac4d1b3e07e082ca437c3ba997ba9a035d0bf0d2321390db36ac9"
+  },
+  "gameplay/spacecraft/spacecraft_definition.gd": {
+    "bytes": 7046,
+    "sha256": "2ef32e3530057fb540d142da6df96c6037c285cfb4506871e504de80b47a6e2c"
+  },
+  "gameplay/spacecraft/spacecraft_input.gd": {
+    "bytes": 2586,
+    "sha256": "85b590bc6f99f80f47122384deab4b058d5c5fa8d63be250cc1096866ae49c4c"
+  },
+  "gameplay/spacecraft/spacecraft_model.gd": {
+    "bytes": 14834,
+    "sha256": "8901b7da09517772a12b6cac7abba8977d470541b69c877aa1e1e8661d0489ac"
+  },
+  "gameplay/spacecraft/spacecraft_state_codec.gd": {
+    "bytes": 12061,
+    "sha256": "87f682f27e5ee097e69cee7aad681d3c8268ed81ec8cc3c75650e2dcf75257e4"
+  },
+  "presentation/README.md": {
+    "bytes": 184,
+    "sha256": "a9cb5cdb300fcedc438fffd97e9ec708ab9a86598a3f0a243b5f04c9cd0b2ca1"
+  },
+  "presentation/astromecha/blast_tool.gd": {
+    "bytes": 10037,
+    "sha256": "bb6ee80d8e34f8cbc5e731188772d1de769b2f9d918ccfc3bf5e6d887eec7049"
+  },
+  "presentation/astromecha/flight_audio.gd": {
+    "bytes": 2566,
+    "sha256": "10cc4e529984d01e3d2f883a2b4b203132080ce544f19b0cbe7b89dc2efdae28"
+  },
+  "presentation/astromecha/flight_hud.gd": {
+    "bytes": 24377,
+    "sha256": "c15c23f1c0d9aa5c442da43369f5d666645ef587db96a60325370dd9c0ea2afc"
+  },
+  "presentation/astromecha/mecha_visual.gd": {
+    "bytes": 15570,
+    "sha256": "9065c687af68bbff77873a9104b0ed43e79854fa18449ebeccadc498d5da4943"
+  },
+  "presentation/astromecha/player_rig.gd": {
+    "bytes": 31351,
+    "sha256": "9965487f83eeb4116ee7fa7d6bec16cfa6e0b25c77ea95bd678edcbbcdce244d"
+  },
+  "project.godot": {
+    "bytes": 1209,
+    "sha256": "99e1b3a916f162002e32cf9465325790ec6978bd96e2e0429d71d4c135d400b6"
+  },
+  "scenes/astromecha/asteroid_run.gd": {
+    "bytes": 10210,
+    "sha256": "654500dae70875cbf0d3405fd7e42eefacfc61e655bf7d8b8d335529c7d12233"
+  },
+  "scenes/astromecha/asteroid_run.tscn": {
+    "bytes": 184,
+    "sha256": "ffa26636e1a08b0c4b3cf64ef4123706ee807bf9b6143aac368a00f97c80e6bc"
+  },
+  "scenes/astromecha/performance_capture.gd": {
+    "bytes": 9008,
+    "sha256": "3d5f3b5cc689ad45f0725785bf80d4525ad7956e07abf2a18d4620f9ebe5d660"
+  },
+  "scenes/astromecha/web_observer.gd": {
+    "bytes": 2661,
+    "sha256": "bef72dfea449ac6f1ddc18f5aafe4a44d2d527092571830c3682437ff638b551"
+  },
+  "scenes/foundation/bootstrap.gd": {
+    "bytes": 2080,
+    "sha256": "46fd5e7482c32f2e0c444f7b86559e3cee3d76c536c76f17861681bd25bbb367"
+  },
+  "scenes/foundation/bootstrap.tscn": {
+    "bytes": 303,
+    "sha256": "7b09ad1d352b2fd00a6485af94f3ba7b1f3253f01e2b68a46e43c60f099485aa"
+  },
+  "scenes/laboratories/README.md": {
+    "bytes": 136,
+    "sha256": "f32cecf9d2a6c28edfdf64d8b45ac97676ad0047c403cc8d46c1372c142c8f82"
+  },
+  "scenes/laboratories/physical/actors_lab.gd": {
+    "bytes": 15178,
+    "sha256": "884686ab11d7d03205f3efafd579f26b27ea0ca29fa4b2833ffe24fbfc59487e"
+  },
+  "scenes/laboratories/physical/actors_lab.tscn": {
+    "bytes": 199,
+    "sha256": "ebb0bab65d5079c9972f3ce3eef62e721c13187e606d7dfff0daef8d9fe656e9"
+  },
+  "scenes/laboratories/physical/expedition.gd": {
+    "bytes": 41282,
+    "sha256": "5a70c38f7345c351a08cbad39e8d6d3fa0890d03a110f031c38c94a09659fd71"
+  },
+  "scenes/laboratories/physical/expedition.tscn": {
+    "bytes": 198,
+    "sha256": "7c46b39a605828b51c6c2f993d216c09f1d3a72a0a7890dc6ffe762b4e43b47c"
+  },
+  "scenes/laboratories/physical/input_bridge.gd": {
+    "bytes": 4624,
+    "sha256": "4dd6091edd1adbe004cf76c6ab033eab66799e09da63beb67e79395f93933bad"
+  },
+  "scenes/laboratories/physical/lab_geometry.gd": {
+    "bytes": 10483,
+    "sha256": "e2f7c87385744ad59d4555ae5bbfeb4105f8bae37548337fc374a39cb94be704"
+  },
+  "scenes/laboratories/physical/performance_capture.gd": {
+    "bytes": 9248,
+    "sha256": "43494d9350697170efeb75638ed7f3c2fc1c8e17eb79c54bc3abbc814dc16251"
+  },
+  "scenes/laboratories/physical/spacecraft_lab.gd": {
+    "bytes": 10192,
+    "sha256": "609dca9c1bbf05e389831a47d60073ab3c18f05a43cfe219ed1bb078a498dfb6"
+  },
+  "scenes/laboratories/physical/spacecraft_lab.tscn": {
+    "bytes": 199,
+    "sha256": "5c154c41b301af065e97cb62107ff4086390aaecb62d106fe2584b9f58e3db13"
+  },
+  "schemas/entity.schema.json": {
+    "bytes": 1671,
+    "sha256": "97d232ab596163e9d790e25ce8deaa2f9e209e13009c435ee88eb1b5ded35815"
+  },
+  "schemas/environment.schema.json": {
+    "bytes": 3265,
+    "sha256": "b57266ab8b83e1ae0d21031d854f4a0d70342c118e97ac50fdd2047b1a2cff79"
+  },
+  "schemas/habitat.schema.json": {
+    "bytes": 1983,
+    "sha256": "640f3400cf4b7acab0f05efb20be192238b2f5b94afa3f9f6888b0fcee590ecb"
+  },
+  "simulation/README.md": {
+    "bytes": 133,
+    "sha256": "ea72c8137668c421db792a5a3cc82be68ba4428e68fd1f1947ad8f5487c8f987"
+  },
+  "tests/astromecha/application_probe.gd": {
+    "bytes": 7095,
+    "sha256": "3bfd4808c3839e352a134c0b2812bc88f6e49f0aab8e964cf17329a2625fc184"
+  },
+  "tests/astromecha/application_route.gd": {
+    "bytes": 14316,
+    "sha256": "51b076e4fb434ad437d7b868cd86843984d4a29c8c6de631ce011b9f04a2e2ae"
+  },
+  "tests/astromecha/asteroid_mounted_test.gd": {
+    "bytes": 5610,
+    "sha256": "eb005378bafc62a9beb2fe282e79fc501d43d0d6c28eb0f06fe40244543ce8a6"
+  },
+  "tests/astromecha/asteroid_stress_probe.gd": {
+    "bytes": 7133,
+    "sha256": "e460cb7411373d4ef5fb10a2d303681159e2a6b7e979cb120f3a2e9f34819f04"
+  },
+  "tests/astromecha/asteroid_stress_test.gd": {
+    "bytes": 369,
+    "sha256": "e773a35ff5c72d9b5d4210c11b6503ced27803fc1f015053cc2b629d9ddef361"
+  },
+  "tests/astromecha/asteroid_test.gd": {
+    "bytes": 16999,
+    "sha256": "c5851cec974d14c738fc30cea719836a73378a16a90a839a61f11b8cd890d092"
+  },
+  "tests/astromecha/flight_angular_probe.gd": {
+    "bytes": 3036,
+    "sha256": "2023bca3700db5d8ec4ee1848423c52cb06b02367b2030a434283712d56393b1"
+  },
+  "tests/astromecha/flight_collision_test.gd": {
+    "bytes": 6973,
+    "sha256": "7a2e23702f9a7f699c4078572ef7f94cc399698b84019c8e763fdc61a47c9d39"
+  },
+  "tests/astromecha/flight_test.gd": {
+    "bytes": 21359,
+    "sha256": "7f48ad0cbafc3bb78fef14792486ccfc9eb81c563fa637a791333e6fb1c2e3ef"
+  },
+  "tests/astromecha/presentation_preview.gd": {
+    "bytes": 2599,
+    "sha256": "9b4fe047f10b75b1d8ef0353c643eb3d29ee1e524e379b07e997a3edba41b49e"
+  },
+  "tests/astromecha/presentation_recoil_comparison.gd": {
+    "bytes": 3925,
+    "sha256": "426aa147b42fc6b1e97125872ef2cf727467c140ff62fa7284ea3ef1670e56fa"
+  },
+  "tests/astromecha/presentation_shadow_probe.gd": {
+    "bytes": 2446,
+    "sha256": "5075d5c8bee80e193847e8b8af1f395dda84c5e876e50d1a1efa492e8281f794"
+  },
+  "tests/astromecha/presentation_test.gd": {
+    "bytes": 15384,
+    "sha256": "4a958546c3e94a6880677e70887d2a74c5f76a63d5d71beb10e9dee93c9d382d"
+  },
+  "tests/astromecha/render_preview.gd": {
+    "bytes": 2625,
+    "sha256": "2246e0d6794d041ba9de7c1ffea2a254e7e3e122c5ea285946c46d19a08136f7"
+  },
+  "tests/fixtures/entity.json": {
+    "bytes": 488,
+    "sha256": "7a6fa967d1da7ce40b8504ebbb0fcb0104099638e845b863cfd82665aa1deffa"
+  },
+  "tests/fixtures/environment.json": {
+    "bytes": 453,
+    "sha256": "7678f6d5e3a4caa806ea45e6dd00f0eb39c113f2465dbe6a31560c7336b5a3b7"
+  },
+  "tests/fixtures/habitat.json": {
+    "bytes": 630,
+    "sha256": "7fc5a9336cd15b907a865a774dd5cf1272c5674eb1b2f68a89a373a547c3358b"
+  },
+  "tests/fixtures/layer.svg": {
+    "bytes": 166,
+    "sha256": "b65e23610173621d78885a934c32dad98a8ba64786b5f5b6156b74c451a10cb7"
+  },
+  "tests/foundation/smoke.gd": {
+    "bytes": 1414,
+    "sha256": "db663b01db50ff06ce6618bd6b52c5671ed2e5a1dccfb4e6c9374b815a4c4a51"
+  },
+  "tests/physical/actors_exchange_sweep_driver.gd": {
+    "bytes": 4842,
+    "sha256": "7a5a5a01e4e67047095ffbd9bcb986243b25ba7d13acba27bc2a8ac8d311c282"
+  },
+  "tests/physical/actors_lab_smoke.gd": {
+    "bytes": 4372,
+    "sha256": "e52df9c760136390eee0ecc3bc90522405978ed9af7874d8f737dc18be22b02f"
+  },
+  "tests/physical/actors_pair_force_driver.gd": {
+    "bytes": 1690,
+    "sha256": "d2aa241fcf1c55a123586128f46f520862b15bd8719b2c47f35994379bc3c88f"
+  },
+  "tests/physical/actors_soak.gd": {
+    "bytes": 13827,
+    "sha256": "bba16a13632f7a20f3663090e99c884068e4839013842114563b44b43b831f3f"
+  },
+  "tests/physical/actors_support_exchange_experiment.gd": {
+    "bytes": 43532,
+    "sha256": "de79aac2358c408e167d7ffc03987e218dbde724cabef2aafc7b1abbd2e7f817"
+  },
+  "tests/physical/actors_support_momentum.gd": {
+    "bytes": 3338,
+    "sha256": "b6c51cbb4c01592967848bcb5557296a3f4a77b272fbe6ae10e69548dc2ed43f"
+  },
+  "tests/physical/actors_test.gd": {
+    "bytes": 59715,
+    "sha256": "7789700d28d4ab0e00ee7ff7d42000356687c1f9657165e14ef0bb79056c68ef"
+  },
+  "tests/physical/domains_test.gd": {
+    "bytes": 40903,
+    "sha256": "c57565346f73b2c88ff3f126741e9423701be6b8374d847621ebd83ed22afb62"
+  },
+  "tests/physical/engine_collision_adverse.gd": {
+    "bytes": 19750,
+    "sha256": "2f288823a41f5f28fef7ed9f433c05058b269d6973db42ab1a26d86722a340d1"
+  },
+  "tests/physical/engine_test.gd": {
+    "bytes": 11070,
+    "sha256": "b815139612551c38a02d1f7133cc6ceb9618413cbfc29f555f2f2efb7060a47e"
+  },
+  "tests/physical/expedition_test.gd": {
+    "bytes": 11187,
+    "sha256": "d38eb918d7ac09810c1f886c4e1cca5c6e8762dbadc3baa12ace50c05a9dd92b"
+  },
+  "tests/physical/expedition_variants_test.gd": {
+    "bytes": 18224,
+    "sha256": "46070e295f9884d5248f4aef0eab30f76c763d22b37b206105acbcd3205b3574"
+  },
+  "tests/physical/export_smoke.gd": {
+    "bytes": 1088,
+    "sha256": "cf34c088ad09cbcc1d2e144b123f3e1b9826a3dba7506ae28be5765ca5854b36"
+  },
+  "tests/physical/fixtures/exported-main-472.json": {
+    "bytes": 352,
+    "sha256": "ee0bd7ada1921956f45198eeb0a4c4c137a1e79e4bc7a10a8550a8bd5ba34516"
+  },
+  "tests/physical/fixtures/rapier_logo_square_3d_import.txt": {
+    "bytes": 798,
+    "sha256": "c59966fb066ceb0842fe5802e7da628c81d1d8708cde969da6d59dcd86b5f4e1"
+  },
+  "tests/physical/fixtures/spacecraft_uncached_model.gd": {
+    "bytes": 2173,
+    "sha256": "c54e9bafd9abe54a4b38df7a9a3510c75bc7cbe62a2ba9bc716725d5d8c51422"
+  },
+  "tests/physical/interpolation_test.gd": {
+    "bytes": 7596,
+    "sha256": "e901f68cfae4fffd32c9c3cfe10544518a4318c7a56c8dbec13da88b8897ea56"
+  },
+  "tests/physical/spacecraft_assembly_test.gd": {
+    "bytes": 11869,
+    "sha256": "8f26d2ad761f878fcf893d37aad7351ed3f26b9bd5e3c64e457651a967c6fe19"
+  },
+  "tests/physical/spacecraft_crew_test.gd": {
+    "bytes": 23645,
+    "sha256": "083b8de6b37eb0c4a4441a852445b2edc3a59359fb8c666edcb223ab8d42d6d1"
+  },
+  "tests/physical/spacecraft_hatch_test.gd": {
+    "bytes": 4242,
+    "sha256": "5d9576959986f361fc5ec950a4fc9722b86152557c5663ff0f88556da8d812f0"
+  },
+  "tests/physical/spacecraft_scaling_test.gd": {
+    "bytes": 13763,
+    "sha256": "7a7c1632d0aa70664a4101ddc7728eab364a376b47651dbe9e1611fa1822400e"
+  },
+  "tests/physical/spacecraft_state_test.gd": {
+    "bytes": 18285,
+    "sha256": "aa29afc41073650060ec792be62285a001b7cbf0c25515f42049c2bf59b31385"
+  },
+  "tests/physical/spacecraft_test.gd": {
+    "bytes": 18094,
+    "sha256": "6f890080b9ef5464cd004723afd55ec637db4d34f1abcb81938d17ae4f476cf1"
+  },
+  "tests/physical/test_export_result.py": {
+    "bytes": 1920,
+    "sha256": "5e314175d337cdee66c6b95ccf2a133c87fbc2d96d940ddaed9d2e188e4558dd"
+  },
+  "tests/physical/test_run_logged.py": {
+    "bytes": 1910,
+    "sha256": "ebe880cbfa9cbdd5ee42c1cef3c22e92653ff88ea1db9485445a9988a5cd1deb"
+  },
+  "tests/physical/test_stage_integrity.py": {
+    "bytes": 30482,
+    "sha256": "b35d1cbb690a3762048ef11691d8f22f4cd40078842d245b30ddb43371e3910f"
+  },
+  "tools/astromecha/package_evaluator.py": {
+    "bytes": 17585,
+    "sha256": "d8157c0aaa0c4f85fd886ce16395b8032fa596b879a52d309d168bdd3b950e19"
+  },
+  "tools/astromecha/package_web.py": {
+    "bytes": 8227,
+    "sha256": "a5002ba3b5857ee50363c11173b63d1737bae706b96d9fd1d6c84f377582bd67"
+  },
+  "tools/astromecha/qualify.py": {
+    "bytes": 3583,
+    "sha256": "b96001402e74d8d4534bb8a3c79c313f4f1fc0a0daffbc3f2d780240fec304d9"
+  },
+  "tools/astromecha/render_qualification.py": {
+    "bytes": 6042,
+    "sha256": "03059c6b891ac681096147ff6642c119fcd0d70dd1cb5c53de69901010f1c34f"
+  },
+  "tools/astromecha/runtime.py": {
+    "bytes": 8013,
+    "sha256": "090b9a662b87b9a179ddbf1ac9f722ac8d9f6375a1a9aff1585e06b57586547b"
+  },
+  "tools/astromecha/web/qualify.py": {
+    "bytes": 17431,
+    "sha256": "e3bd06e61fe24c9bc16df09c67b525e9172b48afbb59fb1901ec1405c1f7bdd1"
+  },
+  "tools/astromecha/web/shell.html": {
+    "bytes": 5747,
+    "sha256": "ed0f377d65ff1db1f1dc115d42e6bc0c90d3aed6a876b21f791bf8341e3561a9"
+  },
+  "tools/astromecha/write_notices.gd": {
+    "bytes": 989,
+    "sha256": "43b5ecb4141a12868cb6d99421851ba66b8bdb5b4d0e56e60b813c2a1bf8a2a2"
+  },
+  "tools/physical/audit_licenses.py": {
+    "bytes": 19842,
+    "sha256": "4720ad850e459733b4dae2c328d9e33525913bfc3f39f0288f59b8665ac65675"
+  },
+  "tools/physical/extended_qualification.py": {
+    "bytes": 3183,
+    "sha256": "5d0416ed4075bf28f3100b1c823036708583aa6f073668ee15afbfaffe02a1d1"
+  },
+  "tools/physical/install_dependencies.py": {
+    "bytes": 13717,
+    "sha256": "2d3a7e31d0cf2db5ef1f01263c75097c9d50ef8b3ed0a8e6fe200f7237394919"
+  },
+  "tools/physical/package_evaluator.py": {
+    "bytes": 20086,
+    "sha256": "f8fec9df1a6e77f128972fa64a6e61e4320095ab36cc097db777ffdd3bb3ddb5"
+  },
+  "tools/physical/prepare_export.gd": {
+    "bytes": 1682,
+    "sha256": "5f52071d73bac3c2bd72e65db165fa42291728084f746581c05ffee45469f7e5"
+  },
+  "tools/physical/qualify.py": {
+    "bytes": 7904,
+    "sha256": "b70000956ab45f9e9401cb3d7999926e887c2776f316901e2aa40325013f4c0d"
+  },
+  "tools/physical/render_evidence.py": {
+    "bytes": 2884,
+    "sha256": "8cf1cfa673b3b9301b540dce25d70aeab1595f7e075f604ad5b78ab3a0cf3d05"
+  },
+  "tools/physical/run_lab.py": {
+    "bytes": 9443,
+    "sha256": "5147f779964f0eeca6d1ade6f1ef3bd0a7c982e48a2ced6c50f2768e83328350"
+  },
+  "tools/physical/stage_integrity.py": {
+    "bytes": 21251,
+    "sha256": "a3a2deb45c4cbfbd017bd68619f2ba8d3838d95b5d04001dc1e8b9284146d0eb"
+  },
+  "tools/physical/write_engine_notices.gd": {
+    "bytes": 1112,
+    "sha256": "f7f01668433bb11e08e1622a458cb34af5e04c7bb3ae7b3c19af12d88c837472"
+  },
+  "tools/run_foundation_smoke.py": {
+    "bytes": 3119,
+    "sha256": "131064d078abeba456b03668b795fd6f7064b6711a4fbca624dd2413efade196"
+  },
+  "tools/validate_foundation.py": {
+    "bytes": 5646,
+    "sha256": "3c0c43ddf1bbcceec8843c55103dd4c1ea0239047539ec399f9ba92ff297faa1"
+  }
+}

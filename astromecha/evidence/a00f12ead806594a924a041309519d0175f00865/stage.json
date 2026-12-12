@@ -1,0 +1,18 @@
+{
+  "disposition": "EXPERIMENTAL_DRAFT_HOLD",
+  "file_count": 367,
+  "manifest_sha256": "a664e5a1391b435fe989284d8b65dbf8adf1118d74f1b52851aa52b2b067a37f",
+  "run": 49010184552,
+  "selected": true,
+  "source": {
+    "checkout_rechecked_after_copy": true,
+    "commit": "a00f12ead806594a924a041309519d0175f00865",
+    "content_sha256": "c7bb5ce13404e2533c6d4515fe76d34e0164cc3c989e3abe55616204e7ed6252",
+    "dirty": false,
+    "file_count": 241,
+    "historical_foundation": "bffbec9367ed7c1b5cc8e444d320a2b7406580be",
+    "repository": "https://github.com/techrote/astromecha",
+    "status_porcelain": "",
+    "tree": "daf1df79c5fc4e35c578b319a3876f22b6d2a4e4"
+  }
+}

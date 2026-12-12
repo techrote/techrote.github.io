@@ -1,0 +1,16 @@
+{
+  "checkout_rechecked_after_copy": true,
+  "commit": "a00f12ead806594a924a041309519d0175f00865",
+  "content_sha256": "c7bb5ce13404e2533c6d4515fe76d34e0164cc3c989e3abe55616204e7ed6252",
+  "dirty": false,
+  "disposition": "DRAFT_HOLD",
+  "engine": "4.7.2-stable",
+  "file_count": 241,
+  "historical_foundation": "bffbec9367ed7c1b5cc8e444d320a2b7406580be",
+  "main_scene": "res://scenes/astromecha/asteroid_run.tscn",
+  "owner_acceptance": "NOT_RUN",
+  "rapier": "0.36.1",
+  "repository": "https://github.com/techrote/astromecha",
+  "status_porcelain": "",
+  "tree": "daf1df79c5fc4e35c578b319a3876f22b6d2a4e4"
+}
