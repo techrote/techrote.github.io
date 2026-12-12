@@ -10,9 +10,9 @@ Exact selected source commit, tree, canonical input digest, standalone SHA-256 a
 
 Reproduce it in the canonical checkout with `node xenocean-src/build.mjs`, then verify with `node xenocean-src/build.mjs --check`. Copy only the resulting `xenocean-v6.html` here and update the provenance record. Normal builds need Node only. The file contains its scene assets and needs no backend or network access.
 
-## Checkpoint 6 — intermediate preview only
+## Delivery 005 — cumulative preview, Draft/HOLD
 
-The preview now carries the exact checkpoint 6 HTML from canonical commit `4117b5790dd4fd74564fc6c02a8664a3c1dde0e5`, independently checksum-verified from the [exhibition artifact](https://github.com/techrote/xenocean/actions/runs/48862165304/artifacts/16563264354). Source reproduction and exhibition packaging passed. Both browser jobs failed the authored Colonial Gardens grazing witness; subsequent witnesses did not run. Engineering donor 004-A and final integration are outstanding. Do not promote this preview or interpret it as a completed qualification. The hosted-style and file-origin preview checks must be repeated on the selected final bytes.
+The preview carries exact canonical combined commit `1ffd2d7bb67b4673008c8f4697361860602193ad`, tree `ec5c0dc5a90117519b68c7c9da1ed7756a69d7b7`. The corrected Colonial Gardens geometry and B6 worker body clearance ON default have been integrated with 004-B's independent qualification workflow. The canonical build inputs and standalone are byte-identical to the fully qualified selected engineering donor. All three donor campaigns passed on both source and evidence-only heads; the [donor exhibition artifact](https://github.com/techrote/xenocean/actions/runs/48902170662/artifacts/16583363729) was downloaded and checksum-verified, including all eight native habitat photographs. The [combined Living Worlds campaign](https://github.com/techrote/xenocean/actions/runs/48922365962), [reconciliation](https://github.com/techrote/xenocean/actions/runs/48922365938) and [recovery](https://github.com/techrote/xenocean/actions/runs/48922365943) were triggered; their outcomes must be verified separately. Embedded thumbnails retain their earlier capture provenance. B6 late-haul stalling remains a known limitation. No production deployment or physical GPU acceptance.
 
 ## Product
 
