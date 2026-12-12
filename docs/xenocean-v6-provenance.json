@@ -1,0 +1,32 @@
+{
+  "product": "Xenocean v6 / Living Worlds",
+  "disposition": "Experimental / Draft / HOLD",
+  "sourceRepository": "techrote/xenocean",
+  "sourceCommit": "3b3510115a58f136b0d58f9d64a0c776bf70822e",
+  "sourceTree": "e6ccea54ad5794ec98f691b2bf0152155baba54f",
+  "sourceDigest": "d3fcacc98ed78b29e17310561346d3f2ba68133192210adaf35475fdd8c7dd84",
+  "htmlSha256": "61386b20f939938d21aaab7653df3a0bd5a16b40ace8a2c64253d651b3e425a7",
+  "publicationBase": "88ab97ea37efbcad9959256d2ddd7cdbbe1f4595",
+  "legacySha256": {
+    "xenocean.html": "4f179abdecf0ae4de7d068fd63d79152a40ff6fb84f59a5280deeb6958580e83",
+    "xenocean-v2.html": "4c22f8422b49df484922468141a3e4939862febfbf5410615be21f81f3777cf4",
+    "xenocean-v3.html": "0f0df0c19bed18152eb13796829eb05fd2d06dd6bfa68d5ca5756992f1c28257",
+    "xenocean-v4.html": "05793371c78a89aef88dfd904242d37cc9cc0ba4d276f560ee29c73953b83624",
+    "xenocean-v5.html": "d1f25bfaf64892990d262bfbde19f984b63ef4953210a8cf11b6224c61a019c2"
+  },
+  "recipe": "Copy canonical generated xenocean-v6.html byte-for-byte; never edit its implementation in this repository.",
+  "standaloneGitBlob": "658ac21eb47618ce31701aa3945a8375179b8c41",
+  "qualification": {
+    "status": "005-B / HOLD — targeted local storm and growth regression PASS, hosted CI running",
+    "sourceRun": "https://github.com/techrote/xenocean/actions/runs/48929049829",
+    "reconciliationRun": "https://github.com/techrote/xenocean/actions/runs/48929049814",
+    "recoveryRun": "https://github.com/techrote/xenocean/actions/runs/48929049812",
+    "previousFullyQualifiedCommit": "1ffd2d7bb67b4673008c8f4697361860602193ad",
+    "previousLivingWorlds": "https://github.com/techrote/xenocean/actions/runs/48922365962",
+    "previousReconciliation": "https://github.com/techrote/xenocean/actions/runs/48922365938",
+    "previousRecovery": "https://github.com/techrote/xenocean/actions/runs/48922365943",
+    "previousPublication": "https://github.com/techrote/techrote.github.io/actions/runs/48922456053",
+    "targetedEvidence": "https://github.com/techrote/xenocean/blob/3b3510115a58f136b0d58f9d64a0c776bf70822e/docs/living-004/005-B-PLASMA-GROVE.md",
+    "physicalGpu": "Not qualified"
+  }
+}
