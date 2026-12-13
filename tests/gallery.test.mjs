@@ -68,7 +68,15 @@ try {
   try {
     await page.goto(origin + '/', {waitUntil:'domcontentloaded'});
     const cards = await page.locator('article.card h3').allTextContents();
-    assert.equal(cards.length, 24);
+    assert.equal(cards.length, 27);
+    for (const [name, slug] of [['GlyphPaint','glyphpaint'], ['GlyphPoint','glyphpoint'], ['GlyphPoint Studio','glyphpoint-studio']]) {
+      const card = page.locator('article.card').filter({has:page.getByRole('heading',{name,exact:true})});
+      assert.equal(await card.count(),1,name);
+      for (const [label, href] of [['OPEN',slug+'/'], ['INFO','projects/'+slug+'.html']]) {
+        assert.equal(await card.getByRole('link',{name:label,exact:true}).getAttribute('href'),href);
+        assert.equal((await page.request.get(origin+'/'+href)).status(),200);
+      }
+    }
     assert.equal(cards.filter(t => t === 'ASTROMECHA').length, 1);
     const astromecha = page.locator('#astromecha-evaluator');
     assert.equal(await astromecha.getByRole('link', {name:'PLAY EVALUATOR'}).getAttribute('href'), 'astromecha/evaluation/');
