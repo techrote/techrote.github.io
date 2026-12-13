@@ -37,6 +37,20 @@ def wait_selection(base, commit, timeout=480):
         time.sleep(8)
     raise RuntimeError("Expected source not deployed at selection URL; last observation: " + str(last))
 
+def wait_versioned_manifest(build_url, expected, timeout=480):
+    deadline=time.monotonic()+timeout
+    last=None
+    while time.monotonic()<deadline:
+        try:
+            raw,_=request(build_url+"MANIFEST.json",45)
+            if raw==expected:
+                return
+            last="served manifest differs"
+        except Exception as exc:
+            last=repr(exc)
+        time.sleep(8)
+    raise RuntimeError("Versioned build not deployed with expected manifest: "+str(last))
+
 def browser_probe(browser, url, commit, build_url, out, report):
     context = browser.new_context(viewport={"width":1280,"height":720})
     page = context.new_page()
@@ -189,24 +203,34 @@ def main():
     parser.add_argument("--url",required=True)
     parser.add_argument("--browser",choices=["chromium","firefox"],required=True)
     parser.add_argument("--output",type=Path,required=True)
+    parser.add_argument("--candidate-source", help="Verify an unselected immutable build without changing the public selector")
     args=parser.parse_args()
     require(re.fullmatch(r"https://techrote\.github\.io/(?:pr-preview/pr-[0-9]+/)?astromecha/evaluation/",args.url),"Unexpected Pages URL")
     out=args.output
     out.mkdir(parents=True,exist_ok=True)
     selection=read(args.io/"astromecha/evaluation/selection.json")
-    commit=selection["source"]
-    require(re.fullmatch("[0-9a-f]{40}",commit),"Invalid selected source")
+    commit=args.candidate_source or selection["source"]
+    require(re.fullmatch(r"[0-9a-f]{40}",commit),"Invalid source")
     build_url=urljoin(args.url, "../builds/"+commit+"/")
     local=args.io/"astromecha/builds"/commit
     manifest=read(local/"MANIFEST.json")
+    expected_tree=manifest["source"]["tree"] if args.candidate_source else selection["tree"]
+    if args.candidate_source:
+        pending=read(args.io/".github/astromecha-pending-version.json")
+        require(pending["source"]==commit and pending["tree"]==expected_tree,
+                "Unselected candidate does not match scoped pending request")
+        require(hashlib.sha256((local/"MANIFEST.json").read_bytes()).hexdigest()==pending["manifest_sha256"],
+                "Unselected candidate manifest hash differs")
+        require(selection["source"]==pending["previous_selection"],"Prior public selection was not retained")
     report={"status":"FAIL","url":args.url,"build_url":build_url,"source":commit,
-            "tree":selection["tree"],"browser":args.browser,"renderer":"hosted software rendering","runtime_hashes":{}}
+            "tree":expected_tree,"browser":args.browser,"renderer":"hosted software rendering","runtime_hashes":{},
+            "probe_kind":"UNSELECTED_VERSIONED_LIVE" if args.candidate_source else "SELECTED_LIVE",
+            "expected_public_selection":selection["source"]}
     try:
-        live=wait_selection(args.url,commit)
+        live=wait_selection(args.url,selection["source"])
         require(live==selection,"Live selector differs from checked-out selector")
-        raw,_=request(build_url+"MANIFEST.json")
-        require(raw==(local/"MANIFEST.json").read_bytes(),"Live manifest differs")
-        require(manifest["source"]["commit"]==commit and manifest["source"]["tree"]==selection["tree"],"Manifest identity mismatch")
+        wait_versioned_manifest(build_url,(local/"MANIFEST.json").read_bytes())
+        require(manifest["source"]["commit"]==commit and manifest["source"]["tree"]==expected_tree,"Manifest identity mismatch")
         # All executable runtime files and build metadata must retain exact bytes
         # on the public host. License and evidence files are checked in Git.
         for name in sorted(manifest["files"]):
@@ -224,7 +248,7 @@ def main():
                      if args.browser=="chromium" else p.firefox.launch(headless=False,firefox_user_prefs={"webgl.force-enabled":True}))
             report["version"]=browser.version
             try:
-                browser_probe(browser,args.url,commit,build_url,out,report)
+                browser_probe(browser,build_url if args.candidate_source else args.url,commit,build_url,out,report)
             finally:
                 browser.close()
     except Exception as exc:
