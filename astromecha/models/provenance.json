@@ -1,75 +1,37 @@
 {
   "vellen": {
-    "pinned": "c18ae2c3a236ea751aa0767a579436b62f449ec6",
-    "native": {
-      "path": "art/actors/vellen/2026-12-13T0033Z-bramble-slate-weathering/bramble-panel-study.blend",
-      "mode": "100644",
-      "type": "blob",
-      "sha": "614eda5d893751cebff58765aa9ef8c362d80708",
-      "size": 262293,
-      "url": "https://api.github.com/repos/techrote/astromecha/git/blobs/614eda5d893751cebff58765aa9ef8c362d80708"
-    },
-    "browser": {
-      "path": "art/actors/vellen/2026-12-13T0033Z-bramble-slate-weathering/bramble-one-panel.glb",
-      "mode": "100644",
-      "type": "blob",
-      "sha": "6ce50d9f9c564e2c9fc6289e3f6cc57d67d56cf2",
-      "size": 708904,
-      "url": "https://api.github.com/repos/techrote/astromecha/git/blobs/6ce50d9f9c564e2c9fc6289e3f6cc57d67d56cf2"
-    }
+    "source_commit": "4dba1f239c9deabfa27daaa95d7fb904511f33f7",
+    "native_file": "art/actors/vellen/2026-12-13T0306Z-bramble-trace-blockout/V63-Bramble-Trace-Blockout.blend",
+    "render_input": "same pinned Blender file; native render",
+    "browser_asset": "assets/vellen-current.glb",
+    "browser_pose": "static",
+    "subject": "V-63 Bramble",
+    "browser_asset_sha256": "5ac61f171ae7dc84bb82f78897fd65413bcea7f23e3eb58995b954b0ff8b07b8"
   },
   "asterion": {
-    "pinned": "15b446244f15b60e56eeec188e6c1adab3cbaecc",
-    "native": {
-      "path": "art/actors/asterion/2026-12-12T1739Z-pathfinder-strut-relief/pathfinder-strut-relief.blend",
-      "mode": "100644",
-      "type": "blob",
-      "sha": "bde51f6ebc2d29483fb5c109a1f2acba5626eb9f",
-      "size": 226000,
-      "url": "https://api.github.com/repos/techrote/astromecha/git/blobs/bde51f6ebc2d29483fb5c109a1f2acba5626eb9f"
-    },
-    "browser": {
-      "generatedFrom": "bde51f6ebc2d29483fb5c109a1f2acba5626eb9f",
-      "animation": "static"
-    }
+    "source_commit": "15b446244f15b60e56eeec188e6c1adab3cbaecc",
+    "native_file": "art/actors/asterion/2026-12-12T1739Z-pathfinder-strut-relief/pathfinder-strut-relief.blend",
+    "render_input": "same pinned Blender file; native render",
+    "browser_asset": "assets/asterion.glb",
+    "browser_pose": "static",
+    "subject": "AC-74 Pathfinder"
   },
   "mycelion": {
-    "pinned": "9eb65ba5d08efc0b08ac69a39bf77c814d6e773c",
-    "native": {
-      "path": "art/actors/mycelion/2026-12-13T0048Z-covenant-survey-cassette/covenant-survey-wrist.blend",
-      "mode": "100644",
-      "type": "blob",
-      "sha": "40f43884aed3debea27f71c775d24ae1c3c1ebe0",
-      "size": 251101,
-      "url": "https://api.github.com/repos/techrote/astromecha/git/blobs/40f43884aed3debea27f71c775d24ae1c3c1ebe0"
-    },
-    "browser": {
-      "path": "art/actors/mycelion/2026-12-12T2048Z-covenant-wrist-anchor/covenant-socket.glb",
-      "mode": "100644",
-      "type": "blob",
-      "sha": "d6980a49f53b1d4aeca32dc2403432607fc4b8cf",
-      "size": 709060,
-      "url": "https://api.github.com/repos/techrote/astromecha/git/blobs/d6980a49f53b1d4aeca32dc2403432607fc4b8cf"
-    }
+    "source_commit": "9eb65ba5d08efc0b08ac69a39bf77c814d6e773c",
+    "native_file": "art/actors/mycelion/2026-12-13T0048Z-covenant-survey-cassette/covenant-survey-wrist.blend",
+    "render_input": "same pinned Blender file; native render",
+    "browser_asset": "assets/mycelion-current.glb",
+    "browser_pose": "static",
+    "subject": "MC-9 Covenant",
+    "browser_asset_sha256": "484c02fcff53fb4c459734399679bdbed0911b581cfa79fafa6325f5a11213e2"
   },
   "synthara": {
-    "pinned": "282bb5be1338d888c3856c2be822eb4d3eb3aa99",
-    "native": {
-      "path": "art/actors/synthara/2026-12-12T1259Z-hiveframe-compact-blossom/hiveframe-compact-flower.blend",
-      "mode": "100644",
-      "type": "blob",
-      "sha": "52e699e73c6b914237a1579a9aeaa673766b60aa",
-      "size": 319725,
-      "url": "https://api.github.com/repos/techrote/astromecha/git/blobs/52e699e73c6b914237a1579a9aeaa673766b60aa"
-    },
-    "browser": {
-      "path": "art/actors/synthara/2026-12-12T1659Z-hiveframe-quarter-yaw/hiveframe-quarter-yaw.glb",
-      "mode": "100644",
-      "type": "blob",
-      "sha": "fc1cfbef5fb1b9af4be9aff066f076d6c7b53d4b",
-      "size": 896868,
-      "url": "https://api.github.com/repos/techrote/astromecha/git/blobs/fc1cfbef5fb1b9af4be9aff066f076d6c7b53d4b"
-    }
+    "source_commit": "826607fe017c30a68b449c94252810e509ab54a8",
+    "native_file": "art/actors/synthara/2026-12-13T0259Z-myr9-blank-scene/MYR9-blank-scene.blend",
+    "render_input": "same pinned Blender file; native render",
+    "browser_asset": "assets/synthara-current.glb",
+    "browser_pose": "static",
+    "subject": "MYR-9 Hiveframe",
+    "browser_asset_sha256": "066e914ad6b3c0a6b0a38a6551779e5b3d25ad266be5cc348c43c2b20529ecbc"
   }
 }
-

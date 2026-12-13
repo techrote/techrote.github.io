@@ -5,11 +5,11 @@ trigger?.setAttribute('aria-expanded','false');reset();trigger=button;trigger.se
 title.textContent=button.dataset.name;edition.textContent=button.dataset.edition;dock.hidden=false;status.textContent='Loading 3D preview…';title.focus();dock.scrollIntoView({block:'start'});
 const v=document.createElement('model-viewer');current=v;
 v.setAttribute('alt',button.dataset.name+' interactive three-dimensional model');v.setAttribute('camera-controls','');v.setAttribute('touch-action','pan-y');v.setAttribute('environment-image','neutral');v.setAttribute('shadow-intensity','0');v.setAttribute('camera-orbit','25deg 69deg auto');
-v.poster='assets/'+key+'.webp';
+v.poster=card.dataset.poster;
 v.addEventListener('load',()=>{if(v!==current)return;status.textContent='Model loaded.';for(const clip of v.availableAnimations??[])clips.append(new Option(clip,clip));rig.hidden=clips.length<=1;});
 v.addEventListener('error',()=>{if(v===current)status.textContent='3D preview unavailable. Use the still, GLB download or Blender link below.';});
 stage.append(v);
-try{library??=import('./vendor/model-viewer.min.js');await library;await customElements.whenDefined('model-viewer');if(v===current)v.src='assets/'+key+'.glb';}
+try{library??=import('./vendor/model-viewer.min.js');await library;await customElements.whenDefined('model-viewer');if(v===current)v.src=card.dataset.src;}
 catch{if(v===current)status.textContent='Viewer could not load. The model still and downloads remain available.';}
 }
 for(const b of document.querySelectorAll('.inspect'))b.addEventListener('click',()=>inspect(b));
