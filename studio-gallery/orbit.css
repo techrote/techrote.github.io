@@ -12,3 +12,5 @@
 #orbit-stage model-viewer{width:100%;height:100%;display:block;}
 .orbit-copy{margin:0;padding:.45rem clamp(.7rem,3vw,1.25rem);font-size:.9rem;color:#bacdd0;}
 .orbit-copy strong{color:#f2f8f6}
+#orbit-stage .software-orbit{display:block;width:100%;height:100%;cursor:grab;touch-action:none;outline-offset:-3px}
+#orbit-stage .software-orbit:active{cursor:grabbing}
