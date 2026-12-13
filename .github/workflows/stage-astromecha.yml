@@ -57,6 +57,10 @@ jobs:
             echo '{"method":"exact_source_CI_artifact_transfer"}' > "$dest/collection.json"
           else
             rm -rf "$dest/export" "$dest/chromium" "$dest/firefox"
+            if [[ "$GITHUB_REF" == "refs/heads/platform/astromecha-cumulative-evaluation-001" ]]; then
+              echo "The cumulative evaluator requires the qualified export bytes; artifact transfer failed."
+              exit 1
+            fi
             echo "transferred=false" >> "$GITHUB_OUTPUT"
             echo "Artifact access unavailable; re-export and qualify exact source in a clean checkout."
           fi
