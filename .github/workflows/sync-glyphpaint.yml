@@ -5,6 +5,7 @@ on:
   schedule:
     - cron: '29 4 * * *'
   push:
+    branches: [main]
     paths:
       - '.github/workflows/sync-glyphpaint.yml'
 
@@ -25,14 +26,16 @@ jobs:
           ref: main
           fetch-depth: 0
 
-      - name: Fetch canonical GlyphPaint build
+      - name: Fetch pinned GlyphPaint build
         shell: bash
         run: |
           set -euo pipefail
           mkdir -p glyphpaint
           curl --fail --location --silent --show-error \
-            'https://raw.githubusercontent.com/techrote/GlyphPaint/main/GlyphPaint.html' \
+            'https://raw.githubusercontent.com/techrote/GlyphPaint/983880c7d7a05bf639a49db73f1fa3cdb165d436/GlyphPaint.html' \
             --output glyphpaint/index.html.tmp
+          # Keep this legacy URL independent of Studio and upstream main.
+          echo 'fc075a88b5b0f393e97583141e4c4449bd4055f010487ba1c19ae844de2eea81  glyphpaint/index.html.tmp' | sha256sum --check --strict
           test "$(wc -c < glyphpaint/index.html.tmp)" -gt 60000
           grep -q 'GlyphPaint — HTML/ANSI Character Paint' glyphpaint/index.html.tmp
           grep -q "color1:'#ff7f27',color2:'#ed1c24'" glyphpaint/index.html.tmp

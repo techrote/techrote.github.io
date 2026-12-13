@@ -26,14 +26,16 @@ jobs:
           ref: main
           fetch-depth: 0
 
-      - name: Fetch canonical GlyphPoint build
+      - name: Fetch pinned GlyphPoint build
         shell: bash
         run: |
           set -euo pipefail
           mkdir -p glyphpoint
           curl --fail --location --silent --show-error --retry 3 \
-            'https://raw.githubusercontent.com/techrote/GlyphPoint/main/GlyphPoint-RC.html' \
+            'https://raw.githubusercontent.com/techrote/GlyphPoint/2bde51726e4bdd0b6b6e34b6630db4087bc2f517/GlyphPoint-RC.html' \
             --output glyphpoint/index.html.tmp
+          # Keep this legacy URL independent of Studio and upstream main.
+          echo '75929f38e6c3caeb980d981bb85832019bbf3c508c0e2ff33d6fc33f20cfeed1  glyphpoint/index.html.tmp' | sha256sum --check --strict
           test "$(wc -c < glyphpoint/index.html.tmp)" -gt 500000
           grep -q 'Precision Glyph Grid Editor' glyphpoint/index.html.tmp
           grep -q 'glyphpoint-v3' glyphpoint/index.html.tmp
