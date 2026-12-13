@@ -25,7 +25,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Authenticate requested source and successful Web CI
+      - name: Authenticate requested source and scoped qualification
         id: source
         shell: bash
         env:
@@ -38,7 +38,36 @@ jobs:
           run=$(jq -er '.run | numbers | tostring | select(test("^[0-9]+$"))' "$request")
           mkdir -p "$RUNNER_TEMP/astromecha-collect"
           gh api "repos/techrote/astromecha/actions/runs/$run" > "$RUNNER_TEMP/astromecha-collect/source-run.json" || curl -fsSL "https://api.github.com/repos/techrote/astromecha/actions/runs/$run" > "$RUNNER_TEMP/astromecha-collect/source-run.json"
-          jq -e --arg sha "$sha" '.head_sha == $sha and .status == "completed" and .conclusion == "success" and .name == "ASTROMECHA Web export and actual browser qualification" and .head_repository.full_name == "techrote/astromecha"' "$RUNNER_TEMP/astromecha-collect/source-run.json"
+          jq -e --arg sha "$sha" '.head_sha == $sha and .name == "ASTROMECHA Web export and actual browser qualification" and .head_repository.full_name == "techrote/astromecha"' "$RUNNER_TEMP/astromecha-collect/source-run.json"
+          if [[ $(jq -r '.preview_only // false' "$request") == true ]]; then
+            # This narrowly scoped branch may stage a preview before extended
+            # characterization ends. It cannot change the main Pages selection.
+            test "$sha" = "2b698b85bc4d63eb1a9f31c830ed7fe1a656a4b5"
+            test "$tree" = "2c3c46ae9bf0a44eb023144e88c755d208529244"
+            test "$run" = "49042673238"
+            test "$(jq -er '.native_run' "$request")" = "49042673247"
+            native="$RUNNER_TEMP/astromecha-collect/native-run.json"
+            jobs="$RUNNER_TEMP/astromecha-collect/web-jobs.json"
+            gh api "repos/techrote/astromecha/actions/runs/49042673247" > "$native" || curl -fsSL "https://api.github.com/repos/techrote/astromecha/actions/runs/49042673247" > "$native"
+            jq -e --arg sha "$sha" '.head_sha == $sha and .status == "completed" and .conclusion == "success" and .head_repository.full_name == "techrote/astromecha"' "$native"
+            ready=false
+            for i in $(seq 1 30); do
+              gh api "repos/techrote/astromecha/actions/runs/$run/jobs?per_page=100" > "$jobs" || curl -fsSL "https://api.github.com/repos/techrote/astromecha/actions/runs/$run/jobs?per_page=100" > "$jobs"
+              if jq -e '([.jobs[] | select(.conclusion == "success") | .name]) as $passed | (["export","browser (chromium)","browser (firefox)","integration-canary (chromium)","integration-canary (firefox)"] - $passed | length) == 0' "$jobs"; then
+                ready=true
+                break
+              fi
+              if jq -e 'any(.jobs[]; (.name == "export" or (.name | startswith("browser (")) or (.name | startswith("integration-canary ("))) and .status == "completed" and .conclusion != "success")' "$jobs"; then
+                echo "Required preview gate failed"
+                exit 1
+              fi
+              sleep 20
+            done
+            test "$ready" = true
+            echo "Preview source gates passed; extended gameplay review and actual public admission remain separate."
+          else
+            jq -e '.status == "completed" and .conclusion == "success"' "$RUNNER_TEMP/astromecha-collect/source-run.json"
+          fi
           printf 'commit=%s\ntree=%s\nrun=%s\n' "$sha" "$tree" "$run" >> "$GITHUB_OUTPUT"
       - name: Retrieve exact source-matched qualified payload
         id: transfer
@@ -56,6 +85,10 @@ jobs:
             echo "transferred=true" >> "$GITHUB_OUTPUT"
             echo '{"method":"exact_source_CI_artifact_transfer"}' > "$dest/collection.json"
           else
+            if [[ $(jq -r '.preview_only // false' .github/astromecha-evaluation-request.json) == true ]]; then
+              echo "Exact qualified artifact transfer required for integrated preview"
+              exit 1
+            fi
             rm -rf "$dest/export" "$dest/chromium" "$dest/firefox"
             echo "transferred=false" >> "$GITHUB_OUTPUT"
             echo "Artifact access unavailable; re-export and qualify exact source in a clean checkout."
@@ -125,6 +158,10 @@ jobs:
           tree=$(jq -er '.tree' "$request")
           run=$(jq -er '.run' "$request")
           dest="$RUNNER_TEMP/astromecha-collect"
+          if [[ $(jq -r '.preview_only // false' "$request") == true ]]; then
+            expected=$(jq -er '.manifest_sha256 | select(test("^[0-9a-f]{64}$"))' "$request")
+            echo "$expected  $dest/export/site/MANIFEST.json" | sha256sum -c -
+          fi
           python .github/scripts/stage-astromecha-evaluation.py --io . --site "$dest/export/site" --chromium "$dest/chromium" --firefox "$dest/firefox" --commit "$sha" --tree "$tree" --source-run "$run" --select
           cp "$dest/collection.json" "astromecha/evidence/$sha/collection.json"
           git add -f "astromecha/builds/$sha" "astromecha/evidence/$sha" astromecha/evaluation/index.html astromecha/evaluation/selection.json index.html directory.html

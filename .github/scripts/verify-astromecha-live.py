@@ -46,9 +46,9 @@ def browser_probe(browser, url, commit, build_url, out, report):
     page.on("requestfailed", lambda r: failures.append({"url":r.url,"failure":r.failure}))
     page.on("console", lambda m: console.append({"type":m.type,"text":m.text}))
     report.update(page_errors=errors,responses=responses,request_failures=failures,console=console)
-    def ready():
+    def ready(target=url):
         begin = time.monotonic()
-        page.goto(url, wait_until="domcontentloaded", timeout=90000)
+        page.goto(target, wait_until="domcontentloaded", timeout=90000)
         page.locator("#play").click(timeout=120000)
         page.wait_for_function("window.astromechaState && window.astromechaState.backend === 'RapierPhysicsServer3D'", timeout=180000)
         require(page.url.rstrip("/") in (build_url.rstrip("/"), build_url+"index.html"), "Unexpected runtime location: "+page.url)
@@ -74,7 +74,52 @@ def browser_probe(browser, url, commit, build_url, out, report):
         page.keyboard.press("KeyM")
         page.wait_for_function("window.astromechaState.paused && window.astromechaState.menu", timeout=30000)
         page.screenshot(path=str(out/"public-runtime.png"))
+        # The historical evaluator is retained as a regression reference.
+        # For integrated 003, require the new ordinary menu and controls.
+        if commit == "2b698b85bc4d63eb1a9f31c830ed7fe1a656a4b5":
+            def wait(expression, timeout=30000):
+                page.wait_for_function(expression, timeout=timeout)
+                return page.evaluate("window.astromechaState")
+            menu = wait("Object.keys(astromechaState.menu_controls || {}).length > 0")
+            required = {"alignment_activation", "camera_follow", "camera_omega", "camera_damping",
+                        "camera_max_displacement", "render_profile", "render_scale"}
+            require(required <= set(menu["menu_controls"]), "Missing integrated ordinary console settings")
+            profiles = {o["value"] for o in menu["menu_controls"]["render_profile"]["options"]}
+            require({"standard","fast","laboratory","laboratory-batched"} <= profiles,
+                    "Missing playable rendering profiles")
+            report["integrated_menu"] = menu["menu_controls"]
+            page.keyboard.press("KeyM")
+            wait("!astromechaState.menu && !astromechaState.paused")
+            canvas.click()
+            wait("document.pointerLockElement === document.getElementById('canvas')")
+            wait("astromechaState.armed && astromechaState.mouse_captured")
+            page.keyboard.press("KeyR")
+            locked = wait("astromechaState.camera.lock_requested")
+            generation = locked["spawn_generation"]
+            for key, profile, scale in (("KeyK","fast",.75),("KeyK","laboratory",.5),
+                                        ("KeyL","laboratory",.375),("KeyK","standard",1.0)):
+                page.keyboard.press(key)
+                state = wait(f"astromechaState.render_lab.profile === '{profile}' && Math.abs(astromechaState.render_lab.scale_readback - {scale}) < .000001")
+                require(state["spawn_generation"] == generation and state["camera"]["lock_requested"],
+                        "Render switch reset generation or camera lock")
+                report.setdefault("render_switches",[]).append(state["render_lab"])
+            page.keyboard.press("KeyR")
+            wait("!astromechaState.camera.lock_requested")
+            page.keyboard.down("KeyF")
+            try:
+                report["alignment_active"] = wait("astromechaState.alignment.active")["alignment"]
+            finally:
+                page.keyboard.up("KeyF")
+            wait("!astromechaState.alignment.active")
+            before = page.evaluate("astromechaState.shots")
+            page.mouse.down()
+            try:
+                wait(f"astromechaState.shots > {before}")
+            finally:
+                page.mouse.up()
+            report["integrated_controls_pass"] = True
         report["warm_start_ms"],report["reload_state"] = ready()
+        report["direct_versioned_start_ms"],report["direct_versioned_state"] = ready(build_url)
         require(not errors, "Uncaught browser errors: "+repr(errors))
         require(not [r for r in responses if r["status"] >= 400], "HTTP errors: "+repr([r for r in responses if r["status"]>=400]))
         report["status"]="PASS"

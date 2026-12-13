@@ -1,6 +1,10 @@
 {
-  "commit": "a00f12ead806594a924a041309519d0175f00865",
-  "tree": "daf1df79c5fc4e35c578b319a3876f22b6d2a4e4",
-  "run": 49010184552,
-  "disposition": "EXPERIMENTAL_DRAFT_HOLD"
+  "commit": "2b698b85bc4d63eb1a9f31c830ed7fe1a656a4b5",
+  "tree": "2c3c46ae9bf0a44eb023144e88c755d208529244",
+  "run": 49042673238,
+  "native_run": 49042673247,
+  "preview_only": true,
+  "manifest_sha256": "3875da430357b81508925485167056bb1b05c31f2106ea7a6e7656e7b66ef00d",
+  "disposition": "EXPERIMENTAL_DRAFT_HOLD",
+  "publication_gate": "Separate exact-source core gameplay review and live preview verification before public selection"
 }
