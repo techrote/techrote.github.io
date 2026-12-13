@@ -731,6 +731,13 @@ body.coloured #app.classic .gp-btn:hover,.studio .gp-btn:hover{outline:2px solid
 #studioDock #slotRow button.gp-slot{min-height:0}
 body.coloured #app.classic #selectBtn.active{background:var(--selected);border-color:var(--accent);color:var(--accent)}
 #htmlContents:not([hidden]){display:block;max-width:232px;white-space:normal;color:var(--muted);margin-top:3px;font-size:11px}
+@media(max-width:650px){
+  #studioOptions #hpemOptions{flex:1 1 auto;min-width:0}
+  #studioOptions #hpemOptions button{flex:none;padding-inline:4px}
+  #studioOptions #hpView{flex:1;min-width:0;max-width:96px}
+  #studioOptions #compactTip{width:74px}
+  body[data-mode=hpem] #studioOptions{gap:4px}
+}
 
 </style>
 <!-- Embedded font license:
