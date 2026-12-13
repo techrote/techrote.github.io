@@ -51,7 +51,7 @@ def wait_versioned_manifest(build_url, expected, timeout=480):
         time.sleep(8)
     raise RuntimeError("Versioned build not deployed with expected manifest: "+str(last))
 
-def browser_probe(browser, url, commit, build_url, out, report):
+def browser_probe(browser, url, commit, build_url, out, report, expected_defaults=None):
     context = browser.new_context(viewport={"width":1280,"height":720})
     page = context.new_page()
     errors, responses, failures, console = [], [], [], []
@@ -70,6 +70,15 @@ def browser_probe(browser, url, commit, build_url, out, report):
         state = page.evaluate("window.astromechaState")
         require(state["engine"].startswith("4.7.2") and state["rapier"] == "0.36.1", "Runtime identity differs")
         require(state["scene"] == "res://scenes/astromecha/asteroid_run.tscn" and state["field"]["asteroids"] >= 14, "Ordinary scene did not initialize")
+        if expected_defaults:
+            require(state.get("propulsion_management", {}).get("preset") == expected_defaults["control_preset"],
+                    "Live control preset differs from the explicit delivery contract")
+            require(state.get("mode") == expected_defaults["flight_mode"],
+                    "Live initial flight mode differs from the explicit delivery contract")
+            require(len(state.get("arms", {}).get("arms", [])) == expected_defaults["ordinary_arm_count"],
+                    "Live ordinary arm count differs from the explicit delivery contract")
+            require(not state.get("propulsion_management", {}).get("engaged", True),
+                    "Live main engine did not initialize in standby")
         require(page.evaluate("!crossOriginIsolated"), "Unexpected cross-origin isolation")
         return (time.monotonic()-begin)*1000, state
     def wait_state(expression, timeout=30000):
@@ -261,8 +270,10 @@ def main():
     local=args.io/"astromecha/builds"/commit
     manifest=read(local/"MANIFEST.json")
     expected_tree=manifest["source"]["tree"] if args.candidate_source else selection["tree"]
+    delivery_contract=selection
     if args.candidate_source:
         pending=read(args.io/".github/astromecha-pending-version.json")
+        delivery_contract=pending
         require(pending["source"]==commit and pending["tree"]==expected_tree,
                 "Unselected candidate does not match scoped pending request")
         require(hashlib.sha256((local/"MANIFEST.json").read_bytes()).hexdigest()==pending["manifest_sha256"],
@@ -294,7 +305,8 @@ def main():
                      if args.browser=="chromium" else p.firefox.launch(headless=False,firefox_user_prefs={"webgl.force-enabled":True}))
             report["version"]=browser.version
             try:
-                browser_probe(browser,build_url if args.candidate_source else args.url,commit,build_url,out,report)
+                browser_probe(browser,build_url if args.candidate_source else args.url,commit,build_url,out,report,
+                              delivery_contract.get("expected_defaults"))
             finally:
                 browser.close()
     except Exception as exc:
