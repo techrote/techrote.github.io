@@ -1,0 +1,4157 @@
+{
+  "capture": {
+    "adapter": "WebKit WebGL",
+    "backend": "RapierPhysicsServer3D",
+    "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+    "clock": "wall_inter_frame_microseconds",
+    "context": {},
+    "cross_origin_isolated": false,
+    "density": "standard",
+    "display_server": "web",
+    "duration_s": 2.4866,
+    "engine": {
+      "build": "official",
+      "hash": "ed1daf0bf001b61586d9930840f2f1394092c079",
+      "hex": 263938,
+      "major": 4,
+      "minor": 7,
+      "patch": 2,
+      "status": "stable",
+      "string": "4.7.2-stable (official)",
+      "timestamp": 0
+    },
+    "engine_process_ms": {
+      "count": 16,
+      "max": 91.1,
+      "mean": 89.13125,
+      "p50": 87.6,
+      "p95": 91.1,
+      "p99": 91.1
+    },
+    "excluded_pause_s": 0.0,
+    "files": {
+      "csv": "/userfs/godot/app_userdata/ASTROMECHA/captures/ASTROMECHA-1797120998-01.csv",
+      "json": "/userfs/godot/app_userdata/ASTROMECHA/captures/ASTROMECHA-1797120998-01.json"
+    },
+    "final_field": {
+      "active_bodies": 24,
+      "asteroid_count": 26,
+      "asteroids": 26,
+      "collision_shapes": 514,
+      "density": "standard",
+      "detached_cells": 1,
+      "detached_mass_kg": 668433.375,
+      "fracture_release_j": 319999.786219117,
+      "fragment_count": 1,
+      "fragment_limit": 96,
+      "fragments": 1,
+      "generation_ms": 1151.6,
+      "hit_count": 1,
+      "initial_mass_kg": 646293429.6875,
+      "last_destruction_ms": 11.2,
+      "mass_error_kg": 1.375,
+      "material_cell_limit": 1024,
+      "material_cells": 514,
+      "maximum_destruction_ms": 11.2,
+      "represented_mass_kg": 646293431.0625,
+      "rigid_bodies": 27,
+      "seed": 1701,
+      "sleeping_bodies": 3,
+      "split_angular_relative_error": 1.80018757647057e-06,
+      "split_linear_relative_error": 3.47892597700091e-08
+    },
+    "frame_ms": {
+      "count": 16,
+      "max": 110.7,
+      "mean": 96.525,
+      "p50": 94.1,
+      "p95": 108.1,
+      "p99": 108.1
+    },
+    "os": "Web",
+    "owner_hardware_acceptance": false,
+    "pause_segments": 0,
+    "physics_monitor": "Godot TIME_PHYSICS_PROCESS",
+    "physics_process_ms": {
+      "count": 16,
+      "max": 4.6,
+      "mean": 3.33125,
+      "p50": 4.6,
+      "p95": 4.6,
+      "p99": 4.6
+    },
+    "processor": "",
+    "profile": "industrial",
+    "rapier_version": "0.36.1",
+    "sample_count": 27,
+    "save_status": "SAVED",
+    "schema": 2,
+    "seed": 1701,
+    "settings": {
+      "alignment_activation": "hold",
+      "assist_strength": 1.0,
+      "audio_level": 0.65,
+      "camera_damping": 1.0,
+      "camera_distance": 22.5,
+      "camera_follow": "rigid",
+      "camera_max_displacement": 3.0,
+      "camera_omega": 3.5,
+      "controller_curve": 1.55,
+      "controller_deadzone": 0.14,
+      "controller_invert_y": false,
+      "follow_hull": false,
+      "invert_y": false,
+      "landmark_markers": true,
+      "mouse_sensitivity": 1.0,
+      "orbit_sensitivity": 1.0,
+      "precision_scale": 0.24,
+      "responsive_rotation": true,
+      "rotation_assist": true,
+      "starfield": false,
+      "translation_assist": true,
+      "translation_frame": "camera",
+      "wheel_throttle": false
+    },
+    "source": {
+      "checkout_rechecked_after_copy": true,
+      "commit": "2b698b85bc4d63eb1a9f31c830ed7fe1a656a4b5",
+      "content_sha256": "b430d5acfdcbf2f225b4a9df19769fbb1a437b1ad16495b48e9be06761404bfa",
+      "dirty": false,
+      "disposition": "DRAFT_HOLD",
+      "engine": "4.7.2-stable",
+      "file_count": 341.0,
+      "historical_foundation": "bffbec9367ed7c1b5cc8e444d320a2b7406580be",
+      "main_scene": "res://scenes/astromecha/asteroid_run.tscn",
+      "owner_acceptance": "NOT_RUN",
+      "rapier": "0.36.1",
+      "repository": "https://github.com/techrote/astromecha",
+      "status_porcelain": "",
+      "tree": "2c3c46ae9bf0a44eb023144e88c755d208529244"
+    },
+    "viewport": "(1920.0, 1080.0)",
+    "wall_duration_s": 2.5687,
+    "warmup_excluded_s": 1.0
+  },
+  "report": {
+    "browsers": {
+      "chromium": {
+        "ordinary": true,
+        "shared_smoke": true,
+        "shared_stress": true,
+        "version": "160.0.8195.19"
+      }
+    },
+    "renderer": "hosted software rendering",
+    "schema": 1,
+    "scope": "initial browser gates; native equivalence, dense field comparison and live Pages qualification remain separate",
+    "source": {
+      "checkout_rechecked_after_copy": true,
+      "commit": "2b698b85bc4d63eb1a9f31c830ed7fe1a656a4b5",
+      "content_sha256": "b430d5acfdcbf2f225b4a9df19769fbb1a437b1ad16495b48e9be06761404bfa",
+      "dirty": false,
+      "file_count": 341,
+      "historical_foundation": "bffbec9367ed7c1b5cc8e444d320a2b7406580be",
+      "repository": "https://github.com/techrote/astromecha",
+      "status_porcelain": "",
+      "tree": "2c3c46ae9bf0a44eb023144e88c755d208529244"
+    },
+    "status": "PASS"
+  },
+  "results": {
+    "ordinary": {
+      "checks": [
+        {
+          "case": "actual ordinary main scene / backend / version",
+          "measured": {
+            "aim_cursor": [
+              0,
+              0
+            ],
+            "alignment": {
+              "activation_policy": "hold",
+              "active": false,
+              "aim_revision": 0,
+              "error_rad": 0,
+              "latched": false,
+              "manual_interrupted": false,
+              "release_required": false,
+              "requested_direction": [
+                0,
+                0,
+                -1
+              ],
+              "status": "INACTIVE",
+              "target_retained": false,
+              "target_revision": -1,
+              "target_valid": false,
+              "target_visible": false,
+              "target_world": [
+                0,
+                0,
+                0
+              ]
+            },
+            "angular_speed": 0,
+            "armed": true,
+            "backend": "RapierPhysicsServer3D",
+            "brake": false,
+            "camera": {
+              "acquisition_acceleration": [
+                0,
+                0,
+                0
+              ],
+              "acquisition_angular_velocity": [
+                0,
+                0,
+                0
+              ],
+              "acquisition_duration_s": 0.5,
+              "acquisition_elapsed_s": 0,
+              "acquisition_max_acceleration": 3,
+              "acquisition_max_speed": 2.5,
+              "acquisition_model": "quintic_pose_transition_not_spring",
+              "acquisition_offset": [
+                0,
+                0,
+                0
+              ],
+              "acquisition_overspeed_decelerating": false,
+              "acquisition_pose_tolerance_rad": 2e-05,
+              "acquisition_relative_velocity": [
+                0,
+                0,
+                0
+              ],
+              "actual_position": [
+                0,
+                3,
+                69
+              ],
+              "actual_velocity": [
+                0,
+                0,
+                0
+              ],
+              "angular_acquisition_complete": false,
+              "angular_acquisition_model": "bounded_second_order",
+              "blocked": false,
+              "clearance_failed": false,
+              "clearance_radius_m": 0.55,
+              "craft_teleport_reset": false,
+              "discontinuity_resets": 0,
+              "effective_follow_model": "rigid",
+              "endpoint_recovered": false,
+              "follow_model": "rigid",
+              "hull_relative_orientation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "lock_angle_error_rad": 0,
+              "lock_requested": false,
+              "lock_state": "free",
+              "model_bounds": {
+                "all_corners_in_front": true,
+                "approximate": true,
+                "exhaust_included": false,
+                "kind": "cached_mesh_aabb_with_conservative_tool_sweep",
+                "local_max": [
+                  6.61719036102295,
+                  2.61999988555908,
+                  4.05196094512939
+                ],
+                "local_min": [
+                  -4.03999996185303,
+                  -4.81719064712524,
+                  -4.11719226837158
+                ],
+                "mesh_count": 79,
+                "near_plane_clearance_m": 19.7680400013924,
+                "screen_max": [
+                  1246.66711425781,
+                  878.653076171875
+                ],
+                "screen_min": [
+                  784.980834960938,
+                  551.679260253906
+                ],
+                "silhouette": false,
+                "visible_envelope_fraction": 1,
+                "within_viewport": true
+              },
+              "nominal_position": [
+                0,
+                3,
+                69
+              ],
+              "obstruction_displacement": [
+                0,
+                0,
+                0
+              ],
+              "obstruction_fraction": 1,
+              "obstruction_recovering": false,
+              "obstruction_return_speed_m_s": 6,
+              "orbit_input_active": false,
+              "orbital_orientation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "orientation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "path_blocked": false,
+              "path_contact_normal": [
+                0,
+                0,
+                0
+              ],
+              "path_slide_count": 0,
+              "path_sweep_skip_reason": "",
+              "position_acquisition_active": false,
+              "projected_ship_center": [
+                960,
+                648.022583007812
+              ],
+              "projected_ship_visible": true,
+              "relative_velocity": [
+                0,
+                0,
+                0
+              ],
+              "requested_orientation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "rest_distance": 24,
+              "separation": 24.1867733001709,
+              "spring_displacement": [
+                0,
+                0,
+                0
+              ],
+              "spring_relative_velocity": [
+                0,
+                0,
+                0
+              ],
+              "state_engine_us": 2947700,
+              "state_process_frame": 1,
+              "step_delta_s": 0.132633333333333,
+              "target_velocity": [
+                0,
+                0,
+                0
+              ],
+              "tether_displacement": [
+                0,
+                0,
+                0
+              ]
+            },
+            "camera_distance": 24,
+            "camera_forward": [
+              0,
+              0,
+              -1
+            ],
+            "capture_status": "",
+            "capturing": false,
+            "centered": 0.992277860641479,
+            "density": "standard",
+            "engine": "4.7.2-stable (official)",
+            "field": {
+              "active_bodies": 26,
+              "asteroid_count": 26,
+              "asteroids": 26,
+              "collision_shapes": 514,
+              "density": "standard",
+              "detached_cells": 0,
+              "detached_mass_kg": 0,
+              "fracture_release_j": 0,
+              "fragment_count": 0,
+              "fragment_limit": 96,
+              "fragments": 0,
+              "generation_ms": 1151.6,
+              "hit_count": 0,
+              "initial_mass_kg": 646293429.6875,
+              "last_destruction_ms": 0,
+              "mass_error_kg": 0,
+              "material_cell_limit": 1024,
+              "material_cells": 514,
+              "maximum_destruction_ms": 0,
+              "represented_mass_kg": 646293429.6875,
+              "rigid_bodies": 26,
+              "seed": 1701,
+              "sleeping_bodies": 0,
+              "split_angular_relative_error": 0,
+              "split_linear_relative_error": 0
+            },
+            "follow_hull": false,
+            "fps": 1,
+            "hull_forward": [
+              0,
+              0,
+              -1
+            ],
+            "lab_enabled": false,
+            "lab_totals": {
+              "collision": 0,
+              "input": 0,
+              "physics": 0,
+              "render": 0,
+              "shot": 0
+            },
+            "main_throttle": 0,
+            "menu": false,
+            "menu_controls": {},
+            "mode": "assisted",
+            "mouse_captured": false,
+            "paused": false,
+            "physics_tick": 16,
+            "position": [
+              0,
+              0,
+              45
+            ],
+            "profile": "industrial",
+            "rapier": "0.36.1",
+            "render_engine_us": 2948800,
+            "render_lab": {
+              "adapter": {},
+              "audio_synthesis": true,
+              "batching": {
+                "batches": 0,
+                "placeholder": true,
+                "requested": false,
+                "sources": 0,
+                "triangles": 0
+              },
+              "diagnostic_only": false,
+              "hud_visible": true,
+              "measuring": false,
+              "physics_hz": 60,
+              "profile": "standard",
+              "projection_check": {},
+              "requested_scale": 1,
+              "rim": true,
+              "scale_readback": 1,
+              "scaling_mode": 0,
+              "shadows": true,
+              "telemetry_stride": 1,
+              "vertex_lighting": false,
+              "viewport": [
+                1920,
+                1080
+              ],
+              "world_visible": true
+            },
+            "scene": "res://scenes/astromecha/asteroid_run.tscn",
+            "settings": {
+              "alignment_activation": "hold",
+              "assist_strength": 1,
+              "audio_level": 0.65,
+              "camera_damping": 1,
+              "camera_distance": 24,
+              "camera_follow": "rigid",
+              "camera_max_displacement": 3,
+              "camera_omega": 3.5,
+              "controller_curve": 1.55,
+              "controller_deadzone": 0.14,
+              "controller_invert_y": false,
+              "follow_hull": false,
+              "invert_y": false,
+              "landmark_markers": true,
+              "mouse_sensitivity": 1,
+              "orbit_sensitivity": 1,
+              "precision_scale": 0.24,
+              "render_profile": "standard",
+              "render_scale": 1,
+              "responsive_rotation": true,
+              "rotation_assist": true,
+              "starfield": false,
+              "translation_assist": true,
+              "translation_frame": "camera",
+              "wheel_throttle": false
+            },
+            "settings_observation": {},
+            "shots": 0,
+            "spawn_generation": 1,
+            "speed": 0,
+            "starfield": false,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "viewport": [
+              1920,
+              1080
+            ]
+          },
+          "pass": true
+        },
+        {
+          "case": "non-isolated ordinary static hosting",
+          "measured": null,
+          "pass": true
+        },
+        {
+          "case": "displayed immutable identity",
+          "measured": null,
+          "pass": true
+        },
+        {
+          "case": "curated field and centered comfort defaults",
+          "measured": {
+            "aim_cursor": [
+              0,
+              0
+            ],
+            "alignment": {
+              "activation_policy": "hold",
+              "active": false,
+              "aim_revision": 0,
+              "error_rad": 0,
+              "latched": false,
+              "manual_interrupted": false,
+              "release_required": false,
+              "requested_direction": [
+                0,
+                0,
+                -1
+              ],
+              "status": "INACTIVE",
+              "target_retained": false,
+              "target_revision": -1,
+              "target_valid": false,
+              "target_visible": false,
+              "target_world": [
+                0,
+                0,
+                0
+              ]
+            },
+            "angular_speed": 0,
+            "armed": true,
+            "backend": "RapierPhysicsServer3D",
+            "brake": false,
+            "camera": {
+              "acquisition_acceleration": [
+                0,
+                0,
+                0
+              ],
+              "acquisition_angular_velocity": [
+                0,
+                0,
+                0
+              ],
+              "acquisition_duration_s": 0.5,
+              "acquisition_elapsed_s": 0,
+              "acquisition_max_acceleration": 3,
+              "acquisition_max_speed": 2.5,
+              "acquisition_model": "quintic_pose_transition_not_spring",
+              "acquisition_offset": [
+                0,
+                0,
+                0
+              ],
+              "acquisition_overspeed_decelerating": false,
+              "acquisition_pose_tolerance_rad": 2e-05,
+              "acquisition_relative_velocity": [
+                0,
+                0,
+                0
+              ],
+              "actual_position": [
+                0,
+                3,
+                69
+              ],
+              "actual_velocity": [
+                0,
+                0,
+                0
+              ],
+              "angular_acquisition_complete": false,
+              "angular_acquisition_model": "bounded_second_order",
+              "blocked": false,
+              "clearance_failed": false,
+              "clearance_radius_m": 0.55,
+              "craft_teleport_reset": false,
+              "discontinuity_resets": 0,
+              "effective_follow_model": "rigid",
+              "endpoint_recovered": false,
+              "follow_model": "rigid",
+              "hull_relative_orientation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "lock_angle_error_rad": 0,
+              "lock_requested": false,
+              "lock_state": "free",
+              "model_bounds": {
+                "all_corners_in_front": true,
+                "approximate": true,
+                "exhaust_included": false,
+                "kind": "cached_mesh_aabb_with_conservative_tool_sweep",
+                "local_max": [
+                  6.61719036102295,
+                  2.61999988555908,
+                  4.05196094512939
+                ],
+                "local_min": [
+                  -4.03999996185303,
+                  -4.81719064712524,
+                  -4.11719226837158
+                ],
+                "mesh_count": 79,
+                "near_plane_clearance_m": 19.7680400013924,
+                "screen_max": [
+                  1246.66711425781,
+                  878.653076171875
+                ],
+                "screen_min": [
+                  784.980834960938,
+                  551.679260253906
+                ],
+                "silhouette": false,
+                "visible_envelope_fraction": 1,
+                "within_viewport": true
+              },
+              "nominal_position": [
+                0,
+                3,
+                69
+              ],
+              "obstruction_displacement": [
+                0,
+                0,
+                0
+              ],
+              "obstruction_fraction": 1,
+              "obstruction_recovering": false,
+              "obstruction_return_speed_m_s": 6,
+              "orbit_input_active": false,
+              "orbital_orientation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "orientation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "path_blocked": false,
+              "path_contact_normal": [
+                0,
+                0,
+                0
+              ],
+              "path_slide_count": 0,
+              "path_sweep_skip_reason": "",
+              "position_acquisition_active": false,
+              "projected_ship_center": [
+                960,
+                648.022583007812
+              ],
+              "projected_ship_visible": true,
+              "relative_velocity": [
+                0,
+                0,
+                0
+              ],
+              "requested_orientation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "rest_distance": 24,
+              "separation": 24.1867733001709,
+              "spring_displacement": [
+                0,
+                0,
+                0
+              ],
+              "spring_relative_velocity": [
+                0,
+                0,
+                0
+              ],
+              "state_engine_us": 2947700,
+              "state_process_frame": 1,
+              "step_delta_s": 0.132633333333333,
+              "target_velocity": [
+                0,
+                0,
+                0
+              ],
+              "tether_displacement": [
+                0,
+                0,
+                0
+              ]
+            },
+            "camera_distance": 24,
+            "camera_forward": [
+              0,
+              0,
+              -1
+            ],
+            "capture_status": "",
+            "capturing": false,
+            "centered": 0.992277860641479,
+            "density": "standard",
+            "engine": "4.7.2-stable (official)",
+            "field": {
+              "active_bodies": 26,
+              "asteroid_count": 26,
+              "asteroids": 26,
+              "collision_shapes": 514,
+              "density": "standard",
+              "detached_cells": 0,
+              "detached_mass_kg": 0,
+              "fracture_release_j": 0,
+              "fragment_count": 0,
+              "fragment_limit": 96,
+              "fragments": 0,
+              "generation_ms": 1151.6,
+              "hit_count": 0,
+              "initial_mass_kg": 646293429.6875,
+              "last_destruction_ms": 0,
+              "mass_error_kg": 0,
+              "material_cell_limit": 1024,
+              "material_cells": 514,
+              "maximum_destruction_ms": 0,
+              "represented_mass_kg": 646293429.6875,
+              "rigid_bodies": 26,
+              "seed": 1701,
+              "sleeping_bodies": 0,
+              "split_angular_relative_error": 0,
+              "split_linear_relative_error": 0
+            },
+            "follow_hull": false,
+            "fps": 1,
+            "hull_forward": [
+              0,
+              0,
+              -1
+            ],
+            "lab_enabled": false,
+            "lab_totals": {
+              "collision": 0,
+              "input": 0,
+              "physics": 0,
+              "render": 0,
+              "shot": 0
+            },
+            "main_throttle": 0,
+            "menu": false,
+            "menu_controls": {},
+            "mode": "assisted",
+            "mouse_captured": false,
+            "paused": false,
+            "physics_tick": 16,
+            "position": [
+              0,
+              0,
+              45
+            ],
+            "profile": "industrial",
+            "rapier": "0.36.1",
+            "render_engine_us": 2948800,
+            "render_lab": {
+              "adapter": {},
+              "audio_synthesis": true,
+              "batching": {
+                "batches": 0,
+                "placeholder": true,
+                "requested": false,
+                "sources": 0,
+                "triangles": 0
+              },
+              "diagnostic_only": false,
+              "hud_visible": true,
+              "measuring": false,
+              "physics_hz": 60,
+              "profile": "standard",
+              "projection_check": {},
+              "requested_scale": 1,
+              "rim": true,
+              "scale_readback": 1,
+              "scaling_mode": 0,
+              "shadows": true,
+              "telemetry_stride": 1,
+              "vertex_lighting": false,
+              "viewport": [
+                1920,
+                1080
+              ],
+              "world_visible": true
+            },
+            "scene": "res://scenes/astromecha/asteroid_run.tscn",
+            "settings": {
+              "alignment_activation": "hold",
+              "assist_strength": 1,
+              "audio_level": 0.65,
+              "camera_damping": 1,
+              "camera_distance": 24,
+              "camera_follow": "rigid",
+              "camera_max_displacement": 3,
+              "camera_omega": 3.5,
+              "controller_curve": 1.55,
+              "controller_deadzone": 0.14,
+              "controller_invert_y": false,
+              "follow_hull": false,
+              "invert_y": false,
+              "landmark_markers": true,
+              "mouse_sensitivity": 1,
+              "orbit_sensitivity": 1,
+              "precision_scale": 0.24,
+              "render_profile": "standard",
+              "render_scale": 1,
+              "responsive_rotation": true,
+              "rotation_assist": true,
+              "starfield": false,
+              "translation_assist": true,
+              "translation_frame": "camera",
+              "wheel_throttle": false
+            },
+            "settings_observation": {},
+            "shots": 0,
+            "spawn_generation": 1,
+            "speed": 0,
+            "starfield": false,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "viewport": [
+              1920,
+              1080
+            ]
+          },
+          "pass": true
+        },
+        {
+          "case": "browser pointer capture",
+          "measured": null,
+          "pass": true
+        },
+        {
+          "case": "physical W propulsion",
+          "measured": {
+            "aim_cursor": [
+              0,
+              0
+            ],
+            "alignment": {
+              "activation_policy": "hold",
+              "active": false,
+              "aim_revision": 0,
+              "error_rad": 0,
+              "latched": false,
+              "manual_interrupted": false,
+              "release_required": false,
+              "requested_direction": [
+                0,
+                0,
+                -1
+              ],
+              "status": "INACTIVE",
+              "target_retained": false,
+              "target_revision": -1,
+              "target_valid": false,
+              "target_visible": false,
+              "target_world": [
+                0,
+                0,
+                0
+              ]
+            },
+            "angular_speed": 0,
+            "armed": true,
+            "backend": "RapierPhysicsServer3D",
+            "brake": false,
+            "camera": {
+              "acquisition_acceleration": [
+                0,
+                0,
+                0
+              ],
+              "acquisition_angular_velocity": [
+                0,
+                0,
+                0
+              ],
+              "acquisition_duration_s": 0.5,
+              "acquisition_elapsed_s": 0,
+              "acquisition_max_acceleration": 3,
+              "acquisition_max_speed": 2.5,
+              "acquisition_model": "quintic_pose_transition_not_spring",
+              "acquisition_offset": [
+                0,
+                0,
+                0
+              ],
+              "acquisition_overspeed_decelerating": false,
+              "acquisition_pose_tolerance_rad": 2e-05,
+              "acquisition_relative_velocity": [
+                0,
+                0,
+                0
+              ],
+              "actual_position": [
+                0,
+                3,
+                68.7547302246094
+              ],
+              "actual_velocity": [
+                0,
+                0,
+                -0.98058420419693
+              ],
+              "angular_acquisition_complete": false,
+              "angular_acquisition_model": "bounded_second_order",
+              "blocked": false,
+              "clearance_failed": false,
+              "clearance_radius_m": 0.55,
+              "craft_teleport_reset": false,
+              "discontinuity_resets": 0,
+              "effective_follow_model": "rigid",
+              "endpoint_recovered": false,
+              "follow_model": "rigid",
+              "hull_relative_orientation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "lock_angle_error_rad": 0,
+              "lock_requested": false,
+              "lock_state": "free",
+              "model_bounds": {
+                "all_corners_in_front": true,
+                "approximate": true,
+                "exhaust_included": false,
+                "kind": "cached_mesh_aabb_with_conservative_tool_sweep",
+                "local_max": [
+                  6.61719036102295,
+                  2.61999988555908,
+                  4.05196094512939
+                ],
+                "local_min": [
+                  -4.03999996185303,
+                  -4.81719064712524,
+                  -4.11719226837158
+                ],
+                "mesh_count": 79,
+                "near_plane_clearance_m": 19.7680361866951,
+                "screen_max": [
+                  1246.66723632812,
+                  878.653137207031
+                ],
+                "screen_min": [
+                  784.980773925781,
+                  551.679260253906
+                ],
+                "silhouette": false,
+                "visible_envelope_fraction": 1,
+                "within_viewport": true
+              },
+              "nominal_position": [
+                0,
+                3,
+                68.7547302246094
+              ],
+              "obstruction_displacement": [
+                0,
+                0,
+                0
+              ],
+              "obstruction_fraction": 1,
+              "obstruction_recovering": false,
+              "obstruction_return_speed_m_s": 6,
+              "orbit_input_active": false,
+              "orbital_orientation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "orientation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "path_blocked": false,
+              "path_contact_normal": [
+                0,
+                0,
+                0
+              ],
+              "path_slide_count": 0,
+              "path_sweep_skip_reason": "",
+              "position_acquisition_active": false,
+              "projected_ship_center": [
+                960,
+                648.022583007812
+              ],
+              "projected_ship_visible": true,
+              "relative_velocity": [
+                0,
+                0,
+                0.142029702663422
+              ],
+              "requested_orientation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "rest_distance": 24,
+              "separation": 24.1867694854736,
+              "spring_displacement": [
+                0,
+                0,
+                0
+              ],
+              "spring_relative_velocity": [
+                0,
+                0,
+                0
+              ],
+              "state_engine_us": 6305400,
+              "state_process_frame": 33,
+              "step_delta_s": 0.0903,
+              "target_velocity": [
+                0,
+                0,
+                -1.12261390686035
+              ],
+              "tether_displacement": [
+                0,
+                0,
+                0
+              ]
+            },
+            "camera_distance": 24,
+            "camera_forward": [
+              0,
+              0,
+              -1
+            ],
+            "capture_status": "",
+            "capturing": false,
+            "centered": 0.992285907268524,
+            "density": "standard",
+            "engine": "4.7.2-stable (official)",
+            "field": {
+              "active_bodies": 23,
+              "asteroid_count": 26,
+              "asteroids": 26,
+              "collision_shapes": 514,
+              "density": "standard",
+              "detached_cells": 0,
+              "detached_mass_kg": 0,
+              "fracture_release_j": 0,
+              "fragment_count": 0,
+              "fragment_limit": 96,
+              "fragments": 0,
+              "generation_ms": 1151.6,
+              "hit_count": 0,
+              "initial_mass_kg": 646293429.6875,
+              "last_destruction_ms": 0,
+              "mass_error_kg": 0,
+              "material_cell_limit": 1024,
+              "material_cells": 514,
+              "maximum_destruction_ms": 0,
+              "represented_mass_kg": 646293429.6875,
+              "rigid_bodies": 26,
+              "seed": 1701,
+              "sleeping_bodies": 3,
+              "split_angular_relative_error": 0,
+              "split_linear_relative_error": 0
+            },
+            "follow_hull": false,
+            "fps": 10,
+            "hull_forward": [
+              0,
+              0,
+              -1
+            ],
+            "lab_enabled": false,
+            "lab_totals": {
+              "collision": 0,
+              "input": 0,
+              "physics": 0,
+              "render": 0,
+              "shot": 0
+            },
+            "main_throttle": 1,
+            "menu": false,
+            "menu_controls": {},
+            "mode": "manual",
+            "mouse_captured": true,
+            "paused": false,
+            "physics_tick": 195,
+            "position": [
+              0,
+              0,
+              44.7420501708984
+            ],
+            "profile": "industrial",
+            "rapier": "0.36.1",
+            "render_engine_us": 6306500,
+            "render_lab": {
+              "adapter": {},
+              "audio_synthesis": true,
+              "batching": {
+                "batches": 0,
+                "placeholder": true,
+                "requested": false,
+                "sources": 0,
+                "triangles": 0
+              },
+              "diagnostic_only": false,
+              "hud_visible": true,
+              "measuring": false,
+              "physics_hz": 60,
+              "profile": "standard",
+              "projection_check": {},
+              "requested_scale": 1,
+              "rim": true,
+              "scale_readback": 1,
+              "scaling_mode": 0,
+              "shadows": true,
+              "telemetry_stride": 1,
+              "vertex_lighting": false,
+              "viewport": [
+                1920,
+                1080
+              ],
+              "world_visible": true
+            },
+            "scene": "res://scenes/astromecha/asteroid_run.tscn",
+            "settings": {
+              "alignment_activation": "hold",
+              "assist_strength": 1,
+              "audio_level": 0.65,
+              "camera_damping": 1,
+              "camera_distance": 24,
+              "camera_follow": "rigid",
+              "camera_max_displacement": 3,
+              "camera_omega": 3.5,
+              "controller_curve": 1.55,
+              "controller_deadzone": 0.14,
+              "controller_invert_y": false,
+              "follow_hull": false,
+              "invert_y": false,
+              "landmark_markers": true,
+              "mouse_sensitivity": 1,
+              "orbit_sensitivity": 1,
+              "precision_scale": 0.24,
+              "render_profile": "standard",
+              "render_scale": 1,
+              "responsive_rotation": true,
+              "rotation_assist": true,
+              "starfield": false,
+              "translation_assist": true,
+              "translation_frame": "camera",
+              "wheel_throttle": false
+            },
+            "settings_observation": {},
+            "shots": 0,
+            "spawn_generation": 1,
+            "speed": 1.12261390686035,
+            "starfield": false,
+            "velocity": [
+              0,
+              0,
+              -1.12261390686035
+            ],
+            "viewport": [
+              1920,
+              1080
+            ]
+          },
+          "pass": true
+        },
+        {
+          "case": "manual unpowered inertia",
+          "measured": {
+            "after": 2.3829026222229,
+            "before": 2.38289308547974
+          },
+          "pass": true
+        },
+        {
+          "case": "physical finite braking",
+          "measured": 0.137507125735283,
+          "pass": true
+        },
+        {
+          "case": "assisted mode accessible",
+          "measured": null,
+          "pass": true
+        },
+        {
+          "case": "actual browser LMB fires mounted tool",
+          "measured": {
+            "aim_cursor": [
+              0,
+              0
+            ],
+            "alignment": {
+              "activation_policy": "hold",
+              "active": false,
+              "aim_revision": 0,
+              "error_rad": 0,
+              "latched": false,
+              "manual_interrupted": false,
+              "release_required": false,
+              "requested_direction": [
+                0,
+                0,
+                -1
+              ],
+              "status": "INACTIVE",
+              "target_retained": false,
+              "target_revision": -1,
+              "target_valid": false,
+              "target_visible": false,
+              "target_world": [
+                0,
+                0,
+                0
+              ]
+            },
+            "angular_speed": 0.0286308638751507,
+            "armed": true,
+            "backend": "RapierPhysicsServer3D",
+            "brake": false,
+            "camera": {
+              "acquisition_acceleration": [
+                0,
+                0,
+                0
+              ],
+              "acquisition_angular_velocity": [
+                0,
+                0,
+                0
+              ],
+              "acquisition_duration_s": 0.5,
+              "acquisition_elapsed_s": 0,
+              "acquisition_max_acceleration": 3,
+              "acquisition_max_speed": 2.5,
+              "acquisition_model": "quintic_pose_transition_not_spring",
+              "acquisition_offset": [
+                0,
+                0,
+                0
+              ],
+              "acquisition_overspeed_decelerating": false,
+              "acquisition_pose_tolerance_rad": 2e-05,
+              "acquisition_relative_velocity": [
+                0,
+                0,
+                0
+              ],
+              "actual_position": [
+                0.00190227513667196,
+                3.00039982795715,
+                56.0214233398438
+              ],
+              "actual_velocity": [
+                0.00190389854833484,
+                -0.00224899989552796,
+                -0.00275287427939475
+              ],
+              "angular_acquisition_complete": false,
+              "angular_acquisition_model": "bounded_second_order",
+              "blocked": false,
+              "clearance_failed": false,
+              "clearance_radius_m": 0.55,
+              "craft_teleport_reset": false,
+              "discontinuity_resets": 0,
+              "effective_follow_model": "rigid",
+              "endpoint_recovered": false,
+              "follow_model": "rigid",
+              "hull_relative_orientation": [
+                0.00338943465612829,
+                0.00684106536209583,
+                3.8236117688939e-05,
+                0.999970853328705
+              ],
+              "lock_angle_error_rad": 0.0152697137632387,
+              "lock_requested": false,
+              "lock_state": "free",
+              "model_bounds": {
+                "all_corners_in_front": true,
+                "approximate": true,
+                "exhaust_included": false,
+                "kind": "cached_mesh_aabb_with_conservative_tool_sweep",
+                "local_max": [
+                  6.61719036102295,
+                  2.61999988555908,
+                  4.05196094512939
+                ],
+                "local_min": [
+                  -4.03999996185303,
+                  -4.81719064712524,
+                  -4.11719226837158
+                ],
+                "mesh_count": 79,
+                "near_plane_clearance_m": 19.645332634449,
+                "screen_max": [
+                  1245.97143554688,
+                  879.555297851562
+                ],
+                "screen_min": [
+                  782.775695800781,
+                  552.503112792969
+                ],
+                "silhouette": false,
+                "visible_envelope_fraction": 1,
+                "within_viewport": true
+              },
+              "nominal_position": [
+                0.00190227513667196,
+                3.00039982795715,
+                56.0214233398438
+              ],
+              "obstruction_displacement": [
+                0,
+                0,
+                0
+              ],
+              "obstruction_fraction": 1,
+              "obstruction_recovering": false,
+              "obstruction_return_speed_m_s": 6,
+              "orbit_input_active": false,
+              "orbital_orientation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "orientation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "path_blocked": false,
+              "path_contact_normal": [
+                0,
+                0,
+                0
+              ],
+              "path_slide_count": 0,
+              "path_sweep_skip_reason": "",
+              "position_acquisition_active": false,
+              "projected_ship_center": [
+                960,
+                648.022583007812
+              ],
+              "projected_ship_visible": true,
+              "relative_velocity": [
+                4.42331656813622e-05,
+                -6.38801138848066e-05,
+                0.000214025843888521
+              ],
+              "requested_orientation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "rest_distance": 24,
+              "separation": 24.1867733001709,
+              "spring_displacement": [
+                0,
+                0,
+                0
+              ],
+              "spring_relative_velocity": [
+                0,
+                0,
+                0
+              ],
+              "state_engine_us": 14919100,
+              "state_process_frame": 112,
+              "step_delta_s": 0.1164,
+              "target_velocity": [
+                0.00185966538265347,
+                -0.00218511978164315,
+                -0.00296690012328327
+              ],
+              "tether_displacement": [
+                0,
+                0,
+                0
+              ]
+            },
+            "camera_distance": 24,
+            "camera_forward": [
+              0,
+              0,
+              -1
+            ],
+            "capture_status": "",
+            "capturing": false,
+            "centered": 0.99227774143219,
+            "density": "standard",
+            "engine": "4.7.2-stable (official)",
+            "field": {
+              "active_bodies": 24,
+              "asteroid_count": 26,
+              "asteroids": 26,
+              "collision_shapes": 514,
+              "density": "standard",
+              "detached_cells": 1,
+              "detached_mass_kg": 668433.375,
+              "fracture_release_j": 319999.786219117,
+              "fragment_count": 1,
+              "fragment_limit": 96,
+              "fragments": 1,
+              "generation_ms": 1151.6,
+              "hit_count": 1,
+              "initial_mass_kg": 646293429.6875,
+              "last_destruction_ms": 11.2,
+              "mass_error_kg": 1.375,
+              "material_cell_limit": 1024,
+              "material_cells": 514,
+              "maximum_destruction_ms": 11.2,
+              "represented_mass_kg": 646293431.0625,
+              "rigid_bodies": 27,
+              "seed": 1701,
+              "sleeping_bodies": 3,
+              "split_angular_relative_error": 1.80018757647057e-06,
+              "split_linear_relative_error": 3.47892597700091e-08
+            },
+            "follow_hull": false,
+            "fps": 9,
+            "hull_forward": [
+              0.0141053916886449,
+              -0.00698510278016329,
+              -0.999873757362366
+            ],
+            "lab_enabled": false,
+            "lab_totals": {
+              "collision": 0,
+              "input": 0,
+              "physics": 0,
+              "render": 0,
+              "shot": 0
+            },
+            "main_throttle": 0,
+            "menu": false,
+            "menu_controls": {},
+            "mode": "assisted",
+            "mouse_captured": true,
+            "paused": false,
+            "physics_tick": 712,
+            "position": [
+              0.00193289760500193,
+              0.000363911385647953,
+              32.0213775634766
+            ],
+            "profile": "industrial",
+            "rapier": "0.36.1",
+            "render_engine_us": 14919600,
+            "render_lab": {
+              "adapter": {},
+              "audio_synthesis": true,
+              "batching": {
+                "batches": 0,
+                "placeholder": true,
+                "requested": false,
+                "sources": 0,
+                "triangles": 0
+              },
+              "diagnostic_only": false,
+              "hud_visible": true,
+              "measuring": false,
+              "physics_hz": 60,
+              "profile": "standard",
+              "projection_check": {},
+              "requested_scale": 1,
+              "rim": true,
+              "scale_readback": 1,
+              "scaling_mode": 0,
+              "shadows": true,
+              "telemetry_stride": 1,
+              "vertex_lighting": false,
+              "viewport": [
+                1920,
+                1080
+              ],
+              "world_visible": true
+            },
+            "scene": "res://scenes/astromecha/asteroid_run.tscn",
+            "settings": {
+              "alignment_activation": "hold",
+              "assist_strength": 1,
+              "audio_level": 0.65,
+              "camera_damping": 1,
+              "camera_distance": 24,
+              "camera_follow": "rigid",
+              "camera_max_displacement": 3,
+              "camera_omega": 3.5,
+              "controller_curve": 1.55,
+              "controller_deadzone": 0.14,
+              "controller_invert_y": false,
+              "follow_hull": false,
+              "invert_y": false,
+              "landmark_markers": true,
+              "mouse_sensitivity": 1,
+              "orbit_sensitivity": 1,
+              "precision_scale": 0.24,
+              "render_profile": "standard",
+              "render_scale": 1,
+              "responsive_rotation": true,
+              "rotation_assist": true,
+              "starfield": false,
+              "translation_assist": true,
+              "translation_frame": "camera",
+              "wheel_throttle": false
+            },
+            "settings_observation": {},
+            "shots": 1,
+            "spawn_generation": 1,
+            "speed": 0.00412742048501968,
+            "starfield": false,
+            "velocity": [
+              0.00185966538265347,
+              -0.00218511978164315,
+              -0.00296690012328327
+            ],
+            "viewport": [
+              1920,
+              1080
+            ]
+          },
+          "pass": true
+        },
+        {
+          "case": "mouse wheel changes camera zoom",
+          "measured": 22.5,
+          "pass": true
+        },
+        {
+          "case": "relative mouse moves independent aim cursor",
+          "measured": {
+            "after": [
+              0.0468749925494194,
+              -0.0277777761220932
+            ],
+            "before": [
+              0,
+              0
+            ]
+          },
+          "pass": true
+        },
+        {
+          "case": "mouse aim preserves independent camera orientation",
+          "measured": {
+            "after": [
+              0,
+              0,
+              -1
+            ],
+            "before": [
+              0,
+              0,
+              -1
+            ]
+          },
+          "pass": true
+        },
+        {
+          "case": "explicit hull rotation uses physical actuators",
+          "measured": 0.0738976895809174,
+          "pass": true
+        },
+        {
+          "case": "settings pause",
+          "measured": null,
+          "pass": true
+        },
+        {
+          "case": "settings resume and rearm",
+          "measured": null,
+          "pass": true
+        },
+        {
+          "case": "downloaded JSON and CSV capture custody",
+          "measured": {
+            "adapter": "WebKit WebGL",
+            "backend": "RapierPhysicsServer3D",
+            "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+            "clock": "wall_inter_frame_microseconds",
+            "context": {},
+            "cross_origin_isolated": false,
+            "density": "standard",
+            "display_server": "web",
+            "duration_s": 2.4866,
+            "engine": {
+              "build": "official",
+              "hash": "ed1daf0bf001b61586d9930840f2f1394092c079",
+              "hex": 263938,
+              "major": 4,
+              "minor": 7,
+              "patch": 2,
+              "status": "stable",
+              "string": "4.7.2-stable (official)",
+              "timestamp": 0
+            },
+            "engine_process_ms": {
+              "count": 16,
+              "max": 91.1,
+              "mean": 89.13125,
+              "p50": 87.6,
+              "p95": 91.1,
+              "p99": 91.1
+            },
+            "excluded_pause_s": 0.0,
+            "files": {
+              "csv": "/userfs/godot/app_userdata/ASTROMECHA/captures/ASTROMECHA-1797120998-01.csv",
+              "json": "/userfs/godot/app_userdata/ASTROMECHA/captures/ASTROMECHA-1797120998-01.json"
+            },
+            "final_field": {
+              "active_bodies": 24,
+              "asteroid_count": 26,
+              "asteroids": 26,
+              "collision_shapes": 514,
+              "density": "standard",
+              "detached_cells": 1,
+              "detached_mass_kg": 668433.375,
+              "fracture_release_j": 319999.786219117,
+              "fragment_count": 1,
+              "fragment_limit": 96,
+              "fragments": 1,
+              "generation_ms": 1151.6,
+              "hit_count": 1,
+              "initial_mass_kg": 646293429.6875,
+              "last_destruction_ms": 11.2,
+              "mass_error_kg": 1.375,
+              "material_cell_limit": 1024,
+              "material_cells": 514,
+              "maximum_destruction_ms": 11.2,
+              "represented_mass_kg": 646293431.0625,
+              "rigid_bodies": 27,
+              "seed": 1701,
+              "sleeping_bodies": 3,
+              "split_angular_relative_error": 1.80018757647057e-06,
+              "split_linear_relative_error": 3.47892597700091e-08
+            },
+            "frame_ms": {
+              "count": 16,
+              "max": 110.7,
+              "mean": 96.525,
+              "p50": 94.1,
+              "p95": 108.1,
+              "p99": 108.1
+            },
+            "os": "Web",
+            "owner_hardware_acceptance": false,
+            "pause_segments": 0,
+            "physics_monitor": "Godot TIME_PHYSICS_PROCESS",
+            "physics_process_ms": {
+              "count": 16,
+              "max": 4.6,
+              "mean": 3.33125,
+              "p50": 4.6,
+              "p95": 4.6,
+              "p99": 4.6
+            },
+            "processor": "",
+            "profile": "industrial",
+            "rapier_version": "0.36.1",
+            "sample_count": 27,
+            "save_status": "SAVED",
+            "schema": 2,
+            "seed": 1701,
+            "settings": {
+              "alignment_activation": "hold",
+              "assist_strength": 1.0,
+              "audio_level": 0.65,
+              "camera_damping": 1.0,
+              "camera_distance": 22.5,
+              "camera_follow": "rigid",
+              "camera_max_displacement": 3.0,
+              "camera_omega": 3.5,
+              "controller_curve": 1.55,
+              "controller_deadzone": 0.14,
+              "controller_invert_y": false,
+              "follow_hull": false,
+              "invert_y": false,
+              "landmark_markers": true,
+              "mouse_sensitivity": 1.0,
+              "orbit_sensitivity": 1.0,
+              "precision_scale": 0.24,
+              "responsive_rotation": true,
+              "rotation_assist": true,
+              "starfield": false,
+              "translation_assist": true,
+              "translation_frame": "camera",
+              "wheel_throttle": false
+            },
+            "source": {
+              "checkout_rechecked_after_copy": true,
+              "commit": "2b698b85bc4d63eb1a9f31c830ed7fe1a656a4b5",
+              "content_sha256": "b430d5acfdcbf2f225b4a9df19769fbb1a437b1ad16495b48e9be06761404bfa",
+              "dirty": false,
+              "disposition": "DRAFT_HOLD",
+              "engine": "4.7.2-stable",
+              "file_count": 341.0,
+              "historical_foundation": "bffbec9367ed7c1b5cc8e444d320a2b7406580be",
+              "main_scene": "res://scenes/astromecha/asteroid_run.tscn",
+              "owner_acceptance": "NOT_RUN",
+              "rapier": "0.36.1",
+              "repository": "https://github.com/techrote/astromecha",
+              "status_porcelain": "",
+              "tree": "2c3c46ae9bf0a44eb023144e88c755d208529244"
+            },
+            "viewport": "(1920.0, 1080.0)",
+            "wall_duration_s": 2.5687,
+            "warmup_excluded_s": 1.0
+          },
+          "pass": true
+        },
+        {
+          "case": "download toolbar returns canvas keyboard focus",
+          "measured": null,
+          "pass": true
+        },
+        {
+          "case": "browser focus loss pauses simulation and disarms input",
+          "measured": {
+            "aim_cursor": [
+              0,
+              0
+            ],
+            "alignment": {
+              "activation_policy": "hold",
+              "active": false,
+              "aim_revision": 12,
+              "error_rad": 0,
+              "latched": false,
+              "manual_interrupted": false,
+              "release_required": false,
+              "requested_direction": [
+                0,
+                0,
+                -1
+              ],
+              "status": "INACTIVE",
+              "target_retained": false,
+              "target_revision": -1,
+              "target_valid": false,
+              "target_visible": false,
+              "target_world": [
+                0,
+                0,
+                0
+              ]
+            },
+            "angular_speed": 5.24379584893042e-12,
+            "armed": false,
+            "backend": "RapierPhysicsServer3D",
+            "brake": false,
+            "camera": {
+              "acquisition_acceleration": [
+                0,
+                0,
+                0
+              ],
+              "acquisition_angular_velocity": [
+                0,
+                0,
+                0
+              ],
+              "acquisition_duration_s": 0.5,
+              "acquisition_elapsed_s": 0,
+              "acquisition_max_acceleration": 3,
+              "acquisition_max_speed": 2.5,
+              "acquisition_model": "quintic_pose_transition_not_spring",
+              "acquisition_offset": [
+                0,
+                0,
+                0
+              ],
+              "acquisition_overspeed_decelerating": false,
+              "acquisition_pose_tolerance_rad": 2e-05,
+              "acquisition_relative_velocity": [
+                0,
+                0,
+                0
+              ],
+              "actual_position": [
+                0.00591693539172411,
+                2.99550104141235,
+                54.5162506103516
+              ],
+              "actual_velocity": [
+                0,
+                0,
+                0
+              ],
+              "angular_acquisition_complete": false,
+              "angular_acquisition_model": "bounded_second_order",
+              "blocked": false,
+              "clearance_failed": false,
+              "clearance_radius_m": 0.55,
+              "craft_teleport_reset": false,
+              "discontinuity_resets": 0,
+              "effective_follow_model": "rigid",
+              "endpoint_recovered": false,
+              "follow_model": "rigid",
+              "hull_relative_orientation": [
+                0.00529310805723071,
+                -0.0239025391638279,
+                0.000284060661215335,
+                0.999700248241425
+              ],
+              "lock_angle_error_rad": 0.048971371488696,
+              "lock_requested": false,
+              "lock_state": "free",
+              "model_bounds": {
+                "all_corners_in_front": true,
+                "approximate": true,
+                "exhaust_included": false,
+                "kind": "cached_mesh_aabb_with_conservative_tool_sweep",
+                "local_max": [
+                  6.61719036102295,
+                  2.61999988555908,
+                  4.05196094512939
+                ],
+                "local_min": [
+                  -4.03999996185303,
+                  -4.81719064712524,
+                  -4.11719226837158
+                ],
+                "mesh_count": 79,
+                "near_plane_clearance_m": 18.0287860035896,
+                "screen_max": [
+                  1274.02807617188,
+                  908.800720214844
+                ],
+                "screen_min": [
+                  777.603881835938,
+                  553.737487792969
+                ],
+                "silhouette": false,
+                "visible_envelope_fraction": 1,
+                "within_viewport": true
+              },
+              "nominal_position": [
+                0.00596642820164561,
+                2.99543213844299,
+                54.5162506103516
+              ],
+              "obstruction_displacement": [
+                -4.94928099215031e-05,
+                6.89029693603516e-05,
+                0
+              ],
+              "obstruction_fraction": 1.00000042013714,
+              "obstruction_recovering": false,
+              "obstruction_return_speed_m_s": 6,
+              "orbit_input_active": false,
+              "orbital_orientation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "orientation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "path_blocked": false,
+              "path_contact_normal": [
+                0,
+                0,
+                0
+              ],
+              "path_slide_count": 0,
+              "path_sweep_skip_reason": "",
+              "position_acquisition_active": false,
+              "projected_ship_center": [
+                960.001892089844,
+                655.226745605469
+              ],
+              "projected_ship_visible": true,
+              "relative_velocity": [
+                -1.41718610393582e-05,
+                1.97647750610486e-05,
+                -2.85509395325789e-05
+              ],
+              "requested_orientation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "rest_distance": 22.5,
+              "separation": 22.6991291046143,
+              "spring_displacement": [
+                0,
+                0,
+                0
+              ],
+              "spring_relative_velocity": [
+                0,
+                0,
+                0
+              ],
+              "state_engine_us": 29536200,
+              "state_process_frame": 249,
+              "step_delta_s": 0.1413,
+              "target_velocity": [
+                1.41718610393582e-05,
+                -1.97647750610486e-05,
+                2.85509395325789e-05
+              ],
+              "tether_displacement": [
+                -4.94928099215031e-05,
+                6.89029693603516e-05,
+                0
+              ]
+            },
+            "camera_distance": 22.5,
+            "camera_forward": [
+              0,
+              0,
+              -1
+            ],
+            "capture_status": "SAVED",
+            "capturing": false,
+            "centered": 0.991227447986603,
+            "density": "standard",
+            "engine": "4.7.2-stable (official)",
+            "field": {
+              "active_bodies": 24,
+              "asteroid_count": 26,
+              "asteroids": 26,
+              "collision_shapes": 514,
+              "density": "standard",
+              "detached_cells": 1,
+              "detached_mass_kg": 668433.375,
+              "fracture_release_j": 319999.786219117,
+              "fragment_count": 1,
+              "fragment_limit": 96,
+              "fragments": 1,
+              "generation_ms": 1151.6,
+              "hit_count": 1,
+              "initial_mass_kg": 646293429.6875,
+              "last_destruction_ms": 11.2,
+              "mass_error_kg": 1.375,
+              "material_cell_limit": 1024,
+              "material_cells": 514,
+              "maximum_destruction_ms": 11.2,
+              "represented_mass_kg": 646293431.0625,
+              "rigid_bodies": 27,
+              "seed": 1701,
+              "sleeping_bodies": 3,
+              "split_angular_relative_error": 1.80018757647057e-06,
+              "split_linear_relative_error": 3.47892597700091e-08
+            },
+            "follow_hull": false,
+            "fps": 11,
+            "hull_forward": [
+              -0.0477935150265694,
+              -0.0105693275108933,
+              -0.998789370059967
+            ],
+            "lab_enabled": false,
+            "lab_totals": {
+              "collision": 0,
+              "input": 0,
+              "physics": 0,
+              "render": 0,
+              "shot": 0
+            },
+            "main_throttle": 0,
+            "menu": true,
+            "menu_controls": {
+              "alignment_activation": {
+                "clip_rect": [
+                  569,
+                  114,
+                  782,
+                  852
+                ],
+                "options": [
+                  {
+                    "label": "Hold F (default)",
+                    "value": "hold"
+                  },
+                  {
+                    "label": "Press F to toggle",
+                    "value": "toggle"
+                  }
+                ],
+                "rect": [
+                  1063,
+                  421,
+                  280,
+                  36
+                ],
+                "type": "option",
+                "value": "hold"
+              },
+              "assist_strength": {
+                "clip_rect": [
+                  569,
+                  114,
+                  782,
+                  852
+                ],
+                "max": 1.5,
+                "min": 0.15,
+                "rect": [
+                  826,
+                  1367,
+                  453,
+                  32
+                ],
+                "step": 0.05,
+                "type": "range",
+                "value": 1
+              },
+              "audio_level": {
+                "clip_rect": [
+                  569,
+                  114,
+                  782,
+                  852
+                ],
+                "max": 1,
+                "min": 0,
+                "rect": [
+                  826,
+                  1797,
+                  453,
+                  32
+                ],
+                "step": 0.05,
+                "type": "range",
+                "value": 0.65
+              },
+              "camera_damping": {
+                "clip_rect": [
+                  569,
+                  114,
+                  782,
+                  852
+                ],
+                "max": 2,
+                "min": 0.5,
+                "rect": [
+                  826,
+                  765,
+                  453,
+                  32
+                ],
+                "step": 0.1,
+                "type": "range",
+                "value": 1
+              },
+              "camera_distance": {
+                "clip_rect": [
+                  569,
+                  114,
+                  782,
+                  852
+                ],
+                "max": 45,
+                "min": 13,
+                "rect": [
+                  826,
+                  679,
+                  453,
+                  32
+                ],
+                "step": 1,
+                "type": "range",
+                "value": 23
+              },
+              "camera_follow": {
+                "clip_rect": [
+                  569,
+                  114,
+                  782,
+                  852
+                ],
+                "options": [
+                  {
+                    "label": "Rigid reference",
+                    "value": "rigid"
+                  },
+                  {
+                    "label": "Radial elastic tether",
+                    "value": "radial"
+                  },
+                  {
+                    "label": "Three-dimensional elastic centre",
+                    "value": "elastic_3d"
+                  }
+                ],
+                "rect": [
+                  1050,
+                  632,
+                  293,
+                  36
+                ],
+                "type": "option",
+                "value": "rigid"
+              },
+              "camera_max_displacement": {
+                "clip_rect": [
+                  569,
+                  114,
+                  782,
+                  852
+                ],
+                "max": 8,
+                "min": 0,
+                "rect": [
+                  826,
+                  808,
+                  453,
+                  32
+                ],
+                "step": 0.5,
+                "type": "range",
+                "value": 3
+              },
+              "camera_omega": {
+                "clip_rect": [
+                  569,
+                  114,
+                  782,
+                  852
+                ],
+                "max": 10,
+                "min": 1,
+                "rect": [
+                  826,
+                  722,
+                  453,
+                  32
+                ],
+                "step": 0.5,
+                "type": "range",
+                "value": 3.5
+              },
+              "controller_curve": {
+                "clip_rect": [
+                  569,
+                  114,
+                  782,
+                  852
+                ],
+                "max": 2.5,
+                "min": 1,
+                "rect": [
+                  826,
+                  1324,
+                  453,
+                  32
+                ],
+                "step": 0.1,
+                "type": "range",
+                "value": 1.6
+              },
+              "controller_deadzone": {
+                "clip_rect": [
+                  569,
+                  114,
+                  782,
+                  852
+                ],
+                "max": 0.35,
+                "min": 0.05,
+                "rect": [
+                  826,
+                  1281,
+                  453,
+                  32
+                ],
+                "step": 0.01,
+                "type": "range",
+                "value": 0.14
+              },
+              "controller_invert_y": {
+                "clip_rect": [
+                  569,
+                  114,
+                  782,
+                  852
+                ],
+                "rect": [
+                  569,
+                  1097,
+                  774,
+                  36
+                ],
+                "type": "toggle",
+                "value": false
+              },
+              "invert_y": {
+                "clip_rect": [
+                  569,
+                  114,
+                  782,
+                  852
+                ],
+                "rect": [
+                  569,
+                  1050,
+                  774,
+                  36
+                ],
+                "type": "toggle",
+                "value": false
+              },
+              "landmark_markers": {
+                "clip_rect": [
+                  569,
+                  114,
+                  782,
+                  852
+                ],
+                "rect": [
+                  569,
+                  1840,
+                  774,
+                  36
+                ],
+                "type": "toggle",
+                "value": true
+              },
+              "mode": {
+                "clip_rect": [
+                  569,
+                  114,
+                  782,
+                  852
+                ],
+                "options": [
+                  {
+                    "label": "Manual inertial",
+                    "value": "manual"
+                  },
+                  {
+                    "label": "Assisted manoeuvring",
+                    "value": "assisted"
+                  },
+                  {
+                    "label": "Precision operation",
+                    "value": "precision"
+                  }
+                ],
+                "rect": [
+                  1063,
+                  298,
+                  280,
+                  36
+                ],
+                "type": "option",
+                "value": "assisted"
+              },
+              "mouse_sensitivity": {
+                "clip_rect": [
+                  569,
+                  114,
+                  782,
+                  852
+                ],
+                "max": 2.5,
+                "min": 0.2,
+                "rect": [
+                  826,
+                  1238,
+                  453,
+                  32
+                ],
+                "step": 0.05,
+                "type": "range",
+                "value": 1
+              },
+              "orbit_sensitivity": {
+                "clip_rect": [
+                  569,
+                  114,
+                  782,
+                  852
+                ],
+                "max": 2.5,
+                "min": 0.3,
+                "rect": [
+                  826,
+                  1754,
+                  453,
+                  32
+                ],
+                "step": 0.05,
+                "type": "range",
+                "value": 1
+              },
+              "precision_scale": {
+                "clip_rect": [
+                  569,
+                  114,
+                  782,
+                  852
+                ],
+                "max": 0.5,
+                "min": 0.05,
+                "rect": [
+                  826,
+                  1410,
+                  453,
+                  32
+                ],
+                "step": 0.01,
+                "type": "range",
+                "value": 0.24
+              },
+              "render_profile": {
+                "clip_rect": [
+                  569,
+                  114,
+                  782,
+                  852
+                ],
+                "options": [
+                  {
+                    "label": "Standard",
+                    "value": "standard"
+                  },
+                  {
+                    "label": "Fast",
+                    "value": "fast"
+                  },
+                  {
+                    "label": "Laboratory",
+                    "value": "laboratory"
+                  },
+                  {
+                    "label": "Laboratory-batched",
+                    "value": "laboratory-batched"
+                  }
+                ],
+                "rect": [
+                  1063,
+                  1508,
+                  280,
+                  36
+                ],
+                "type": "option",
+                "value": "standard"
+              },
+              "render_scale": {
+                "clip_rect": [
+                  569,
+                  114,
+                  782,
+                  852
+                ],
+                "options": [
+                  {
+                    "label": "100%",
+                    "value": 1
+                  },
+                  {
+                    "label": "75%",
+                    "value": 0.75
+                  },
+                  {
+                    "label": "50%",
+                    "value": 0.5
+                  },
+                  {
+                    "label": "37.5%",
+                    "value": 0.375
+                  },
+                  {
+                    "label": "25%",
+                    "value": 0.25
+                  }
+                ],
+                "rect": [
+                  1063,
+                  1555,
+                  280,
+                  36
+                ],
+                "type": "option",
+                "value": 1
+              },
+              "responsive_rotation": {
+                "clip_rect": [
+                  569,
+                  114,
+                  782,
+                  852
+                ],
+                "rect": [
+                  569,
+                  956,
+                  774,
+                  36
+                ],
+                "type": "toggle",
+                "value": true
+              },
+              "rotation_assist": {
+                "clip_rect": [
+                  569,
+                  114,
+                  782,
+                  852
+                ],
+                "rect": [
+                  569,
+                  1191,
+                  774,
+                  36
+                ],
+                "type": "toggle",
+                "value": true
+              },
+              "starfield": {
+                "clip_rect": [
+                  569,
+                  114,
+                  782,
+                  852
+                ],
+                "rect": [
+                  569,
+                  1707,
+                  774,
+                  36
+                ],
+                "type": "toggle",
+                "value": false
+              },
+              "translation_assist": {
+                "clip_rect": [
+                  569,
+                  114,
+                  782,
+                  852
+                ],
+                "rect": [
+                  569,
+                  1144,
+                  774,
+                  36
+                ],
+                "type": "toggle",
+                "value": true
+              },
+              "translation_frame": {
+                "clip_rect": [
+                  569,
+                  114,
+                  782,
+                  852
+                ],
+                "options": [
+                  {
+                    "label": "Spacecraft axes",
+                    "value": "hull"
+                  },
+                  {
+                    "label": "Camera axes",
+                    "value": "camera"
+                  }
+                ],
+                "rect": [
+                  1063,
+                  345,
+                  280,
+                  36
+                ],
+                "type": "option",
+                "value": "camera"
+              },
+              "wheel_throttle": {
+                "clip_rect": [
+                  569,
+                  114,
+                  782,
+                  852
+                ],
+                "rect": [
+                  569,
+                  1003,
+                  774,
+                  36
+                ],
+                "type": "toggle",
+                "value": false
+              }
+            },
+            "mode": "assisted",
+            "mouse_captured": false,
+            "paused": true,
+            "physics_tick": 1618,
+            "position": [
+              0.00596648314967752,
+              -0.0045680133625865,
+              32.0162506103516
+            ],
+            "profile": "industrial",
+            "rapier": "0.36.1",
+            "render_engine_us": 30022600,
+            "render_lab": {
+              "adapter": {},
+              "audio_synthesis": true,
+              "batching": {
+                "batches": 0,
+                "placeholder": true,
+                "requested": false,
+                "sources": 0,
+                "triangles": 0
+              },
+              "diagnostic_only": false,
+              "hud_visible": true,
+              "measuring": false,
+              "physics_hz": 60,
+              "profile": "standard",
+              "projection_check": {},
+              "requested_scale": 1,
+              "rim": true,
+              "scale_readback": 1,
+              "scaling_mode": 0,
+              "shadows": true,
+              "telemetry_stride": 1,
+              "vertex_lighting": false,
+              "viewport": [
+                1920,
+                1080
+              ],
+              "world_visible": true
+            },
+            "scene": "res://scenes/astromecha/asteroid_run.tscn",
+            "settings": {
+              "alignment_activation": "hold",
+              "assist_strength": 1,
+              "audio_level": 0.65,
+              "camera_damping": 1,
+              "camera_distance": 22.5,
+              "camera_follow": "rigid",
+              "camera_max_displacement": 3,
+              "camera_omega": 3.5,
+              "controller_curve": 1.55,
+              "controller_deadzone": 0.14,
+              "controller_invert_y": false,
+              "follow_hull": false,
+              "invert_y": false,
+              "landmark_markers": true,
+              "mouse_sensitivity": 1,
+              "orbit_sensitivity": 1,
+              "precision_scale": 0.24,
+              "render_profile": "standard",
+              "render_scale": 1,
+              "responsive_rotation": true,
+              "rotation_assist": true,
+              "starfield": false,
+              "translation_assist": true,
+              "translation_frame": "camera",
+              "wheel_throttle": false
+            },
+            "settings_observation": {
+              "alignment_activation": {
+                "clip_rect": [
+                  569,
+                  114,
+                  782,
+                  852
+                ],
+                "options": [
+                  {
+                    "label": "Hold F (default)",
+                    "value": "hold"
+                  },
+                  {
+                    "label": "Press F to toggle",
+                    "value": "toggle"
+                  }
+                ],
+                "rect": [
+                  1063,
+                  421,
+                  280,
+                  36
+                ],
+                "type": "option",
+                "value": "hold"
+              },
+              "assist_strength": {
+                "clip_rect": [
+                  569,
+                  114,
+                  782,
+                  852
+                ],
+                "max": 1.5,
+                "min": 0.15,
+                "rect": [
+                  826,
+                  1367,
+                  453,
+                  32
+                ],
+                "step": 0.05,
+                "type": "range",
+                "value": 1
+              },
+              "audio_level": {
+                "clip_rect": [
+                  569,
+                  114,
+                  782,
+                  852
+                ],
+                "max": 1,
+                "min": 0,
+                "rect": [
+                  826,
+                  1797,
+                  453,
+                  32
+                ],
+                "step": 0.05,
+                "type": "range",
+                "value": 0.65
+              },
+              "camera_damping": {
+                "clip_rect": [
+                  569,
+                  114,
+                  782,
+                  852
+                ],
+                "max": 2,
+                "min": 0.5,
+                "rect": [
+                  826,
+                  765,
+                  453,
+                  32
+                ],
+                "step": 0.1,
+                "type": "range",
+                "value": 1
+              },
+              "camera_distance": {
+                "clip_rect": [
+                  569,
+                  114,
+                  782,
+                  852
+                ],
+                "max": 45,
+                "min": 13,
+                "rect": [
+                  826,
+                  679,
+                  453,
+                  32
+                ],
+                "step": 1,
+                "type": "range",
+                "value": 23
+              },
+              "camera_follow": {
+                "clip_rect": [
+                  569,
+                  114,
+                  782,
+                  852
+                ],
+                "options": [
+                  {
+                    "label": "Rigid reference",
+                    "value": "rigid"
+                  },
+                  {
+                    "label": "Radial elastic tether",
+                    "value": "radial"
+                  },
+                  {
+                    "label": "Three-dimensional elastic centre",
+                    "value": "elastic_3d"
+                  }
+                ],
+                "rect": [
+                  1050,
+                  632,
+                  293,
+                  36
+                ],
+                "type": "option",
+                "value": "rigid"
+              },
+              "camera_max_displacement": {
+                "clip_rect": [
+                  569,
+                  114,
+                  782,
+                  852
+                ],
+                "max": 8,
+                "min": 0,
+                "rect": [
+                  826,
+                  808,
+                  453,
+                  32
+                ],
+                "step": 0.5,
+                "type": "range",
+                "value": 3
+              },
+              "camera_omega": {
+                "clip_rect": [
+                  569,
+                  114,
+                  782,
+                  852
+                ],
+                "max": 10,
+                "min": 1,
+                "rect": [
+                  826,
+                  722,
+                  453,
+                  32
+                ],
+                "step": 0.5,
+                "type": "range",
+                "value": 3.5
+              },
+              "controller_curve": {
+                "clip_rect": [
+                  569,
+                  114,
+                  782,
+                  852
+                ],
+                "max": 2.5,
+                "min": 1,
+                "rect": [
+                  826,
+                  1324,
+                  453,
+                  32
+                ],
+                "step": 0.1,
+                "type": "range",
+                "value": 1.6
+              },
+              "controller_deadzone": {
+                "clip_rect": [
+                  569,
+                  114,
+                  782,
+                  852
+                ],
+                "max": 0.35,
+                "min": 0.05,
+                "rect": [
+                  826,
+                  1281,
+                  453,
+                  32
+                ],
+                "step": 0.01,
+                "type": "range",
+                "value": 0.14
+              },
+              "controller_invert_y": {
+                "clip_rect": [
+                  569,
+                  114,
+                  782,
+                  852
+                ],
+                "rect": [
+                  569,
+                  1097,
+                  774,
+                  36
+                ],
+                "type": "toggle",
+                "value": false
+              },
+              "invert_y": {
+                "clip_rect": [
+                  569,
+                  114,
+                  782,
+                  852
+                ],
+                "rect": [
+                  569,
+                  1050,
+                  774,
+                  36
+                ],
+                "type": "toggle",
+                "value": false
+              },
+              "landmark_markers": {
+                "clip_rect": [
+                  569,
+                  114,
+                  782,
+                  852
+                ],
+                "rect": [
+                  569,
+                  1840,
+                  774,
+                  36
+                ],
+                "type": "toggle",
+                "value": true
+              },
+              "mode": {
+                "clip_rect": [
+                  569,
+                  114,
+                  782,
+                  852
+                ],
+                "options": [
+                  {
+                    "label": "Manual inertial",
+                    "value": "manual"
+                  },
+                  {
+                    "label": "Assisted manoeuvring",
+                    "value": "assisted"
+                  },
+                  {
+                    "label": "Precision operation",
+                    "value": "precision"
+                  }
+                ],
+                "rect": [
+                  1063,
+                  298,
+                  280,
+                  36
+                ],
+                "type": "option",
+                "value": "assisted"
+              },
+              "mouse_sensitivity": {
+                "clip_rect": [
+                  569,
+                  114,
+                  782,
+                  852
+                ],
+                "max": 2.5,
+                "min": 0.2,
+                "rect": [
+                  826,
+                  1238,
+                  453,
+                  32
+                ],
+                "step": 0.05,
+                "type": "range",
+                "value": 1
+              },
+              "orbit_sensitivity": {
+                "clip_rect": [
+                  569,
+                  114,
+                  782,
+                  852
+                ],
+                "max": 2.5,
+                "min": 0.3,
+                "rect": [
+                  826,
+                  1754,
+                  453,
+                  32
+                ],
+                "step": 0.05,
+                "type": "range",
+                "value": 1
+              },
+              "precision_scale": {
+                "clip_rect": [
+                  569,
+                  114,
+                  782,
+                  852
+                ],
+                "max": 0.5,
+                "min": 0.05,
+                "rect": [
+                  826,
+                  1410,
+                  453,
+                  32
+                ],
+                "step": 0.01,
+                "type": "range",
+                "value": 0.24
+              },
+              "render_profile": {
+                "clip_rect": [
+                  569,
+                  114,
+                  782,
+                  852
+                ],
+                "options": [
+                  {
+                    "label": "Standard",
+                    "value": "standard"
+                  },
+                  {
+                    "label": "Fast",
+                    "value": "fast"
+                  },
+                  {
+                    "label": "Laboratory",
+                    "value": "laboratory"
+                  },
+                  {
+                    "label": "Laboratory-batched",
+                    "value": "laboratory-batched"
+                  }
+                ],
+                "rect": [
+                  1063,
+                  1508,
+                  280,
+                  36
+                ],
+                "type": "option",
+                "value": "standard"
+              },
+              "render_scale": {
+                "clip_rect": [
+                  569,
+                  114,
+                  782,
+                  852
+                ],
+                "options": [
+                  {
+                    "label": "100%",
+                    "value": 1
+                  },
+                  {
+                    "label": "75%",
+                    "value": 0.75
+                  },
+                  {
+                    "label": "50%",
+                    "value": 0.5
+                  },
+                  {
+                    "label": "37.5%",
+                    "value": 0.375
+                  },
+                  {
+                    "label": "25%",
+                    "value": 0.25
+                  }
+                ],
+                "rect": [
+                  1063,
+                  1555,
+                  280,
+                  36
+                ],
+                "type": "option",
+                "value": 1
+              },
+              "responsive_rotation": {
+                "clip_rect": [
+                  569,
+                  114,
+                  782,
+                  852
+                ],
+                "rect": [
+                  569,
+                  956,
+                  774,
+                  36
+                ],
+                "type": "toggle",
+                "value": true
+              },
+              "rotation_assist": {
+                "clip_rect": [
+                  569,
+                  114,
+                  782,
+                  852
+                ],
+                "rect": [
+                  569,
+                  1191,
+                  774,
+                  36
+                ],
+                "type": "toggle",
+                "value": true
+              },
+              "starfield": {
+                "clip_rect": [
+                  569,
+                  114,
+                  782,
+                  852
+                ],
+                "rect": [
+                  569,
+                  1707,
+                  774,
+                  36
+                ],
+                "type": "toggle",
+                "value": false
+              },
+              "translation_assist": {
+                "clip_rect": [
+                  569,
+                  114,
+                  782,
+                  852
+                ],
+                "rect": [
+                  569,
+                  1144,
+                  774,
+                  36
+                ],
+                "type": "toggle",
+                "value": true
+              },
+              "translation_frame": {
+                "clip_rect": [
+                  569,
+                  114,
+                  782,
+                  852
+                ],
+                "options": [
+                  {
+                    "label": "Spacecraft axes",
+                    "value": "hull"
+                  },
+                  {
+                    "label": "Camera axes",
+                    "value": "camera"
+                  }
+                ],
+                "rect": [
+                  1063,
+                  345,
+                  280,
+                  36
+                ],
+                "type": "option",
+                "value": "camera"
+              },
+              "wheel_throttle": {
+                "clip_rect": [
+                  569,
+                  114,
+                  782,
+                  852
+                ],
+                "rect": [
+                  569,
+                  1003,
+                  774,
+                  36
+                ],
+                "type": "toggle",
+                "value": false
+              }
+            },
+            "shots": 1,
+            "spawn_generation": 1,
+            "speed": 3.75052550225519e-05,
+            "starfield": false,
+            "velocity": [
+              1.41718610393582e-05,
+              -1.97647750610486e-05,
+              2.85509395325789e-05
+            ],
+            "viewport": [
+              1920,
+              1080
+            ]
+          },
+          "pass": true
+        },
+        {
+          "case": "focus loss recovery with explicit pointer gesture",
+          "measured": null,
+          "pass": true
+        },
+        {
+          "case": "warm reload retains exact build and real backend",
+          "measured": null,
+          "pass": true
+        },
+        {
+          "case": "settings persist on warm reload",
+          "measured": {
+            "loaded": 22.5,
+            "saved": 22.5
+          },
+          "pass": true
+        },
+        {
+          "case": "browser uncaught exceptions",
+          "measured": [],
+          "pass": true
+        },
+        {
+          "case": "runtime HTTP responses",
+          "measured": [
+            {
+              "status": 200,
+              "url": "http://127.0.0.1:42073/index.html"
+            },
+            {
+              "status": 200,
+              "url": "http://127.0.0.1:42073/index.js"
+            },
+            {
+              "status": 200,
+              "url": "http://127.0.0.1:42073/build.json"
+            },
+            {
+              "status": 200,
+              "url": "http://127.0.0.1:42073/index.wasm"
+            },
+            {
+              "status": 200,
+              "url": "http://127.0.0.1:42073/index.pck"
+            },
+            {
+              "status": 200,
+              "url": "http://127.0.0.1:42073/index.side.wasm"
+            },
+            {
+              "status": 200,
+              "url": "http://127.0.0.1:42073/godot_rapier.wasm"
+            },
+            {
+              "status": 200,
+              "url": "blob:http://127.0.0.1:42073/b832d24a-691b-4fe5-9d9b-06227a7dfc66"
+            },
+            {
+              "status": 200,
+              "url": "blob:http://127.0.0.1:42073/b832d24a-691b-4fe5-9d9b-06227a7dfc66"
+            },
+            {
+              "status": 200,
+              "url": "http://127.0.0.1:42073/index.html"
+            },
+            {
+              "status": 304,
+              "url": "http://127.0.0.1:42073/index.js"
+            },
+            {
+              "status": 200,
+              "url": "http://127.0.0.1:42073/build.json"
+            },
+            {
+              "status": 200,
+              "url": "http://127.0.0.1:42073/index.wasm"
+            },
+            {
+              "status": 200,
+              "url": "http://127.0.0.1:42073/index.pck"
+            },
+            {
+              "status": 200,
+              "url": "http://127.0.0.1:42073/index.side.wasm"
+            },
+            {
+              "status": 200,
+              "url": "http://127.0.0.1:42073/godot_rapier.wasm"
+            },
+            {
+              "status": 200,
+              "url": "blob:http://127.0.0.1:42073/6c105940-2834-4ffa-8096-831d2f13507e"
+            }
+          ],
+          "pass": true
+        }
+      ],
+      "cold_start_ms": 4144.644855999999,
+      "console": [
+        {
+          "text": "Initialize godot-rust (API v4.7.stable.official, runtime v4.7.2.stable.official, safeguards balanced)",
+          "type": "log"
+        },
+        {
+          "text": "Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org",
+          "type": "log"
+        },
+        {
+          "text": "OpenGL API OpenGL ES 3.0 (WebGL 2.0 (OpenGL ES 3.0 Chromium)) - Compatibility - Using Device: WebKit - WebKit WebGL",
+          "type": "log"
+        },
+        {
+          "text": "\u001b[92mPHYSICS ENGINE 3D: Rapier3D v0.36.1\u001b[39m\u001b[0m",
+          "type": "log"
+        },
+        {
+          "text": "Build configuration: Emscripten 4.0.20, single-threaded, GDExtension support.",
+          "type": "log"
+        },
+        {
+          "text": "WARNING: /root/AsteroidRun/PlayerRig/ProceduralMachineryAudio is trying to play a sample from a stream that cannot be sampled.",
+          "type": "error"
+        },
+        {
+          "text": "   at: play_basic (scene/audio/audio_stream_player_internal.cpp:171)",
+          "type": "error"
+        },
+        {
+          "text": "ASTROMECHA_READY {\"backend\":\"RapierPhysicsServer3D\",\"density\":\"standard\",\"disposition\":\"DRAFT_HOLD\",\"engine\":\"4.7.2-stable (official)\",\"profile\":\"industrial\",\"rapier\":\"0.36.1\",\"scene\":\"res://scenes/astromecha/asteroid_run.tscn\",\"seed\":1701,\"startup_ms\":1289.3}",
+          "type": "log"
+        },
+        {
+          "text": "ASTROMECHA_CAPTURE_STARTED /userfs/godot/app_userdata/ASTROMECHA/captures",
+          "type": "log"
+        },
+        {
+          "text": "ASTROMECHA_CAPTURE_SAVED {\"path\":\"/userfs/godot/app_userdata/ASTROMECHA/captures/ASTROMECHA-1797120998-01.json\",\"summary\":{\"adapter\":\"WebKit WebGL\",\"backend\":\"RapierPhysicsServer3D\",\"browser\":\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36\",\"clock\":\"wall_inter_frame_microseconds\",\"context\":{},\"cross_origin_isolated\":false,\"density\":\"standard\",\"display_server\":\"web\",\"duration_s\":2.4866,\"engine\":{\"build\":\"official\",\"hash\":\"ed1daf0bf001b61586d9930840f2f1394092c079\",\"hex\":263938,\"major\":4,\"minor\":7,\"patch\":2,\"status\":\"stable\",\"string\":\"4.7.2-stable (official)\",\"timestamp\":0},\"engine_process_ms\":{\"count\":16,\"max\":91.1,\"mean\":89.13125,\"p50\":87.6,\"p95\":91.1,\"p99\":91.1},\"excluded_pause_s\":0.0,\"files\":{\"csv\":\"/userfs/godot/app_userdata/ASTROMECHA/captures/ASTROMECHA-1797120998-01.csv\",\"json\":\"/userfs/godot/app_userdata/ASTROMECHA/captures/ASTROMECHA-1797120998-01.json\"},\"final_field\":{\"active_bodies\":24,\"asteroid_count\":26,\"asteroids\":26,\"collision_shapes\":514,\"density\":\"standard\",\"detached_cells\":1,\"detached_mass_kg\":668433.375,\"fracture_release_j\":319999.786219117,\"fragment_count\":1,\"fragment_limit\":96,\"fragments\":1,\"generation_ms\":1151.6,\"hit_count\":1,\"initial_mass_kg\":646293429.6875,\"last_destruction_ms\":11.2,\"mass_error_kg\":1.375,\"material_cell_limit\":1024,\"material_cells\":514,\"maximum_destruction_ms\":11.2,\"represented_mass_kg\":646293431.0625,\"rigid_bodies\":27,\"seed\":1701,\"sleeping_bodies\":3,\"split_angular_relative_error\":0.00000180018757647057,\"split_linear_relative_error\":0.0000000347892597700091},\"frame_ms\":{\"count\":16,\"max\":110.7,\"mean\":96.525,\"p50\":94.1,\"p95\":108.1,\"p99\":108.1},\"os\":\"Web\",\"owner_hardware_acceptance\":false,\"pause_segments\":0,\"physics_monitor\":\"Godot TIME_PHYSICS_PROCESS\",\"physics_process_ms\":{\"count\":16,\"max\":4.6,\"mean\":3.33125,\"p50\":4.6,\"p95\":4.6,\"p99\":4.6},\"processor\":\"\",\"profile\":\"industrial\",\"rapier_version\":\"0.36.1\",\"sample_count\":27,\"save_status\":\"SAVED\",\"schema\":2,\"seed\":1701,\"settings\":{\"alignment_activation\":\"hold\",\"assist_strength\":1.0,\"audio_level\":0.65,\"camera_damping\":1.0,\"camera_distance\":22.5,\"camera_follow\":\"rigid\",\"camera_max_displacement\":3.0,\"camera_omega\":3.5,\"controller_curve\":1.55,\"controller_deadzone\":0.14,\"controller_invert_y\":false,\"follow_hull\":false,\"invert_y\":false,\"landmark_markers\":true,\"mouse_sensitivity\":1.0,\"orbit_sensitivity\":1.0,\"precision_scale\":0.24,\"responsive_rotation\":true,\"rotation_assist\":true,\"starfield\":false,\"translation_assist\":true,\"translation_frame\":\"camera\",\"wheel_throttle\":false},\"source\":{\"checkout_rechecked_after_copy\":true,\"commit\":\"2b698b85bc4d63eb1a9f31c830ed7fe1a656a4b5\",\"content_sha256\":\"b430d5acfdcbf2f225b4a9df19769fbb1a437b1ad16495b48e9be06761404bfa\",\"dirty\":false,\"disposition\":\"DRAFT_HOLD\",\"engine\":\"4.7.2-stable\",\"file_count\":341.0,\"historical_foundation\":\"bffbec9367ed7c1b5cc8e444d320a2b7406580be\",\"main_scene\":\"res://scenes/astromecha/asteroid_run.tscn\",\"owner_acceptance\":\"NOT_RUN\",\"rapier\":\"0.36.1\",\"repository\":\"https://github.com/techrote/astromecha\",\"status_porcelain\":\"\",\"tree\":\"2c3c46ae9bf0a44eb023144e88c755d208529244\"},\"viewport\":\"(1920.0, 1080.0)\",\"wall_duration_s\":2.5687,\"warmup_excluded_s\":1.0}}",
+          "type": "log"
+        },
+        {
+          "text": "Initialize godot-rust (API v4.7.stable.official, runtime v4.7.2.stable.official, safeguards balanced)",
+          "type": "log"
+        },
+        {
+          "text": "Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org",
+          "type": "log"
+        },
+        {
+          "text": "OpenGL API OpenGL ES 3.0 (WebGL 2.0 (OpenGL ES 3.0 Chromium)) - Compatibility - Using Device: WebKit - WebKit WebGL",
+          "type": "log"
+        },
+        {
+          "text": "\u001b[92mPHYSICS ENGINE 3D: Rapier3D v0.36.1\u001b[39m\u001b[0m",
+          "type": "log"
+        },
+        {
+          "text": "Build configuration: Emscripten 4.0.20, single-threaded, GDExtension support.",
+          "type": "log"
+        },
+        {
+          "text": "WARNING: /root/AsteroidRun/PlayerRig/ProceduralMachineryAudio is trying to play a sample from a stream that cannot be sampled.",
+          "type": "error"
+        },
+        {
+          "text": "   at: play_basic (scene/audio/audio_stream_player_internal.cpp:171)",
+          "type": "error"
+        },
+        {
+          "text": "ASTROMECHA_READY {\"backend\":\"RapierPhysicsServer3D\",\"density\":\"standard\",\"disposition\":\"DRAFT_HOLD\",\"engine\":\"4.7.2-stable (official)\",\"profile\":\"industrial\",\"rapier\":\"0.36.1\",\"scene\":\"res://scenes/astromecha/asteroid_run.tscn\",\"seed\":1701,\"startup_ms\":1283.8}",
+          "type": "log"
+        }
+      ],
+      "kind": "ordinary_browser_input",
+      "page_errors": [],
+      "request_failures": [],
+      "responses": [
+        {
+          "status": 200,
+          "url": "http://127.0.0.1:42073/index.html"
+        },
+        {
+          "status": 200,
+          "url": "http://127.0.0.1:42073/index.js"
+        },
+        {
+          "status": 200,
+          "url": "http://127.0.0.1:42073/build.json"
+        },
+        {
+          "status": 200,
+          "url": "http://127.0.0.1:42073/index.wasm"
+        },
+        {
+          "status": 200,
+          "url": "http://127.0.0.1:42073/index.pck"
+        },
+        {
+          "status": 200,
+          "url": "http://127.0.0.1:42073/index.side.wasm"
+        },
+        {
+          "status": 200,
+          "url": "http://127.0.0.1:42073/godot_rapier.wasm"
+        },
+        {
+          "status": 200,
+          "url": "blob:http://127.0.0.1:42073/b832d24a-691b-4fe5-9d9b-06227a7dfc66"
+        },
+        {
+          "status": 200,
+          "url": "blob:http://127.0.0.1:42073/b832d24a-691b-4fe5-9d9b-06227a7dfc66"
+        },
+        {
+          "status": 200,
+          "url": "http://127.0.0.1:42073/index.html"
+        },
+        {
+          "status": 304,
+          "url": "http://127.0.0.1:42073/index.js"
+        },
+        {
+          "status": 200,
+          "url": "http://127.0.0.1:42073/build.json"
+        },
+        {
+          "status": 200,
+          "url": "http://127.0.0.1:42073/index.wasm"
+        },
+        {
+          "status": 200,
+          "url": "http://127.0.0.1:42073/index.pck"
+        },
+        {
+          "status": 200,
+          "url": "http://127.0.0.1:42073/index.side.wasm"
+        },
+        {
+          "status": 200,
+          "url": "http://127.0.0.1:42073/godot_rapier.wasm"
+        },
+        {
+          "status": 200,
+          "url": "blob:http://127.0.0.1:42073/6c105940-2834-4ffa-8096-831d2f13507e"
+        }
+      ],
+      "status": "PASS",
+      "warm_start_ms": 3392.0352029999776
+    },
+    "smoke": {
+      "checks": [
+        {
+          "case": "shared ordinary exported probe exact backend and all predicates",
+          "measured": {
+            "backend_3d": "RapierPhysicsServer3D",
+            "cases": [
+              {
+                "case": "ordinary asteroid scene initialized",
+                "measured": "res://scenes/astromecha/asteroid_run.tscn",
+                "pass": true
+              },
+              {
+                "case": "actual Rapier3D authority",
+                "measured": "RapierPhysicsServer3D",
+                "pass": true
+              },
+              {
+                "case": "pinned native version",
+                "measured": null,
+                "pass": true
+              },
+              {
+                "case": "heavy default is fourteen tonnes",
+                "measured": 14000.0,
+                "pass": true
+              },
+              {
+                "case": "ordinary camera and HUD mounted",
+                "measured": null,
+                "pass": true
+              },
+              {
+                "case": "curated field physically present",
+                "measured": 26,
+                "pass": true
+              },
+              {
+                "case": "initial body is unpowered",
+                "measured": "(0.0, 0.0, 0.0)",
+                "pass": true
+              },
+              {
+                "case": "physical keyboard reaches inertial mode",
+                "measured": "manual",
+                "pass": true
+              },
+              {
+                "case": "actual Shift input requests main engines",
+                "measured": null,
+                "pass": true
+              },
+              {
+                "case": "finite main propulsion accelerates vehicle",
+                "measured": "(0.0, 0.0, -1.601698)",
+                "pass": true
+              },
+              {
+                "case": "release preserves unpowered inertia",
+                "measured": 0.000142574310302734,
+                "pass": true
+              },
+              {
+                "case": "B brakes through finite available thrust",
+                "measured": 0.0237721782177687,
+                "pass": true
+              },
+              {
+                "case": "assistance remains accessible",
+                "measured": null,
+                "pass": true
+              },
+              {
+                "case": "mounted tool fires in ordinary application",
+                "measured": 1,
+                "pass": true
+              },
+              {
+                "case": "mounted ray hits actual asteroid",
+                "measured": "material_detached",
+                "pass": true
+              },
+              {
+                "case": "asteroid material really detaches",
+                "measured": 1,
+                "pass": true
+              },
+              {
+                "case": "tool applies a physical shooter reaction",
+                "measured": "(-0.026363, -0.054909, -0.000011)",
+                "pass": true
+              },
+              {
+                "case": "detached body remains consequential",
+                "measured": null,
+                "pass": true
+              },
+              {
+                "case": "material mass retained after fracture",
+                "measured": 1.375,
+                "pass": true
+              },
+              {
+                "case": "actual Escape opens accessible settings",
+                "measured": null,
+                "pass": true
+              },
+              {
+                "case": "actual Escape returns control",
+                "measured": null,
+                "pass": true
+              },
+              {
+                "case": "F9 starts actual timing capture",
+                "measured": null,
+                "pass": true
+              },
+              {
+                "case": "paused menu frames are excluded from gameplay timing",
+                "measured": null,
+                "pass": true
+              },
+              {
+                "case": "timing capture writes actual JSON and CSV",
+                "measured": null,
+                "pass": true
+              },
+              {
+                "case": "saving synchronizes capture HUD state",
+                "measured": null,
+                "pass": true
+              },
+              {
+                "case": "capture write failure is reported truthfully",
+                "measured": null,
+                "pass": true
+              }
+            ],
+            "checks": 26,
+            "engine": "4.7.2-stable (official)",
+            "evidence": "actual_extracted_main_scene_scripted_inputs",
+            "failures": 0,
+            "field": {
+              "active_bodies": 24,
+              "asteroid_count": 26,
+              "asteroids": 26,
+              "collision_shapes": 514,
+              "density": "standard",
+              "detached_cells": 1,
+              "detached_mass_kg": 668433.375,
+              "fracture_release_j": 319999.807568904,
+              "fragment_count": 1,
+              "fragment_limit": 96,
+              "fragments": 1,
+              "generation_ms": 1162.9,
+              "hit_count": 1,
+              "initial_mass_kg": 646293429.6875,
+              "last_destruction_ms": 10.7,
+              "mass_error_kg": 1.375,
+              "material_cell_limit": 1024,
+              "material_cells": 514,
+              "maximum_destruction_ms": 10.7,
+              "represented_mass_kg": 646293431.0625,
+              "rigid_bodies": 27,
+              "seed": 1701,
+              "sleeping_bodies": 3,
+              "split_angular_relative_error": 1.15208981507859e-06,
+              "split_linear_relative_error": 1.96650082812339e-08
+            },
+            "is_exported": true,
+            "main_scene": "res://scenes/astromecha/asteroid_run.tscn",
+            "owner_acceptance": false,
+            "rapier": "0.36.1",
+            "suite": "exported-main"
+          },
+          "pass": true
+        },
+        {
+          "case": "all original smoke cases pass",
+          "measured": null,
+          "pass": true
+        },
+        {
+          "case": "Rapier version",
+          "measured": null,
+          "pass": true
+        },
+        {
+          "case": "browser uncaught exceptions",
+          "measured": [],
+          "pass": true
+        }
+      ],
+      "console": [
+        {
+          "text": "Initialize godot-rust (API v4.7.stable.official, runtime v4.7.2.stable.official, safeguards balanced)",
+          "type": "log"
+        },
+        {
+          "text": "Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org",
+          "type": "log"
+        },
+        {
+          "text": "OpenGL API OpenGL ES 3.0 (WebGL 2.0 (OpenGL ES 3.0 Chromium)) - Compatibility - Using Device: WebKit - WebKit WebGL",
+          "type": "log"
+        },
+        {
+          "text": "\u001b[92mPHYSICS ENGINE 3D: Rapier3D v0.36.1\u001b[39m\u001b[0m",
+          "type": "log"
+        },
+        {
+          "text": "Build configuration: Emscripten 4.0.20, single-threaded, GDExtension support.",
+          "type": "log"
+        },
+        {
+          "text": "WARNING: /root/AsteroidRun/PlayerRig/ProceduralMachineryAudio is trying to play a sample from a stream that cannot be sampled.",
+          "type": "error"
+        },
+        {
+          "text": "   at: play_basic (scene/audio/audio_stream_player_internal.cpp:171)",
+          "type": "error"
+        },
+        {
+          "text": "ASTROMECHA_READY {\"backend\":\"RapierPhysicsServer3D\",\"density\":\"standard\",\"disposition\":\"DRAFT_HOLD\",\"engine\":\"4.7.2-stable (official)\",\"profile\":\"industrial\",\"rapier\":\"0.36.1\",\"scene\":\"res://scenes/astromecha/asteroid_run.tscn\",\"seed\":1701,\"startup_ms\":1295.4}",
+          "type": "log"
+        },
+        {
+          "text": "ASTROMECHA_CAPTURE_STARTED /userfs/godot/app_userdata/ASTROMECHA/captures",
+          "type": "log"
+        },
+        {
+          "text": "ASTROMECHA_CAPTURE_SAVED {\"path\":\"/userfs/godot/app_userdata/ASTROMECHA/captures/ASTROMECHA-1797121030-01.json\",\"summary\":{\"adapter\":\"WebKit WebGL\",\"backend\":\"RapierPhysicsServer3D\",\"browser\":\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36\",\"clock\":\"wall_inter_frame_microseconds\",\"context\":{},\"cross_origin_isolated\":false,\"density\":\"standard\",\"display_server\":\"web\",\"duration_s\":0.9564,\"engine\":{\"build\":\"official\",\"hash\":\"ed1daf0bf001b61586d9930840f2f1394092c079\",\"hex\":263938,\"major\":4,\"minor\":7,\"patch\":2,\"status\":\"stable\",\"string\":\"4.7.2-stable (official)\",\"timestamp\":0},\"engine_process_ms\":{\"count\":0},\"excluded_pause_s\":0.9938,\"files\":{\"csv\":\"/userfs/godot/app_userdata/ASTROMECHA/captures/ASTROMECHA-1797121030-01.csv\",\"json\":\"/userfs/godot/app_userdata/ASTROMECHA/captures/ASTROMECHA-1797121030-01.json\"},\"final_field\":{\"active_bodies\":24,\"asteroid_count\":26,\"asteroids\":26,\"collision_shapes\":514,\"density\":\"standard\",\"detached_cells\":1,\"detached_mass_kg\":668433.375,\"fracture_release_j\":319999.807568904,\"fragment_count\":1,\"fragment_limit\":96,\"fragments\":1,\"generation_ms\":1162.9,\"hit_count\":1,\"initial_mass_kg\":646293429.6875,\"last_destruction_ms\":10.7,\"mass_error_kg\":1.375,\"material_cell_limit\":1024,\"material_cells\":514,\"maximum_destruction_ms\":10.7,\"represented_mass_kg\":646293431.0625,\"rigid_bodies\":27,\"seed\":1701,\"sleeping_bodies\":3,\"split_angular_relative_error\":0.00000115208981507859,\"split_linear_relative_error\":0.0000000196650082812339},\"frame_ms\":{\"count\":0},\"os\":\"Web\",\"owner_hardware_acceptance\":false,\"pause_segments\":1,\"physics_monitor\":\"Godot TIME_PHYSICS_PROCESS\",\"physics_process_ms\":{\"count\":0},\"processor\":\"\",\"profile\":\"industrial\",\"rapier_version\":\"0.36.1\",\"sample_count\":11,\"save_status\":\"SAVED\",\"schema\":2,\"seed\":1701,\"settings\":{\"alignment_activation\":\"hold\",\"assist_strength\":1.0,\"audio_level\":0.65,\"camera_damping\":1.0,\"camera_distance\":24.0,\"camera_follow\":\"rigid\",\"camera_max_displacement\":3.0,\"camera_omega\":3.5,\"controller_curve\":1.55,\"controller_deadzone\":0.14,\"controller_invert_y\":false,\"follow_hull\":false,\"invert_y\":false,\"landmark_markers\":true,\"mouse_sensitivity\":1.0,\"orbit_sensitivity\":1.0,\"precision_scale\":0.24,\"responsive_rotation\":true,\"rotation_assist\":true,\"starfield\":false,\"translation_assist\":true,\"translation_frame\":\"camera\",\"wheel_throttle\":false},\"source\":{\"checkout_rechecked_after_copy\":true,\"commit\":\"2b698b85bc4d63eb1a9f31c830ed7fe1a656a4b5\",\"content_sha256\":\"b430d5acfdcbf2f225b4a9df19769fbb1a437b1ad16495b48e9be06761404bfa\",\"dirty\":false,\"disposition\":\"DRAFT_HOLD\",\"engine\":\"4.7.2-stable\",\"file_count\":341.0,\"historical_foundation\":\"bffbec9367ed7c1b5cc8e444d320a2b7406580be\",\"main_scene\":\"res://scenes/astromecha/asteroid_run.tscn\",\"owner_acceptance\":\"NOT_RUN\",\"rapier\":\"0.36.1\",\"repository\":\"https://github.com/techrote/astromecha\",\"status_porcelain\":\"\",\"tree\":\"2c3c46ae9bf0a44eb023144e88c755d208529244\"},\"viewport\":\"(1920.0, 1080.0)\",\"wall_duration_s\":2.0406,\"warmup_excluded_s\":1.0}}",
+          "type": "log"
+        },
+        {
+          "text": "ASTROMECHA_CAPTURE_STARTED /userfs/godot/app_userdata/ASTROMECHA/astromecha-qualification-write-blocker",
+          "type": "log"
+        },
+        {
+          "text": "ASTROMECHA_CAPTURE_FAILED Cannot open capture JSON: Can't open file",
+          "type": "log"
+        },
+        {
+          "text": "ASTROMECHA_EXPORTED_RESULT {\"backend_3d\":\"RapierPhysicsServer3D\",\"cases\":[{\"case\":\"ordinary asteroid scene initialized\",\"measured\":\"res://scenes/astromecha/asteroid_run.tscn\",\"pass\":true},{\"case\":\"actual Rapier3D authority\",\"measured\":\"RapierPhysicsServer3D\",\"pass\":true},{\"case\":\"pinned native version\",\"measured\":null,\"pass\":true},{\"case\":\"heavy default is fourteen tonnes\",\"measured\":14000.0,\"pass\":true},{\"case\":\"ordinary camera and HUD mounted\",\"measured\":null,\"pass\":true},{\"case\":\"curated field physically present\",\"measured\":26,\"pass\":true},{\"case\":\"initial body is unpowered\",\"measured\":\"(0.0, 0.0, 0.0)\",\"pass\":true},{\"case\":\"physical keyboard reaches inertial mode\",\"measured\":\"manual\",\"pass\":true},{\"case\":\"actual Shift input requests main engines\",\"measured\":null,\"pass\":true},{\"case\":\"finite main propulsion accelerates vehicle\",\"measured\":\"(0.0, 0.0, -1.601698)\",\"pass\":true},{\"case\":\"release preserves unpowered inertia\",\"measured\":0.000142574310302734,\"pass\":true},{\"case\":\"B brakes through finite available thrust\",\"measured\":0.0237721782177687,\"pass\":true},{\"case\":\"assistance remains accessible\",\"measured\":null,\"pass\":true},{\"case\":\"mounted tool fires in ordinary application\",\"measured\":1,\"pass\":true},{\"case\":\"mounted ray hits actual asteroid\",\"measured\":\"material_detached\",\"pass\":true},{\"case\":\"asteroid material really detaches\",\"measured\":1,\"pass\":true},{\"case\":\"tool applies a physical shooter reaction\",\"measured\":\"(-0.026363, -0.054909, -0.000011)\",\"pass\":true},{\"case\":\"detached body remains consequential\",\"measured\":null,\"pass\":true},{\"case\":\"material mass retained after fracture\",\"measured\":1.375,\"pass\":true},{\"case\":\"actual Escape opens accessible settings\",\"measured\":null,\"pass\":true},{\"case\":\"actual Escape returns control\",\"measured\":null,\"pass\":true},{\"case\":\"F9 starts actual timing capture\",\"measured\":null,\"pass\":true},{\"case\":\"paused menu frames are excluded from gameplay timing\",\"measured\":null,\"pass\":true},{\"case\":\"timing capture writes actual JSON and CSV\",\"measured\":null,\"pass\":true},{\"case\":\"saving synchronizes capture HUD state\",\"measured\":null,\"pass\":true},{\"case\":\"capture write failure is reported truthfully\",\"measured\":null,\"pass\":true}],\"checks\":26,\"engine\":\"4.7.2-stable (official)\",\"evidence\":\"actual_extracted_main_scene_scripted_inputs\",\"failures\":0,\"field\":{\"active_bodies\":24,\"asteroid_count\":26,\"asteroids\":26,\"collision_shapes\":514,\"density\":\"standard\",\"detached_cells\":1,\"detached_mass_kg\":668433.375,\"fracture_release_j\":319999.807568904,\"fragment_count\":1,\"fragment_limit\":96,\"fragments\":1,\"generation_ms\":1162.9,\"hit_count\":1,\"initial_mass_kg\":646293429.6875,\"last_destruction_ms\":10.7,\"mass_error_kg\":1.375,\"material_cell_limit\":1024,\"material_cells\":514,\"maximum_destruction_ms\":10.7,\"represented_mass_kg\":646293431.0625,\"rigid_bodies\":27,\"seed\":1701,\"sleeping_bodies\":3,\"split_angular_relative_error\":0.00000115208981507859,\"split_linear_relative_error\":0.0000000196650082812339},\"is_exported\":true,\"main_scene\":\"res://scenes/astromecha/asteroid_run.tscn\",\"owner_acceptance\":false,\"rapier\":\"0.36.1\",\"suite\":\"exported-main\"}",
+          "type": "log"
+        }
+      ],
+      "evidence": {
+        "backend_3d": "RapierPhysicsServer3D",
+        "cases": [
+          {
+            "case": "ordinary asteroid scene initialized",
+            "measured": "res://scenes/astromecha/asteroid_run.tscn",
+            "pass": true
+          },
+          {
+            "case": "actual Rapier3D authority",
+            "measured": "RapierPhysicsServer3D",
+            "pass": true
+          },
+          {
+            "case": "pinned native version",
+            "measured": null,
+            "pass": true
+          },
+          {
+            "case": "heavy default is fourteen tonnes",
+            "measured": 14000.0,
+            "pass": true
+          },
+          {
+            "case": "ordinary camera and HUD mounted",
+            "measured": null,
+            "pass": true
+          },
+          {
+            "case": "curated field physically present",
+            "measured": 26,
+            "pass": true
+          },
+          {
+            "case": "initial body is unpowered",
+            "measured": "(0.0, 0.0, 0.0)",
+            "pass": true
+          },
+          {
+            "case": "physical keyboard reaches inertial mode",
+            "measured": "manual",
+            "pass": true
+          },
+          {
+            "case": "actual Shift input requests main engines",
+            "measured": null,
+            "pass": true
+          },
+          {
+            "case": "finite main propulsion accelerates vehicle",
+            "measured": "(0.0, 0.0, -1.601698)",
+            "pass": true
+          },
+          {
+            "case": "release preserves unpowered inertia",
+            "measured": 0.000142574310302734,
+            "pass": true
+          },
+          {
+            "case": "B brakes through finite available thrust",
+            "measured": 0.0237721782177687,
+            "pass": true
+          },
+          {
+            "case": "assistance remains accessible",
+            "measured": null,
+            "pass": true
+          },
+          {
+            "case": "mounted tool fires in ordinary application",
+            "measured": 1,
+            "pass": true
+          },
+          {
+            "case": "mounted ray hits actual asteroid",
+            "measured": "material_detached",
+            "pass": true
+          },
+          {
+            "case": "asteroid material really detaches",
+            "measured": 1,
+            "pass": true
+          },
+          {
+            "case": "tool applies a physical shooter reaction",
+            "measured": "(-0.026363, -0.054909, -0.000011)",
+            "pass": true
+          },
+          {
+            "case": "detached body remains consequential",
+            "measured": null,
+            "pass": true
+          },
+          {
+            "case": "material mass retained after fracture",
+            "measured": 1.375,
+            "pass": true
+          },
+          {
+            "case": "actual Escape opens accessible settings",
+            "measured": null,
+            "pass": true
+          },
+          {
+            "case": "actual Escape returns control",
+            "measured": null,
+            "pass": true
+          },
+          {
+            "case": "F9 starts actual timing capture",
+            "measured": null,
+            "pass": true
+          },
+          {
+            "case": "paused menu frames are excluded from gameplay timing",
+            "measured": null,
+            "pass": true
+          },
+          {
+            "case": "timing capture writes actual JSON and CSV",
+            "measured": null,
+            "pass": true
+          },
+          {
+            "case": "saving synchronizes capture HUD state",
+            "measured": null,
+            "pass": true
+          },
+          {
+            "case": "capture write failure is reported truthfully",
+            "measured": null,
+            "pass": true
+          }
+        ],
+        "checks": 26,
+        "engine": "4.7.2-stable (official)",
+        "evidence": "actual_extracted_main_scene_scripted_inputs",
+        "failures": 0,
+        "field": {
+          "active_bodies": 24,
+          "asteroid_count": 26,
+          "asteroids": 26,
+          "collision_shapes": 514,
+          "density": "standard",
+          "detached_cells": 1,
+          "detached_mass_kg": 668433.375,
+          "fracture_release_j": 319999.807568904,
+          "fragment_count": 1,
+          "fragment_limit": 96,
+          "fragments": 1,
+          "generation_ms": 1162.9,
+          "hit_count": 1,
+          "initial_mass_kg": 646293429.6875,
+          "last_destruction_ms": 10.7,
+          "mass_error_kg": 1.375,
+          "material_cell_limit": 1024,
+          "material_cells": 514,
+          "maximum_destruction_ms": 10.7,
+          "represented_mass_kg": 646293431.0625,
+          "rigid_bodies": 27,
+          "seed": 1701,
+          "sleeping_bodies": 3,
+          "split_angular_relative_error": 1.15208981507859e-06,
+          "split_linear_relative_error": 1.96650082812339e-08
+        },
+        "is_exported": true,
+        "main_scene": "res://scenes/astromecha/asteroid_run.tscn",
+        "owner_acceptance": false,
+        "rapier": "0.36.1",
+        "suite": "exported-main"
+      },
+      "kind": "smoke",
+      "page_errors": [],
+      "request_failures": [],
+      "responses": [
+        {
+          "status": 200,
+          "url": "http://127.0.0.1:42073/index.html?probe=smoke"
+        },
+        {
+          "status": 200,
+          "url": "http://127.0.0.1:42073/index.js"
+        },
+        {
+          "status": 200,
+          "url": "http://127.0.0.1:42073/build.json"
+        },
+        {
+          "status": 200,
+          "url": "http://127.0.0.1:42073/index.wasm"
+        },
+        {
+          "status": 200,
+          "url": "http://127.0.0.1:42073/index.pck"
+        },
+        {
+          "status": 200,
+          "url": "http://127.0.0.1:42073/index.side.wasm"
+        },
+        {
+          "status": 200,
+          "url": "http://127.0.0.1:42073/godot_rapier.wasm"
+        },
+        {
+          "status": 200,
+          "url": "blob:http://127.0.0.1:42073/a9215391-0aef-4d09-80f8-7636b8441804"
+        },
+        {
+          "status": 200,
+          "url": "blob:http://127.0.0.1:42073/a9215391-0aef-4d09-80f8-7636b8441804"
+        }
+      ],
+      "status": "PASS"
+    },
+    "stress": {
+      "checks": [
+        {
+          "case": "shared ordinary exported probe exact backend and all predicates",
+          "measured": {
+            "backend_3d": "RapierPhysicsServer3D",
+            "capacity_refusals": 23,
+            "checks": 9,
+            "debug_feature": false,
+            "destruction_event_cost": {
+              "max_ms": 8.1,
+              "p50_ms": 1.8,
+              "p95_ms": 4.1,
+              "p99_ms": 6.5,
+              "samples": 112
+            },
+            "display": "web",
+            "editor_feature": false,
+            "engine": {
+              "build": "official",
+              "hash": "ed1daf0bf001b61586d9930840f2f1394092c079",
+              "hex": 263938,
+              "major": 4,
+              "minor": 7,
+              "patch": 2,
+              "status": "stable",
+              "string": "4.7.2-stable (official)",
+              "timestamp": 0
+            },
+            "evidence_kind": "headless_native_load_not_owner_rendering_performance",
+            "execution_entry": "ordinary_application",
+            "failed_assertions": [],
+            "failures": 0,
+            "final_field": {
+              "active_bodies": 120,
+              "asteroid_count": 26,
+              "asteroids": 26,
+              "collision_shapes": 520,
+              "density": "standard",
+              "detached_cells": 96,
+              "detached_mass_kg": 40029273.1796875,
+              "fracture_release_j": 26560003.5921366,
+              "fragment_count": 96,
+              "fragment_limit": 96,
+              "fragments": 96,
+              "generation_ms": 1176.7,
+              "hit_count": 112,
+              "initial_mass_kg": 646293429.6875,
+              "last_destruction_ms": 0.1,
+              "mass_error_kg": -2.91015625,
+              "material_cell_limit": 1024,
+              "material_cells": 520,
+              "maximum_destruction_ms": 8.1,
+              "represented_mass_kg": 646293426.777344,
+              "rigid_bodies": 122,
+              "seed": 1701,
+              "sleeping_bodies": 2,
+              "split_angular_relative_error": 3.31445798179762e-06,
+              "split_linear_relative_error": 5.466177603608e-07
+            },
+            "is_exported": true,
+            "maximum_collision_pairs": 0,
+            "maximum_fragment_speed_m_s": 3.33013725280762,
+            "minimum_body_mass_kg": 31949.25,
+            "monitor_note": "Polling observations of Godot's latched physics-frame monitor; repeated values are not independent per-step CPU measurements. Startup and first90 saturated ticks excluded from steady summary.",
+            "os": "Web",
+            "owner_hardware_acceptance": false,
+            "passed": true,
+            "physics_frame_monitor": {
+              "max_ms": 12.6,
+              "p50_ms": 3.9,
+              "p95_ms": 12.6,
+              "p99_ms": 12.6,
+              "samples": 1048
+            },
+            "physics_ticks": 1048,
+            "rapier_version": "0.36.1",
+            "reached_load": {
+              "active_bodies": 122,
+              "asteroid_count": 26,
+              "asteroids": 26,
+              "collision_shapes": 520,
+              "density": "standard",
+              "detached_cells": 96,
+              "detached_mass_kg": 40029273.1796875,
+              "fracture_release_j": 26560003.5921366,
+              "fragment_count": 96,
+              "fragment_limit": 96,
+              "fragments": 96,
+              "generation_ms": 1176.7,
+              "hit_count": 88,
+              "initial_mass_kg": 646293429.6875,
+              "last_destruction_ms": 2.5,
+              "mass_error_kg": -2.91015625,
+              "material_cell_limit": 1024,
+              "material_cells": 520,
+              "maximum_destruction_ms": 8.1,
+              "represented_mass_kg": 646293426.777344,
+              "rigid_bodies": 122,
+              "seed": 1701,
+              "sleeping_bodies": 0,
+              "split_angular_relative_error": 3.31445798179762e-06,
+              "split_linear_relative_error": 5.466177603608e-07
+            },
+            "saturated_steady_physics_monitor": {
+              "max_ms": 5.0,
+              "p50_ms": 2.6,
+              "p95_ms": 2.9,
+              "p99_ms": 5.0,
+              "samples": 510
+            },
+            "shots": 112,
+            "suite": "ASTROMECHA full debris-budget native stress"
+          },
+          "pass": true
+        },
+        {
+          "case": "stress release identity",
+          "measured": null,
+          "pass": true
+        },
+        {
+          "case": "browser uncaught exceptions",
+          "measured": [],
+          "pass": true
+        }
+      ],
+      "console": [
+        {
+          "text": "Initialize godot-rust (API v4.7.stable.official, runtime v4.7.2.stable.official, safeguards balanced)",
+          "type": "log"
+        },
+        {
+          "text": "Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org",
+          "type": "log"
+        },
+        {
+          "text": "OpenGL API OpenGL ES 3.0 (WebGL 2.0 (OpenGL ES 3.0 Chromium)) - Compatibility - Using Device: WebKit - WebKit WebGL",
+          "type": "log"
+        },
+        {
+          "text": "\u001b[92mPHYSICS ENGINE 3D: Rapier3D v0.36.1\u001b[39m\u001b[0m",
+          "type": "log"
+        },
+        {
+          "text": "Build configuration: Emscripten 4.0.20, single-threaded, GDExtension support.",
+          "type": "log"
+        },
+        {
+          "text": "WARNING: /root/AsteroidRun/PlayerRig/ProceduralMachineryAudio is trying to play a sample from a stream that cannot be sampled.",
+          "type": "error"
+        },
+        {
+          "text": "   at: play_basic (scene/audio/audio_stream_player_internal.cpp:171)",
+          "type": "error"
+        },
+        {
+          "text": "ASTROMECHA_READY {\"backend\":\"RapierPhysicsServer3D\",\"density\":\"standard\",\"disposition\":\"DRAFT_HOLD\",\"engine\":\"4.7.2-stable (official)\",\"profile\":\"industrial\",\"rapier\":\"0.36.1\",\"scene\":\"res://scenes/astromecha/asteroid_run.tscn\",\"seed\":1701,\"startup_ms\":1309.0}",
+          "type": "log"
+        },
+        {
+          "text": "ASTROMECHA_ASTEROID_STRESS_RESULT {\"backend_3d\":\"RapierPhysicsServer3D\",\"capacity_refusals\":23,\"checks\":9,\"debug_feature\":false,\"destruction_event_cost\":{\"max_ms\":8.1,\"p50_ms\":1.8,\"p95_ms\":4.1,\"p99_ms\":6.5,\"samples\":112},\"display\":\"web\",\"editor_feature\":false,\"engine\":{\"build\":\"official\",\"hash\":\"ed1daf0bf001b61586d9930840f2f1394092c079\",\"hex\":263938,\"major\":4,\"minor\":7,\"patch\":2,\"status\":\"stable\",\"string\":\"4.7.2-stable (official)\",\"timestamp\":0},\"evidence_kind\":\"headless_native_load_not_owner_rendering_performance\",\"execution_entry\":\"ordinary_application\",\"failed_assertions\":[],\"failures\":0,\"final_field\":{\"active_bodies\":120,\"asteroid_count\":26,\"asteroids\":26,\"collision_shapes\":520,\"density\":\"standard\",\"detached_cells\":96,\"detached_mass_kg\":40029273.1796875,\"fracture_release_j\":26560003.5921366,\"fragment_count\":96,\"fragment_limit\":96,\"fragments\":96,\"generation_ms\":1176.7,\"hit_count\":112,\"initial_mass_kg\":646293429.6875,\"last_destruction_ms\":0.1,\"mass_error_kg\":-2.91015625,\"material_cell_limit\":1024,\"material_cells\":520,\"maximum_destruction_ms\":8.1,\"represented_mass_kg\":646293426.777344,\"rigid_bodies\":122,\"seed\":1701,\"sleeping_bodies\":2,\"split_angular_relative_error\":0.00000331445798179762,\"split_linear_relative_error\":0.0000005466177603608},\"is_exported\":true,\"maximum_collision_pairs\":0,\"maximum_fragment_speed_m_s\":3.33013725280762,\"minimum_body_mass_kg\":31949.25,\"monitor_note\":\"Polling observations of Godot's latched physics-frame monitor; repeated values are not independent per-step CPU measurements. Startup and first90 saturated ticks excluded from steady summary.\",\"os\":\"Web\",\"owner_hardware_acceptance\":false,\"passed\":true,\"physics_frame_monitor\":{\"max_ms\":12.6,\"p50_ms\":3.9,\"p95_ms\":12.6,\"p99_ms\":12.6,\"samples\":1048},\"physics_ticks\":1048,\"rapier_version\":\"0.36.1\",\"reached_load\":{\"active_bodies\":122,\"asteroid_count\":26,\"asteroids\":26,\"collision_shapes\":520,\"density\":\"standard\",\"detached_cells\":96,\"detached_mass_kg\":40029273.1796875,\"fracture_release_j\":26560003.5921366,\"fragment_count\":96,\"fragment_limit\":96,\"fragments\":96,\"generation_ms\":1176.7,\"hit_count\":88,\"initial_mass_kg\":646293429.6875,\"last_destruction_ms\":2.5,\"mass_error_kg\":-2.91015625,\"material_cell_limit\":1024,\"material_cells\":520,\"maximum_destruction_ms\":8.1,\"represented_mass_kg\":646293426.777344,\"rigid_bodies\":122,\"seed\":1701,\"sleeping_bodies\":0,\"split_angular_relative_error\":0.00000331445798179762,\"split_linear_relative_error\":0.0000005466177603608},\"saturated_steady_physics_monitor\":{\"max_ms\":5.0,\"p50_ms\":2.6,\"p95_ms\":2.9,\"p99_ms\":5.0,\"samples\":510},\"shots\":112,\"suite\":\"ASTROMECHA full debris-budget native stress\"}",
+          "type": "log"
+        }
+      ],
+      "evidence": {
+        "backend_3d": "RapierPhysicsServer3D",
+        "capacity_refusals": 23,
+        "checks": 9,
+        "debug_feature": false,
+        "destruction_event_cost": {
+          "max_ms": 8.1,
+          "p50_ms": 1.8,
+          "p95_ms": 4.1,
+          "p99_ms": 6.5,
+          "samples": 112
+        },
+        "display": "web",
+        "editor_feature": false,
+        "engine": {
+          "build": "official",
+          "hash": "ed1daf0bf001b61586d9930840f2f1394092c079",
+          "hex": 263938,
+          "major": 4,
+          "minor": 7,
+          "patch": 2,
+          "status": "stable",
+          "string": "4.7.2-stable (official)",
+          "timestamp": 0
+        },
+        "evidence_kind": "headless_native_load_not_owner_rendering_performance",
+        "execution_entry": "ordinary_application",
+        "failed_assertions": [],
+        "failures": 0,
+        "final_field": {
+          "active_bodies": 120,
+          "asteroid_count": 26,
+          "asteroids": 26,
+          "collision_shapes": 520,
+          "density": "standard",
+          "detached_cells": 96,
+          "detached_mass_kg": 40029273.1796875,
+          "fracture_release_j": 26560003.5921366,
+          "fragment_count": 96,
+          "fragment_limit": 96,
+          "fragments": 96,
+          "generation_ms": 1176.7,
+          "hit_count": 112,
+          "initial_mass_kg": 646293429.6875,
+          "last_destruction_ms": 0.1,
+          "mass_error_kg": -2.91015625,
+          "material_cell_limit": 1024,
+          "material_cells": 520,
+          "maximum_destruction_ms": 8.1,
+          "represented_mass_kg": 646293426.777344,
+          "rigid_bodies": 122,
+          "seed": 1701,
+          "sleeping_bodies": 2,
+          "split_angular_relative_error": 3.31445798179762e-06,
+          "split_linear_relative_error": 5.466177603608e-07
+        },
+        "is_exported": true,
+        "maximum_collision_pairs": 0,
+        "maximum_fragment_speed_m_s": 3.33013725280762,
+        "minimum_body_mass_kg": 31949.25,
+        "monitor_note": "Polling observations of Godot's latched physics-frame monitor; repeated values are not independent per-step CPU measurements. Startup and first90 saturated ticks excluded from steady summary.",
+        "os": "Web",
+        "owner_hardware_acceptance": false,
+        "passed": true,
+        "physics_frame_monitor": {
+          "max_ms": 12.6,
+          "p50_ms": 3.9,
+          "p95_ms": 12.6,
+          "p99_ms": 12.6,
+          "samples": 1048
+        },
+        "physics_ticks": 1048,
+        "rapier_version": "0.36.1",
+        "reached_load": {
+          "active_bodies": 122,
+          "asteroid_count": 26,
+          "asteroids": 26,
+          "collision_shapes": 520,
+          "density": "standard",
+          "detached_cells": 96,
+          "detached_mass_kg": 40029273.1796875,
+          "fracture_release_j": 26560003.5921366,
+          "fragment_count": 96,
+          "fragment_limit": 96,
+          "fragments": 96,
+          "generation_ms": 1176.7,
+          "hit_count": 88,
+          "initial_mass_kg": 646293429.6875,
+          "last_destruction_ms": 2.5,
+          "mass_error_kg": -2.91015625,
+          "material_cell_limit": 1024,
+          "material_cells": 520,
+          "maximum_destruction_ms": 8.1,
+          "represented_mass_kg": 646293426.777344,
+          "rigid_bodies": 122,
+          "seed": 1701,
+          "sleeping_bodies": 0,
+          "split_angular_relative_error": 3.31445798179762e-06,
+          "split_linear_relative_error": 5.466177603608e-07
+        },
+        "saturated_steady_physics_monitor": {
+          "max_ms": 5.0,
+          "p50_ms": 2.6,
+          "p95_ms": 2.9,
+          "p99_ms": 5.0,
+          "samples": 510
+        },
+        "shots": 112,
+        "suite": "ASTROMECHA full debris-budget native stress"
+      },
+      "kind": "stress",
+      "page_errors": [],
+      "request_failures": [],
+      "responses": [
+        {
+          "status": 200,
+          "url": "http://127.0.0.1:42073/index.html?probe=stress"
+        },
+        {
+          "status": 200,
+          "url": "http://127.0.0.1:42073/index.js"
+        },
+        {
+          "status": 200,
+          "url": "http://127.0.0.1:42073/build.json"
+        },
+        {
+          "status": 200,
+          "url": "http://127.0.0.1:42073/index.pck"
+        },
+        {
+          "status": 200,
+          "url": "http://127.0.0.1:42073/index.wasm"
+        },
+        {
+          "status": 200,
+          "url": "http://127.0.0.1:42073/index.side.wasm"
+        },
+        {
+          "status": 200,
+          "url": "http://127.0.0.1:42073/godot_rapier.wasm"
+        },
+        {
+          "status": 200,
+          "url": "blob:http://127.0.0.1:42073/8b01de5a-6c1b-422f-ac3e-13b9b0640457"
+        }
+      ],
+      "status": "PASS"
+    }
+  }
+}

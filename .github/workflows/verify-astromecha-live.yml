@@ -3,7 +3,7 @@ name: Verify live ASTROMECHA evaluator
 on:
   push:
     branches: [main]
-    paths: ["astromecha/evaluation/**", ".github/workflows/verify-astromecha-live.yml"]
+    paths: ["astromecha/evaluation/**", ".github/workflows/verify-astromecha-live.yml", ".github/astromecha-pending-version.json"]
   pull_request:
     branches: [main]
     types: [opened, synchronize, reopened]
@@ -46,7 +46,12 @@ jobs:
           if [[ "$GITHUB_EVENT_NAME" == "pull_request" ]]; then
             url="https://techrote.github.io/pr-preview/pr-$PR_NUMBER/astromecha/evaluation/"
           fi
-          xvfb-run -a python .github/scripts/verify-astromecha-live.py --io . --url "$url" --browser ${{ matrix.browser }} --output "$RUNNER_TEMP/astromecha-live"
+          candidate=()
+          if [[ "$GITHUB_EVENT_NAME" != "pull_request" && -f .github/astromecha-pending-version.json ]]; then
+            sha=$(jq -er '.source | select(test("^[0-9a-f]{40}$"))' .github/astromecha-pending-version.json)
+            candidate=(--candidate-source "$sha")
+          fi
+          xvfb-run -a python .github/scripts/verify-astromecha-live.py --io . --url "$url" --browser ${{ matrix.browser }} --output "$RUNNER_TEMP/astromecha-live" "${candidate[@]}"
       - name: Preserve live runtime evidence
         if: always()
         uses: actions/upload-artifact@v4
