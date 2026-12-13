@@ -72,22 +72,60 @@ def browser_probe(browser, url, commit, build_url, out, report):
         require(state["scene"] == "res://scenes/astromecha/asteroid_run.tscn" and state["field"]["asteroids"] >= 14, "Ordinary scene did not initialize")
         require(page.evaluate("!crossOriginIsolated"), "Unexpected cross-origin isolation")
         return (time.monotonic()-begin)*1000, state
+    def wait_state(expression, timeout=30000):
+        page.wait_for_function(expression, timeout=timeout)
+        return page.evaluate("window.astromechaState")
     try:
         report["cold_start_ms"],report["initial_state"] = ready()
+        cumulative = report["initial_state"].get("propulsion_management", {}).get("preset") == "esdf"
         canvas = page.locator("#canvas")
         canvas.click()
         page.wait_for_function("document.pointerLockElement === document.getElementById('canvas')",timeout=20000)
         page.wait_for_function("window.astromechaState.armed && window.astromechaState.mouse_captured",timeout=20000)
-        page.keyboard.press("Digit1")
-        page.keyboard.down("KeyW")
-        try:
-            page.wait_for_function("window.astromechaState.speed > 1 && window.astromechaState.main_throttle > .99",timeout=60000)
-            report["propulsion_state"] = page.evaluate("window.astromechaState")
-        finally:
-            page.keyboard.up("KeyW")
+        if cumulative:
+            require(report["initial_state"]["mode"] == "acro", "Cumulative default is not Acro")
+            require(len(report["initial_state"].get("arms", {}).get("arms", [])) == 1,
+                    "Ordinary cumulative field lacks the physical arm")
+            require(not report["initial_state"]["propulsion_management"]["engaged"], "Main engine engaged at launch")
+            before = page.evaluate("astromechaState.propulsion_management.setpoint")
+            page.keyboard.press("KeyD")
+            reduced = wait_state(f"astromechaState.propulsion_management.setpoint < {before - .01}")
+            page.keyboard.press("KeyE")
+            raised = wait_state(f"astromechaState.propulsion_management.setpoint > {reduced['propulsion_management']['setpoint'] + .01}")
+            page.keyboard.press("ShiftLeft")
+            report["propulsion_state"] = wait_state(
+                "astromechaState.speed > 1 && astromechaState.main_throttle > .1 && astromechaState.propulsion_management.engaged", 60000)
+            page.keyboard.press("ShiftLeft")
+            report["coast_state"] = wait_state(
+                "!astromechaState.propulsion_management.engaged && astromechaState.propulsion_management.actual_output < .005", 30000)
+            require(report["coast_state"]["speed"] > .5, "Disengagement erased physical flight momentum")
+            page.keyboard.press("KeyT")
+            report["cumulative_camera_lock"] = wait_state("astromechaState.camera.lock_requested")["camera"]
+            page.keyboard.press("KeyT")
+            wait_state("!astromechaState.camera.lock_requested")
+            report["cumulative_throttle_adjustment"] = {"before": before,
+                "reduced": reduced["propulsion_management"], "raised": raised["propulsion_management"]}
+            report["cumulative_live_controls_pass"] = True
+        else:
+            page.keyboard.press("Digit1")
+            page.keyboard.down("KeyW")
+            try:
+                page.wait_for_function("window.astromechaState.speed > 1 && window.astromechaState.main_throttle > .99",timeout=60000)
+                report["propulsion_state"] = page.evaluate("window.astromechaState")
+            finally:
+                page.keyboard.up("KeyW")
         page.keyboard.press("KeyM")
         page.wait_for_function("window.astromechaState.paused && window.astromechaState.menu", timeout=30000)
         page.screenshot(path=str(out/"public-runtime.png"))
+        if cumulative:
+            menu = wait_state("Object.keys(astromechaState.menu_controls || {}).length > 0")
+            required = {"control_preset", "camera_follow", "render_profile", "render_scale",
+                        "arm_lab_field", "arm_lab_field_comparison", "arm_lab_transit"}
+            require(required <= set(menu["menu_controls"]), "Missing cumulative ordinary console settings")
+            profiles = {o["value"] for o in menu["menu_controls"]["render_profile"]["options"]}
+            require({"standard", "fast", "laboratory", "laboratory-batched"} <= profiles,
+                    "Missing cumulative rendering profiles")
+            report["cumulative_menu"] = menu["menu_controls"]
         # The historical evaluator is retained as a regression reference.
         # For integrated 003, require the new ordinary menu and controls.
         if commit == "2b698b85bc4d63eb1a9f31c830ed7fe1a656a4b5":
@@ -136,6 +174,14 @@ def browser_probe(browser, url, commit, build_url, out, report):
             report["integrated_controls_pass"] = True
         report["warm_start_ms"],report["reload_state"] = ready()
         report["direct_versioned_start_ms"],report["direct_versioned_state"] = ready(build_url)
+        if cumulative:
+            for name in ("reload_state", "direct_versioned_state"):
+                state = report[name]
+                require(state.get("propulsion_management", {}).get("preset") == "esdf"
+                        and state.get("mode") == "acro"
+                        and not state["propulsion_management"]["engaged"]
+                        and len(state.get("arms", {}).get("arms", [])) == 1,
+                        "Cumulative reload/direct route lost its ESDF Acro physical-arm defaults")
         if commit == "2b698b85bc4d63eb1a9f31c830ed7fe1a656a4b5":
             # The direct immutable URL must also support accelerated ordinary
             # gameplay, not merely instantiate the same WASM.

@@ -2,7 +2,7 @@ name: Stage qualified ASTROMECHA evaluator
 
 on:
   push:
-    branches: ["platform/astromecha-web-evaluation-001"]
+    branches: ["platform/astromecha-web-evaluation-001", "platform/astromecha-cumulative-evaluation-001"]
     paths: [".github/astromecha-evaluation-request.json"]
   workflow_dispatch:
 
@@ -15,7 +15,7 @@ concurrency:
 
 jobs:
   collect:
-    if: github.ref == 'refs/heads/platform/astromecha-web-evaluation-001'
+    if: github.ref == 'refs/heads/platform/astromecha-web-evaluation-001' || github.ref == 'refs/heads/platform/astromecha-cumulative-evaluation-001'
     runs-on: ubuntu-24.04
     timeout-minutes: 35
     steps:
@@ -115,22 +115,25 @@ jobs:
         with:
           name: astromecha-io-collection
           path: ${{ runner.temp }}/astromecha-collect
-      - name: Verify, stage and select only the scoped immutable experimental payload
+      - name: Verify and stage only the scoped immutable experimental payload
         shell: bash
         run: |
           set -euo pipefail
-          test "$GITHUB_REF" = "refs/heads/platform/astromecha-web-evaluation-001"
+          case "$GITHUB_REF" in refs/heads/platform/astromecha-web-evaluation-001|refs/heads/platform/astromecha-cumulative-evaluation-001) ;; *) exit 1 ;; esac
           request=.github/astromecha-evaluation-request.json
           sha=$(jq -er '.commit' "$request")
           tree=$(jq -er '.tree' "$request")
           run=$(jq -er '.run' "$request")
           dest="$RUNNER_TEMP/astromecha-collect"
-          python .github/scripts/stage-astromecha-evaluation.py --io . --site "$dest/export/site" --chromium "$dest/chromium" --firefox "$dest/firefox" --commit "$sha" --tree "$tree" --source-run "$run" --select
+          selection=()
+          if [[ "$GITHUB_REF" == "refs/heads/platform/astromecha-web-evaluation-001" ]]; then selection=(--select); fi
+          python .github/scripts/stage-astromecha-evaluation.py --io . --site "$dest/export/site" --chromium "$dest/chromium" --firefox "$dest/firefox" --commit "$sha" --tree "$tree" --source-run "$run" "${selection[@]}"
           cp "$dest/collection.json" "astromecha/evidence/$sha/collection.json"
-          git add -f "astromecha/builds/$sha" "astromecha/evidence/$sha" astromecha/evaluation/index.html astromecha/evaluation/selection.json index.html directory.html
+          git add -f "astromecha/builds/$sha" "astromecha/evidence/$sha"
+          if [[ "$GITHUB_REF" == "refs/heads/platform/astromecha-web-evaluation-001" ]]; then git add astromecha/evaluation/index.html astromecha/evaluation/selection.json index.html directory.html; fi
           git diff --cached --stat
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git diff --cached --quiet && exit 0
           git commit -m "Stage qualified experimental ASTROMECHA evaluator $sha"
-          git push origin HEAD:refs/heads/platform/astromecha-web-evaluation-001
+          git push origin "HEAD:$GITHUB_REF"
