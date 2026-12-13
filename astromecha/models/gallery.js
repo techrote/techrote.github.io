@@ -1,6 +1,6 @@
 const dock=document.querySelector('#dock'),stage=document.querySelector('#stage'),title=document.querySelector('#dock-title'),edition=document.querySelector('#edition'),status=document.querySelector('#viewer-status'),rig=document.querySelector('#rig'),clips=document.querySelector('#animations'),play=document.querySelector('#play');let current=null,trigger=null,library=null;
 function reset(){if(current){current.pause?.();current.remove();}current=null;rig.hidden=true;clips.replaceChildren(new Option('Select a clip',''));play.disabled=true;play.textContent='Play';}
-async function inspect(button){const card=button.closest('[data-model]'),key=card.dataset.model;if(!['vellen','asterion','mycelion','synthara','nx7-viper','sx-sigma-dronebinder','kd9-sentinel'].includes(key))return;
+async function inspect(button){const card=button.closest('[data-model]');if(!card?.dataset.src||!card.dataset.poster)return;
 trigger?.setAttribute('aria-expanded','false');reset();trigger=button;trigger.setAttribute('aria-expanded','true');
 title.textContent=button.dataset.name;edition.textContent=button.dataset.edition;dock.hidden=false;status.textContent='Loading 3D preview…';title.focus();dock.scrollIntoView({block:'start'});
 const v=document.createElement('model-viewer');current=v;
