@@ -1,0 +1,14 @@
+.orbit-button{border:1px solid color-mix(in srgb, var(--accent, #a5e5df) 54%, transparent);color:var(--accent,#a5e5df);background:#10272a;cursor:pointer;font:inherit;font-weight:750;padding:.52rem .7rem;border-radius:7px;}
+.orbit-button:hover,.orbit-button:focus-visible{color:#fff;background:#1e3c3e}
+[data-orbit][hidden],.orbit-tools [hidden]{display:none!important}
+.orbit-dialog{width:min(930px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow:auto;box-sizing:border-box;padding:0;border:1px solid #55717c;border-radius:15px;background:#101920;color:#ecf7f7;box-shadow:0 30px 100px #000b;}
+.orbit-dialog::backdrop{background:#081014e0}
+.orbit-head,.orbit-tools{padding:.7rem clamp(.7rem,3vw,1.25rem);display:flex;align-items:center;justify-content:space-between;gap:.6rem;flex-wrap:wrap}
+.orbit-head h2{margin:0;font-size:clamp(1.1rem,3vw,1.75rem);line-height:1.2}
+.orbit-head small{font-family:ui-monospace,monospace;color:#aecace;letter-spacing:.09em;}
+.orbit-head button,.orbit-tools button,.orbit-tools a{padding:.44rem .65rem;border-radius:5px;border:1px solid #5a7880;background:#1e3038;color:#ebffff;font:inherit;cursor:pointer;text-decoration:none;}
+.orbit-tools button:disabled{opacity:.44;cursor:default}
+#orbit-stage{background:radial-gradient(ellipse at 40% 20%,#3b4f57,#172328);height:min(55vh,540px);min-height:190px;border-block:1px solid #354a54;}
+#orbit-stage model-viewer{width:100%;height:100%;display:block;}
+.orbit-copy{margin:0;padding:.45rem clamp(.7rem,3vw,1.25rem);font-size:.9rem;color:#bacdd0;}
+.orbit-copy strong{color:#f2f8f6}

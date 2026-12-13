@@ -1,0 +1,182 @@
+[
+  {
+    "key": "2026-12-13T0053Z-limeglass-camera-fit",
+    "source": "https://raw.githubusercontent.com/techrote/wake13mapping/a643a7b337c70899a2425a627d67d7edf34d1a0e/batches/non-overhead-blender/2026-12-13T0053Z-limeglass-camera-fit/limeglass-photo-fit.blend",
+    "sha256": "dfb7c13022e33715f7d64c91c1ee0b88a528179f14499f7fb90d283e1c6357c8",
+    "preview": "Static evaluated source geometry and glTF material approximation",
+    "glbBytes": 373400,
+    "meshes": 32,
+    "viewerAsset": "/studio-gallery/orbit-assets/wake13/dfb7c13022e33715f7d64c91.glb.gz",
+    "source_git_blob": "2260844f260b675695972711d71816268f23ff38",
+    "source_sha256": "f39242c7f379f241482ed5750d88195d2606c68f0a37d5cd05772d97ba4f61ca",
+    "default_camera_orbit": "-30.1deg 83.0deg auto",
+    "mesh_nodes": 32,
+    "reimported_bounds_blender": [
+      0.36623048782348633,
+      0.1679999977350235,
+      0.1679999977350235
+    ]
+  },
+  {
+    "key": "2026-12-12T2353Z-limeglass-calibration-weight",
+    "source": "https://raw.githubusercontent.com/techrote/wake13mapping/a643a7b337c70899a2425a627d67d7edf34d1a0e/batches/non-overhead-blender/2026-12-12T2353Z-limeglass-calibration-weight/limeglass-weight.blend",
+    "sha256": "dfb7c13022e33715f7d64c91c1ee0b88a528179f14499f7fb90d283e1c6357c8",
+    "preview": "Static evaluated source geometry and glTF material approximation",
+    "glbBytes": 373400,
+    "meshes": 32,
+    "viewerAsset": "/studio-gallery/orbit-assets/wake13/dfb7c13022e33715f7d64c91.glb.gz",
+    "source_git_blob": "dcf6922a0ad3b02678b079c25c098f3551d9e7eb",
+    "source_sha256": "7ea430a3133f4277b30bc80a24686fe37183d9119e0d555c009b391b519f25bd",
+    "default_camera_orbit": "-33.8deg 73.2deg auto",
+    "mesh_nodes": 32,
+    "reimported_bounds_blender": [
+      0.36623048782348633,
+      0.1679999977350235,
+      0.1679999977350235
+    ]
+  },
+  {
+    "key": "2026-12-12T2153Z-diaphragm-outer-keeper",
+    "source": "https://raw.githubusercontent.com/techrote/wake13mapping/a643a7b337c70899a2425a627d67d7edf34d1a0e/batches/non-overhead-blender/2026-12-12T2153Z-diaphragm-outer-keeper/diaphragm-outer-keeper.blend",
+    "sha256": "6b8246c3f167c9a1d5a8fb65e46b6270ca3e8a4551824671a5ec1a517765f8e8",
+    "preview": "Static evaluated source geometry and glTF material approximation",
+    "glbBytes": 194652,
+    "meshes": 39,
+    "viewerAsset": "/studio-gallery/orbit-assets/wake13/6b8246c3f167c9a1d5a8fb65.glb.gz",
+    "source_git_blob": "a8a9d28bf4f533e15c428e44ad9c442ca321410e",
+    "source_sha256": "240fbd2f1cf5300670fa3117852a5563de5857ef1fffe70861d96ec92b6c8028",
+    "default_camera_orbit": "21.1deg 77.9deg auto",
+    "mesh_nodes": 39,
+    "reimported_bounds_blender": [
+      0.699999988079071,
+      0.1184999942779541,
+      0.43799999356269836
+    ]
+  },
+  {
+    "key": "2026-12-12T2053Z-diaphragm-profile-refit",
+    "source": "https://raw.githubusercontent.com/techrote/wake13mapping/a643a7b337c70899a2425a627d67d7edf34d1a0e/batches/non-overhead-blender/2026-12-12T2053Z-diaphragm-profile-refit/diaphragm-profile-refit.blend",
+    "sha256": "853eb8f2b75bf175b68095905911e8ec85ec3259653c9b3bdfe31970ae6418fb",
+    "preview": "Static evaluated source geometry and glTF material approximation",
+    "glbBytes": 194628,
+    "meshes": 39,
+    "viewerAsset": "/studio-gallery/orbit-assets/wake13/853eb8f2b75bf175b6809590.glb.gz",
+    "source_git_blob": "6c86cbe6a393d7168acb7ad917725c5715b80424",
+    "source_sha256": "dc0efacb3a620ba0b4d83224b898a37c5a3ab1b84cd7a0fa4712b281f0840eb1",
+    "default_camera_orbit": "21.1deg 77.9deg auto",
+    "mesh_nodes": 39,
+    "reimported_bounds_blender": [
+      0.699999988079071,
+      0.1184999942779541,
+      0.43799999356269836
+    ]
+  },
+  {
+    "key": "2026-12-12T1753Z-diaphragm-lift-key",
+    "source": "https://raw.githubusercontent.com/techrote/wake13mapping/a643a7b337c70899a2425a627d67d7edf34d1a0e/batches/non-overhead-blender/2026-12-12T1753Z-diaphragm-lift-key/diaphragm-lift-key.blend",
+    "sha256": "d80087b6c667d5362e99d74b0f9127051597a05f46f06917ad9f16cc5a73dc9f",
+    "preview": "Static evaluated source geometry and glTF material approximation",
+    "glbBytes": 193912,
+    "meshes": 41,
+    "viewerAsset": "/studio-gallery/orbit-assets/wake13/d80087b6c667d5362e99d74b.glb.gz",
+    "source_git_blob": "ff338fad01dfcf4045b933deb4df160f926b8298",
+    "source_sha256": "8335eacffe0b12fd45c6fb6b1084f505d31f18258f542201d7729823aee8658f",
+    "default_camera_orbit": "21.1deg 77.9deg auto",
+    "mesh_nodes": 41,
+    "reimported_bounds_blender": [
+      0.699999988079071,
+      0.1184999942779541,
+      0.43799999356269836
+    ]
+  },
+  {
+    "key": "2026-12-12T1653Z-mothscreen-lip-width",
+    "source": "https://raw.githubusercontent.com/techrote/wake13mapping/a643a7b337c70899a2425a627d67d7edf34d1a0e/batches/non-overhead-blender/2026-12-12T1653Z-mothscreen-lip-width/mothscreen-lip-width.blend",
+    "sha256": "c616c2a7690a1c9aac4b346b720cbdfa1090da126e7c3940ff7fd9f8b9ea5a92",
+    "preview": "Static evaluated source geometry and glTF material approximation",
+    "glbBytes": 146952,
+    "meshes": 8,
+    "viewerAsset": "/studio-gallery/orbit-assets/wake13/c616c2a7690a1c9aac4b346b.glb.gz",
+    "source_git_blob": "b3628cbe5e4ea14114fb795555e17212be489379",
+    "source_sha256": "c41365307bd175d0b2316997934ac087c6d9c913ff867831cdd5cab69219a867",
+    "default_camera_orbit": "1.8deg 67.4deg auto",
+    "mesh_nodes": 8,
+    "reimported_bounds_blender": [
+      0.1846160888671875,
+      0.09000000357627869,
+      0.1197500079870224
+    ]
+  },
+  {
+    "key": "2026-12-12T1553Z-mothscreen-shallower-rim",
+    "source": "https://raw.githubusercontent.com/techrote/wake13mapping/a643a7b337c70899a2425a627d67d7edf34d1a0e/batches/non-overhead-blender/2026-12-12T1553Z-mothscreen-shallower-rim/mothscreen-shallower-rim.blend",
+    "sha256": "452a562ed65640c85cf5348240e1c173036c7983acf2afb7597c0c0466e96c65",
+    "preview": "Static evaluated source geometry and glTF material approximation",
+    "glbBytes": 148132,
+    "meshes": 8,
+    "viewerAsset": "/studio-gallery/orbit-assets/wake13/452a562ed65640c85cf53482.glb.gz",
+    "source_git_blob": "afdf97b3f9f370bb5cffc1a50d8c7a6c84db5bce",
+    "source_sha256": "a2a772423df50a569e1060973000ccf3c9af488a5bffe78c8d1957b490a6d984",
+    "default_camera_orbit": "1.8deg 67.4deg auto",
+    "mesh_nodes": 8,
+    "reimported_bounds_blender": [
+      0.1846160888671875,
+      0.09000000357627869,
+      0.1197500079870224
+    ]
+  },
+  {
+    "key": "2026-12-12T1453Z-mothscreen-bobbin",
+    "source": "https://raw.githubusercontent.com/techrote/wake13mapping/a643a7b337c70899a2425a627d67d7edf34d1a0e/batches/non-overhead-blender/2026-12-12T1453Z-mothscreen-bobbin/mothscreen-bobbin.blend",
+    "sha256": "99c80954983c662621e215e8cfff03c64f36a29dd5ad260d90b3dad458c6848c",
+    "preview": "Static evaluated source geometry and glTF material approximation",
+    "glbBytes": 148140,
+    "meshes": 8,
+    "viewerAsset": "/studio-gallery/orbit-assets/wake13/99c80954983c662621e215e8.glb.gz",
+    "source_git_blob": "ba655372cbaaa4d7861e92eeeb1e3c5417441c36",
+    "source_sha256": "ed5520dc71481879d69edf581aaece07381f91c9b718f5d5ad1259d8f346c918",
+    "default_camera_orbit": "1.8deg 67.7deg auto",
+    "mesh_nodes": 8,
+    "reimported_bounds_blender": [
+      0.1846160888671875,
+      0.09000000357627869,
+      0.12650001049041748
+    ]
+  },
+  {
+    "key": "2026-12-12T1353Z-thread-gauge-seated-hook",
+    "source": "https://raw.githubusercontent.com/techrote/wake13mapping/a643a7b337c70899a2425a627d67d7edf34d1a0e/batches/non-overhead-blender/2026-12-12T1353Z-thread-gauge-seated-hook/thread-gauge-seated.blend",
+    "sha256": "c1f582f5d5d4ddb40c89a2a5e6710c1f6ebd426e2e920e15f6acff81a2a924f1",
+    "preview": "Static evaluated source geometry and glTF material approximation",
+    "glbBytes": 629460,
+    "meshes": 47,
+    "viewerAsset": "/studio-gallery/orbit-assets/wake13/c1f582f5d5d4ddb40c89a2a5.glb.gz",
+    "source_git_blob": "b7ae5c5d065dd76e8068f569cf6d8110bbf6f7a8",
+    "source_sha256": "52b757d696a103fdae2e5207e5804954ba3b9b7fd8d30fc63573ab21df69c7db",
+    "default_camera_orbit": "18.4deg 75.8deg auto",
+    "mesh_nodes": 47,
+    "reimported_bounds_blender": [
+      2.576000213623047,
+      0.9375,
+      3.123239040374756
+    ]
+  },
+  {
+    "key": "2026-12-12T0553Z-thread-gauge",
+    "source": "https://raw.githubusercontent.com/techrote/wake13mapping/a643a7b337c70899a2425a627d67d7edf34d1a0e/batches/non-overhead-blender/2026-12-12T0553Z-thread-gauge/thread-gauge.blend",
+    "sha256": "d5f8eed704dd75f0589736861355c16b96c10bb745abfe02846c818128bdb120",
+    "preview": "Static evaluated source geometry and glTF material approximation",
+    "glbBytes": 629456,
+    "meshes": 47,
+    "viewerAsset": "/studio-gallery/orbit-assets/wake13/d5f8eed704dd75f058973686.glb.gz",
+    "source_git_blob": "c0ae45b511d8ac2a67d3345a93af57dce554375e",
+    "source_sha256": "1c332ddb6ae01e9c1745f089420425ec4f5603ef43365b2204a6821c674cf611",
+    "default_camera_orbit": "18.4deg 75.8deg auto",
+    "mesh_nodes": 47,
+    "reimported_bounds_blender": [
+      2.576000213623047,
+      0.9375,
+      3.123239040374756
+    ]
+  }
+]
