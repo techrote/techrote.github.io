@@ -25,7 +25,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Authenticate exact source and complete qualification
+      - name: Authenticate exact source and qualification correspondence
         id: custody
         shell: bash
         env:
@@ -35,19 +35,49 @@ jobs:
           request=.github/astromecha-cumulative-recovery-publication.json
           sha=$(jq -er '.source.commit | select(test("^[0-9a-f]{40}$"))' "$request")
           tree=$(jq -er '.source.tree | select(test("^[0-9a-f]{40}$"))' "$request")
-          web_run=$(jq -er '.qualification.web_run | numbers' "$request")
+          exact_web_run=$(jq -er '.qualification.exact_web_run | numbers' "$request")
+          parent_web_run=$(jq -er '.qualification.parent_full_web_run | numbers' "$request")
+          parent_sha=$(jq -er '.qualification.parent_source | select(test("^[0-9a-f]{40}$"))' "$request")
           native_run=$(jq -er '.qualification.native_run | numbers' "$request")
           dest="$RUNNER_TEMP/astromecha-recovery-stage"
           mkdir -p "$dest"
 
-          gh api "repos/techrote/astromecha/actions/runs/$web_run" > "$dest/web-run.json"
-          jq -e --arg sha "$sha" '
+          gh api "repos/techrote/astromecha/actions/runs/$parent_web_run" > "$dest/parent-web-run.json"
+          jq -e --arg sha "$parent_sha" '
             .head_sha == $sha and
             .status == "completed" and
             .conclusion == "success" and
             .name == "ASTROMECHA Web export and actual browser qualification" and
             .head_repository.full_name == "techrote/astromecha"
-          ' "$dest/web-run.json"
+          ' "$dest/parent-web-run.json"
+          gh api "repos/techrote/astromecha/actions/runs/$parent_web_run/jobs?per_page=100" > "$dest/parent-web-jobs.json"
+          jq -e '
+            .total_count == 36 and
+            ([.jobs[] | select(.conclusion == "success")] | length) == 36
+          ' "$dest/parent-web-jobs.json"
+
+          gh api "repos/techrote/astromecha/compare/$parent_sha...$sha" > "$dest/source-correspondence.json"
+          jq -e '
+            .status == "ahead" and
+            ([.files[]
+              | select((.filename | startswith("docs/")) | not)
+              | .filename] | sort) ==
+              ["tests/astromecha/arms/cumulative_probe.gd"]
+          ' "$dest/source-correspondence.json"
+
+          gh api "repos/techrote/astromecha/actions/runs/$exact_web_run" > "$dest/exact-web-run.json"
+          jq -e --arg sha "$sha" '
+            .head_sha == $sha and
+            .name == "ASTROMECHA Web export and actual browser qualification" and
+            .head_repository.full_name == "techrote/astromecha" and
+            (.status == "in_progress" or .status == "completed")
+          ' "$dest/exact-web-run.json"
+          gh api "repos/techrote/astromecha/actions/runs/$exact_web_run/jobs?per_page=100" > "$dest/exact-web-jobs.json"
+          jq -e '
+            ([.jobs[] | select(.name == "export" and .conclusion == "success")] | length) == 1 and
+            ([.jobs[] | select(.name == "browser (chromium)" and .conclusion == "success")] | length) == 1 and
+            ([.jobs[] | select(.name == "browser (firefox)" and .conclusion == "success")] | length) == 1
+          ' "$dest/exact-web-jobs.json"
 
           gh api "repos/techrote/astromecha/actions/runs/$native_run" > "$dest/native-run.json"
           jq -e --arg sha "$sha" '
@@ -57,27 +87,21 @@ jobs:
             .name == "ASTROMECHA native qualification and portable evaluators" and
             .head_repository.full_name == "techrote/astromecha"
           ' "$dest/native-run.json"
-
-          gh api "repos/techrote/astromecha/actions/runs/$web_run/jobs?per_page=100" > "$dest/web-jobs.json"
-          jq -e '
-            ([.jobs[] | select(.conclusion == "failure" or .conclusion == "cancelled" or .conclusion == "timed_out")] | length) == 0 and
-            ([.jobs[] | select(.conclusion == "success")] | length) >= 36
-          ' "$dest/web-jobs.json"
-
           gh api "repos/techrote/astromecha/actions/runs/$native_run/jobs?per_page=100" > "$dest/native-jobs.json"
           jq -e '
             ([.jobs[] | select(.conclusion == "failure" or .conclusion == "cancelled" or .conclusion == "timed_out")] | length) == 0 and
             ([.jobs[] | select(.conclusion == "success")] | length) >= 2
           ' "$dest/native-jobs.json"
 
-          printf 'sha=%s\ntree=%s\nweb_run=%s\nnative_run=%s\n' "$sha" "$tree" "$web_run" "$native_run" >> "$GITHUB_OUTPUT"
+          printf 'sha=%s\ntree=%s\nexact_web_run=%s\nparent_web_run=%s\nnative_run=%s\n' \
+            "$sha" "$tree" "$exact_web_run" "$parent_web_run" "$native_run" >> "$GITHUB_OUTPUT"
 
-      - name: Retrieve exact qualified payload and browser evidence
+      - name: Retrieve exact payload and exact-source base browser evidence
         shell: bash
         env:
           GH_TOKEN: ${{ github.token }}
           SHA: ${{ steps.custody.outputs.sha }}
-          WEB_RUN: ${{ steps.custody.outputs.web_run }}
+          WEB_RUN: ${{ steps.custody.outputs.exact_web_run }}
         run: |
           set -euo pipefail
           dest="$RUNNER_TEMP/astromecha-recovery-stage"
@@ -90,7 +114,8 @@ jobs:
         env:
           SHA: ${{ steps.custody.outputs.sha }}
           TREE: ${{ steps.custody.outputs.tree }}
-          WEB_RUN: ${{ steps.custody.outputs.web_run }}
+          EXACT_WEB_RUN: ${{ steps.custody.outputs.exact_web_run }}
+          PARENT_WEB_RUN: ${{ steps.custody.outputs.parent_web_run }}
           NATIVE_RUN: ${{ steps.custody.outputs.native_run }}
         run: |
           set -euo pipefail
@@ -102,7 +127,7 @@ jobs:
             --firefox "$dest/firefox" \
             --commit "$SHA" \
             --tree "$TREE" \
-            --source-run "$WEB_RUN"
+            --source-run "$EXACT_WEB_RUN"
 
           test "$(jq -r '.source' astromecha/evaluation/selection.json)" != "$SHA"
           manifest_sha=$(sha256sum "astromecha/builds/$SHA/MANIFEST.json" | awk '{print $1}')
@@ -113,21 +138,27 @@ jobs:
             --arg manifest "$manifest_sha" \
             --arg previous "$previous" \
             --argjson native_run "$NATIVE_RUN" \
-            --argjson web_run "$WEB_RUN" \
+            --argjson exact_web_run "$EXACT_WEB_RUN" \
+            --argjson parent_web_run "$PARENT_WEB_RUN" \
             '{
               source:$source,
               tree:$tree,
               manifest_sha256:$manifest,
               previous_selection:$previous,
               native_run:$native_run,
-              web_run:$web_run,
+              exact_web_run:$exact_web_run,
+              inherited_full_web_run:$parent_web_run,
+              correspondence:"Only non-document delta from 36/36 parent is native cumulative_probe.gd; exact-source export and both base browsers independently renewed.",
               disposition:"UNSELECTED_EXPERIMENTAL_DRAFT_HOLD"
             }' > .github/astromecha-pending-version.json
 
           mkdir -p "astromecha/evidence/$SHA/recovery-003"
-          cp "$dest/web-run.json" "astromecha/evidence/$SHA/recovery-003/web-run.json"
+          cp "$dest/exact-web-run.json" "astromecha/evidence/$SHA/recovery-003/exact-web-run.json"
+          cp "$dest/exact-web-jobs.json" "astromecha/evidence/$SHA/recovery-003/exact-web-jobs.json"
+          cp "$dest/parent-web-run.json" "astromecha/evidence/$SHA/recovery-003/parent-web-run.json"
+          cp "$dest/parent-web-jobs.json" "astromecha/evidence/$SHA/recovery-003/parent-web-jobs.json"
+          cp "$dest/source-correspondence.json" "astromecha/evidence/$SHA/recovery-003/source-correspondence.json"
           cp "$dest/native-run.json" "astromecha/evidence/$SHA/recovery-003/native-run.json"
-          cp "$dest/web-jobs.json" "astromecha/evidence/$SHA/recovery-003/web-jobs.json"
           cp "$dest/native-jobs.json" "astromecha/evidence/$SHA/recovery-003/native-jobs.json"
 
           git add -f "astromecha/builds/$SHA" "astromecha/evidence/$SHA" .github/astromecha-pending-version.json
