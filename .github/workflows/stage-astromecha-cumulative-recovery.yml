@@ -1,0 +1,178 @@
+name: Stage ASTROMECHA cumulative recovery candidate
+
+on:
+  push:
+    branches: ["publication/astromecha-cumulative-recovery-003"]
+    paths: [".github/astromecha-cumulative-recovery-publication.json"]
+
+permissions:
+  actions: read
+  contents: write
+
+concurrency:
+  group: astromecha-cumulative-recovery-publication
+  cancel-in-progress: false
+
+jobs:
+  stage-unselected:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Authenticate exact source and qualification composition
+        id: custody
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          request=.github/astromecha-cumulative-recovery-publication.json
+          sha=$(jq -er '.application.commit | select(test("^[0-9a-f]{40}$"))' "$request")
+          tree=$(jq -er '.application.tree | select(test("^[0-9a-f]{40}$"))' "$request")
+          source_run=$(jq -er '.application.web_run | numbers' "$request")
+          recovery_run=$(jq -er '.recovery.run | numbers' "$request")
+          recovery_head=$(jq -er '.recovery.harness_commit | select(test("^[0-9a-f]{40}$"))' "$request")
+          dest="$RUNNER_TEMP/astromecha-recovery-stage"
+          mkdir -p "$dest"
+
+          gh api "repos/techrote/astromecha/actions/runs/$source_run" > "$dest/source-run.json"
+          jq -e --arg sha "$sha" '
+            .head_sha == $sha and
+            .status == "completed" and
+            .conclusion == "failure" and
+            .name == "ASTROMECHA Web export and actual browser qualification" and
+            .head_repository.full_name == "techrote/astromecha"
+          ' "$dest/source-run.json"
+
+          gh api "repos/techrote/astromecha/actions/runs/$source_run/jobs?per_page=100" > "$dest/source-jobs.json"
+          jq -e '
+            (.total_count == 36) and
+            ([.jobs[] | select(.conclusion == "success")] | length == 34) and
+            ([.jobs[] | select(.conclusion == "failure")] | length == 2) and
+            ([.jobs[] | select(.conclusion == "failure") | .name] | sort) ==
+              ([
+                "cumulative-gameplay (chromium-accelerated, chromium, laboratory-batched, 0.25)",
+                "cumulative-gameplay (firefox-standard, firefox, standard, 1)"
+              ] | sort)
+          ' "$dest/source-jobs.json"
+
+          gh api "repos/techrote/astromecha/actions/runs/$recovery_run" > "$dest/recovery-run.json"
+          jq -e --arg head "$recovery_head" '
+            .head_sha == $head and
+            .head_branch == "recovery/cumulative-execution-003" and
+            .status == "completed" and
+            .conclusion == "success" and
+            .name == "ASTROMECHA cumulative execution recovery 003"
+          ' "$dest/recovery-run.json"
+
+          gh api "repos/techrote/astromecha/actions/runs/$recovery_run/jobs?per_page=100" > "$dest/recovery-jobs.json"
+          jq -e '
+            (.total_count == 3) and
+            ([.jobs[] | select(.conclusion == "success")] | length == 3) and
+            ([.jobs[] | select(.name | startswith("cumulative-recovery ("))] | length == 3)
+          ' "$dest/recovery-jobs.json"
+
+          printf 'sha=%s\ntree=%s\nsource_run=%s\nrecovery_run=%s\nrecovery_head=%s\n'             "$sha" "$tree" "$source_run" "$recovery_run" "$recovery_head" >> "$GITHUB_OUTPUT"
+
+      - name: Retrieve unchanged authenticated payload and browser evidence
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SHA: ${{ steps.custody.outputs.sha }}
+          SOURCE_RUN: ${{ steps.custody.outputs.source_run }}
+          RECOVERY_RUN: ${{ steps.custody.outputs.recovery_run }}
+        run: |
+          set -euo pipefail
+          dest="$RUNNER_TEMP/astromecha-recovery-stage"
+          gh run download "$SOURCE_RUN" -R techrote/astromecha             -n "ASTROMECHA-Web-export-UNQUALIFIED-$SHA" -D "$dest/export"
+          gh run download "$SOURCE_RUN" -R techrote/astromecha             -n "ASTROMECHA-Web-chromium-evidence-$SHA" -D "$dest/chromium"
+          gh run download "$SOURCE_RUN" -R techrote/astromecha             -n "ASTROMECHA-Web-firefox-evidence-$SHA" -D "$dest/firefox"
+          gh run download "$RECOVERY_RUN" -R techrote/astromecha -D "$dest/recovery-artifacts"
+
+      - name: Verify and stage immutable build without changing selection
+        shell: bash
+        env:
+          SHA: ${{ steps.custody.outputs.sha }}
+          TREE: ${{ steps.custody.outputs.tree }}
+          SOURCE_RUN: ${{ steps.custody.outputs.source_run }}
+          RECOVERY_RUN: ${{ steps.custody.outputs.recovery_run }}
+          RECOVERY_HEAD: ${{ steps.custody.outputs.recovery_head }}
+        run: |
+          set -euo pipefail
+          dest="$RUNNER_TEMP/astromecha-recovery-stage"
+          python .github/scripts/stage-astromecha-evaluation.py             --io .             --site "$dest/export/site"             --chromium "$dest/chromium"             --firefox "$dest/firefox"             --commit "$SHA"             --tree "$TREE"             --source-run "$SOURCE_RUN"
+
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          root = Path(os.environ["RUNNER_TEMP"]) / "astromecha-recovery-stage"
+          out = Path("astromecha/evidence") / os.environ["SHA"] / "recovery-003"
+          out.mkdir(parents=True, exist_ok=True)
+
+          jobs = json.loads((root / "recovery-jobs.json").read_text())
+          run = json.loads((root / "recovery-run.json").read_text())
+          summary = {
+              "schema": 1,
+              "application_commit": os.environ["SHA"],
+              "application_tree": os.environ["TREE"],
+              "original_web_run": int(os.environ["SOURCE_RUN"]),
+              "original_web_composition": {"success": 34, "failure": 2},
+              "recovery_run": int(os.environ["RECOVERY_RUN"]),
+              "recovery_harness_commit": os.environ["RECOVERY_HEAD"],
+              "recovery_run_conclusion": run.get("conclusion"),
+              "jobs": [{"id": j.get("id"), "name": j.get("name"), "conclusion": j.get("conclusion")}
+                       for j in jobs.get("jobs", [])],
+              "composition": "33 unaffected noncumulative original PASS + original Firefox accelerated cumulative PASS + renewed 3/3 cumulative recovery PASS against unchanged authenticated c7fd714 payload",
+              "disposition": "UNSELECTED_EXPERIMENTAL_DRAFT_HOLD"
+          }
+          (out / "qualification-composition.json").write_text(json.dumps(summary, indent=2) + "\n")
+
+          for artifact_dir in sorted((root / "recovery-artifacts").iterdir()):
+              if not artifact_dir.is_dir():
+                  continue
+              target = out / artifact_dir.name
+              target.mkdir(parents=True, exist_ok=True)
+              runs = list(artifact_dir.rglob("run.json"))
+              compact = {"artifact": artifact_dir.name}
+              if runs:
+                  data = json.loads(runs[0].read_text())
+                  compact.update({
+                      "status": data.get("status"),
+                      "error": data.get("error"),
+                      "source": data.get("source"),
+                      "scenario": data.get("scenario"),
+                      "checks": data.get("checks"),
+                      "cumulative_phases": data.get("cumulative_phases"),
+                      "reacquisition_contact_measurement": data.get("reacquisition_contact_measurement"),
+                      "recoil_aim_trials": data.get("recoil_aim_trials"),
+                      "last_world_aim_requests": data.get("world_aim_requests", [])[-8:],
+                  })
+              (target / "compact-review.json").write_text(json.dumps(compact, indent=2) + "\n")
+              for name in ("render-summary.json", "video-metadata.json", "recovery-custody.json"):
+                  matches = list(artifact_dir.rglob(name))
+                  if matches:
+                      (target / name).write_bytes(matches[0].read_bytes())
+          PY
+
+          test "$(jq -r '.source' astromecha/evaluation/selection.json)" != "$SHA"
+          git add -f "astromecha/builds/$SHA" "astromecha/evidence/$SHA"
+          git diff --cached --stat
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git diff --cached --quiet && exit 0
+          git commit -m "Stage unselected qualified ASTROMECHA cumulative evaluator $SHA"
+          git push origin HEAD:refs/heads/publication/astromecha-cumulative-recovery-003
+
+      - name: Retain staging custody
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: astromecha-cumulative-recovery-publication-custody
+          path: ${{ runner.temp }}/astromecha-recovery-stage/
+          if-no-files-found: warn
+          retention-days: 30
