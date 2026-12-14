@@ -160,7 +160,27 @@ jobs:
           PY
 
           test "$(jq -r '.source' astromecha/evaluation/selection.json)" != "$SHA"
-          git add -f "astromecha/builds/$SHA" "astromecha/evidence/$SHA"
+          manifest_sha=$(sha256sum "astromecha/builds/$SHA/MANIFEST.json" | awk '{print $1}')
+          previous=$(jq -r '.source' astromecha/evaluation/selection.json)
+          jq -n \
+            --arg source "$SHA" \
+            --arg tree "$TREE" \
+            --arg manifest "$manifest_sha" \
+            --arg previous "$previous" \
+            --argjson native_run 49079139030 \
+            --argjson web_run "$SOURCE_RUN" \
+            --argjson recovery_run "$RECOVERY_RUN" \
+            '{
+              source:$source,
+              tree:$tree,
+              manifest_sha256:$manifest,
+              previous_selection:$previous,
+              native_run:$native_run,
+              web_run:$web_run,
+              recovery_run:$recovery_run,
+              disposition:"UNSELECTED_EXPERIMENTAL_DRAFT_HOLD"
+            }' > .github/astromecha-pending-version.json
+          git add -f "astromecha/builds/$SHA" "astromecha/evidence/$SHA" .github/astromecha-pending-version.json
           git diff --cached --stat
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
