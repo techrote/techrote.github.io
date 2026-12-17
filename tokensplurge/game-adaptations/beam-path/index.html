@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#04070c"><title>S046 — BEAM PATH</title><script src="kit.js"></script></head><body>
+<script>
+(()=>{'use strict';
+/* A mirror is always present: 1 is /, 2 is \\.  Rotation only swaps its face. */
+const BOARDS=[
+ {name:'FIRST TURN',cols:7,rows:5,source:2,mirrors:[[2,2,1],[4,2,1]],gold:[2,2],targets:[[2,1],[2,2],[3,2],[4,2],[4,5]]},
+ {name:'THE LONG WAY',cols:8,rows:6,source:1,mirrors:[[1,1,1],[4,1,1],[4,5,1],[2,5,1],[2,3,2]],gold:[2,2,2,1,2],targets:[[1,1],[3,1],[4,1],[4,3],[4,5],[5,5]]},
+ {name:'SIX CORNERS',cols:7,rows:6,source:1,mirrors:[[1,1,1],[4,1,1],[4,3,1],[5,3,1],[5,6,1],[2,6,2],[2,4,1]],gold:[2,2,2,2,1,2,2],targets:[[1,1],[3,1],[4,2],[4,3],[5,3],[5,5],[5,6],[3,6],[2,5],[2,4],[0,4]]}
+];
+ let board=0,faces=[],cursor=0,complete=false,runComplete=false,turns=0,cell=40,ox=0,oy=0,lit=new Set(),lastTrace=null,runtime=null,history=[];
+const id=(b,r,c)=>r*b.cols+c;
+function trace(b,state){
+ const path=[],seen=new Set(),start=b.start||{r:b.source,c:-1,dr:0,dc:1};let r=start.r,c=start.c,dr=start.dr,dc=start.dc,loop=false;
+ for(let step=0;step<400;step++){
+  r+=dr;c+=dc;if(r<0||c<0||r>=b.rows||c>=b.cols)break;
+  path.push([r,c]);const mi=b.mirrors.findIndex(x=>x[0]===r&&x[1]===c);
+  if(mi>=0){if(state[mi]===1)[dr,dc]=[-dc,-dr];else[dr,dc]=[dc,dr]}
+  const key=r+','+c+','+dr+','+dc;if(seen.has(key)){loop=true;break}seen.add(key);
+ }
+ return {path,loop};
+}
+function verdict(b,state){const t=trace(b,state),on=new Set(t.path.map(p=>id(b,p[0],p[1])));return {solved:!t.loop&&b.targets.every(p=>on.has(id(b,p[0],p[1]))),trace:t,lit:on};}
+const initialState=b=>b.mirrors.map(x=>x[2]);
+ function load(n,K){board=n;faces=initialState(BOARDS[n]);cursor=0;complete=false;runComplete=false;turns=0;history=[];refresh();if(K||runtime)layout(K||runtime)}
+ function refresh(){const v=verdict(BOARDS[board],faces);lit=v.lit;lastTrace=v.trace;runtime?.invalidate();return v}
+ function rotate(K,n){if(complete)return;history.push({faces:faces.slice(),cursor,turns});faces[n]=faces[n]===1?2:1;turns++;if(refresh().solved){complete=true;runComplete=board===BOARDS.length-1;K.note(runComplete?'RUN COMPLETE':'BOARD CLEAR')}}
+ function undo(K){const previous=history.pop();if(!previous)return;faces=previous.faces;cursor=previous.cursor;turns=previous.turns;complete=false;runComplete=false;refresh();K.notes.length=0;K.note('TURN UNDONE')}
+ function restart(){faces=initialState(BOARDS[board]);complete=false;runComplete=false;turns=0;history=[];refresh()}
+function replay(K){load(0,K)}
+function next(K){if(complete&&!runComplete)load(board+1,K)}
+function layout(K){const b=BOARDS[board],top=48,bottom=86,controls=54;cell=Math.max(18,Math.min(K.w*.86/b.cols,(K.h-top-bottom-controls)/b.rows));ox=(K.w-cell*b.cols)/2;const spare=Math.max(0,K.h-top-bottom-controls-cell*b.rows);oy=top+spare/2}
+function hit(x,y){const b=BOARDS[board],c=Math.floor((x-ox)/cell),r=Math.floor((y-oy)/cell);if(r<0||c<0||r>=b.rows||c>=b.cols)return -1;return b.mirrors.findIndex(m=>m[0]===r&&m[1]===c)}
+/* Portable deterministic inspection hook. It never reports a run: callers decide how to display failures. */
+ window.BeamPathTest={trace:(n,state)=>trace(BOARDS[n],state),state:()=>({board,faces:faces.slice(),cursor,complete,runComplete,turns,undoDepth:history.length,cell,ox,oy}),verify(){
+ const solve=b=>{const found=[];for(let mask=0;mask<(1<<b.mirrors.length);mask++){const state=b.mirrors.map((_,i)=>(mask>>i&1)?2:1);if(verdict(b,state).solved)found.push(state)}return found};
+  const results=BOARDS.map(b=>{const solutions=solve(b);return {initial:verdict(b,initialState(b)).solved,golden:verdict(b,b.gold).solved,minimumTurns:Math.min(...solutions.map(s=>s.filter((v,i)=>v!==b.mirrors[i][2]).length)),solutions}});
+ const loop=trace({cols:2,rows:2,start:{r:1,c:0,dr:-1,dc:0},mirrors:[[0,0,1],[1,0,2],[1,1,1],[0,1,2]]},[1,2,1,2]).loop;
+  const saved={board,faces:faces.slice(),cursor,complete,runComplete,turns,history};load(0);const loaded=faces.every((v,i)=>v===initialState(BOARDS[0])[i]);faces[0]=faces[0]===1?2:1;refresh();restart();const restarted=faces.every((v,i)=>v===initialState(BOARDS[0])[i]);board=saved.board;faces=saved.faces;cursor=saved.cursor;complete=saved.complete;runComplete=saved.runComplete;turns=saved.turns;history=saved.history;refresh();if(runtime)layout(runtime);
+ return {initialUnsolved:results.every(x=>!x.initial),goldenSolved:results.every(x=>x.golden),loopDetected:loop,loadRestoresInitial:loaded,restartRestoresInitial:restarted,details:results};
+}};
+Salvage({id:'S046',title:'BEAM PATH',parent:'040 THE BACKLIGHT STILL WORKS',bg:'#04070c',
+  help:'<kbd>ARROWS</kbd> SELECT &nbsp; <kbd>SPACE</kbd> ROTATE &nbsp; <kbd>Z</kbd> UNDO &nbsp; <kbd>R</kbd> RESTART &nbsp; <kbd>F</kbd> REPLAY &nbsp; PAUSE DISABLES BOARD CONTROLS',
+  aria:'Beam Path. Arrow keys select one of the fixed mirrors, and Space or Enter rotates it. A cyan beam must light every yellow receiver. Z or Control/Command Z undoes a turn; R restarts this board; F replays the three-board run.',
+ letters:true,
+  reset(K){runtime=K;load(0,K)},resize(K){runtime=K;layout(K)},undo,canUndo:()=>history.length>0,
+  key(K,e,fresh){if(!fresh)return ['Space','Enter','ArrowLeft','ArrowRight','ArrowUp','ArrowDown','KeyR','KeyF','KeyZ','Backspace'].includes(e.code);if(e.code==='KeyZ'||e.code==='Backspace'){undo(K);return true}if(e.code==='KeyR'){restart();return true}if(e.code==='KeyF'){replay(K);return true}if((e.code==='Space'||e.code==='Enter')&&complete){next(K);return true}if(e.code==='Space'||e.code==='Enter'){rotate(K,cursor);return true}const d={ArrowLeft:-1,ArrowUp:-1,ArrowRight:1,ArrowDown:1}[e.code];if(d){cursor=(cursor+d+faces.length)%faces.length;K.invalidate();return true}},
+  down(K,x,y){const y0=oy+cell*BOARDS[board].rows+18,gw=cell*BOARDS[board].cols;if(y>=y0&&y<y0+34&&x>=ox&&x<ox+gw){const button=Math.floor((x-ox)/(gw/3));if(button===0)restart();else if(button===1&&complete)next(K);else if(button===2)replay(K);return true}const n=hit(x,y);if(n<0)return false;if(cursor!==n){cursor=n;K.invalidate()}rotate(K,n);return true},
+ draw(K,c){const b=BOARDS[board],{w,h,TAU,pointer:p}=K;layout(K);c.fillStyle='#04070c';c.fillRect(0,0,w,h);
+  c.fillStyle='#9fc4d6';c.font='11px monospace';c.fillText('BOARD '+(board+1)+'/'+BOARDS.length+' — '+b.name,ox,oy-20);
+  c.strokeStyle='#0f2030';for(let r=0;r<=b.rows;r++){c.beginPath();c.moveTo(ox,oy+r*cell+.5);c.lineTo(ox+b.cols*cell,oy+r*cell+.5);c.stroke()}for(let q=0;q<=b.cols;q++){c.beginPath();c.moveTo(ox+q*cell+.5,oy);c.lineTo(ox+q*cell+.5,oy+b.rows*cell);c.stroke()}
+  const poly=[[ox-cell*.55,oy+(b.source+.5)*cell]];let r=b.source,q=-1,dr=0,dc=1,seen=new Set();for(let step=0;step<400;step++){r+=dr;q+=dc;if(r<0||q<0||r>=b.rows||q>=b.cols){poly.push([q<0?ox:q>=b.cols?ox+b.cols*cell:ox+(q+.5)*cell,r<0?oy:r>=b.rows?oy+b.rows*cell:oy+(r+.5)*cell]);break}const n=b.mirrors.findIndex(m=>m[0]===r&&m[1]===q);if(n>=0){poly.push([ox+(q+.5)*cell,oy+(r+.5)*cell]);if(faces[n]===1)[dr,dc]=[-dc,-dr];else[dr,dc]=[dc,dr]}const key=r+','+q+','+dr+','+dc;if(seen.has(key))break;seen.add(key)}
+  c.strokeStyle='#28e3f4';c.lineWidth=3;c.beginPath();poly.forEach((a,i)=>i?c.lineTo(...a):c.moveTo(...a));c.stroke();c.globalAlpha=.22;c.lineWidth=9;c.beginPath();poly.forEach((a,i)=>i?c.lineTo(...a):c.moveTo(...a));c.stroke();c.globalAlpha=1;c.lineWidth=1;
+  b.mirrors.forEach((m,n)=>{const x=ox+m[1]*cell,y=oy+m[0]*cell,on=lit.has(id(b,m[0],m[1]));c.strokeStyle=on?'#faffdb':'#7890a0';c.lineWidth=3;c.beginPath();if(faces[n]===1){c.moveTo(x+cell*.2,y+cell*.8);c.lineTo(x+cell*.8,y+cell*.2)}else{c.moveTo(x+cell*.2,y+cell*.2);c.lineTo(x+cell*.8,y+cell*.8)}c.stroke();if(n===cursor){c.strokeStyle='#ed4e8c';c.lineWidth=2;c.strokeRect(x+3,y+3,cell-6,cell-6)}c.lineWidth=1});
+  b.targets.forEach(t=>{const x=ox+(t[1]+.5)*cell,y=oy+(t[0]+.5)*cell,on=lit.has(id(b,t[0],t[1]));c.strokeStyle=on?'#f4d84e':'#ed4e8c';c.lineWidth=2;c.beginPath();c.arc(x,y,cell*.27,0,TAU);c.stroke();c.fillStyle=c.strokeStyle;c.globalAlpha=on?.65:.18;c.beginPath();c.arc(x,y,cell*.11,0,TAU);c.fill();c.globalAlpha=1;c.lineWidth=1});
+  c.fillStyle='#f4d84e';c.font='9px monospace';c.fillText('SRC',ox-cell*.55-18,oy+(b.source+.5)*cell+3);const below=oy+cell*b.rows+18;c.fillStyle='#9fc4d6';c.font='11px monospace';c.fillText('LIT '+b.targets.filter(t=>lit.has(id(b,t[0],t[1]))).length+'/'+b.targets.length+'   TURNS '+K.pad(turns),ox,below-7);
+  const gw=cell*b.cols,third=gw/3;c.strokeStyle='#4e6a78';for(let n=0;n<3;n++)c.strokeRect(ox+n*third+2,below,third-4,30);c.fillStyle='#faffdb';c.fillText('RESTART [R]',ox+8,below+19);c.fillStyle=complete?'#f4d84e':'#56636b';c.fillText(runComplete?'RUN DONE':'NEXT [ENTER]',ox+third+8,below+19);c.fillStyle='#faffdb';c.fillText('REPLAY [F]',ox+third*2+8,below+19);
+  if(complete){c.fillStyle='#04070cdd';c.fillRect(ox,oy+cell*b.rows*.36,cell*b.cols,cell*1.15);c.strokeStyle='#f4d84e';c.strokeRect(ox+3,oy+cell*b.rows*.36+3,cell*b.cols-6,cell*1.15-6);c.fillStyle='#f4d84e';c.font='bold 14px monospace';c.fillText(runComplete?'RUN COMPLETE':'BOARD CLEAR',ox+cell*.45,oy+cell*b.rows*.36+cell*.43);c.fillStyle='#faffdb';c.font='10px monospace';c.fillText(runComplete?'F REPLAY RUN':'ENTER FOR NEXT BOARD',ox+cell*.45,oy+cell*b.rows*.36+cell*.75)}
+ },readout:K=>['BOARD '+(board+1)+'/'+BOARDS.length,'LIT '+BOARDS[board].targets.filter(t=>lit.has(id(BOARDS[board],t[0],t[1]))).length+'/'+BOARDS[board].targets.length]});
+})();
+</script></body></html>

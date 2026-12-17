@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#08111e"><title>Soft Landing</title><link rel="stylesheet" href="style.css">
+</head><body>
+  <main class="game-shell">
+    <header><div><p class="eyebrow">ORBITAL RECOVERY / FLIGHT COMPUTER</p><h1>SOFT <em>LANDING</em></h1></div><div class="mission-picker" id="missionPicker" aria-label="Select practice route"></div></header>
+    <section class="brief"><div><b id="missionName">01 / QUIET ARRIVAL</b><span id="guide"></span></div><button id="retry" type="button">RETRY <kbd>R</kbd></button></section>
+    <section class="stage" aria-label="Lander flight display"><canvas id="game" width="960" height="640"></canvas><div id="outcome" class="outcome" aria-live="polite"></div></section>
+    <section class="telemetry" aria-label="Flight telemetry"><div><small>FUEL</small><b id="fuel">108</b><i><span id="fuelBar"></span></i></div><div><small>DRIFT / VX</small><b id="vx">0.0</b></div><div><small>CLOSING / VY</small><b id="vy">0.0</b></div><div><small>ATTITUDE</small><b id="angle">0°</b></div></section>
+    <p class="hint">KEYBOARD: <kbd>←</kbd><kbd>→</kbd> STEER &nbsp; <kbd>↑</kbd><kbd>SPACE</kbd> BURN <span>•</span> TOUCH: HOLD LEFT / RIGHT + BURN TO COMBINE</p>
+    <div class="touch-controls" aria-label="Touch controls"><button data-control="left" aria-label="Rotate left">↶</button><button data-control="burn" aria-label="Burn engine">BURN</button><button data-control="right" aria-label="Rotate right">↷</button></div>
+  </main><script src="engine.js"></script><script src="missions.js"></script><script src="app.js"></script>
+</body></html>

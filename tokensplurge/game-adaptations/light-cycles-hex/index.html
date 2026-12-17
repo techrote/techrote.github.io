@@ -1,0 +1,61 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Light Cycles: Hex Circuit</title>
+<style>
+:root{color-scheme:dark;--a:#56eaff;--ink:#eff7ff;--muted:#94a7bd;--panel:#0d1c30;--line:#233e5a}*{box-sizing:border-box}[hidden]{display:none!important}body{min-height:100dvh;display:grid;place-items:center;margin:0;background:radial-gradient(ellipse at 50% 10%,#172b52,#080d17 70%);color:var(--ink);font:14px/1.4 system-ui,sans-serif}main{width:min(95vw,1040px);padding:14px 0}header,.status,.controls{display:flex;align-items:center;justify-content:space-between;gap:9px;flex-wrap:wrap}header{margin:0 0 9px}h1{font-size:clamp(21px,4vw,34px);line-height:1;letter-spacing:-.045em;margin:0}header small{color:var(--a);font:700 10px monospace;letter-spacing:.18em}select,button{background:#10223a;color:var(--ink);border:1px solid #3a6283;border-radius:7px;padding:8px 12px;font:inherit;cursor:pointer;touch-action:manipulation}button:hover,button:focus-visible,select:focus-visible{outline:2px solid var(--a);outline-offset:2px}#board{position:relative;background:#070e18;border:1px solid #294960;border-radius:13px;overflow:hidden;box-shadow:0 0 40px #02142180}canvas{display:block;width:100%;height:auto;touch-action:none}#overlay{position:absolute;inset:0;display:grid;place-items:center;background:#080e1eb8;padding:12px}.card{max-width:380px;background:#0b182bf2;border:1px solid #47709e;box-shadow:0 10px 42px #0009;border-radius:13px;padding:clamp(9px,3vw,22px);text-align:center}.card h2{font-size:clamp(16px,4vw,30px);margin:0;color:var(--a)}.card p{margin:6px 0 12px;color:#b1c5dc}.card button{background:#70efff;color:#061b2c;font-weight:840}.status{padding:8px 0;color:var(--muted);font:12px monospace}.status strong{color:#e2f4ff}.controls{justify-content:center;margin-top:4px}.controls button{flex:1;min-width:85px;max-width:225px}.foot{margin:6px 0;color:var(--muted);text-align:center;font-size:11px}@media (max-width:470px){.card p{font-size:11px}.controls button{padding:6px 4px}.status{font-size:10px}}
+</style>
+<main><header><div><small>AFTERGLOW / 60° DUELS</small><h1>Hex Circuit</h1></div><label>Map <select id="maps" aria-label="Map"></select></label></header>
+<div class="status"><span>ARENA <strong id="name"></strong></span><span>RIVALS <strong id="rivals">0</strong> · DISTANCE <strong id="score">0</strong></span></div>
+<div id="board"><canvas id="field" width="900" height="495" aria-label="Six-direction light cycle arena"></canvas><div id="overlay"><div class="card"><h2 id="heading">Take a different angle</h2><p id="copy">Every turn is 60°. Your trail is solid. Outlast every rival.</p><button id="start">Start ride</button></div></div></div>
+<div class="controls"><button id="ccw">↶ Turn left (Q)</button><button id="restart">Restart (R)</button><button id="cw">Turn right (E) ↷</button></div>
+<p class="foot">Q/E or ←/→ bend by 60°. Swipe to pick any heading. Space pauses.</p></main>
+<script>
+'use strict';
+const D=[[1,0],[0,1],[-1,1],[-1,0],[0,-1],[1,-1]],palette=['#65e9ff','#ff659c','#ffc956','#ab8bff'];
+const maps=[
+ {n:'Six Sides',w:23,h:15,t:.137,p:[2,7,0],bots:[[19,6,2]],wall:[]},
+ {n:'Prism Cut',w:24,h:16,t:.126,p:[2,7,0],bots:[[21,8,3]],wall:[[10,4],[10,5],[10,6],[10,8],[10,9],[10,10],[15,3],[15,4],[15,5],[15,10],[15,11],[15,12]]},
+ {n:'Three-Way Split',w:25,h:16,t:.121,p:[2,7,0],bots:[[22,4,3],[19,13,4]],wall:[[9,5],[10,5],[11,5],[12,5],[13,5],[11,10],[12,10],[13,10],[14,10],[15,10],[16,10]]},
+ {n:'Honeycomb',w:26,h:17,t:.115,p:[3,9,0],bots:[[22,5,2],[19,14,4]],wall:[[8,7],[9,6],[10,6],[11,7],[10,8],[9,8],[16,8],[17,7],[18,7],[19,8],[18,9],[17,9],[10,11],[11,11],[12,11]]},
+ {n:'Last Light',w:26,h:17,t:.107,p:[2,8,0],bots:[[23,8,3],[16,2,1],[13,14,5]],wall:[[9,3],[9,4],[9,5],[9,6],[10,6],[11,6],[12,6],[13,6],[15,10],[16,10],[17,10],[18,10],[18,11],[18,12],[18,13],[6,11],[21,5]]}
+];
+const id=x=>document.getElementById(x),g=id('field'),cx=g.getContext('2d'),mp=id('maps'),over=id('overlay'),sta=id('start');
+maps.forEach((m,i)=>{const o=new Option((i+1)+' / '+m.n,String(i));mp.add(o)});
+const key=(q,r)=>r*64+q,inside=(m,q,r)=>q>=0&&q<m.w&&r>=0&&r<m.h;
+let mi=0,s=null,mode='ready',pending=null,last=0,acc=0,drag=null;
+function fresh(i){const m=maps[i],make=(v,k)=>({q:v[0],r:v[1],d:v[2],live:true,i:k}); const riders=[make(m.p,0),...m.bots.map((x,j)=>make(x,j+1))], occupied=new Map(m.wall.map(v=>[key(v[0],v[1]),-1]));for(const p of riders)occupied.set(key(p.q,p.r),p.i);return {m,riders,occupied,steps:0};}
+function cell(q,r){const size=Math.min(15,800/(Math.sqrt(3)*(s.m.w+s.m.h/2)),414/(1.5*s.m.h)),dx=Math.sqrt(3)*size,xSpan=(s.m.w-1+(s.m.h-1)/2)*dx,ySpan=(s.m.h-1)*1.5*size;return {x:(900-xSpan)/2+(q+r/2)*dx,y:(495-ySpan)/2+r*1.5*size,size};}
+function hex(x,y,r){cx.beginPath();for(let j=0;j<6;j++){const a=(j*60+30)*Math.PI/180; j?cx.lineTo(x+Math.cos(a)*r,y+Math.sin(a)*r):cx.moveTo(x+Math.cos(a)*r,y+Math.sin(a)*r)}cx.closePath()}
+function draw(){
+ cx.fillStyle='#080f1a';cx.fillRect(0,0,900,495);if(!s)return;
+ for(let r=0;r<s.m.h;r++)for(let q=0;q<s.m.w;q++){const c=cell(q,r),v=s.occupied.get(key(q,r));hex(c.x,c.y,c.size-.65);
+ cx.fillStyle=v===undefined?(r%2?'#0d1b2c':'#101f34'):v<0?'#415276':palette[v];cx.globalAlpha=v>=0?.70:1;cx.fill();cx.globalAlpha=1;
+ if(v===-1){cx.strokeStyle='#8293b7';cx.lineWidth=1;cx.stroke();}}
+ for(const p of s.riders)if(p.live){const a=cell(p.q,p.r),b=cell(p.q+D[p.d][0],p.r+D[p.d][1]);cx.save();cx.translate(a.x,a.y);cx.rotate(Math.atan2(b.y-a.y,b.x-a.x));
+ cx.shadowBlur=12;cx.shadowColor=palette[p.i];cx.fillStyle='#fff';cx.beginPath();cx.moveTo(8,0);cx.lineTo(-5,5);cx.lineTo(-3,0);cx.lineTo(-5,-5);cx.closePath();cx.fill();cx.restore();}
+}
+function legal(q,r){return inside(s.m,q,r)&&!s.occupied.has(key(q,r))}
+function space(q,r){const todo=[[q,r]],seen=new Set([key(q,r)]);for(let i=0;i<todo.length&&i<70;i++){const [x,y]=todo[i];for(const [dx,dy] of D){const a=x+dx,b=y+dy,k=key(a,b);if(legal(a,b)&&!seen.has(k)){seen.add(k);todo.push([a,b]);}}}return seen.size}
+function ai(p){let best=-Infinity,choice=p.d;for(let j of [0,-1,1,-2,2]){const d=(p.d+j+6)%6,[dq,dr]=D[d],q=p.q+dq,r=p.r+dr;if(!legal(q,r))continue;const freedom=D.reduce((z,[a,b])=>z+ +legal(q+a,r+b),0),toward=Math.abs(q-s.riders[0].q)+Math.abs(r-s.riders[0].r),sco=space(q,r)*.18+freedom*4-toward*.21-Math.abs(j)*.27+Math.sin((q*11+r*7+s.steps+p.i)*.8)*1.8;if(sco>best){best=sco;choice=d}}return choice}
+function tick(){
+ let count=new Map(), intents=[];const player=s.riders[0];
+ for(const p of s.riders)if(p.live){const d=p.i===0?(pending??p.d):ai(p),q=p.q+D[d][0],r=p.r+D[d][1],k=key(q,r);intents.push({p,q,r,d,k,ok:legal(q,r)});count.set(k,(count.get(k)||0)+1);}
+ pending=null;
+ for(const x of intents){if(!x.ok||count.get(x.k)>1)x.p.live=false;}
+ for(const x of intents)if(x.p.live){Object.assign(x.p,{q:x.q,r:x.r,d:x.d});s.occupied.set(x.k,x.p.i);}
+ s.steps++;hud();if(!player.live)finish('loss');else if(s.riders.slice(1).every(x=>!x.live))finish('win');
+}
+function hud(){const p=s.riders[0];id('name').textContent=s.m.n;id('rivals').textContent=s.riders.slice(1).filter(x=>x.live).length;id('score').textContent=s.steps;g.dataset.phase=mode;g.dataset.q=p.q;g.dataset.r=p.r;g.dataset.dir=p.d;}
+function modal(heading,text,label){id('heading').textContent=heading;id('copy').textContent=text;sta.textContent=label;over.hidden=false;}
+function finish(kind){mode=kind;hud();if(kind==='win')modal('Arena clear','Distance '+s.steps+'. Your trail survived the field.',mi<maps.length-1?'Next arena':'Run circuit again');else modal('Signal lost','You hit a wall or a trail. Leave yourself a second exit.','Retry');}
+function begin(i=mi){mi=i;mp.value=String(i);s=fresh(i);mode='play';pending=null;acc=0;last=performance.now();over.hidden=true;sta.blur();hud();draw();}
+function choose(i){mi=i;s=fresh(i);mode='ready';pending=null;acc=0;hud();draw();modal(s.m.n,'Q/E bend left and right. A swipe chooses a heading. Outlast the rivals.','Start ride');}
+function rotate(by){if(mode==='play'&&pending===null)pending=(s.riders[0].d+by+6)%6;}
+function pause(){if(mode==='play'){mode='paused';hud();modal('Paused','Take a breath. The arena will wait.','Resume');}else if(mode==='paused'){mode='play';over.hidden=true;acc=0;last=performance.now();hud();}}
+sta.onclick=()=>{if(mode==='paused')pause();else begin(mode==='win'?(mi+1)%maps.length:mi);};mp.onchange=()=>choose(+mp.value);
+id('ccw').onclick=()=>rotate(-1);id('cw').onclick=()=>rotate(1);id('restart').onclick=()=>begin();
+addEventListener('keydown',e=>{if(e.target.matches('select,input,textarea')||e.repeat)return;if(['KeyQ','KeyE','ArrowLeft','ArrowRight','Space','KeyR'].includes(e.code))e.preventDefault();if(['KeyQ','ArrowLeft'].includes(e.code))rotate(-1);else if(['KeyE','ArrowRight'].includes(e.code))rotate(1);else if(e.code==='KeyR')begin();else if(e.code==='Space')pause();else if(e.code==='Enter'&&!over.hidden&&e.target!==sta)sta.click()});
+g.addEventListener('pointerdown',e=>{if(mode!=='play')return;drag=[e.clientX,e.clientY];g.setPointerCapture(e.pointerId)});
+g.addEventListener('pointerup',e=>{if(!drag)return;const x=e.clientX-drag[0],y=e.clientY-drag[1];drag=null;if(mode!=='play'||Math.hypot(x,y)<10||pending!==null)return;const d=(Math.round(Math.atan2(y,x)/(Math.PI/3))+6)%6;if(d!==(s.riders[0].d+3)%6)pending=d;});
+g.addEventListener('pointercancel',()=>drag=null);addEventListener('blur',()=>{drag=null;if(mode==='play')pause()});
+function frame(t){if(mode==='play'){acc+=Math.min(.08,(t-last)/1000);while(acc>=s.m.t&&mode==='play'){acc-=s.m.t;tick();}draw();}last=t;requestAnimationFrame(frame)}
+choose(0);requestAnimationFrame(frame);
+</script></html>

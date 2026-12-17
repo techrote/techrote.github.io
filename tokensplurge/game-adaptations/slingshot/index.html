@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Comet Slingshot</title>
+<style>
+  :root{color-scheme:dark;--ink:#e9f6ff;--muted:#9db7c9;--cyan:#70f2ff;--hot:#ffbf70;--panel:#101c31cc}
+  *{box-sizing:border-box} body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 60% 15%,#173158 0,#08111f 45%,#030710 100%);font:600 14px/1.3 system-ui,sans-serif;color:var(--ink)}
+  #shell{width:min(96vw,860px);position:relative} header{display:flex;justify-content:space-between;align-items:baseline;padding:0 8px 9px;letter-spacing:.08em;text-transform:uppercase} h1{margin:0;font-size:18px;color:var(--cyan)} #status{color:var(--muted);font-size:12px}
+  #board{position:relative;aspect-ratio:8/5;border:1px solid #4e7599;border-radius:12px;overflow:hidden;box-shadow:0 14px 50px #0009;background:#071326} canvas{width:100%;height:100%;display:block;touch-action:none;cursor:crosshair}
+  #hud{position:absolute;inset:0;pointer-events:none;padding:14px 16px;display:flex;justify-content:space-between;align-items:flex-start;text-shadow:0 2px 5px #000} #level{font-size:16px}.label{color:var(--muted);font-size:10px;letter-spacing:.1em;text-transform:uppercase}.value{color:#fff}
+  #overlay{position:absolute;inset:0;display:grid;place-items:center;background:#06101bb8;text-align:center;padding:28px;transition:.18s opacity}.card{max-width:470px}.card h2{font-size:32px;margin:0 0 10px;color:var(--cyan);letter-spacing:.04em}.card p{color:#c0d4e1;margin:7px 0}.keys{display:flex;justify-content:center;gap:8px;margin-top:17px}.key{border:1px solid #6389a6;border-radius:5px;padding:3px 8px;background:#172b42;color:white;font-size:12px}button{pointer-events:auto;border:1px solid var(--cyan);border-radius:7px;background:#153b54;color:white;font:700 14px system-ui;padding:10px 18px;margin-top:16px;cursor:pointer}button:hover{background:#1e506f}.hidden{opacity:0;pointer-events:none}
+  #hint{position:absolute;bottom:14px;left:50%;transform:translateX(-50%);white-space:nowrap;color:#bed4e4;font-size:12px;pointer-events:none}@media(max-width:500px){header{padding-bottom:5px}#hud{padding:10px}.card h2{font-size:26px}}
+</style>
+</head>
+<body>
+<main id="shell"><header><h1>Comet Slingshot</h1><span id="status">Courier navigation</span></header><section id="board" aria-label="Comet Slingshot game"><canvas id="game" width="800" height="500"></canvas><div id="hud"><div><div class="label">Route</div><div class="value" id="level">—</div></div><div style="text-align:right"><div class="label">Gates / attempt</div><div class="value" id="stats">0 / 0</div></div></div><div id="hint">Drag back from the courier, then release to launch</div><div id="overlay"><div class="card"><h2 id="title">Comet Slingshot</h2><p id="message">Curve a courier pod through every checkpoint gate. Nearby gravity wells bend the route.</p><div class="keys"><span class="key">Drag + release</span><span class="key">R retry</span></div><button id="action">Begin route</button></div></div></section></main>
+<script>
+(function (root) {
+  'use strict';
+
+  var WIDTH = 800, HEIGHT = 500, TICK = 1 / 120;
+  var defaults = [
+    { name: 'First Arc', start: { x: 90, y: 360 }, goal: { x: 710, y: 130, r: 28 }, wells: [{ x: 385, y: 285, r: 30, strength: 18000 }], gates: [{ x: 550, y: 190, r: 38 }], attempts: 3 },
+    { name: 'Twin Bend', start: { x: 90, y: 250 }, goal: { x: 710, y: 270, r: 28 }, wells: [{ x: 340, y: 145, r: 28, strength: 15000 }, { x: 510, y: 365, r: 30, strength: 17000 }], gates: [{ x: 390, y: 210, r: 35 }, { x: 590, y: 310, r: 35 }], attempts: 4 },
+    { name: 'Comet Run', start: { x: 85, y: 410 }, goal: { x: 720, y: 90, r: 30 }, wells: [{ x: 290, y: 300, r: 34, strength: 19000 }, { x: 545, y: 205, r: 32, strength: 18000 }], gates: [{ x: 405, y: 205, r: 34 }, { x: 625, y: 135, r: 34 }], attempts: 4 }
+  ];
+  if (!Array.isArray(root.GameLevels) || root.GameLevels.length < 3) root.GameLevels = defaults;
+
+  function makeState(level) {
+    level = level || root.GameLevels[0];
+    return {
+      x: level.start.x, y: level.start.y, vx: 0, vy: 0,
+      phase: 'play', score: 0, shot: 0, gatesHit: 0,
+      _level: level, _accumulator: 0, _fireDown: false, _restartDown: false,
+      _flight: 0
+    };
+  }
+
+  function reset(state) {
+    var fresh = makeState(state._level);
+    Object.keys(state).forEach(function (key) { delete state[key]; });
+    Object.keys(fresh).forEach(function (key) { state[key] = fresh[key]; });
+  }
+
+  function hitSegment(ax, ay, bx, by, point, radius) {
+    var dx = bx - ax, dy = by - ay;
+    var length2 = dx * dx + dy * dy;
+    var t = length2 ? Math.max(0, Math.min(1, ((point.x - ax) * dx + (point.y - ay) * dy) / length2)) : 0;
+    var ex = ax + dx * t - point.x, ey = ay + dy * t - point.y;
+    return ex * ex + ey * ey <= radius * radius;
+  }
+
+  function launch(state, input) {
+    var dx = Number(input.dx) || 0, dy = Number(input.dy) || 0;
+    var magnitude = Math.sqrt(dx * dx + dy * dy);
+    if (magnitude > 1) { dx /= magnitude; dy /= magnitude; magnitude = 1; }
+    if (!magnitude) return;
+    // A pull points away from the desired flight, as on a physical slingshot.
+    var speed = 250 + 390 * magnitude;
+    state.vx = -dx * speed;
+    state.vy = -dy * speed;
+    state.shot++;
+    state._flight = 0;
+  }
+
+  function integrate(state, dt) {
+    var level = state._level, wells = level.wells || [];
+    var ax = 0, ay = 0;
+    wells.forEach(function (well) {
+      var dx = well.x - state.x, dy = well.y - state.y;
+      var d2 = dx * dx + dy * dy;
+      var soft = Math.max(18, Number(well.r) || 0);
+      var acceleration = (Number(well.strength) || 12000) / (d2 + soft * soft);
+      acceleration = Math.min(acceleration, 900);
+      var distance = Math.sqrt(d2) || 1;
+      ax += dx / distance * acceleration;
+      ay += dy / distance * acceleration;
+    });
+    state.vx += ax * dt;
+    state.vy += ay * dt;
+    var oldX = state.x, oldY = state.y;
+    state.x += state.vx * dt;
+    state.y += state.vy * dt;
+    state._flight += dt;
+
+    var gates = level.gates || [], gate = gates[state.gatesHit];
+    if (gate && hitSegment(oldX, oldY, state.x, state.y, gate, gate.r || 28)) state.gatesHit++;
+    if (state.gatesHit >= gates.length && hitSegment(oldX, oldY, state.x, state.y, level.goal, level.goal.r || 25)) {
+      state.phase = 'win'; state.score++;
+      return;
+    }
+    if (state.x < -45 || state.x > WIDTH + 45 || state.y < -45 || state.y > HEIGHT + 45 || state._flight > 12) {
+      state.vx = state.vy = 0;
+      if (state.shot >= (level.attempts || 3)) state.phase = 'loss';
+      else { state.x = level.start.x; state.y = level.start.y; state.gatesHit = 0; }
+    }
+  }
+
+  function step(state, input, dt) {
+    input = input || {};
+    var restart = !!input.restart;
+    if (restart && !state._restartDown) reset(state);
+    state._restartDown = restart;
+    var fire = !!input.fire;
+    if (state.phase === 'play' && fire && !state._fireDown && state.vx === 0 && state.vy === 0) launch(state, input);
+    state._fireDown = fire;
+    if (state.phase !== 'play') return state;
+    state._accumulator += Math.max(0, Math.min(Number(dt) || 0, 0.25));
+    while (state._accumulator >= TICK && state.phase === 'play') {
+      state._accumulator -= TICK;
+      if (state.vx || state.vy) integrate(state, TICK);
+    }
+    return state;
+  }
+
+  root.GameCore = { create: makeState, step: step };
+  if (typeof module !== 'undefined' && module.exports) module.exports = { GameCore: root.GameCore, GameLevels: root.GameLevels };
+})(typeof globalThis !== 'undefined' ? globalThis : this);
+
+</script><script>
+/* 800 x 500 logical-pixel courses. */
+(function () {
+  var levels = [
+    {
+      name: "First Flight",
+      start: { x: 90, y: 250 },
+      goal: { x: 710, y: 250, r: 42 },
+      wells: [],
+      gates: [
+        { x: 330, y: 250, r: 52 },
+        { x: 540, y: 250, r: 52 }
+      ],
+      attempts: 5
+    },
+    {
+      name: "Gentle Bend",
+      start: { x: 90, y: 330 },
+      goal: { x: 710, y: 170, r: 42 },
+      wells: [
+        { x: 405, y: 325, r: 42, strength: 18000 }
+      ],
+      gates: [
+        { x: 260, y: 295, r: 50 },
+        { x: 545, y: 220, r: 50 }
+      ],
+      attempts: 5
+    },
+    {
+      name: "Twin Current",
+      start: { x: 85, y: 385 },
+      goal: { x: 715, y: 115, r: 42 },
+      wells: [
+        { x: 300, y: 340, r: 40, strength: 15000 },
+        { x: 525, y: 215, r: 40, strength: 15000 }
+      ],
+      gates: [
+        { x: 210, y: 355, r: 48 },
+        { x: 415, y: 275, r: 48 },
+        { x: 625, y: 155, r: 48 }
+      ],
+      attempts: 6
+    }
+  ];
+
+  globalThis.GameLevels = levels;
+  if (typeof module !== "undefined") module.exports = levels;
+})();
+
+</script>
+<script>
+(() => {
+  'use strict';
+  const W=800,H=500, c=document.getElementById('game'),x=c.getContext('2d'), board=document.getElementById('board');
+  const overlay=document.getElementById('overlay'), title=document.getElementById('title'), message=document.getElementById('message'), action=document.getElementById('action'), levelEl=document.getElementById('level'), stats=document.getElementById('stats'), hint=document.getElementById('hint');
+  let index=0, level, state, started=false, aiming=false, pull={x:0,y:0}, fire=false, last=0, acc=0;
+  const levels=()=>Array.isArray(globalThis.GameLevels)?globalThis.GameLevels:[];
+  function fresh(){ level=levels()[index]; if(!level||!globalThis.GameCore){show('Loading route','The flight computer is not ready yet.','Try again');return;} state=GameCore.create(level); pull={x:0,y:0};fire=false; aiming=false; levelEl.textContent=level.name||`Route ${index+1}`; stats.textContent=`0 / ${(level.gates||[]).length}`; hint.textContent='Drag back from the courier, then release to launch'; }
+  function show(t,m,b){title.textContent=t;message.textContent=m;action.textContent=b;overlay.classList.remove('hidden')}
+  function hide(){overlay.classList.add('hidden')}
+  function begin(){started=true;fresh();hide()}
+  action.onclick=()=>{ if(state&&state.phase==='win'&&index<levels().length-1){index++;started=true;fresh();hide()}else if(state&&state.phase==='loss'){fresh();hide()}else begin(); };
+  function retry(){if(started){fresh();hide()}}
+  addEventListener('keydown',e=>{if(e.key.toLowerCase()==='r'){e.preventDefault();retry()} if((e.key==='Enter'||e.key===' ')&&!started){begin()}});
+  function point(e){const r=c.getBoundingClientRect();return{x:(e.clientX-r.left)*W/r.width,y:(e.clientY-r.top)*H/r.height}}
+  function clean(){aiming=false;pull={x:0,y:0}}
+  c.addEventListener('pointerdown',e=>{if(!started||!state||state.phase==='win'||state.phase==='loss')return; c.setPointerCapture?.(e.pointerId);aiming=true;move(e);});
+  function move(e){if(!aiming||!state)return;const p=point(e), dx=(p.x-state.x)/120,dy=(p.y-state.y)/120;pull={x:Math.max(-1,Math.min(1,dx)),y:Math.max(-1,Math.min(1,dy))}}
+  c.addEventListener('pointermove',move);
+  c.addEventListener('pointerup',e=>{if(!aiming)return;move(e);aiming=false;fire=true;hint.textContent='Flight in progress — gravity curves your path';});
+  c.addEventListener('pointercancel',clean); addEventListener('blur',clean);
+  function circle(px,py,r,fill,stroke){x.beginPath();x.arc(px,py,r,0,Math.PI*2);if(fill){x.fillStyle=fill;x.fill()}if(stroke){x.strokeStyle=stroke;x.stroke()}}
+  function draw(){x.clearRect(0,0,W,H);x.fillStyle='#071326';x.fillRect(0,0,W,H); x.strokeStyle='#17304d';x.lineWidth=1;for(let i=0;i<=800;i+=80){x.beginPath();x.moveTo(i,0);x.lineTo(i,H);x.stroke()}for(let i=0;i<=500;i+=80){x.beginPath();x.moveTo(0,i);x.lineTo(W,i);x.stroke()}if(!level||!state)return;
+    for(const w of level.wells||[]){const g=x.createRadialGradient(w.x,w.y,2,w.x,w.y,w.r*2.2);g.addColorStop(0,'#d68bff66');g.addColorStop(.35,'#5c5cff35');g.addColorStop(1,'#0000');circle(w.x,w.y,w.r*2.2,g);circle(w.x,w.y,w.r,'#382655','#bd8cff');}
+    (level.gates||[]).forEach((g,i)=>{x.lineWidth=3;circle(g.x,g.y,g.r,null,(state.gatesHit||0)>i?'#78ffd1':'#70f2ff');});
+    const goal=level.goal;if(goal){x.setLineDash([5,5]);x.lineWidth=2;circle(goal.x,goal.y,goal.r,null,'#ffcc78');x.setLineDash([])}
+    if(aiming&&state.phase!=='win'&&state.phase!=='loss'){const ex=state.x-pull.x*120,ey=state.y-pull.y*120;x.strokeStyle='#70f2ff';x.lineWidth=2;x.setLineDash([6,5]);x.beginPath();x.moveTo(state.x,state.y);x.lineTo(ex,ey);x.stroke();x.setLineDash([]);circle(ex,ey,5,'#70f2ff');}
+    x.shadowBlur=15;x.shadowColor='#fff';circle(state.x,state.y,9,'#f4fbff','#70f2ff');x.shadowBlur=0;x.fillStyle='#70f2ff';x.beginPath();x.moveTo(state.x+12,state.y);x.lineTo(state.x+24,state.y-5);x.lineTo(state.x+24,state.y+5);x.fill();
+  }
+  function tick(now){const dt=Math.min(.05,(now-last)/1000||0);last=now;if(started&&state&&globalThis.GameCore){acc+=dt;while(acc>=1/120){GameCore.step(state,{dx:pull.x,dy:pull.y,fire, restart:false},1/120);fire=false;acc-=1/120;}stats.textContent=`${state.gatesHit||0} / ${(level.gates||[]).length}`;if(state.phase==='win'&&!overlay.classList.contains('hidden')){}else if(state.phase==='win'){show(index<levels().length-1?'Route complete':'All routes complete',index<levels().length-1?'The courier cleared every gate.':'The courier network is connected.','Next route');hint.textContent='';}else if(state.phase==='loss'&&!overlay.classList.contains('hidden')){}else if(state.phase==='loss'){show('Flight lost','The courier drifted off course. Reset and adjust your pull.','Retry route');hint.textContent='Press R to retry';}}draw();requestAnimationFrame(tick)}requestAnimationFrame(tick);
+})();
+</script>
+</body></html>

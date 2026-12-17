@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Light Cycles: Afterglow</title>
+  <style>
+    :root { color-scheme: dark; --ink:#e9fbff; --muted:#8ba8b6; --cyan:#4df4ff; --pink:#ff4d9a; --panel:rgba(5,13,27,.88); }
+    * { box-sizing:border-box } body { margin:0; min-height:100vh; display:grid; place-items:center; overflow:hidden; background:radial-gradient(circle at 50% 15%,#112c50 0,#07101e 43%,#02050c 100%); color:var(--ink); font-family:ui-monospace,Consolas,"Courier New",monospace; }
+    main { width:min(96vw,960px); }
+    header { display:flex; align-items:end; justify-content:space-between; gap:16px; padding:0 4px 11px; text-transform:uppercase; letter-spacing:.12em; }
+    h1 { margin:0; font-size:clamp(17px,3vw,28px); color:var(--cyan); text-shadow:0 0 13px #00ddec; } .tag { color:var(--muted); font-size:11px; text-align:right; }
+    #frame { position:relative; width:100%; aspect-ratio:8/5; border:1px solid #315270; background:#030917; box-shadow:0 0 0 3px #07111e,0 18px 50px #000; overflow:hidden; touch-action:none; user-select:none; }
+    canvas { display:block; width:100%; height:100%; image-rendering:pixelated; }
+    #hud { pointer-events:none; position:absolute; inset:0; padding:13px 15px; display:flex; justify-content:space-between; align-items:flex-start; text-shadow:0 2px 3px #000; font-size:12px; letter-spacing:.1em; text-transform:uppercase; }
+    #level { color:var(--cyan); } #score { color:#fff; text-align:right; } #hint { position:absolute; inset:auto 0 12px; color:#b7d4df; text-align:center; font-size:11px; letter-spacing:.08em; text-shadow:0 2px 3px #000; }
+    #modal { position:absolute; inset:0; display:grid; place-items:center; padding:18px; background:rgba(1,5,12,.55); } #card { max-width:470px; text-align:center; padding:25px 29px; border:1px solid #386078; background:var(--panel); box-shadow:0 0 28px rgba(53,222,255,.16); }
+    #card h2 { margin:0 0 12px; font-size:25px; letter-spacing:.13em; text-transform:uppercase; color:var(--cyan); } #copy { margin:0 auto 19px; max-width:390px; color:#b8cdd5; font-size:13px; line-height:1.55; }
+    button { cursor:pointer; border:1px solid var(--cyan); padding:11px 17px; background:#071d2b; color:#eaffff; font:inherit; font-size:12px; font-weight:bold; letter-spacing:.12em; text-transform:uppercase; } button:hover,button:focus-visible { outline:none; background:#0c3a50; box-shadow:0 0 14px #00d9ee; } #secondary { margin-left:8px; border-color:#69808b; color:#c0d0d5; }
+    footer { display:flex; justify-content:space-between; padding:11px 4px 0; color:var(--muted); font-size:10px; letter-spacing:.08em; text-transform:uppercase; } kbd { color:var(--cyan); font:inherit; }
+    @media (max-width:520px) { header .tag, footer span:last-child { display:none } #hud { padding:9px 10px } #hint { font-size:9px; bottom:8px } #card { padding:20px 16px } }
+  #modal[hidden]{display:none!important}.map-label{display:flex;align-items:center;gap:6px;color:#afd8e6;font-size:12px}.map-label select{background:#101a32;color:white;border:1px solid #416480;padding:6px;max-width:45vw}</style>
+</head>
+<body>
+  <main>
+    <header><h1>Light Cycles <em>Afterglow</em></h1><label class="map-label">Arena <select id="arena-map" aria-label="Arena"></select></label></header>
+    <div id="frame" aria-label="Light Cycles game area" tabindex="0">
+      <canvas id="game" width="800" height="500"></canvas>
+      <div id="hud"><div id="level">Arena 01</div><div id="score">Score 0000</div></div>
+      <div id="hint">Arrow keys / WASD to turn · swipe or tap a direction</div>
+      <div id="modal"><section id="card"><h2 id="modalTitle">Afterglow</h2><p id="copy">You are the <b style="color:#4df4ff">cyan cycle</b>. Your trail is solid—make your first turn before the arena runs out.</p><button id="primary" type="button">Start Run</button><button id="secondary" type="button">How to Play</button></section></div>
+    </div>
+    <footer><span><kbd>← ↑ ↓ →</kbd> / <kbd>W A S D</kbd> steer</span><span>R restart · enter start / next</span></footer>
+  </main>
+  <script>
+(function (root) {
+  'use strict';
+
+  var FIXED_DT = 1 / 120;
+
+  function copyPoint(p, owner) {
+    return { x: Math.round(p.x), y: Math.round(p.y), owner: owner };
+  }
+
+  function isCardinal(x, y) {
+    return (Math.abs(x) + Math.abs(y)) === 1;
+  }
+
+  function key(x, y) { return x + ',' + y; }
+
+  function restart(state) {
+    var fresh = create(state.level);
+    Object.keys(state).forEach(function (name) { delete state[name]; });
+    Object.keys(fresh).forEach(function (name) { state[name] = fresh[name]; });
+    return state;
+  }
+
+  function create(level) {
+    level = level || {};
+    var cols = Math.max(2, Math.floor(level.cols || 40));
+    var rows = Math.max(2, Math.floor(level.rows || 25));
+    var player = level.player || { x: 1, y: 1, dx: 1, dy: 0 };
+    var rivals = (level.rivals || []).map(function (rival) {
+      return {
+        x: Math.round(rival.x), y: Math.round(rival.y),
+        dx: isCardinal(rival.dx, rival.dy) ? rival.dx : -1,
+        dy: isCardinal(rival.dx, rival.dy) ? rival.dy : 0,
+        alive: true
+      };
+    });
+    var trail = [copyPoint(player, 'player')];
+    rivals.forEach(function (rival, i) { trail.push(copyPoint(rival, 'rival-' + i)); });
+    (level.obstacles || []).forEach(function (obstacle) { trail.push(copyPoint(obstacle, 'wall')); });
+    var goal = level.goal || level.finish || level.target;
+    return {
+      level: level,
+      x: Math.round(player.x), y: Math.round(player.y),
+      dx: isCardinal(player.dx, player.dy) ? player.dx : 1,
+      dy: isCardinal(player.dx, player.dy) ? player.dy : 0,
+      phase: 'play', score: 0, cols: cols, rows: rows, trail: trail, rivals: rivals,
+      goal: goal ? { x: Math.round(goal.x), y: Math.round(goal.y) } : { x: cols - 2, y: rows - 2 },
+      _initialRivals: rivals.length, _accumulator: 0, _moveClock: 0,
+      _interval: Math.max(FIXED_DT, Number(level.interval) || 0.09),
+      _lastInput: { dx: 0, dy: 0 }, _restartHeld: false
+    };
+  }
+
+  function occupied(state) {
+    var cells = Object.create(null);
+    state.trail.forEach(function (part) { cells[key(part.x, part.y)] = true; });
+    return cells;
+  }
+
+  function inside(state, x, y) {
+    return x >= 0 && y >= 0 && x < state.cols && y < state.rows;
+  }
+
+  function chooseRivalDirection(state, rival, cells) {
+    var choices = [
+      { x: rival.dx, y: rival.dy },
+      { x: -rival.dy, y: rival.dx },
+      { x: rival.dy, y: -rival.dx }
+    ];
+    for (var i = 0; i < choices.length; i++) {
+      var d = choices[i], nx = rival.x + d.x, ny = rival.y + d.y;
+      if (inside(state, nx, ny) && !cells[key(nx, ny)]) return d;
+    }
+    return choices[0];
+  }
+
+  function move(state, input) {
+    var cells = occupied(state);
+    var dx = Number(input.dx) || 0, dy = Number(input.dy) || 0;
+    var freshTurn = dx !== state._lastInput.dx || dy !== state._lastInput.dy;
+    state._lastInput.dx = dx; state._lastInput.dy = dy;
+    if (freshTurn && isCardinal(dx, dy) && dx * state.dx + dy * state.dy !== -1) {
+      state.dx = dx; state.dy = dy;
+    }
+    var movers = [{ who: 'player', x: state.x, y: state.y, dx: state.dx, dy: state.dy }];
+    state.rivals.forEach(function (rival, i) {
+      if (!rival.alive) return;
+      var turn = chooseRivalDirection(state, rival, cells);
+      movers.push({ who: i, x: rival.x, y: rival.y, dx: turn.x, dy: turn.y });
+    });
+    movers.forEach(function (mover) { mover.nx = mover.x + mover.dx; mover.ny = mover.y + mover.dy; });
+    var destinations = Object.create(null);
+    movers.forEach(function (mover) {
+      var at = key(mover.nx, mover.ny);
+      destinations[at] = (destinations[at] || 0) + 1;
+    });
+    var dead = Object.create(null), playerDead = false;
+    movers.forEach(function (mover) {
+      var at = key(mover.nx, mover.ny);
+      if (!inside(state, mover.nx, mover.ny) || cells[at] || destinations[at] > 1) {
+        dead[mover.who] = true;
+        if (mover.who === 'player') playerDead = true;
+      }
+    });
+    if (playerDead) { state.phase = 'loss'; return; }
+    var playerMove = movers[0];
+    state.x = playerMove.nx; state.y = playerMove.ny;
+    state.trail.push({ x: state.x, y: state.y, owner: 'player' });
+    for (var i = 1; i < movers.length; i++) {
+      var rivalMove = movers[i], rival = state.rivals[rivalMove.who];
+      if (dead[rivalMove.who]) { rival.alive = false; continue; }
+      rival.x = rivalMove.nx; rival.y = rivalMove.ny; rival.dx = rivalMove.dx; rival.dy = rivalMove.dy;
+      state.trail.push({ x: rival.x, y: rival.y, owner: 'rival-' + rivalMove.who });
+    }
+    state.score += 1;
+    var goalReached = state.goal && state.x === state.goal.x && state.y === state.goal.y;
+    var rivalsLeft = state.rivals.some(function (rival) { return rival.alive; });
+    if (goalReached || (state._initialRivals > 0 && !rivalsLeft)) state.phase = 'win';
+  }
+
+  function step(state, input, dt) {
+    input = input || {};
+    var restartPressed = !!input.restart;
+    if (restartPressed && !state._restartHeld && state.phase === 'loss') return restart(state);
+    state._restartHeld = restartPressed;
+    if (state.phase !== 'play') return state;
+    dt = Math.max(0, Math.min(Number(dt) || 0, 0.25));
+    state._accumulator += dt;
+    while (state._accumulator >= FIXED_DT && state.phase === 'play') {
+      state._accumulator -= FIXED_DT;
+      state._moveClock += FIXED_DT;
+      if (state._moveClock + 1e-9 >= state._interval) {
+        state._moveClock -= state._interval;
+        move(state, input);
+      }
+    }
+    return state;
+  }
+
+  var core = { create: create, step: step };
+  root.GameCore = core;
+  if (typeof module !== 'undefined' && module.exports) module.exports = core;
+})(typeof globalThis !== 'undefined' ? globalThis : this);
+
+</script>
+  <script>
+(function () {
+  'use strict';
+
+  // Coordinates use a 40 by 25 logical grid (each cell is 20 by 20 pixels).
+  // The first arena is an open practice lane; later arenas add a center gate
+  // and then two side chicanes while keeping clear launch lanes.
+  const levels = [
+    {
+      name: 'First Glow',
+      cols: 40,
+      rows: 25,
+      player: { x: 3, y: 12, dx: 1, dy: 0 },
+      rivals: [
+        { x: 35, y: 6, dx: 0, dy: 1 }
+      ],
+      obstacles: [
+        { x: 20, y: 4 }, { x: 20, y: 5 }, { x: 20, y: 6 },
+        { x: 20, y: 18 }, { x: 20, y: 19 }, { x: 20, y: 20 }
+      ],
+      interval: 0.12
+    },
+    {
+      name: 'Gate Runner',
+      cols: 40,
+      rows: 25,
+      player: { x: 3, y: 12, dx: 1, dy: 0 },
+      rivals: [
+        { x: 35, y: 5, dx: 0, dy: 1 },
+        { x: 35, y: 19, dx: 0, dy: -1 }
+      ],
+      obstacles: [
+        { x: 19, y: 3 }, { x: 20, y: 3 },
+        { x: 19, y: 4 }, { x: 20, y: 4 },
+        { x: 19, y: 5 }, { x: 20, y: 5 },
+        { x: 19, y: 6 }, { x: 20, y: 6 },
+        { x: 19, y: 18 }, { x: 20, y: 18 },
+        { x: 19, y: 19 }, { x: 20, y: 19 },
+        { x: 19, y: 20 }, { x: 20, y: 20 },
+        { x: 19, y: 21 }, { x: 20, y: 21 }
+      ],
+      interval: 0.11
+    },
+    {
+      name: 'Split Current',
+      cols: 40,
+      rows: 25,
+      player: { x: 3, y: 12, dx: 1, dy: 0 },
+      rivals: [
+        { x: 35, y: 4, dx: 0, dy: 1 },
+        { x: 35, y: 20, dx: 0, dy: -1 },
+        { x: 27, y: 12, dx: 0, dy: 1 }
+      ],
+      obstacles: [
+        { x: 12, y: 3 }, { x: 13, y: 3 }, { x: 14, y: 3 },
+        { x: 12, y: 4 }, { x: 13, y: 4 }, { x: 14, y: 4 },
+        { x: 12, y: 20 }, { x: 13, y: 20 }, { x: 14, y: 20 },
+        { x: 12, y: 21 }, { x: 13, y: 21 }, { x: 14, y: 21 },
+        { x: 25, y: 3 }, { x: 26, y: 3 }, { x: 27, y: 3 },
+        { x: 25, y: 4 }, { x: 26, y: 4 }, { x: 27, y: 4 },
+        { x: 25, y: 20 }, { x: 26, y: 20 }, { x: 27, y: 20 },
+        { x: 25, y: 21 }, { x: 26, y: 21 }, { x: 27, y: 21 }
+      ],
+      interval: 0.1
+    }
+  ];
+
+  const points=(a)=>a.map(([x,y])=>({x,y})), rider=(x,y,dx,dy)=>({x,y,dx,dy});
+  const v=(x,a,b)=>Array.from({length:b-a+1},(_,i)=>[x,a+i]);
+  const h=(y,a,b)=>Array.from({length:b-a+1},(_,i)=>[a+i,y]);
+  levels.push(
+    {name:'Hourglass',cols:40,rows:25,player:rider(3,12,1,0),rivals:[rider(36,11,-1,0)],obstacles:points([...v(16,0,8),...v(16,16,24),...v(24,0,8),...v(24,16,24)]),interval:.117},
+    {name:'Flyover',cols:42,rows:26,player:rider(3,13,1,0),rivals:[rider(38,7,0,1),rider(36,21,-1,0)],obstacles:points([...h(6,9,26),...h(19,15,32),...v(27,7,10),...v(14,15,18)]),interval:.113},
+    {name:'Switchback',cols:40,rows:27,player:rider(3,13,1,0),rivals:[rider(36,13,-1,0)],obstacles:points([...v(10,0,9),...v(18,17,26),...v(26,0,9),...v(32,17,26),...h(15,18,22)]),interval:.109},
+    {name:'Four Corners',cols:44,rows:29,player:rider(4,4,1,0),rivals:[rider(39,4,0,1),rider(39,24,-1,0),rider(4,24,0,-1)],obstacles:points([...v(19,10,18),...v(24,10,18),...h(10,20,23),...h(18,20,23)]),interval:.109},
+    {name:'Signal Break',cols:46,rows:30,player:rider(3,15,1,0),rivals:[rider(42,14,-1,0),rider(29,3,0,1),rider(16,26,0,-1)],obstacles:points([...h(8,8,19),...h(8,28,38),...h(21,10,17),...h(21,26,39),...v(22,9,13),...v(23,17,20)]),interval:.101}
+  );
+  globalThis.GameLevels = levels;
+  if (typeof module !== 'undefined') module.exports = levels;
+}());
+
+</script>
+  <script>
+  (() => {
+    'use strict';
+    const W=800,H=500, canvas=document.querySelector('#game'), c=canvas.getContext('2d');
+    const frame=document.querySelector('#frame'), modal=document.querySelector('#modal'), title=document.querySelector('#modalTitle'), copy=document.querySelector('#copy'), primary=document.querySelector('#primary'), secondary=document.querySelector('#secondary'), levelEl=document.querySelector('#level'), scoreEl=document.querySelector('#score'), hint=document.querySelector('#hint');
+    let state=null, levelIndex=0, input={dx:0,dy:0,restart:false}, last=0, accumulator=0, pointer=null, showingHelp=false;
+    const levels=()=>Array.isArray(globalThis.GameLevels)?globalThis.GameLevels:[];
+    const picker=document.getElementById('arena-map');levels().forEach((m,i)=>picker.add(new Option((i+1)+' / '+m.name,String(i))));
+    picker.onchange=()=>{levelIndex=Number(picker.value);state=null;pointer=null;showingHelp=false;updateHud();setModal(currentLevel().name,'Your trail is solid. Only the last rider survives.','Start Run','How to Play');};
+    function setModal(head,text,main,alt) { title.textContent=head; copy.innerHTML=text; primary.textContent=main; secondary.textContent=alt || 'How to Play'; modal.hidden=false; }
+    function currentLevel(){ return levels()[levelIndex]; }
+    function begin(index=levelIndex) {
+      if (!globalThis.GameCore || !levels().length) { setModal('Loading arena','Preparing offline game systems…','Start Run','How to Play'); return; }
+      levelIndex=Math.max(0,Math.min(index,levels().length-1)); picker.value=String(levelIndex); state=GameCore.create(currentLevel()); input={dx:0,dy:0,restart:false}; accumulator=0; last=performance.now(); modal.hidden=true; frame.focus({preventScroll:true}); updateHud();
+    }
+    function updateHud(){ const l=currentLevel(); levelEl.textContent=(l&&l.name)||('Arena '+String(levelIndex+1).padStart(2,'0')); scoreEl.textContent='Score '+String((state&&state.score)||0).padStart(4,'0'); }
+    function endScreen() {
+      if (!state || state.phase==='ready' || state.phase==='play') return;
+      if (state.phase==='win') { const more=levelIndex<levels().length-1; setModal(more?'Arena Clear':'Circuit Complete',more?'Clean line. The next rival is already lit.':'Every arena cleared. Run the circuit again? ',more?'Next Arena':'Run Again','How to Play'); }
+      else setModal('Signal Lost','Collision registered. Trails do not forgive—choose a new line.','Retry','How to Play');
+    }
+    function validTurn(dx,dy) { if (!state || state.phase!=='play' || !dx&&!dy) return; const p=state; const pdx=p.dx || (p.player&&p.player.dx) || 0, pdy=p.dy || (p.player&&p.player.dy) || 0; if (dx===-pdx && dy===-pdy) return; input.dx=dx; input.dy=dy; }
+    const keys={ArrowLeft:[-1,0],a:[-1,0],A:[-1,0],ArrowRight:[1,0],d:[1,0],D:[1,0],ArrowUp:[0,-1],w:[0,-1],W:[0,-1],ArrowDown:[0,1],s:[0,1],S:[0,1]};
+    addEventListener('keydown',e=>{ if(e.target===picker)return; const v=keys[e.key]; if(v){e.preventDefault();validTurn(v[0],v[1]);} else if(e.key==='r'||e.key==='R'){e.preventDefault();begin();} else if(e.key==='Enter'&&!modal.hidden){e.preventDefault();primary.click();} });
+    function clearPointer(){pointer=null;}
+    frame.addEventListener('pointerdown',e=>{ if(!modal.hidden||!state||state.phase!=='play')return; frame.setPointerCapture?.(e.pointerId); pointer={x:e.clientX,y:e.clientY}; frame.focus({preventScroll:true}); });
+    frame.addEventListener('pointermove',e=>{ if(!pointer)return; const dx=e.clientX-pointer.x,dy=e.clientY-pointer.y; if(Math.abs(dx)+Math.abs(dy)<14)return; if(Math.abs(dx)>Math.abs(dy))validTurn(Math.sign(dx),0);else validTurn(0,Math.sign(dy)); clearPointer(); });
+    frame.addEventListener('pointerup',e=>{ if(!pointer)return; const r=frame.getBoundingClientRect(), x=e.clientX-(r.left+r.width/2), y=e.clientY-(r.top+r.height/2); Math.abs(x)>Math.abs(y)?validTurn(Math.sign(x),0):validTurn(0,Math.sign(y)); clearPointer(); });
+    frame.addEventListener('pointercancel',clearPointer); addEventListener('blur',clearPointer);
+    primary.onclick=()=>{ if(state&&state.phase==='win'&&levelIndex<levels().length-1)begin(levelIndex+1); else begin(state&&state.phase==='win'?0:levelIndex); };
+    secondary.onclick=()=>{ showingHelp=!showingHelp; if(showingHelp)setModal('How to Ride','Steer the cyan cycle with <b>arrows</b> or <b>WASD</b>. Never reverse into your own light. Swipe on the arena, or tap the side you want to turn toward. Outlast every rival.','Back','Start Run'); else { setModal('Afterglow','You are the <b style="color:#4df4ff">cyan cycle</b>. Your trail is solid—make your first turn before the arena runs out.','Start Run','How to Play'); } };
+    function toCanvas(x,y,l){ const grid=l&&l.cols&&l.rows&&Math.abs(x)<=l.cols&&Math.abs(y)<=l.rows; return grid?[(x+.5)*W/l.cols,(y+.5)*H/l.rows]:[x,y]; }
+    function draw(){
+      const l=currentLevel()||{}, gridX=l.cols?W/l.cols:25, gridY=l.rows?H/l.rows:25;
+      c.fillStyle='#030917';c.fillRect(0,0,W,H); c.strokeStyle='rgba(76,196,232,.12)';c.lineWidth=1;
+      for(let x=0;x<=W;x+=gridX){c.beginPath();c.moveTo(x,0);c.lineTo(x,H);c.stroke();} for(let y=0;y<=H;y+=gridY){c.beginPath();c.moveTo(0,y);c.lineTo(W,y);c.stroke();}
+      if(!state)return;
+      const trail=state.trail||[]; for(const dot of trail){const [x,y]=toCanvas(dot.x,dot.y,l), mine=dot.owner===undefined||dot.owner===0||dot.owner==='player';c.fillStyle=mine?'#35eefd':'#ff4d9a';c.fillRect(x-Math.max(2,gridX*.18),y-Math.max(2,gridY*.18),Math.max(4,gridX*.36),Math.max(4,gridY*.36));}
+      for(const o of (l.obstacles||state.obstacles||[])){const [x,y]=toCanvas(o.x,o.y,l);c.fillStyle='#7a8991';c.fillRect(x-gridX*.34,y-gridY*.34,gridX*.68,gridY*.68);}
+      const riders=[]; if(state.x!==undefined)riders.push({x:state.x,y:state.y,color:'#eaffff',alive:true}); for(const r of (state.rivals||[]))riders.push({x:r.x,y:r.y,color:'#ff82b7',alive:r.alive!==false}); for(const r of riders){if(!r.alive)continue;const [x,y]=toCanvas(r.x,r.y,l);c.shadowBlur=16;c.shadowColor=r.color;c.fillStyle=r.color;c.fillRect(x-Math.max(3,gridX*.28),y-Math.max(3,gridY*.28),Math.max(6,gridX*.56),Math.max(6,gridY*.56));c.shadowBlur=0;}
+    }
+    function loop(now){ const elapsed=Math.min(.12,(now-last)/1000||0);last=now; if(state&&state.phase==='play'&&globalThis.GameCore){accumulator+=elapsed;while(accumulator>=1/120){state=GameCore.step(state,input,1/120);accumulator-=1/120;} updateHud(); if(state.phase!=='play')endScreen();} draw();requestAnimationFrame(loop); }
+    setTimeout(()=>{ if(globalThis.GameCore&&levels().length) { const first=levels()[0]; levelEl.textContent=first.name||'Arena 01'; } else setModal('System Hold','Game files are loading. Start when the arena is ready.','Start Run','How to Play'); },0);
+    requestAnimationFrame(loop);
+  })();
+  </script>
+</body>
+</html>

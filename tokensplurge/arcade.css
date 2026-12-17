@@ -1,0 +1,12 @@
+*{box-sizing:border-box}
+:root{color-scheme:dark;--bg:#070b13;--panel:#101a28;--text:#f0f7ff;--muted:#adc0d4;--mint:#8af0ce;--line:#2e455c;--gold:#ffd18a}
+body{margin:0;background:radial-gradient(ellipse at 80% 0%,#19364c 0%,transparent 30rem),var(--bg);color:var(--text);font:16px/1.55 system-ui,sans-serif}
+a{color:var(--mint);text-underline-offset:.25em}a:hover{color:white}a:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+.shell{width:min(1120px,calc(100% - 2rem));margin-inline:auto}
+.bar,footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;padding-block:1rem;font-size:.88rem}header{border-bottom:1px solid var(--line)}
+.hero{padding:clamp(2.5rem,8vw,5.5rem) 0 2.25rem;border-bottom:1px solid var(--line)}
+.kicker,.tag,.label,.stats,.play{font-family:ui-monospace,monospace;letter-spacing:.06em}
+.kicker,.label{color:var(--mint);font-size:.78rem}h1{font-size:clamp(2.6rem,9.5vw,6.3rem);margin:.1em 0;line-height:1;letter-spacing:-.07em}h1 span{color:var(--mint)}h2,h3{line-height:1.2;margin:.25em 0}
+.hero p,.intro,.card p{color:var(--muted)}.hero p{max-width:56ch}.stats{display:flex;flex-wrap:wrap;gap:.5rem 1.1rem;font-size:.8rem;color:var(--muted)}.stats b{color:var(--text)}
+main>section:not(.hero){margin-block:2.2rem}.grid{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15.5rem),1fr));gap:.8rem}.card{background:linear-gradient(152deg,#15263a,var(--panel));border:1px solid var(--line);border-top-color:#77bdca;border-radius:.35rem;padding:1rem;display:flex;flex-direction:column;min-height:10.8rem}.card:hover{border-color:var(--mint)}.tag{display:flex;justify-content:space-between;gap:.4em;font-size:.7rem;text-transform:uppercase;color:var(--mint);margin-bottom:.65rem}.tag span:last-child{color:var(--gold)}.card p{margin:.35rem 0 .9rem;font-size:.92rem}.play{display:inline-flex;align-items:center;gap:.6em;align-self:flex-start;min-height:44px;padding:0 .75rem;margin-top:auto;border:1px solid var(--line);border-radius:.25rem;background:#091621;text-decoration:none}.play:hover{background:#16364a}
+footer{border-top:1px solid var(--line)}

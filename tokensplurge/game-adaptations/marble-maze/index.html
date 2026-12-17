@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Tiltworks Marble Run</title>
+<style>
+:root{color-scheme:dark;--ink:#eef5f7;--muted:#98aab1;--aqua:#66ead3;--orange:#ffbd66;--panel:#11242c}*{box-sizing:border-box}body{margin:0;min-height:100vh;background:#071217;color:var(--ink);font:500 15px/1.35 system-ui,sans-serif;display:grid;place-items:center}#app{width:min(100%,920px);padding:18px}.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 12px}.brand{font-weight:900;letter-spacing:.08em;font-size:13px;color:var(--aqua)}.stats{display:flex;gap:16px;color:var(--muted);font-variant-numeric:tabular-nums}.stats b{color:var(--ink)}.stage{position:relative;border:1px solid #31515b;border-radius:16px;overflow:hidden;background:#0d1e25;box-shadow:0 24px 65px #0008}canvas{display:block;width:100%;height:auto;aspect-ratio:8/5;touch-action:none}.overlay{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:28px;background:#071217b8;backdrop-filter:blur(4px)}.card{max-width:440px}.eyebrow{color:var(--aqua);font-size:12px;font-weight:800;letter-spacing:.15em;text-transform:uppercase}.card h1{font-size:clamp(32px,7vw,58px);line-height:.95;letter-spacing:-.06em;margin:10px 0 16px}.card h2{font-size:30px;margin:8px}.card p{color:#c2d0d4;margin:10px 0 21px}.keys{display:flex;justify-content:center;gap:7px;margin:16px 0 25px}.key{border:1px solid #52717a;border-bottom-width:3px;border-radius:6px;padding:4px 8px;font-size:12px;color:#dcecee}button{border:0;border-radius:9px;background:var(--aqua);color:#082029;font:800 14px system-ui;padding:12px 19px;cursor:pointer}button:hover{filter:brightness(1.12)}.footer{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:12px;padding:11px 2px 0}.touch{display:flex;gap:6px}.touch button{background:#19333c;color:#cce5e8;padding:7px 10px;font-size:12px}.touch button:active{background:var(--aqua);color:#09252d}@media (min-width:700px){.touch{display:none}}
+[hidden]{display:none!important}</style>
+</head>
+<body><main id="app"><header class="bar"><div class="brand">TILTWORKS / MARBLE RUN</div><div class="stats"><span id="level">STAGE 1</span><span>SCORE <b id="score">0000</b></span></div></header><section class="stage"><canvas id="game" width="800" height="500" aria-label="Tiltworks Marble Run"></canvas><div class="overlay" id="overlay"><div class="card" id="card"></div></div></section><footer class="footer"><span id="hint">Tilt gently. Momentum is your tool.</span><div class="touch"><button data-k="ArrowLeft">◀</button><button data-k="ArrowDown">▼</button><button data-k="ArrowUp">▲</button><button data-k="ArrowRight">▶</button><button data-k="brake">BRAKE</button></div></footer></main>
+<script>
+(function (root) {
+  'use strict';
+
+  var WIDTH = 800, HEIGHT = 500, STEP = 1 / 120, RADIUS = 9;
+
+  function fallbackLevels() {
+    return [
+      { name: 'Brake Lesson', start: { x: 80, y: 250 }, goal: { x: 710, y: 250, r: 25 }, walls: [{ x: 0, y: 0, w: 800, h: 18 }, { x: 0, y: 482, w: 800, h: 18 }, { x: 0, y: 0, w: 18, h: 500 }, { x: 782, y: 0, w: 18, h: 500 }], holes: [], checkpoints: [{ x: 400, y: 250, r: 28 }] },
+      { name: 'Gate Run', start: { x: 70, y: 430 }, goal: { x: 730, y: 70, r: 25 }, walls: [], holes: [{ x: 390, y: 260, r: 30 }], checkpoints: [{ x: 210, y: 390, r: 28 }, { x: 570, y: 150, r: 28 }] },
+      { name: 'Shortcut', start: { x: 75, y: 250 }, goal: { x: 725, y: 250, r: 25 }, walls: [{ x: 360, y: 0, w: 22, h: 185 }, { x: 360, y: 315, w: 22, h: 185 }], holes: [{ x: 260, y: 250, r: 27 }, { x: 520, y: 250, r: 27 }], checkpoints: [{ x: 430, y: 100, r: 28 }] }
+    ];
+  }
+
+  if (!Array.isArray(root.GameLevels) || root.GameLevels.length < 3) root.GameLevels = fallbackLevels();
+
+  function clamp(value, min, max) { return Math.max(min, Math.min(max, value)); }
+  function distanceSquared(a, b) { var x = a.x - b.x, y = a.y - b.y; return x * x + y * y; }
+
+  function create(level) {
+    level = level || root.GameLevels[0];
+    return {
+      level: level, x: level.start.x, y: level.start.y, vx: 0, vy: 0,
+      phase: 'play', score: 0, checkpoint: -1, respawn: { x: level.start.x, y: level.start.y },
+      radius: level.radius || RADIUS, accumulator: 0, _restartDown: false
+    };
+  }
+
+  function reset(state) {
+    state.x = state.respawn.x; state.y = state.respawn.y;
+    state.vx = 0; state.vy = 0; state.phase = 'play';
+  }
+
+  function collideWall(state, wall) {
+    var closestX = clamp(state.x, wall.x, wall.x + wall.w);
+    var closestY = clamp(state.y, wall.y, wall.y + wall.h);
+    var dx = state.x - closestX, dy = state.y - closestY;
+    var d2 = dx * dx + dy * dy, r = state.radius;
+    if (d2 >= r * r) return;
+    var nx, ny, d = Math.sqrt(d2);
+    if (d) { nx = dx / d; ny = dy / d; }
+    else {
+      var left = Math.abs(state.x - wall.x), right = Math.abs(wall.x + wall.w - state.x);
+      var top = Math.abs(state.y - wall.y), bottom = Math.abs(wall.y + wall.h - state.y);
+      var minimum = Math.min(left, right, top, bottom);
+      nx = minimum === left ? -1 : minimum === right ? 1 : 0;
+      ny = minimum === top ? -1 : minimum === bottom ? 1 : 0;
+      d = 0;
+    }
+    var push = r - d + 0.001;
+    state.x += nx * push; state.y += ny * push;
+    var normalVelocity = state.vx * nx + state.vy * ny;
+    if (normalVelocity < 0) {
+      state.vx -= normalVelocity * 1.55 * nx;
+      state.vy -= normalVelocity * 1.55 * ny;
+    }
+  }
+
+  function simulate(state, input, dt) {
+    var level = state.level, ix = Number(input.x) || 0, iy = Number(input.y) || 0;
+    var length = Math.hypot(ix, iy);
+    if (length > 1) { ix /= length; iy /= length; }
+    var brake = !!input.brake;
+    state.vx += ix * 720 * dt; state.vy += iy * 720 * dt;
+    var damping = Math.exp(-dt * (brake ? 8.5 : 1.15));
+    state.vx *= damping; state.vy *= damping;
+    state.x += state.vx * dt; state.y += state.vy * dt;
+    var walls = level.walls || [];
+    for (var i = 0; i < walls.length; i++) collideWall(state, walls[i]);
+    for (var j = 0, holes = level.holes || []; j < holes.length; j++) {
+      var hole = holes[j], rr = state.radius + hole.r;
+      if (distanceSquared(state, hole) < rr * rr) { state.phase = 'loss'; state.vx = state.vy = 0; return; }
+    }
+    var checkpoints = level.checkpoints || [];
+    for (var k = 0; k < checkpoints.length; k++) {
+      var point = checkpoints[k], cr = point.r || 24;
+      if (k > state.checkpoint && distanceSquared(state, point) <= cr * cr) {
+        state.checkpoint = k; state.respawn = { x: point.x, y: point.y }; state.score++;
+      }
+    }
+    var goal = level.goal, gr = (goal.r || 24) + state.radius;
+    if (distanceSquared(state, goal) <= gr * gr) { state.phase = 'win'; state.vx = state.vy = 0; }
+  }
+
+  function step(state, input, dt) {
+    input = input || {}; dt = Number(dt) || 0;
+    var restart = !!input.restart, restartEdge = restart && !state._restartDown;
+    state._restartDown = restart;
+    if (restartEdge && (state.phase === 'loss' || state.phase === 'win')) reset(state);
+    if (state.phase !== 'play') return state;
+    state.accumulator = Math.min(state.accumulator + Math.max(0, dt), STEP * 30);
+    while (state.accumulator >= STEP && state.phase === 'play') {
+      simulate(state, input, STEP); state.accumulator -= STEP;
+    }
+    return state;
+  }
+
+  root.GameCore = { create: create, step: step, WIDTH: WIDTH, HEIGHT: HEIGHT };
+  if (typeof module !== 'undefined' && module.exports) module.exports = { GameCore: root.GameCore, GameLevels: root.GameLevels };
+})(typeof globalThis !== 'undefined' ? globalThis : this);
+
+</script><script>
+/* Tiltworks Marble Run: logical coordinates are pixels in an 800 x 500 board. */
+(function () {
+  'use strict';
+
+  const levels = [
+    {
+      name: 'Brake Gate',
+      start: { x: 90, y: 250 },
+      goal: { x: 710, y: 250, r: 30 },
+      walls: [
+        { x: 330, y: 0, w: 30, h: 205 },
+        { x: 330, y: 295, w: 30, h: 205 },
+        { x: 535, y: 0, w: 24, h: 180 },
+        { x: 535, y: 320, w: 24, h: 180 }
+      ],
+      holes: [],
+      checkpoints: [
+        { x: 445, y: 250, r: 42 }
+      ]
+    },
+    {
+      name: 'Basin Slalom',
+      start: { x: 90, y: 90 },
+      goal: { x: 710, y: 410, r: 30 },
+      walls: [
+        { x: 220, y: 0, w: 28, h: 245 },
+        { x: 220, y: 345, w: 28, h: 155 },
+        { x: 420, y: 0, w: 28, h: 150 },
+        { x: 420, y: 250, w: 28, h: 250 },
+        { x: 590, y: 0, w: 26, h: 285 }
+      ],
+      holes: [
+        { x: 330, y: 300, r: 21 },
+        { x: 530, y: 200, r: 21 },
+        { x: 660, y: 315, r: 20 }
+      ],
+      checkpoints: [
+        { x: 330, y: 250, r: 44 },
+        { x: 525, y: 350, r: 44 }
+      ]
+    },
+    {
+      name: 'High Road, Low Road',
+      start: { x: 85, y: 250 },
+      goal: { x: 720, y: 250, r: 30 },
+      walls: [
+        { x: 185, y: 0, w: 28, h: 185 },
+        { x: 185, y: 315, w: 28, h: 185 },
+        { x: 385, y: 0, w: 28, h: 120 },
+        { x: 385, y: 205, w: 28, h: 295 },
+        { x: 575, y: 0, w: 28, h: 285 },
+        { x: 575, y: 385, w: 28, h: 115 },
+        { x: 470, y: 325, w: 105, h: 24 }
+      ],
+      holes: [
+        { x: 295, y: 125, r: 22 },
+        { x: 300, y: 375, r: 22 },
+        { x: 490, y: 160, r: 21 },
+        { x: 675, y: 335, r: 20 }
+      ],
+      checkpoints: [
+        { x: 295, y: 250, r: 46 },
+        { x: 490, y: 370, r: 40 }
+      ]
+    }
+  ];
+
+  globalThis.GameLevels = levels;
+  if (typeof module !== 'undefined') module.exports = levels;
+}());
+
+</script>
+<script>
+(()=>{'use strict';
+const c=document.querySelector('#game'),g=c.getContext('2d'),overlay=document.querySelector('#overlay'),card=document.querySelector('#card'),scoreEl=document.querySelector('#score'),levelEl=document.querySelector('#level'),hint=document.querySelector('#hint');
+let levels=globalThis.GameLevels||[],core=globalThis.GameCore,stage=0,state=null,running=false,last=0,acc=0;
+const input={x:0,y:0,brake:false,restart:false},held=new Set();
+function label(){let l=levels[stage]||{};levelEl.textContent='STAGE '+(stage+1)+' · '+(l.name||'RUN');scoreEl.textContent=String(state&&state.score||0).padStart(4,'0')}
+function show(kind){running=false;overlay.hidden=false;let end=stage===levels.length-1;let html=kind==='title'?'<div class="eyebrow">A momentum puzzle</div><h1>Tiltworks<br>Marble Run</h1><p>Guide the marble through physical gates. Ease off to brake before tight turns.</p><div class="keys"><span class="key">ARROWS / WASD</span><span class="key">SPACE BRAKE</span></div><button>START RUN</button>':kind==='win'?'<div class="eyebrow">Basin secured</div><h2>'+((levels[stage]||{}).name||'Stage clear')+'</h2><p>'+ (end?'All runs complete.':'Clean line. The next course raises the stakes.')+'</p><button>'+ (end?'PLAY AGAIN':'NEXT STAGE')+'</button>':'<div class="eyebrow">Off the course</div><h2>Run interrupted</h2><p>Use smaller tilts and brake before the edge.</p><button>RETRY CHECKPOINT</button>';card.innerHTML=html;card.querySelector('button').onclick=()=>{if(kind==='title'||end&&kind==='win'){stage=kind==='title'?0:0;start(true)}else if(kind==='win'){stage++;start(true)}else start(false)}}
+function start(fresh){if(!levels.length||!core){card.innerHTML='<h2>Loading course…</h2>';return}if(fresh||!state||state.phase==='loss')state=core.create(levels[stage]); if(state.phase==='ready')state.phase='play';running=true;overlay.hidden=true;label();last=performance.now();acc=0;hint.textContent=stage===0?'First move: tilt right gently, then brake for the bend.':'Reach the glowing basin.'}
+function axes(){input.x=(held.has('ArrowRight')||held.has('d')?1:0)-(held.has('ArrowLeft')||held.has('a')?1:0);input.y=(held.has('ArrowDown')||held.has('s')?1:0)-(held.has('ArrowUp')||held.has('w')?1:0);input.brake=held.has(' ')||held.has('brake')}
+addEventListener('keydown',e=>{let k=e.key.length===1?e.key.toLowerCase():e.key;if(['ArrowUp','ArrowDown','ArrowLeft','ArrowRight',' '].includes(k))e.preventDefault();held.add(k);axes();if(k==='Enter'&&!running)start(false)});addEventListener('keyup',e=>{held.delete(e.key.length===1?e.key.toLowerCase():e.key);axes()});
+function clear(){held.clear();axes()} addEventListener('blur',clear);c.addEventListener('pointercancel',clear);c.addEventListener('pointerdown',e=>{c.setPointerCapture&&c.setPointerCapture(e.pointerId);running||start(false)});
+document.querySelectorAll('[data-k]').forEach(b=>{let k=b.dataset.k;b.addEventListener('pointerdown',e=>{e.preventDefault();held.add(k);axes()});['pointerup','pointerleave','pointercancel'].forEach(t=>b.addEventListener(t,()=>{held.delete(k);axes()}))});
+function circle(x,y,r,fill,stroke){g.beginPath();g.arc(x,y,r,0,Math.PI*2);g.fillStyle=fill;g.fill();if(stroke){g.strokeStyle=stroke;g.lineWidth=2;g.stroke()}}
+function draw(){g.clearRect(0,0,800,500);g.fillStyle='#10262e';g.fillRect(0,0,800,500);g.strokeStyle='#17363e';g.lineWidth=1;for(let x=0;x<=800;x+=40){g.beginPath();g.moveTo(x,0);g.lineTo(x,500);g.stroke()}for(let y=0;y<=500;y+=40){g.beginPath();g.moveTo(0,y);g.lineTo(800,y);g.stroke()}let l=levels[stage]||{};(l.holes||[]).forEach(h=>{circle(h.x,h.y,h.r||16,'#050b0e','#31454a');circle(h.x-4,h.y-4,(h.r||16)*.36,'#000')});(l.checkpoints||[]).forEach(q=>{circle(q.x,q.y,q.r||22,'#184a45','#66ead3');circle(q.x,q.y,5,'#66ead3')});if(l.goal) {circle(l.goal.x,l.goal.y,l.goal.r||24,'#4d3320','#ffbd66');circle(l.goal.x,l.goal.y,(l.goal.r||24)*.48,'#ffdf9b')}g.fillStyle='#50717a';(l.walls||[]).forEach(w=>{g.fillRect(w.x,w.y,w.w,w.h);g.strokeStyle='#8aabb0';g.strokeRect(w.x+.5,w.y+.5,w.w-1,w.h-1)});if(state){let r=state.r||12;circle(state.x,state.y,r,'#eaf9fa','#77dcd5');circle(state.x-r*.25,state.y-r*.3,r*.22,'#fff');}}
+function frame(t){let dt=Math.min(.05,(t-last)/1000||0);last=t;if(running&&state){acc+=dt;while(acc>=1/120){core.step(state,input,1/120);acc-=1/120}label();if(state.phase==='win')show('win');else if(state.phase==='loss')show('loss')}draw();requestAnimationFrame(frame)}
+show('title');requestAnimationFrame(frame);
+})();
+</script></body></html>

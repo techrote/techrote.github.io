@@ -1,0 +1,95 @@
+{
+  "source": "https://github.com/techrote/tokensplurge",
+  "games": [
+    {
+      "path": "game-adaptations/energyrider/",
+      "title": "Energy Rider",
+      "source_commit": "4555bd3f984e2251189c89f66fc8f9dc5f50b517",
+      "draft": false
+    },
+    {
+      "path": "game-adaptations/beam-path/",
+      "title": "Beam Path",
+      "source_commit": "4555bd3f984e2251189c89f66fc8f9dc5f50b517",
+      "draft": false
+    },
+    {
+      "path": "game-adaptations/dock/",
+      "title": "Dock",
+      "source_commit": "4555bd3f984e2251189c89f66fc8f9dc5f50b517",
+      "draft": false
+    },
+    {
+      "path": "game-adaptations/pinball/",
+      "title": "Neon Relay Pinball",
+      "source_commit": "4555bd3f984e2251189c89f66fc8f9dc5f50b517",
+      "draft": false
+    },
+    {
+      "path": "game-adaptations/debris-field-terra-alt/",
+      "title": "Debris Field",
+      "source_commit": "4555bd3f984e2251189c89f66fc8f9dc5f50b517",
+      "draft": false
+    },
+    {
+      "path": "game-adaptations/soft-landing-terra-alt/",
+      "title": "Soft Landing",
+      "source_commit": "4555bd3f984e2251189c89f66fc8f9dc5f50b517",
+      "draft": false
+    },
+    {
+      "path": "game-adaptations/life-support/",
+      "title": "Life Support",
+      "source_commit": "4555bd3f984e2251189c89f66fc8f9dc5f50b517",
+      "draft": false
+    },
+    {
+      "path": "game-adaptations/light-cycles-hex-3d/",
+      "title": "Hex Circuit 3D",
+      "source_commit": "7df012ed16312f424ae9630091f2cb2f4bdbed75",
+      "draft": true
+    },
+    {
+      "path": "game-adaptations/light-cycles-hex/",
+      "title": "Hex Circuit",
+      "source_commit": "7df012ed16312f424ae9630091f2cb2f4bdbed75",
+      "draft": true
+    },
+    {
+      "path": "game-adaptations/light-cycles/",
+      "title": "Light Cycles",
+      "source_commit": "7df012ed16312f424ae9630091f2cb2f4bdbed75",
+      "draft": true
+    },
+    {
+      "path": "game-adaptations/flight-pinball-widebody/",
+      "title": "Flight Pinball: Widebody",
+      "source_commit": "7df012ed16312f424ae9630091f2cb2f4bdbed75",
+      "draft": true
+    },
+    {
+      "path": "game-adaptations/flight-pinball-portrait/",
+      "title": "Flight Pinball: Portrait",
+      "source_commit": "7df012ed16312f424ae9630091f2cb2f4bdbed75",
+      "draft": true
+    },
+    {
+      "path": "game-adaptations/marble-maze/",
+      "title": "Marble Maze",
+      "source_commit": "7df012ed16312f424ae9630091f2cb2f4bdbed75",
+      "draft": true
+    },
+    {
+      "path": "game-adaptations/cut-the-cord/",
+      "title": "Cut the Cord",
+      "source_commit": "7df012ed16312f424ae9630091f2cb2f4bdbed75",
+      "draft": true
+    },
+    {
+      "path": "game-adaptations/slingshot/",
+      "title": "Slingshot",
+      "source_commit": "7df012ed16312f424ae9630091f2cb2f4bdbed75",
+      "draft": true
+    }
+  ]
+}

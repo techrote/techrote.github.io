@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#071126">
+  <title>Neon Relay Pinball</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell" aria-label="Neon Relay Pinball">
+    <header class="hud">
+      <div class="brand"><span class="eyebrow">ARCADE SYSTEM 048</span><strong>NEON RELAY</strong></div>
+      <dl class="stats"><div><dt>SCORE</dt><dd id="score">000000</dd></div><div><dt>BALLS</dt><dd id="balls">—</dd></div></dl>
+    </header>
+    <section class="objective" aria-live="polite"><span class="status-dot"></span><span id="objective">Loading table…</span></section>
+    <canvas id="table" width="480" height="720" aria-label="Pinball table. Use left and right arrows or the flipper buttons. Space launches the ball."></canvas>
+    <section id="panel" class="panel" aria-live="assertive">
+      <div class="panel-card">
+        <p class="eyebrow" id="panel-kicker">PINBALL / 01</p>
+        <h1 id="panel-title">NEON RELAY</h1>
+        <p id="panel-copy">Hit targets, light the lanes, and reach the relay score before your balls run out.</p>
+        <button id="primary" type="button">START GAME</button>
+        <p class="hint"><kbd>←</kbd><kbd>→</kbd> flippers <kbd>SPACE</kbd> launch · swipe the table to nudge</p>
+      </div>
+    </section>
+    <div class="controls" aria-label="Touch controls">
+      <button id="left-flipper" class="flipper-button left" type="button" aria-label="Left flipper">◀</button>
+      <button id="launch" class="launch-button" type="button" aria-label="Launch ball">LAUNCH</button>
+      <button id="right-flipper" class="flipper-button right" type="button" aria-label="Right flipper">▶</button>
+    </div>
+    <footer><span>ARROWS / A+D TO FLIP</span><span>SPACE TO LAUNCH</span><span>SWIPE TO NUDGE</span></footer>
+  </main>
+  <script src="engine.js"></script>
+  <script src="courses.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

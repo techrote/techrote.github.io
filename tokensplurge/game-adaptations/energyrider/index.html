@@ -1,0 +1,600 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#04070c"><title>ENERGYRIDER</title><script src="../../salvage/kit.js"></script></head><body>
+<script>
+(()=>{'use strict';
+// The memory rides a tank the room keeps tilting. Gather five pieces of it, stomp or shoot what drifts above, and reach the gate.
+const D2R=Math.PI/180,BARS=5,SP=24;
+// Every tunable: [tab, key, label, default, min, max, step, unit]. Units: '%' is stored as a fraction and shown x100.
+const DEFS=[
+ ['Movement','jump','Launch impulse',260,80,500,5,''],
+ ['Movement','run','Run speed',260,80,500,5,''],
+ ['Movement','maxv','Max speed',380,150,700,10,''],
+ ['Movement','gravity','Gravity',900,300,1600,25,''],
+ ['Movement','fast','Fast-fall multiplier',3,1,6,.5,'×'],
+ ['Movement','glide','Glide multiplier',.5,.2,1,.05,'×'],
+ ['Movement','friction','Liquid friction (grip)',9,1,30,.5,''],
+ ['Movement','rot','Air turn rate',3,.5,8,.1,' rad/s'],
+ ['Movement','inertia','Rotational inertia',.12,.02,1,.01,'s'],
+ ['Movement','airAngle','Max body angle (180 = unlocked)',60,20,180,1,'°'],
+ ['Movement','stomp','Stomp bounce',420,150,700,10,''],
+ ['Thrust','jet','Thrust power',1400,400,2500,25,''],
+ ['Thrust','ramp','Ramp-up to full power',.35,.01,1.5,.01,'s'],
+ ['Thrust','curve','Power curve exponent',1.5,.3,4,.05,''],
+ ['Thrust','lowMove','Movement multiplier when low',-.5,-1,1,.05,'×'],
+ ['Thrust','bar','Seconds per fuel bar',2.4,.5,6,.1,'s'],
+ ['Thrust','regen','Recharge (bars/s on liquid)',1.8,.2,5,.1,''],
+ ['Thrust','stompFill','Stomp refill (bars)',1,0,5,.25,''],
+ ['Thrust','stompFloor','Refill to (when under 1 bar)',2,1,5,.25,''],
+ ['Fire','shotCd','Fire interval',.16,.05,1,.01,'s'],
+ ['Fire','shotSpeed','Projectile speed',640,200,1500,10,''],
+ ['Fire','shotRange','Projectile range',900,100,2000,10,'px'],
+ ['Fire','recoil','Knockback on fire',60,0,300,5,''],
+ ['Fire','heatMax','Shots before overheat',5,1,12,1,''],
+ ['Fire','cool','Cooldown per shot of heat',.5,.05,2,.05,'s'],
+ ['Fire','overheat','Overheat recovery',6,.5,15,.5,'s'],
+ ['Fire','splash','Player shot splash',60,0,300,5,''],
+ ['Health & drones','maxHp','Max health',5,1,9,1,''],
+ ['Health & drones','lowHp','Low-health threshold',1,1,4,1,''],
+ ['Health & drones','heal','Heal pickup amount',1,1,4,1,''],
+ ['Health & drones','dropChance','Heal drop chance',1,0,1,.05,'%'],
+ ['Health & drones','spiral','Stomped drone spiral',6,0,12,.5,''],
+ ['Health & drones','enemyRate','Drone fire interval',2.1,.5,6,.1,'s'],
+ ['Health & drones','impactV','Crash impact (liquid push)',260,0,600,10,''],
+ ['Health & drones','impactH','Crash impact (height push)',28,0,80,1,''],
+ ['Health & drones','shotSplash','Enemy shot splash',90,0,300,5,''],
+ ['Liquid','avg','Average level',.66,.4,.85,.01,'%'],
+ ['Liquid','floor','Lowest surface',.95,.8,.99,.01,'%'],
+ ['Liquid','wave','Wave stiffness',160,40,400,5,''],
+ ['Liquid','damp','Damping',1.2,.2,4,.1,''],
+ ['Liquid','spring','Tilt pull (spring)',3,.5,8,.1,''],
+ ['Liquid','drag','Pointer push',.05,0,.2,.01,''],
+ ['Waves','rippleMin','Ripple interval min',.12,.03,2,.01,'s'],
+ ['Waves','rippleMax','Ripple interval max',.3,.05,3,.01,'s'],
+ ['Waves','rippleAmp','Ripple amplitude',45,5,200,1,''],
+ ['Waves','rippleGroup','Ripples per group (max)',3,1,8,1,''],
+ ['Waves','spacing','Group spacing (nodes)',5,1,20,1,''],
+ ['Waves','swellMin','Swell interval min',1,.3,6,.1,'s'],
+ ['Waves','swellMax','Swell interval max',2.2,.5,8,.1,'s'],
+ ['Waves','swellAmp','Swell amplitude',520,100,1200,10,''],
+ ['Waves','swellWidth','Swell width (nodes)',6,2,20,1,''],
+ ['Waves','octaves','Octaves per wave',3,1,5,1,''],
+ ['Tilt','turn','Tilt turn speed',1.1,.2,3,.05,' rad/s'],
+ ['Tilt','presetMax','Preset 2 limit (±)',20,5,60,1,'°'],
+ ['Tilt','presetGap','Preset 1 and 3 gap from 2',10,0,40,1,'°'],
+ ['Tilt','drift','Tilt drift amount',.1,0,.25,.01,'%'],
+ ['Tilt','driftRate','Drift speed',1.5,.1,5,.1,''],
+ ['Look','streaks','Speed streak count',70,0,200,5,''],
+ ['Look','weather','Weather particle count',60,0,200,5,''],
+ ['Look','wind','Wind speed',40,-200,200,5,' px/s'],
+ ['Look','weatherH','Weather height above waves',120,30,300,5,'px'],
+ ['Look','weatherPar','Weather parallax (1 = world)',.97,.8,1.02,.01,''],
+];
+// Key bindings: two slots per action. Shift+1/2/3 always stores a preset.
+const BIND_DEF={left:['KeyA',null],right:['KeyD',null],jump:['KeyW','Space'],fastfall:['KeyS',null],glide:['ShiftLeft','ShiftRight'],fire:['KeyF',null],tiltL:['ArrowLeft','KeyQ'],tiltR:['ArrowRight','KeyE'],pre1:['Digit1',null],pre2:['Digit2',null],pre3:['Digit3',null]};
+const ACT_LABEL={left:'Run / turn left',right:'Run / turn right',jump:'Jump / thrust',fastfall:'Fast fall (air)',glide:'Glide',fire:'Fire',tiltL:'Tilt gravity left',tiltR:'Tilt gravity right',pre1:'Read preset 1',pre2:'Read preset 2',pre3:'Read preset 3'};
+const cloneBind=()=>JSON.parse(JSON.stringify(BIND_DEF));
+const OPT_KEY='energyrider-options',KEYS_KEY='energyrider-keys';
+const OPT={},BIND=cloneBind();
+for(const d of DEFS)OPT[d[1]]=d[3];
+try{const s=JSON.parse(localStorage.getItem(OPT_KEY)||'{}');for(const d of DEFS){const v=s[d[1]];if(typeof v==='number'&&v>=d[4]&&v<=d[5])OPT[d[1]]=v}}catch(e){}
+try{const s=JSON.parse(localStorage.getItem(KEYS_KEY)||'null');if(s)for(const a in BIND_DEF)if(Array.isArray(s[a]))BIND[a]=[0,1].map(i=>typeof s[a][i]==='string'?s[a][i]:null)}catch(e){}
+const saveOpts=()=>{try{localStorage.setItem(OPT_KEY,JSON.stringify(OPT))}catch(e){}};
+const saveKeys=()=>{try{localStorage.setItem(KEYS_KEY,JSON.stringify(BIND))}catch(e){}};
+const airLim=()=>OPT.airAngle*D2R;
+const isDown=a=>BIND[a].some(c=>c&&held.has(c));
+
+let K=null,stage=1,score=0,hp=5,cam=0,LEN=0,n=0,state='play',stateT=0,grab=-1,warnT=0,tilt=0,tiltGoal=0,rippleT=0,swellT=0,heat=0,overT=0;
+let drift=0,real=0;// drift is the random walk on the set tilt; real is the tilt the physics actually sees
+const presets=[-25*D2R,0,25*D2R],held=new Set();
+let H=new Float32Array(0),V=new Float32Array(0);
+let mems=[],enemies=[],shots=[],eshots=[],parts=[],heals=[],smoke=[],streaks=[],weather=[];
+const P={x:0,y:0,vx:0,vy:0,r:8,ground:false,nx:0,ny:-1,ang:0,spin:0,jet:false,power:0,thrustT:0,fast:false,fuel:BARS,facing:1,shot:0,inv:0};
+const deg=r=>(r/D2R).toFixed(0)+'°';
+const surfY=x=>{const f=K.clamp(x/SP,0,n-1.001),i=Math.floor(f),t=f-i;return K.h*OPT.avg+K.lerp(H[i],H[i+1],t)};
+const surfSlope=x=>(surfY(x+3)-surfY(x-3))/6;
+const eyOf=en=>en.fall?en.fall.y:K.h*en.fy+Math.sin(en.ph)*22;
+const exOf=en=>en.fall?en.fall.x:en.x;
+const memsLeft=()=>mems.reduce((a,m)=>a+(m.got?0:1),0);
+
+function build(k){
+  K=k;
+  LEN=3000+stage*900;n=Math.ceil(LEN/SP)+1;
+  H=new Float32Array(n);V=new Float32Array(n);
+  grab=-1;rippleT=0;swellT=1;
+  mems=Array.from({length:5},(_,m)=>({x:500+(m+.5)*(LEN-800)/5+(K.rand()-.5)*80,h:70+K.rand()*70,ph:K.rand()*6.3,got:false}));
+  enemies=Array.from({length:Math.min(9,1+stage*2)},()=>({x:700+K.rand()*(LEN-1100),fy:.14+K.rand()*.26,ph:K.rand()*6.3,t:1+K.rand()*OPT.enemyRate,alive:true,fall:null}));
+  shots=[];eshots=[];parts=[];heals=[];smoke=[];weather=[];
+  heat=0;overT=0;hp=OPT.maxHp;
+  for(let s=0;s<240;s++)liquid(1/60);// the liquid is already moving when you arrive
+  Object.assign(P,{x:120,vx:0,vy:0,ground:false,nx:0,ny:-1,ang:0,spin:0,jet:false,power:0,thrustT:0,fast:false,fuel:BARS,facing:1,shot:0,inv:0});
+  P.y=surfY(P.x)-P.r;
+  cam=0;state='play';stateT=0;warnT=0;
+}
+
+// Background and weather are made to match the current options, so changing a count takes effect at once.
+function ensureLook(){
+  if(streaks.length!==OPT.streaks)streaks=Array.from({length:OPT.streaks},()=>({x:K.rand()*K.w,y:K.rand()*K.h}));
+  if(weather.length!==OPT.weather)weather=Array.from({length:OPT.weather},()=>({x:K.rand()*LEN,h:K.rand()*OPT.weatherH}));
+}
+
+// Pushes the liquid up at a point: a sum of octaves, each half the strength and half the width of the one before.
+// With texture, the sign of each octave is random, so the disturbance is ragged rather than a clean bump.
+function seedWave(j,amp,R,texture){
+  for(let o=0;o<OPT.octaves;o++){
+    const r=Math.max(1,Math.round(R/Math.pow(2,o))),a=amp*Math.pow(.5,o)*(texture&&K.rand()<.5?-1:1);
+    for(let s=-r;s<=r;s++){const q=j+s;if(q>=0&&q<n)V[q]+=a*.5*(1+Math.cos(Math.PI*s/r))}
+  }
+}
+function splash(wx,amt){const c=Math.round(wx/SP);for(let j=Math.max(0,c-2);j<=Math.min(n-1,c+2);j++)V[j]+=amt*(1-Math.abs(j-c)/3)}
+// A crashing drone presses the liquid down: a pushed velocity and a pushed height, both fading out to the sides.
+function impact(wx){const c=Math.round(wx/SP);for(let j=Math.max(0,c-4);j<=Math.min(n-1,c+4);j++){const f=1-Math.abs(j-c)/5;V[j]+=OPT.impactV*f;H[j]+=OPT.impactH*f}}
+function burst(x,y){for(let i=0;i<14;i++){const a=K.rand()*K.TAU,s=60+K.rand()*200;parts.push({x,y,vx:Math.cos(a)*s,vy:Math.sin(a)*s,life:1})}}
+function hurt(){hp--;P.inv=1.2;if(hp<=0){state='dead';stateT=0;K.note('THE MEMORY IS LOST');burst(P.x,P.y)}else K.note('HIT / '+hp+' OF '+OPT.maxHp)}
+
+// Presets: 2 is within the set limit of vertical, 1 sits at least the gap left of it, 3 at least the gap right.
+function setPreset(i,a){
+  const max=OPT.presetMax*D2R,gap=OPT.presetGap*D2R;
+  presets[i]=a;
+  presets[1]=K.clamp(presets[1],-max,max);
+  presets[0]=K.clamp(Math.min(presets[0],presets[1]-gap),-1.2,1.2);
+  presets[2]=K.clamp(Math.max(presets[2],presets[1]+gap),-1.2,1.2);
+}
+
+// Takeoff: pressing jump on the surface launches along the surface normal.
+function takeoff(){
+  if(state!=='play'||!P.ground)return;
+  P.vx+=P.nx*OPT.jump;P.vy+=P.ny*OPT.jump;P.ground=false;
+}
+
+// The liquid: a wave solver that is always moving. Gravity pulls its level toward the low side of the tilted room.
+function liquid(dt){
+  const p=K.pointer,tgtSlope=Math.tan(real)*.12,base=K.h*OPT.avg;
+  rippleT-=dt;
+  if(rippleT<=0){
+    // Ripples come in small groups, spaced along the surface, at random points.
+    rippleT=OPT.rippleMin+K.rand()*(OPT.rippleMax-OPT.rippleMin);
+    const g=1+Math.floor(K.rand()*OPT.rippleGroup),c=Math.floor(K.rand()*n),st=OPT.spacing*(K.rand()<.5?-1:1);
+    for(let k=0;k<g;k++){const j=c+k*st;if(j>=0&&j<n)seedWave(j,OPT.rippleAmp*(.6+K.rand()*.8),3,true)}
+  }
+  swellT-=dt;
+  if(swellT<=0){
+    swellT=OPT.swellMin+K.rand()*(OPT.swellMax-OPT.swellMin);
+    // Swells only start off screen, so they roll in from the edges rather than appearing.
+    const lo=cam-120,hi=cam+K.w+120;
+    let j=-1;
+    for(let t=0;t<8&&j<0;t++){const c=Math.floor(K.rand()*n);if(c*SP<lo||c*SP>hi)j=c}
+    if(j>=0)seedWave(j,OPT.swellAmp,OPT.swellWidth,false);
+  }
+  if(grab>=0&&p.held){
+    const tgt=K.clamp(p.y-base,-240,240);
+    for(let j=Math.max(0,grab-6);j<=Math.min(n-1,grab+6);j++){const w=1-Math.abs(j-grab)/7;H[j]+=(tgt*w-H[j])*Math.min(1,dt*10)}
+  }else if(p.inside){
+    const c=Math.round((p.x+cam)/SP);
+    for(let j=Math.max(0,c-3);j<=Math.min(n-1,c+3);j++)V[j]+=p.vy*dt*OPT.drag*(1-Math.abs(j-c)/4);
+  }
+  // The lowest the surface may sit is a fixed fraction of the screen height.
+  const top=Math.min(260,K.h*OPT.floor-base);
+  const sub=3,d=dt/sub;
+  for(let s=0;s<sub;s++){
+    for(let i=0;i<n;i++){
+      const l=H[Math.max(0,i-1)],r=H[Math.min(n-1,i+1)],tgt=tgtSlope*(i*SP-LEN/2);
+      V[i]+=((l+r-2*H[i])*OPT.wave-V[i]*OPT.damp-(H[i]-tgt)*OPT.spring)*d;
+    }
+    for(let i=0;i<n;i++){
+      let h=H[i]+V[i]*d;
+      if(h>top){h=top;if(V[i]>0)V[i]=0}
+      else if(h<-260){h=-260;if(V[i]<0)V[i]=0}
+      H[i]=h;
+    }
+  }
+}
+
+// Fire goes toward the mouse. The shot recoils the player, and each one adds a shot's worth of heat.
+function fireShot(){
+  let ax=P.facing,ay=0;
+  if(K.pointer.inside){const dx=K.pointer.x-(P.x-cam),dy=K.pointer.y-P.y,d=Math.hypot(dx,dy);if(d>4){ax=dx/d;ay=dy/d}}
+  shots.push({x:P.x,y:P.y,vx:ax*OPT.shotSpeed,vy:ay*OPT.shotSpeed,life:OPT.shotRange/OPT.shotSpeed});
+  P.vx-=ax*OPT.recoil;P.vy-=ay*OPT.recoil;P.shot=OPT.shotCd;
+  if(hp>OPT.lowHp){heat+=1;if(heat>=OPT.heatMax){overT=OPT.overheat;heat=0;K.note('OVERHEAT / FIRE OFFLINE')}}
+}
+
+function play(dt){
+  const g=isDown('glide')?OPT.glide:1,mult=hp<=OPT.lowHp?OPT.lowMove:1;
+  const dir=(isDown('right')?1:0)-(isDown('left')?1:0);
+  if(dir)P.facing=dir;
+  // On the ground A and D run, and the liquid's grip sets how fast you reach that speed. In the air they only turn the body.
+  if(P.ground){
+    P.spin=0;
+    P.vx+=(dir*OPT.run*g*mult-P.vx)*Math.min(1,dt*OPT.friction);
+  }else{
+    P.spin+=(dir*OPT.rot-P.spin)*Math.min(1,dt/OPT.inertia);
+    P.ang+=P.spin*dt;
+    if(OPT.airAngle<180)P.ang=K.clamp(P.ang,-airLim(),airLim());
+  }
+  // The player feels gravity at half the room's tilt. Fast fall multiplies it in the air; glide halves it.
+  P.fast=!P.ground&&isDown('fastfall');
+  const gm=(P.fast?OPT.fast:1)*g,st=Math.sin(real/2),ct=Math.cos(real/2);
+  P.vx+=OPT.gravity*st*gm*dt;P.vy+=OPT.gravity*ct*gm*dt;
+  // Thrust builds along its power curve while held, so a short tap is weak. Fuel burns while held.
+  const thrusting=isDown('jump')&&P.fuel>0;
+  if(thrusting){
+    P.thrustT+=dt;
+    P.power=Math.pow(K.clamp(P.thrustT/OPT.ramp,0,1),OPT.curve);
+    P.fuel=Math.max(0,P.fuel-dt/OPT.bar);
+    const f=OPT.jet*mult*P.power*dt;
+    P.vx+=Math.sin(P.ang)*f;P.vy-=Math.cos(P.ang)*f;
+  }else{
+    P.thrustT=0;P.power=0;
+    if(P.ground)P.fuel=Math.min(BARS,P.fuel+OPT.regen*dt);
+  }
+  P.jet=thrusting;
+  // Airborne speed is capped, not steered: the cap only stops runaway falls.
+  const cap=OPT.maxv*2.2*g,sp=Math.hypot(P.vx,P.vy);
+  if(sp>cap){P.vx*=cap/sp;P.vy*=cap/sp}
+  P.x+=P.vx*dt;P.y+=P.vy*dt;
+  if(P.x<10||P.x>LEN-10){P.x=K.clamp(P.x,10,LEN-10);P.vx=0}
+  // Contact: the surface only holds the player while it is pushing back. Leaving it with outward speed is a launch.
+  const sy=surfY(P.x),sl=surfSlope(P.x),L=Math.hypot(sl,1),nx=sl/L,ny=-1/L;
+  const gap=sy-(P.y+P.r),vn=P.vx*nx+P.vy*ny;
+  if(gap<3&&vn<=4){
+    P.ground=true;P.y=sy-P.r;
+    if(vn<0){P.vx-=vn*nx;P.vy-=vn*ny}
+  }else{
+    P.ground=false;if(gap<0)P.y=sy-P.r;
+  }
+  P.nx=nx;P.ny=ny;
+  // On the ground the body eases to the surface normal. In the air it keeps the angle it was given.
+  if(P.ground){
+    const tgt=Math.atan2(nx,-ny),diff=K.wrap(tgt-P.ang);
+    P.ang+=diff*Math.min(1,dt*12);
+  }
+  if(P.y<P.r){P.y=P.r;if(P.vy<0)P.vy=0}
+
+  // Fire: overheat counts down and cools; below the low-health threshold it never overheats, so holding fire keeps shooting.
+  P.shot-=dt;P.inv-=dt;
+  if(hp<=OPT.lowHp){overT=0;heat=0}
+  else if(overT>0){overT-=dt;if(overT<=0){overT=0;heat=0;K.note('COOLED / FIRE ONLINE')}}
+  else heat=Math.max(0,heat-dt/OPT.cool);
+  if(isDown('fire')&&P.shot<=0&&overT<=0)fireShot();
+
+  // Stomped drones spin out of control, arcing away from you, until they crash into the liquid.
+  for(const en of enemies){
+    if(en.fall){
+      const f=en.fall,a=f.w*dt,c=Math.cos(a),s=Math.sin(a),k=Math.exp(-dt*.4);
+      const vx=f.vx*c-f.vy*s,vy=f.vx*s+f.vy*c;
+      f.vx=vx*k;f.vy=vy*k+OPT.gravity*.6*dt;f.w*=Math.exp(-dt*.5);
+      f.x+=f.vx*dt;f.y+=f.vy*dt;f.ang+=f.w*dt;
+      if(f.y>=surfY(f.x)){
+        burst(f.x,f.y);impact(f.x);K.note('DRONE CRASHED');en.fall=null;
+        if(K.rand()<OPT.dropChance)heals.push({x:f.x});
+      }
+      continue;
+    }
+    if(!en.alive)continue;
+    en.ph+=dt*1.3;en.t-=dt;
+    const ey=eyOf(en),feet=P.y+P.r;
+    if(!P.ground&&P.vy>0&&Math.abs(P.x-en.x)<16&&feet>ey-14&&feet<ey+8){
+      en.alive=false;P.vy=-OPT.stomp;
+      // Refill: one bar, or straight to the floor if almost empty.
+      P.fuel=P.fuel<1?OPT.stompFloor:Math.min(BARS,P.fuel+OPT.stompFill);
+      const side=en.x<P.x?-1:1;
+      en.fall={x:en.x,y:ey,vx:side*(120+K.rand()*80),vy:-140,w:-side*OPT.spiral*(.7+K.rand()*.6),ang:0};
+      K.note('STOMPED');continue;
+    }
+    // A drone that is due to fire waits, armed, until you are in range.
+    if(en.t<=0){
+      if(Math.abs(en.x-P.x)<K.w*.6){
+        en.t=OPT.enemyRate*(.8+K.rand()*.5);
+        const dx=P.x-en.x,dy=P.y-ey,d=Math.hypot(dx,dy)||1;
+        eshots.push({x:en.x,y:ey,vx:dx/d*240,vy:dy/d*240,life:6});
+      }else en.t=0;
+    }
+  }
+  eshots=eshots.filter(s=>{
+    s.x+=s.vx*dt;s.y+=s.vy*dt;s.life-=dt;
+    if(s.life<=0)return false;
+    if(s.y>surfY(s.x)){splash(s.x,OPT.shotSplash);return false}
+    if(P.inv<=0&&Math.hypot(s.x-P.x,s.y-P.y)<P.r+4){hurt();return false}
+    return true;
+  });
+  shots=shots.filter(s=>{
+    s.x+=s.vx*dt;s.y+=s.vy*dt;s.life-=dt;
+    if(s.life<=0)return false;
+    if(s.y>surfY(s.x)){splash(s.x,OPT.splash);return false}
+    for(const en of enemies){
+      if(en.alive&&Math.hypot(s.x-en.x,s.y-eyOf(en))<22){en.alive=false;score+=200;burst(en.x,eyOf(en));K.note('DRONE DOWN');return false}
+    }
+    return true;
+  });
+  // Healing pickups float on the liquid where a drone crashed.
+  heals=heals.filter(h=>{
+    const hy=surfY(h.x)-14;
+    if(Math.hypot(P.x-h.x,P.y-hy)<26){hp=Math.min(OPT.maxHp,hp+OPT.heal);K.note('HEALED / '+hp+' OF '+OPT.maxHp);return false}
+    return true;
+  });
+  // Low health leaves a smoke trail.
+  if(hp<=OPT.lowHp&&K.rand()<.35)smoke.push({x:P.x,y:P.y,vx:(K.rand()-.5)*20,vy:-30-K.rand()*30,life:1});
+  // Memories are collected by touch.
+  for(const m of mems){
+    if(m.got)continue;
+    const my=surfY(m.x)-m.h+Math.sin(K.time*2+m.ph)*6;
+    if(Math.hypot(P.x-m.x,P.y-my)<26){m.got=true;score+=500;K.note(memsLeft()?'MEMORY RETAINED / '+memsLeft()+' LEFT':'ALL MEMORIES RETAINED / REACH THE GATE')}
+  }
+  warnT-=dt;
+  if(P.x>LEN-60){
+    if(!memsLeft()){state='clear';stateT=0;score+=1000*stage;K.note('GATE OPEN / TANK CLEAR')}
+    else if(warnT<=0){warnT=2;K.note('THE GATE NEEDS EVERY MEMORY')}
+  }
+}
+
+function advance(){if(state==='clear')stage++;build(K)}
+
+Salvage({id:'S007',title:'ENERGYRIDER',parent:'008 LIQUID MEMORY',bg:'#04070c',
+ help:'<kbd>A</kbd><kbd>D</kbd> RUN / TURN IN AIR &nbsp;<kbd>W</kbd> / <kbd>SPACE</kbd> THRUST &nbsp;<kbd>S</kbd> FAST FALL &nbsp;<kbd>SHIFT</kbd> GLIDE &nbsp;<kbd>F</kbd> FIRE AT THE POINTER<br><kbd>←</kbd><kbd>→</kbd> <kbd>Q</kbd><kbd>E</kbd> TILT GRAVITY &nbsp;<kbd>1</kbd><kbd>2</kbd><kbd>3</kbd> READ A PRESET &nbsp;<kbd>SHIFT</kbd>+# WRITE ONE / DRAG THE LIQUID WITH THE POINTER',
+ aria:'A side-scrolling game on a tank of liquid that is always rippling. You are a glowing memory riding the surface while the room tilts. A and D run on the ground. W or Space thrusts from the body with a power curve, drawing on a five-bar fuel that refills only while you touch the liquid. In the air, A and D turn your body while your momentum carries on. Land on a drone to stomp it; it spins out of control and crashes into the liquid, sometimes leaving a healing pickup. F fires toward the pointer and overheats after a burst of shots. S falls faster in the air, Shift glides, and Q and E or the arrow keys tilt the gravity. Keys 1 to 3 read a stored tilt and Shift with 1 to 3 stores one. Collect all five memories, then reach the gate.',
+ reset(k){K=k;stage=1;score=0;tilt=tiltGoal=drift=real=0;presets.splice(0,3,-25*D2R,0,25*D2R);build(K)},
+ resize(k){K=k},
+ step(k,dt){
+  K=k;
+  const turn=(isDown('tiltR')?1:0)-(isDown('tiltL')?1:0);
+  tiltGoal=K.clamp(tiltGoal+turn*dt*OPT.turn,-1.2,1.2);
+  tilt+=(tiltGoal-tilt)*Math.min(1,dt*8);
+  // The actual tilt wanders within the drift amount either side of the set tilt.
+  drift=K.clamp(drift+(K.rand()-.5)*dt*OPT.driftRate,-OPT.drift,OPT.drift);
+  real=tilt*(1+drift);
+  ensureLook();
+  liquid(dt);
+  if(state==='play')play(dt);else{stateT+=dt;if(stateT>2.4)advance()}
+  parts=parts.filter(q=>{q.x+=q.vx*dt;q.y+=q.vy*dt;q.vy+=260*dt;q.life-=dt*1.6;return q.life>0});
+  smoke=smoke.filter(q=>{q.x+=q.vx*dt;q.y+=q.vy*dt;q.life-=dt*.7;return q.life>0});
+  // Speed streaks run along the gravity direction, so their flow shows where gravity pulls.
+  for(const s of streaks){s.x=(s.x+Math.sin(real)*180*dt+K.w)%K.w;s.y=(s.y+Math.cos(real)*180*dt+K.h)%K.h}
+  for(const w of weather){w.x=(w.x+OPT.wind*dt+LEN)%LEN}
+  cam=K.clamp(cam+(P.x-K.w*.35-cam)*Math.min(1,dt*6),0,Math.max(0,LEN-K.w));
+ },
+ draw(k,c){
+  K=k;const {w,h,TAU,pointer:p}=K;
+  const bg=c.createLinearGradient(0,0,0,h);bg.addColorStop(0,'#08111f');bg.addColorStop(1,'#020307');c.fillStyle=bg;c.fillRect(0,0,w,h);
+  for(let i=0;i<60;i++){c.globalAlpha=.12+K.hash(i)*.35;c.fillStyle='#b7f6ff';c.fillRect(((K.hash(i*3.1)*w-cam*.3)%w+w)%w,K.hash(i*7.7)*h*.6,1.3,1.3)}
+  // Speed streaks: lines trailing behind their motion, so they point the way gravity pulls.
+  c.strokeStyle='#b7f6ff';c.lineWidth=1;
+  const sx0=Math.sin(real),sy0=Math.cos(real);
+  c.globalAlpha=.22;c.beginPath();
+  for(const s of streaks){c.moveTo(s.x,s.y);c.lineTo(s.x-sx0*18,s.y-sy0*18)}
+  c.stroke();c.globalAlpha=1;
+  const colY=x=>surfY(K.clamp(x+cam,0,LEN));
+  // The gate at the far end.
+  const gx=LEN-cam;
+  if(gx>-40&&gx<w+40){
+    const open=!memsLeft(),col=open?'#10f4cf':'#ed4e8c',gy=surfY(LEN-1);
+    c.fillStyle=col;c.globalAlpha=.18;c.fillRect(gx,gy-220,40,220);
+    c.globalAlpha=.8;c.fillRect(gx,gy-220,6,220);
+    c.textAlign='center';c.font='9px monospace';c.fillText(open?'GATE OPEN':'GATE LOCKED',gx+3,gy-230);
+  }
+  // Liquid body, then strata lagging behind the surface.
+  const body=off=>{c.beginPath();c.moveTo(0,h);for(let x=0;x<=w+8;x+=8)c.lineTo(x,colY(x)+off);c.lineTo(w+8,h);c.closePath()};
+  const lg=c.createLinearGradient(0,h*.4,0,h);lg.addColorStop(0,'#1d6fe0');lg.addColorStop(.45,'#5920ab');lg.addColorStop(1,'#14081f');
+  c.globalAlpha=.85;c.fillStyle=lg;body(0);c.fill();
+  c.save();body(0);c.clip();
+  for(let s=1;s<9;s++){c.globalAlpha=.6-s*.04;c.strokeStyle=K.DAMAGE[s%6];c.beginPath();for(let x=0;x<=w+8;x+=8){const y=colY(x)+s*s*5.5+Math.sin(x*.02+K.time*.6+s)*s*.8;x?c.lineTo(x,y):c.moveTo(x,y)}c.stroke()}
+  c.restore();
+  c.globalAlpha=1;c.strokeStyle='#b7f6ff';c.lineWidth=1.4;c.beginPath();for(let x=0;x<=w+8;x+=8)x?c.lineTo(x,colY(x)):c.moveTo(x,colY(x));c.stroke();c.lineWidth=1;
+  // Fore-background weather: a short band above the waves, moving almost with the world so its speed reads clearly.
+  c.fillStyle='#d6f0ff';
+  for(const wt of weather){
+    const sx=(((wt.x-cam*OPT.weatherPar)%LEN)+LEN)%LEN;if(sx<-20||sx>w+20)continue;
+    const y=surfY(K.clamp(sx+cam,0,LEN))-wt.h*(.6+.4*Math.sin(K.time*.5+wt.h));
+    c.globalAlpha=.35;c.fillRect(sx,y,OPT.wind>=0?-6:6,1.5);
+  }
+  c.globalAlpha=1;
+  // Healing pickups on the liquid.
+  for(const hp2 of heals){
+    const sx=hp2.x-cam;if(sx<-20||sx>w+20)continue;
+    const y=surfY(hp2.x)-14+Math.sin(K.time*3+hp2.x)*3;
+    c.strokeStyle='#10f4cf';c.fillStyle='#10f4cf33';c.beginPath();c.arc(sx,y,9,0,TAU);c.fill();c.stroke();
+    c.fillStyle='#10f4cf';c.fillRect(sx-1.5,y-5,3,10);c.fillRect(sx-5,y-1.5,10,3);
+  }
+  // Memories: glowing pieces above the surface.
+  for(const m of mems){
+    if(m.got)continue;
+    const sx=m.x-cam;if(sx<-30||sx>w+30)continue;
+    const y=surfY(m.x)-m.h+Math.sin(K.time*2+m.ph)*6;
+    const g=c.createRadialGradient(sx,y,0,sx,y,30);g.addColorStop(0,'#fffde066');g.addColorStop(1,'#fffde000');
+    c.fillStyle=g;c.fillRect(sx-30,y-30,60,60);
+    c.save();c.translate(sx,y);c.rotate(K.time*.8+m.ph);c.fillStyle='#fffde0';c.fillRect(-6,-6,12,12);c.restore();
+  }
+  // Drones: live ones bob and show their shot charging; stomped ones spin as they fall, faded.
+  for(const en of enemies){
+    if(!en.alive&&!en.fall)continue;
+    const sx=exOf(en)-cam;if(sx<-40||sx>w+40)continue;
+    const y=eyOf(en),falling=!!en.fall;
+    c.save();c.translate(sx,y);if(falling)c.rotate(en.fall.ang);
+    c.globalAlpha=falling?.6:1;c.strokeStyle='#ed4e8c';c.fillStyle='#ed4e8c22';
+    c.beginPath();c.moveTo(-16,0);c.lineTo(-6,-6);c.lineTo(6,-6);c.lineTo(16,0);c.lineTo(6,6);c.lineTo(-6,6);c.closePath();c.fill();c.stroke();
+    if(!falling&&en.t<.5){c.fillStyle='#fe6741';c.beginPath();c.arc(0,0,3+(.5-en.t)*10,0,TAU);c.fill()}
+    c.restore();
+  }
+  c.globalAlpha=1;
+  c.fillStyle='#ed4e8c';for(const s of eshots){c.beginPath();c.arc(s.x-cam,s.y,3.5,0,TAU);c.fill()}
+  c.strokeStyle='#faffdb';c.lineWidth=2;for(const s of shots){c.beginPath();c.moveTo(s.x-cam,s.y);c.lineTo(s.x-cam-s.vx*.03,s.y-s.vy*.03);c.stroke()}
+  c.lineWidth=1;
+  for(const q of parts){c.globalAlpha=Math.max(0,q.life);c.fillStyle='#fe6741';c.fillRect(q.x-cam,q.y,3,3)}
+  // Low-health smoke.
+  for(const q of smoke){c.globalAlpha=Math.max(0,q.life)*.45;c.fillStyle='#8a94a0';c.beginPath();c.arc(q.x-cam,q.y,4+(1-q.life)*6,0,TAU);c.fill()}
+  c.globalAlpha=1;
+  // The player: a chevron on the nose shows which way the body points. Thrust exhausts out the bottom; fast fall exhausts out the top.
+  c.save();c.translate(P.x-cam,P.y);c.rotate(P.ang);
+  if(P.power>0){const L=3+P.power*28*(.85+.15*Math.sin(K.time*50));c.fillStyle='#fe6741';c.beginPath();c.moveTo(-4,P.r);c.lineTo(0,P.r+L);c.lineTo(4,P.r);c.fill()}
+  if(P.fast){
+    c.strokeStyle='#fe6741';c.lineWidth=2;c.beginPath();
+    for(const d of [[-.7,-.7],[0,-1],[.7,-.7]]){const s=[d[0]*P.r*.9,d[1]*P.r*.9],L=6+2*Math.sin(K.time*40+d[0]);c.moveTo(s[0],s[1]);c.lineTo(s[0]+d[0]*L,s[1]+d[1]*L)}
+    c.stroke();c.lineWidth=1;
+  }
+  if(!(P.inv>0&&Math.floor(K.time*18)%2===0)){
+    c.fillStyle='#faffdb';c.fillRect(-7,-7,14,14);c.strokeStyle='#04070c';c.strokeRect(-3.5,-3.5,7,7);
+    c.fillStyle='#10f4cf';c.beginPath();c.moveTo(0,-12);c.lineTo(6,-4);c.lineTo(0,-7);c.lineTo(-6,-4);c.closePath();c.fill();
+  }
+  c.restore();
+  // HUD under the player: fuel, health, then the gravity dial and objective.
+  const hx=P.x-cam,hy=P.y+P.r+22;
+  c.textAlign='center';c.font='9px monospace';c.fillStyle='#9fc4d6';
+  c.fillText('FUEL',hx,hy-6);
+  const bw=26,bg2=4,bx=hx-(BARS*bw+(BARS-1)*bg2)/2;
+  for(let s=0;s<BARS;s++){const x=bx+s*(bw+bg2);c.fillStyle='#ffffff18';c.fillRect(x,hy,bw,10);c.fillStyle=P.jet?'#10f4cf':'#28e3f4';c.fillRect(x,hy,bw*K.clamp(P.fuel-s,0,1),10);c.strokeStyle='#2a3d5e';c.strokeRect(x+.5,hy+.5,bw-1,9)}
+  const hw=10,hg=4,hbx=hx-(OPT.maxHp*hw+(OPT.maxHp-1)*hg)/2;
+  for(let s=0;s<OPT.maxHp;s++){c.fillStyle=s<hp?(hp<=OPT.lowHp?'#fe6741':'#ed4e8c'):'#2a3d5e';c.fillRect(hbx+s*(hw+hg),hy+18,hw,12)}
+  if(overT>0){c.fillStyle='#fe6741';c.fillText('OVERHEAT '+overT.toFixed(1)+'s',hx,hy+44)}
+  else if(heat>0){c.fillStyle='#ffffff33';c.fillRect(hx-30,hy+40,60,4);c.fillStyle='#fe6741';c.fillRect(hx-30,hy+40,60*K.clamp(heat/OPT.heatMax,0,1),4)}
+  const gcx=hx,gcy=hy+70;
+  c.strokeStyle='#9fc4d6';c.globalAlpha=.5;c.beginPath();c.arc(gcx,gcy,16,0,TAU);c.stroke();c.globalAlpha=1;
+  presets.forEach((a,i)=>{c.fillStyle=Math.abs(a-tiltGoal)<.02?'#f4d84e':'#9fc4d6';c.font='8px monospace';c.fillText(String(i+1),gcx+Math.sin(a)*24,gcy+Math.cos(a)*24+3)});
+  c.strokeStyle='#faffdb';c.beginPath();c.moveTo(gcx,gcy);c.lineTo(gcx+Math.sin(real)*14,gcy+Math.cos(real)*14);c.stroke();
+  c.font='9px monospace';c.fillStyle='#9fc4d6';
+  c.fillText('GRAVITY '+deg(real),gcx,gcy+34);
+  c.fillText('MEMORIES '+(mems.length-memsLeft())+'/'+mems.length+(memsLeft()?'':' / GATE OPEN'),gcx,gcy+46);
+  // Pointer: a ring, and a line to the grabbed point while dragging.
+  if(p.inside){
+    if(grab>=0&&p.held){c.strokeStyle='#faffdb';c.beginPath();c.moveTo(grab*SP-cam,surfY(grab*SP));c.lineTo(p.x,p.y);c.stroke()}
+    c.globalAlpha=.4;c.strokeStyle='#faffdb';c.beginPath();c.arc(p.x,p.y,10,0,TAU);c.stroke();c.globalAlpha=1;
+  }
+  if(state!=='play'){
+    c.fillStyle='#05070ecc';c.fillRect(w/2-170,h*.45,340,50);
+    c.fillStyle=state==='clear'?'#10f4cf':'#ed4e8c';c.textAlign='center';c.font='13px monospace';
+    c.fillText(state==='clear'?'TANK CLEAR / NEXT TANK':'THE MEMORY IS LOST / RETRYING',w/2,h*.45+22);
+    c.font='9px monospace';c.fillStyle='#9fc4d6';
+    c.fillText(state==='clear'?'SCORE '+K.pad(score,5):'TANK '+stage+' AGAIN',w/2,h*.45+40);
+  }
+  c.textAlign='left';
+ },
+ readout:k=>{K=k;return['HP '+hp+'/'+OPT.maxHp+' / MEMORIES '+(mems.length-memsLeft())+'/'+mems.length+' / FUEL '+P.fuel.toFixed(1)+'/'+BARS,'STAGE '+stage+' / SCORE '+K.pad(score,5)+(P.jet?' / THRUST':'')+(overT>0?' / OVERHEAT':'')]},
+ down(k,x,y){K=k;const j=K.clamp(Math.round((x+cam)/SP),0,n-1);grab=Math.abs(y-surfY(j*SP))<60?j:-1;return false},
+ up(k){K=k;grab=-1}
+});
+
+// Options and keys panel: a button beside Pause and Reseed. Values apply at once and are saved in this browser.
+(()=>{
+ const fmt=(d,v)=>d[7]==='%'?Math.round(v*1e4)/100:Math.round(v*1e4)/1e4;
+ const toStore=(d,x)=>d[7]==='%'?x/100:x;
+ const style=document.createElement('style');
+ style.textContent='#eropt{position:fixed;top:64px;right:16px;width:min(340px,calc(100vw - 32px));max-height:calc(100vh - 150px);overflow:auto;z-index:3;background:#07111cf2;border:1px solid #a8c5d855;padding:12px;font:10px monospace;color:#d9e6ed;display:none}#eropt.open{display:block}#eropt .tabs{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:10px}#eropt .row{margin:8px 0}#eropt .head{display:flex;justify-content:space-between;align-items:center;gap:8px}#eropt input[type=range]{width:100%}#eropt input[type=number]{width:76px;font:10px monospace;background:#0c1420;color:#d9e6ed;border:1px solid #2a3d5e;padding:2px 4px;text-align:right}#eropt .foot{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}#eropt textarea{width:100%;height:120px;margin-top:8px;background:#0c1420;color:#d9e6ed;border:1px solid #2a3d5e;font:10px monospace;box-sizing:border-box}#eropt .note{opacity:.7;margin-top:6px;line-height:1.4;min-height:1.4em}#eropt .keyb{min-width:72px}';
+ document.head.appendChild(style);
+ const panel=document.createElement('div');panel.id='eropt';panel.setAttribute('role','dialog');panel.setAttribute('aria-label','Options');
+ // Keys typed in the panel stay in the panel, so sliders and text boxes do not steer the player.
+ panel.addEventListener('keydown',e=>e.stopPropagation());panel.addEventListener('keyup',e=>e.stopPropagation());
+ const tabs=document.createElement('div');tabs.className='tabs';panel.appendChild(tabs);
+ const pages={},refreshers=[],keyRefreshers=[],groups=[...new Set(DEFS.map(d=>d[0])),'Keys'];
+ let current=groups[0];
+ const select=g=>{current=g;for(const k in pages)pages[k].hidden=k!==g;for(const b of tabs.children)b.setAttribute('aria-pressed',String(b.textContent===g))};
+ const refreshAll=()=>{refreshers.forEach(f=>f());keyRefreshers.forEach(f=>f())};
+ const keyName=c=>c?c.replace(/^(Key|Digit)/,'').replace(/(Left|Right)$/,' $1'):'—';
+ const capture=(a,slot,btn)=>{
+   btn.textContent='press key…';
+   const h=e=>{e.preventDefault();e.stopPropagation();window.removeEventListener('keydown',h,true);if(e.code!=='Escape'){BIND[a][slot]=e.code;saveKeys()}refreshAll()};
+   window.addEventListener('keydown',h,true);
+ };
+ for(const g of groups){
+   const tab=document.createElement('button');tab.type='button';tab.textContent=g;tab.onclick=()=>select(g);tabs.appendChild(tab);
+   const page=document.createElement('div');pages[g]=page;panel.appendChild(page);
+   if(g==='Keys'){
+     const note=document.createElement('div');note.className='note';note.textContent='Click a slot, then press a key. Escape cancels.';page.appendChild(note);
+     for(const a of Object.keys(BIND_DEF)){
+       const row=document.createElement('div');row.className='row head';
+       const name=document.createElement('span');name.textContent=ACT_LABEL[a];row.appendChild(name);
+       const slots=document.createElement('span');
+       for(let s=0;s<2;s++){
+         const b=document.createElement('button');b.type='button';b.className='keyb';b.style.marginLeft='4px';
+         b.onclick=()=>capture(a,s,b);
+         keyRefreshers.push(()=>{b.textContent=keyName(BIND[a][s])});
+         slots.appendChild(b);
+       }
+       row.appendChild(slots);page.appendChild(row);
+     }
+     continue;
+   }
+   for(const d of DEFS.filter(x=>x[0]===g)){
+     const row=document.createElement('div');row.className='row';
+     const head=document.createElement('div');head.className='head';
+     const name=document.createElement('span');name.textContent=d[2];
+     const box=document.createElement('span');
+     const num=document.createElement('input');num.type='number';num.step=fmt(d,d[6]);num.setAttribute('aria-label',d[2]);
+     const unit=document.createElement('span');unit.textContent=d[7]==='%'?'%':d[7].trim();
+     box.append(num,' ',unit);
+     head.append(name,box);
+     const r=document.createElement('input');r.type='range';r.min=d[4];r.max=d[5];r.step=d[6];
+     const show=()=>{r.value=OPT[d[1]];num.value=fmt(d,OPT[d[1]])};
+     r.addEventListener('input',()=>{OPT[d[1]]=+r.value;num.value=fmt(d,OPT[d[1]]);saveOpts()});
+     // Typed values are clamped to the slider's range and saved.
+     num.addEventListener('change',()=>{const v=parseFloat(num.value);if(Number.isFinite(v)){OPT[d[1]]=K.clamp(toStore(d,v),d[4],d[5])}show();saveOpts()});
+     refreshers.push(show);show();
+     row.append(head,r);page.appendChild(row);
+   }
+ }
+ // Import and export: JSON is written to the box, copied to the clipboard, and read back from it.
+ const ta=document.createElement('textarea');ta.setAttribute('aria-label','Settings JSON');
+ const status=document.createElement('div');status.className='note';
+ const say=t=>{status.textContent=t};
+ const exportJSON=gs=>{
+   const o={_about:'ENERGYRIDER settings. Keep the names, change the values. Percent values are fractions (0.66 = 66%). Angles are degrees; 180 unlocks rotation.'};
+   for(const g of gs){
+     if(g==='Keys'){o.Keys=Object.fromEntries(Object.keys(BIND_DEF).map(a=>[a,BIND[a]]));continue}
+     o[g]=Object.fromEntries(DEFS.filter(d=>d[0]===g).map(d=>[d[1],OPT[d[1]]]));
+   }
+   return JSON.stringify(o,null,2);
+ };
+ const applyJSON=text=>{
+   let o;try{o=JSON.parse(text)}catch(e){say('Not valid JSON.');return}
+   let count=0;
+   for(const d of DEFS){
+     const grp=o[d[0]]&&typeof o[d[0]]==='object'?o[d[0]][d[1]]:undefined,v=grp!==undefined?grp:o[d[1]];
+     if(typeof v==='number'&&Number.isFinite(v)){OPT[d[1]]=K.clamp(v,d[4],d[5]);count++}
+   }
+   if(o.Keys&&typeof o.Keys==='object')for(const a of Object.keys(BIND_DEF))if(Array.isArray(o.Keys[a])){BIND[a]=[0,1].map(i=>typeof o.Keys[a][i]==='string'?o.Keys[a][i]:null);count++}
+   saveOpts();saveKeys();refreshAll();say('Applied '+count+' settings.');
+ };
+ const copy=text=>{
+   ta.value=text;
+   const cb=typeof navigator!=='undefined'&&navigator.clipboard;
+   if(cb&&cb.writeText)cb.writeText(text).then(()=>say('Copied to clipboard.'),()=>say('Clipboard blocked: copy from the box.'));
+   else say('No clipboard here: copy from the box.');
+ };
+ const foot=document.createElement('div');foot.className='foot';
+ const mk=(label,fn)=>{const b=document.createElement('button');b.type='button';b.textContent=label;b.onclick=fn;foot.appendChild(b);return b};
+ mk('Copy tab',()=>copy(exportJSON([current])));
+ mk('Copy all',()=>copy(exportJSON(groups)));
+ mk('Paste',()=>{
+   const cb=typeof navigator!=='undefined'&&navigator.clipboard;
+   if(cb&&cb.readText)cb.readText().then(t=>{ta.value=t;applyJSON(t)},()=>say('Clipboard blocked: paste into the box, then Apply.'));
+   else say('No clipboard here: paste into the box, then Apply.');
+ });
+ mk('Apply text',()=>applyJSON(ta.value));
+ mk('Defaults',()=>{
+   if(current==='Keys'){for(const a of Object.keys(BIND_DEF))BIND[a]=BIND_DEF[a].slice();saveKeys()}
+   else{for(const d of DEFS)if(d[0]===current)OPT[d[1]]=d[3];saveOpts()}
+   refreshAll();say('Defaults restored for '+current+'.');
+ });
+ panel.append(foot,ta,status);
+ document.body.appendChild(panel);
+ select(current);
+ const ob=document.createElement('button');ob.id='options';ob.type='button';ob.textContent='Options';ob.setAttribute('aria-expanded','false');
+ ob.onclick=()=>{const open=panel.classList.toggle('open');ob.setAttribute('aria-expanded',String(open))};
+ document.getElementById('reset').after(ob);
+})();
+
+// Keys are tracked here rather than by the shell, which ignores anything pressed with Ctrl.
+window.addEventListener('keydown',e=>{
+  if(!K)return;
+  const k=e.code;
+  held.add(k);
+  if(/^(Arrow|Space)/.test(k)||(e.ctrlKey&&/^Key[SF]$/.test(k)))e.preventDefault();
+  if(K.paused||e.repeat)return;
+  if(BIND.jump.includes(k))takeoff();
+  const i=['pre1','pre2','pre3'].findIndex(a=>BIND[a].includes(k));
+  if(i>=0){
+    if(e.shiftKey){setPreset(i,tiltGoal);K.note('STORED '+(i+1)+' AT '+deg(presets[i]))}
+    else{tiltGoal=presets[i];K.note('READ '+(i+1)+' / '+deg(tiltGoal))}
+  }
+});
+window.addEventListener('keyup',e=>held.delete(e.code));
+window.addEventListener('blur',()=>held.clear());
+})();
+</script></body></html>

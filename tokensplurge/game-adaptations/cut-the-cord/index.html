@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cut the Cord — Gravity Courier</title>
+<style>
+:root{color-scheme:dark;--ink:#edf7ff;--muted:#a9bdcc;--cyan:#65e4ff;--gold:#ffd66b;--danger:#ff7890;--panel:#101d2b}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 50% 0,#1b3a54,#07101b 68%);font-family:system-ui,sans-serif;color:var(--ink)}
+#shell{width:min(100%,940px);padding:18px}header{display:flex;justify-content:space-between;align-items:baseline;padding:0 3px 10px}h1{font-size:clamp(1.2rem,3vw,1.8rem);letter-spacing:.07em;margin:0}#status{color:var(--cyan);font-weight:700;font-size:.85rem;text-transform:uppercase;letter-spacing:.12em}
+#stage{position:relative;width:100%;aspect-ratio:8/5;background:#08131f;border:2px solid #396178;box-shadow:0 15px 50px #0008;overflow:hidden;touch-action:none}canvas{display:block;width:100%;height:100%;cursor:crosshair}#hud{position:absolute;inset:0;pointer-events:none;padding:12px;display:flex;justify-content:space-between;font-size:.85rem;font-weight:700;text-shadow:0 1px 2px #000}.pill{background:#07111bbd;border:1px solid #496b7f;border-radius:999px;padding:5px 9px}
+#modal{position:absolute;inset:0;display:grid;place-items:center;background:#06111ad9;text-align:center;padding:24px}.card{max-width:480px}.card h2{font-size:clamp(1.6rem,5vw,2.6rem);margin:.1em 0;color:var(--cyan)}.card p{line-height:1.55;color:var(--muted);margin:.5em 0 1.2em}.key{border:1px solid #6e8da0;border-radius:4px;padding:1px 6px;color:#fff;background:#162838;white-space:nowrap}button{font:inherit;font-weight:800;letter-spacing:.06em;text-transform:uppercase;border:0;border-radius:4px;padding:12px 20px;background:var(--gold);color:#192333;cursor:pointer;box-shadow:0 3px 0 #9b7622}button:active{transform:translateY(2px);box-shadow:0 1px 0 #9b7622}.fine{font-size:.78rem;color:var(--muted);margin-top:14px}footer{text-align:center;color:var(--muted);font-size:.8rem;padding:10px 0 0}
+</style>
+</head>
+<body><main id="shell"><header><h1>CUT THE CORD</h1><span id="status">Gravity Courier</span></header>
+<section id="stage" aria-label="Gravity Courier game"><canvas id="game" width="800" height="500"></canvas><div id="hud"><span class="pill" id="level">LEVEL 1</span><span class="pill" id="hint">CUT AT THE APEX</span></div><div id="modal"><div class="card"><h2 id="modalTitle">Gravity Courier</h2><p id="modalCopy">Guide the rescue pod into the glowing landing cradle. Watch the swing, then cut the cord at the moment that carries it clear.</p><button id="action">Start mission</button><div class="fine">Click/tap the cord or press <b class="key">Space</b> to cut. <b class="key">R</b> restarts.</div></div></div></section><footer>Release once. Momentum does the rest.</footer></main>
+<script>
+(function (root) {
+  'use strict';
+
+  var WIDTH = 800, HEIGHT = 500, FIXED_DT = 1 / 120, GRAVITY = 900;
+  var defaults = [
+    { name: 'First Swing', anchor: { x: 180, y: 90 }, length: 190, angle: -0.72, angularVelocity: 0, goal: { x: 370, y: 405, r: 42 }, hazards: [] },
+    { name: 'Crosswind', anchor: { x: 250, y: 80 }, length: 210, angle: 0.68, angularVelocity: 0.35, goal: { x: 620, y: 390, r: 38 }, hazards: [{ x: 420, y: 300, r: 28 }] },
+    { name: 'Long Arc', anchor: { x: 610, y: 75 }, length: 235, angle: 0.82, angularVelocity: -0.2, goal: { x: 250, y: 410, r: 40 }, hazards: [{ x: 440, y: 285, r: 30 }] }
+  ];
+  if (!Array.isArray(root.GameLevels) || root.GameLevels.length < 3) root.GameLevels = defaults;
+
+  function number(value, fallback) { return typeof value === 'number' && isFinite(value) ? value : fallback; }
+  function copyLevel(level) { return level || root.GameLevels[0] || defaults[0]; }
+
+  function reset(state) {
+    var level = state.level;
+    var anchor = level.anchor || { x: 400, y: 70 };
+    var angle = number(level.angle, 0);
+    var length = Math.max(1, number(level.length, 180));
+    state.x = number(anchor.x, 400) + Math.sin(angle) * length;
+    state.y = number(anchor.y, 70) + Math.cos(angle) * length;
+    state.vx = Math.cos(angle) * length * number(level.angularVelocity, 0);
+    state.vy = -Math.sin(angle) * length * number(level.angularVelocity, 0);
+    state.angle = angle;
+    state.angularVelocity = number(level.angularVelocity, 0);
+    state.attached = true;
+    state.phase = 'play';
+    state.score = 0;
+    state._accumulator = 0;
+  }
+
+  function create(level) {
+    var state = { level: copyLevel(level), _cutDown: false, _restartDown: false };
+    reset(state);
+    return state;
+  }
+
+  function distanceSquared(a, b, x, y) { var dx = a - x, dy = b - y; return dx * dx + dy * dy; }
+
+  function lose(state) {
+    state.phase = 'loss';
+    state.attached = false;
+  }
+
+  function simulate(state, dt) {
+    var level = state.level, goal = level.goal || { x: 400, y: 440, r: 35 }, hazards = level.hazards || [];
+    var anchor = level.anchor || { x: 400, y: 70 }, length = Math.max(1, number(level.length, 180));
+    if (state.attached) {
+      state.angularVelocity += (-GRAVITY / length * Math.sin(state.angle)) * dt;
+      state.angle += state.angularVelocity * dt;
+      state.x = number(anchor.x, 400) + Math.sin(state.angle) * length;
+      state.y = number(anchor.y, 70) + Math.cos(state.angle) * length;
+      state.vx = Math.cos(state.angle) * length * state.angularVelocity;
+      state.vy = -Math.sin(state.angle) * length * state.angularVelocity;
+    } else {
+      state.vy += GRAVITY * dt;
+      state.x += state.vx * dt;
+      state.y += state.vy * dt;
+    }
+    if (distanceSquared(state.x, state.y, number(goal.x, 400), number(goal.y, 440)) <= Math.pow(Math.max(0, number(goal.r, 35)), 2)) {
+      state.phase = 'win'; state.score = 1; state.vx = state.vy = 0; return;
+    }
+    for (var i = 0; i < hazards.length; i++) {
+      var h = hazards[i] || {};
+      if (distanceSquared(state.x, state.y, number(h.x, -9999), number(h.y, -9999)) <= Math.pow(Math.max(0, number(h.r, 0)), 2)) { lose(state); return; }
+    }
+    if (state.x < -40 || state.x > WIDTH + 40 || state.y < -40 || state.y > HEIGHT + 40) lose(state);
+  }
+
+  function step(state, input, dt) {
+    if (!state || !state.level) return state;
+    input = input || {};
+    var cut = !!input.cut, restart = !!input.restart;
+    var cutEdge = cut && !state._cutDown, restartEdge = restart && !state._restartDown;
+    state._cutDown = cut; state._restartDown = restart;
+    if (restartEdge && (state.phase === 'loss' || state.phase === 'win')) { reset(state); return state; }
+    if (state.phase !== 'play') return state;
+    if (cutEdge && state.attached && (input.cutIndex == null || input.cutIndex === 0)) state.attached = false;
+    dt = Math.max(0, Math.min(number(dt, FIXED_DT), 0.25));
+    state._accumulator = Math.min(number(state._accumulator, 0) + dt, 0.25);
+    while (state._accumulator >= FIXED_DT && state.phase === 'play') {
+      simulate(state, FIXED_DT);
+      state._accumulator -= FIXED_DT;
+    }
+    return state;
+  }
+
+  root.GameCore = { create: create, step: step };
+  if (typeof module !== 'undefined' && module.exports) module.exports = { GameCore: root.GameCore, GameLevels: root.GameLevels };
+}(typeof globalThis !== 'undefined' ? globalThis : this));
+
+</script><script>
+/* Cut the Cord: Gravity Courier level data (logical 800 x 500 pixels). */
+globalThis.GameLevels = [
+  {
+    name: "First Delivery",
+    anchor: { x: 180, y: 70 },
+    length: 210,
+    angle: -0.65,
+    angularVelocity: 1.8,
+    // A broad, unobstructed cradle: cut while the pod travels up and right.
+    goal: { x: 585, y: 425, r: 62 },
+    hazards: []
+  },
+  {
+    name: "Wait for the Window",
+    anchor: { x: 160, y: 70 },
+    length: 235,
+    angle: -0.85,
+    angularVelocity: 2.0,
+    // The first twist is one clearly visible balloon to pass above or below.
+    goal: { x: 550, y: 430, r: 52 },
+    hazards: [
+      { x: 385, y: 330, r: 31 }
+    ]
+  },
+  {
+    name: "Cradle Gap",
+    anchor: { x: 160, y: 70 },
+    length: 225,
+    angle: -0.95,
+    angularVelocity: 2.15,
+    // The final twist is a generous, telegraphed vertical gate before landing.
+    goal: { x: 635, y: 390, r: 43 },
+    hazards: [
+      { x: 450, y: 145, r: 46 },
+      { x: 450, y: 305, r: 46 }
+    ]
+  }
+];
+
+if (typeof module !== "undefined") module.exports = globalThis.GameLevels;
+
+</script>
+<script>
+(()=>{'use strict';
+const W=800,H=500,canvas=document.querySelector('#game'),ctx=canvas.getContext('2d'),stage=document.querySelector('#stage'),modal=document.querySelector('#modal'),title=document.querySelector('#modalTitle'),copy=document.querySelector('#modalCopy'),action=document.querySelector('#action'),levelEl=document.querySelector('#level'),hint=document.querySelector('#hint'),status=document.querySelector('#status');
+let levels=[],i=0,state=null,running=false,last=0,acc=0,cut=false;
+function valid(){return !!(globalThis.GameCore&&typeof GameCore.create==='function'&&typeof GameCore.step==='function'&&Array.isArray(globalThis.GameLevels)&&GameLevels.length)}
+function begin(){if(!valid()){title.textContent='Loading systems';copy.textContent='The flight engine is not available yet. Refresh after engine.js and stages.js load.';action.textContent='Try again';modal.hidden=false;return} levels=GameLevels;i=Math.min(i,levels.length-1);state=GameCore.create(levels[i]);running=true;cut=false;modal.hidden=true;status.textContent='In flight';levelEl.textContent='LEVEL '+(i+1)+' · '+(levels[i].name||'COURSE');hint.textContent='CLICK / SPACE TO CUT';last=performance.now();requestAnimationFrame(frame)}
+function show(kind){running=false;modal.hidden=false;if(kind==='win'){let lastLevel=i===levels.length-1;title.textContent=lastLevel?'Mission complete':'Landing secured';copy.textContent=lastLevel?'Every rescue pod made it home.':'Clean landing. The next swing has a new timing window.';action.textContent=lastLevel?'Fly again':'Next level';status.textContent=lastLevel?'Complete':'Landed'}else{title.textContent='Pod lost';copy.textContent='The pod missed the cradle. Watch its arc and release at a different point in the swing.';action.textContent='Retry';status.textContent='Retry required'}}
+function inputCut(){if(running&&state&&state.attached!==false)cut=true}
+function restart(){if(running||state)begin()}
+action.onclick=()=>{if(state&&state.phase==='win'&&i<levels.length-1)i++;else if(state&&state.phase==='win')i=0;begin()};
+window.addEventListener('keydown',e=>{if(e.code==='Space'){e.preventDefault();inputCut()}if(e.key.toLowerCase()==='r')restart()});
+stage.addEventListener('pointerdown',e=>{if(!running||!modal.hidden)return;e.preventDefault();stage.setPointerCapture?.(e.pointerId);inputCut()});stage.addEventListener('pointerup',e=>{try{stage.releasePointerCapture(e.pointerId)}catch(_){} });stage.addEventListener('pointercancel',()=>{cut=false});window.addEventListener('blur',()=>{cut=false});
+function frame(now){if(!running)return;acc+=Math.min(.1,(now-last)/1000);last=now;while(acc>=1/120){state=GameCore.step(state,{cut,cutIndex:0,restart:false},1/120)||state;cut=false;acc-=1/120}draw();if(state.phase==='win'||state.phase==='loss'){show(state.phase);return}requestAnimationFrame(frame)}
+function circle(x,y,r,fill,stroke){ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);if(fill){ctx.fillStyle=fill;ctx.fill()}if(stroke){ctx.strokeStyle=stroke;ctx.stroke()}}
+function draw(){ctx.clearRect(0,0,W,H);let l=levels[i]||{},g=l.goal||{x:650,y:400,r:42},a=l.anchor||{x:400,y:70},x=state?.x??a.x,y=state?.y??a.y;
+ctx.fillStyle='#081b2a';ctx.fillRect(0,0,W,H);ctx.strokeStyle='#18354a';ctx.lineWidth=1;for(let q=0;q<W;q+=50){ctx.beginPath();ctx.moveTo(q,0);ctx.lineTo(q,H);ctx.stroke()}for(let q=0;q<H;q+=50){ctx.beginPath();ctx.moveTo(0,q);ctx.lineTo(W,q);ctx.stroke()}
+// landing cradle and hazards are deliberate role cues: gold is safe, coral is danger.
+circle(g.x,g.y,g.r,'#193d42','#65e4ff');circle(g.x,g.y,Math.max(4,g.r-10),'#10242a','#65e4ff');ctx.fillStyle='#65e4ff';ctx.font='bold 13px system-ui';ctx.textAlign='center';ctx.fillText('LAND',g.x,g.y+4);
+(l.hazards||[]).forEach(h=>{circle(h.x,h.y,h.r,'#4c1e2a','#ff7890');ctx.strokeStyle='#ff9aaa';ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(h.x-h.r*.5,h.y-h.r*.5);ctx.lineTo(h.x+h.r*.5,h.y+h.r*.5);ctx.moveTo(h.x+h.r*.5,h.y-h.r*.5);ctx.lineTo(h.x-h.r*.5,h.y+h.r*.5);ctx.stroke()});
+if(state?.attached!==false){ctx.strokeStyle='#dce9ed';ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(x,y);ctx.stroke();circle(a.x,a.y,7,'#c7d6dc')}circle(x,y,18,'#ffd66b','#fff4be');ctx.fillStyle='#273543';ctx.fillRect(x-8,y-5,16,10);if(state?.attached!==false){ctx.fillStyle='#d4f6ff';ctx.font='12px system-ui';ctx.fillText('CUT THE CORD',x,y+40)}
+}
+draw();
+})();
+</script></body></html>
