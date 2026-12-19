@@ -2,7 +2,7 @@
   "schema_version": 1,
   "title": "ACAC-005 � Cyberpunk Robot Demon",
   "trial": "ACAC-005",
-  "updated_at": "2026-12-19T16:47:29.497975+00:00",
+  "updated_at": "2026-12-19T17:46:16.019735+00:00",
   "entries": [
     {
       "id": "demon-01933cd3d8954057",
@@ -13799,6 +13799,1681 @@
         {
           "label": "ACAC-005 follow-up protocol and runs",
           "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-acac006-efbf2370eb3d82a2",
+      "title": "Cyberpunk robot demon · Prompt phrasing · original · 256×256",
+      "trial": "ACAC-006",
+      "model": "gpt-5.6-terra",
+      "route": "Terra Free",
+      "cohort": "Prompt phrasing",
+      "treatment": "original",
+      "replicate": 2,
+      "resolution": "256×256",
+      "shape": "Square",
+      "width": 256,
+      "height": 256,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 8192; output tokens 1650.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ],
+      "artwork": "media/demon-acac006-efbf2370eb3d82a2.png"
+    },
+    {
+      "id": "demon-acac006-ea785b6df3f762ba",
+      "title": "Cyberpunk robot demon · Prompt phrasing · original · 512×1024",
+      "trial": "ACAC-006",
+      "model": "gpt-5.6-terra",
+      "route": "Terra Free",
+      "cohort": "Prompt phrasing",
+      "treatment": "original",
+      "replicate": 3,
+      "resolution": "512×1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 8192; output tokens 3160.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ],
+      "artwork": "media/demon-acac006-ea785b6df3f762ba.png"
+    },
+    {
+      "id": "demon-acac006-c31dfd6f6d56b75d",
+      "title": "Cyberpunk robot demon · Prompt phrasing · detail · 256×256",
+      "trial": "ACAC-006",
+      "model": "gpt-5.6-terra",
+      "route": "Terra Free",
+      "cohort": "Prompt phrasing",
+      "treatment": "detail",
+      "replicate": 2,
+      "resolution": "256×256",
+      "shape": "Square",
+      "width": 256,
+      "height": 256,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 8192; output tokens 1724.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ],
+      "artwork": "media/demon-acac006-c31dfd6f6d56b75d.png"
+    },
+    {
+      "id": "demon-acac006-2e19bb3c1bddff44",
+      "title": "Cyberpunk robot demon · Prompt phrasing · detail · 512×1024",
+      "trial": "ACAC-006",
+      "model": "gpt-5.6-terra",
+      "route": "Terra Free",
+      "cohort": "Prompt phrasing",
+      "treatment": "detail",
+      "replicate": 3,
+      "resolution": "512×1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 8192; output tokens 2478.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ],
+      "artwork": "media/demon-acac006-2e19bb3c1bddff44.png"
+    },
+    {
+      "id": "demon-acac006-90c1836d90d41ae7",
+      "title": "Cyberpunk robot demon · Prompt phrasing · detail · 256×256",
+      "trial": "ACAC-006",
+      "model": "gpt-5.6-terra",
+      "route": "Terra Free",
+      "cohort": "Prompt phrasing",
+      "treatment": "detail",
+      "replicate": 3,
+      "resolution": "256×256",
+      "shape": "Square",
+      "width": 256,
+      "height": 256,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 8192; output tokens 2261.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ],
+      "artwork": "media/demon-acac006-90c1836d90d41ae7.png"
+    },
+    {
+      "id": "demon-acac006-faf03a7c3c6c09a7",
+      "title": "Cyberpunk robot demon · Prompt phrasing · detail · 512×1024",
+      "trial": "ACAC-006",
+      "model": "gpt-5.6-terra",
+      "route": "Terra Free",
+      "cohort": "Prompt phrasing",
+      "treatment": "detail",
+      "replicate": 2,
+      "resolution": "512×1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 8192; output tokens 2346.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ],
+      "artwork": "media/demon-acac006-faf03a7c3c6c09a7.png"
+    },
+    {
+      "id": "demon-acac006-74d4e307dcd3bb20",
+      "title": "Cyberpunk robot demon · Prompt phrasing · original · 512×1024",
+      "trial": "ACAC-006",
+      "model": "gpt-5.6-terra",
+      "route": "Terra Free",
+      "cohort": "Prompt phrasing",
+      "treatment": "original",
+      "replicate": 1,
+      "resolution": "512×1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "completed",
+      "native_status": "parse_refused",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 8192; output tokens 2648.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-acac006-9eb5eb25f2e7635d",
+      "title": "Cyberpunk robot demon · Prompt phrasing · original · 256×256",
+      "trial": "ACAC-006",
+      "model": "gpt-5.6-terra",
+      "route": "Terra Free",
+      "cohort": "Prompt phrasing",
+      "treatment": "original",
+      "replicate": 3,
+      "resolution": "256×256",
+      "shape": "Square",
+      "width": 256,
+      "height": 256,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 8192; output tokens 1508.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ],
+      "artwork": "media/demon-acac006-9eb5eb25f2e7635d.png"
+    },
+    {
+      "id": "demon-acac006-e87142d3e993e27c",
+      "title": "Cyberpunk robot demon · Prompt phrasing · detail · 512×1024",
+      "trial": "ACAC-006",
+      "model": "gpt-5.6-terra",
+      "route": "Terra Free",
+      "cohort": "Prompt phrasing",
+      "treatment": "detail",
+      "replicate": 1,
+      "resolution": "512×1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 8192; output tokens 2173.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ],
+      "artwork": "media/demon-acac006-e87142d3e993e27c.png"
+    },
+    {
+      "id": "demon-acac006-5b448aa68293ec18",
+      "title": "Cyberpunk robot demon · Prompt phrasing · mechanical · 256×256",
+      "trial": "ACAC-006",
+      "model": "gpt-5.6-terra",
+      "route": "Terra Free",
+      "cohort": "Prompt phrasing",
+      "treatment": "mechanical",
+      "replicate": 3,
+      "resolution": "256×256",
+      "shape": "Square",
+      "width": 256,
+      "height": 256,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 8192; output tokens 1783.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ],
+      "artwork": "media/demon-acac006-5b448aa68293ec18.png"
+    },
+    {
+      "id": "demon-acac006-0a281a85b9c1c416",
+      "title": "Cyberpunk robot demon · Prompt phrasing · mechanical · 256×256",
+      "trial": "ACAC-006",
+      "model": "gpt-5.6-terra",
+      "route": "Terra Free",
+      "cohort": "Prompt phrasing",
+      "treatment": "mechanical",
+      "replicate": 2,
+      "resolution": "256×256",
+      "shape": "Square",
+      "width": 256,
+      "height": 256,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 8192; output tokens 1936.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ],
+      "artwork": "media/demon-acac006-0a281a85b9c1c416.png"
+    },
+    {
+      "id": "demon-acac006-83a8dc22c4360d61",
+      "title": "Cyberpunk robot demon · Prompt phrasing · mechanical · 512×1024",
+      "trial": "ACAC-006",
+      "model": "gpt-5.6-terra",
+      "route": "Terra Free",
+      "cohort": "Prompt phrasing",
+      "treatment": "mechanical",
+      "replicate": 2,
+      "resolution": "512×1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 8192; output tokens 3329.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ],
+      "artwork": "media/demon-acac006-83a8dc22c4360d61.png"
+    },
+    {
+      "id": "demon-acac006-1b23f566a1782145",
+      "title": "Cyberpunk robot demon · Prompt phrasing · mechanical · 512×1024",
+      "trial": "ACAC-006",
+      "model": "gpt-5.6-terra",
+      "route": "Terra Free",
+      "cohort": "Prompt phrasing",
+      "treatment": "mechanical",
+      "replicate": 1,
+      "resolution": "512×1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 8192; output tokens 3119.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ],
+      "artwork": "media/demon-acac006-1b23f566a1782145.png"
+    },
+    {
+      "id": "demon-acac006-61cf6d2b2baf1c92",
+      "title": "Cyberpunk robot demon · Prompt phrasing · mechanical · 512×1024",
+      "trial": "ACAC-006",
+      "model": "gpt-5.6-terra",
+      "route": "Terra Free",
+      "cohort": "Prompt phrasing",
+      "treatment": "mechanical",
+      "replicate": 3,
+      "resolution": "512×1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 8192; output tokens 2640.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ],
+      "artwork": "media/demon-acac006-61cf6d2b2baf1c92.png"
+    },
+    {
+      "id": "demon-acac006-55afb9e673a1bf14",
+      "title": "Cyberpunk robot demon · Prompt phrasing · detail · 256×256",
+      "trial": "ACAC-006",
+      "model": "gpt-5.6-terra",
+      "route": "Terra Free",
+      "cohort": "Prompt phrasing",
+      "treatment": "detail",
+      "replicate": 1,
+      "resolution": "256×256",
+      "shape": "Square",
+      "width": 256,
+      "height": 256,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 8192; output tokens 1473.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ],
+      "artwork": "media/demon-acac006-55afb9e673a1bf14.png"
+    },
+    {
+      "id": "demon-acac006-68a21004b0c4497b",
+      "title": "Cyberpunk robot demon · Prompt phrasing · original · 512×1024",
+      "trial": "ACAC-006",
+      "model": "gpt-5.6-terra",
+      "route": "Terra Free",
+      "cohort": "Prompt phrasing",
+      "treatment": "original",
+      "replicate": 2,
+      "resolution": "512×1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 8192; output tokens 2219.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ],
+      "artwork": "media/demon-acac006-68a21004b0c4497b.png"
+    },
+    {
+      "id": "demon-acac006-b556e9949d9a9ece",
+      "title": "Cyberpunk robot demon · Prompt phrasing · original · 256×256",
+      "trial": "ACAC-006",
+      "model": "gpt-5.6-terra",
+      "route": "Terra Free",
+      "cohort": "Prompt phrasing",
+      "treatment": "original",
+      "replicate": 1,
+      "resolution": "256×256",
+      "shape": "Square",
+      "width": 256,
+      "height": 256,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 8192; output tokens 1555.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ],
+      "artwork": "media/demon-acac006-b556e9949d9a9ece.png"
+    },
+    {
+      "id": "demon-acac006-00b3b5841cdf7ef5",
+      "title": "Cyberpunk robot demon · Prompt phrasing · mechanical · 256×256",
+      "trial": "ACAC-006",
+      "model": "gpt-5.6-terra",
+      "route": "Terra Free",
+      "cohort": "Prompt phrasing",
+      "treatment": "mechanical",
+      "replicate": 1,
+      "resolution": "256×256",
+      "shape": "Square",
+      "width": 256,
+      "height": 256,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 8192; output tokens 1991.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ],
+      "artwork": "media/demon-acac006-00b3b5841cdf7ef5.png"
+    },
+    {
+      "id": "demon-acac006-efe4e25698566bdb",
+      "title": "Cyberpunk robot demon · Matched 3,072 cap · detail · 256×256",
+      "trial": "ACAC-006",
+      "model": "qwen/qwen4-35b-a3b",
+      "route": "NVIDIA Build",
+      "cohort": "Matched 3,072 cap",
+      "treatment": "detail",
+      "replicate": 2,
+      "resolution": "256×256",
+      "shape": "Square",
+      "width": 256,
+      "height": 256,
+      "status": "truncated",
+      "native_status": "api_truncated",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 3072; output tokens 3072.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-acac006-4ecea8fbe8ea705c",
+      "title": "Cyberpunk robot demon · Matched 3,072 cap · original · 256×256",
+      "trial": "ACAC-006",
+      "model": "qwen/qwen4-35b-a3b",
+      "route": "NVIDIA Build",
+      "cohort": "Matched 3,072 cap",
+      "treatment": "original",
+      "replicate": 3,
+      "resolution": "256×256",
+      "shape": "Square",
+      "width": 256,
+      "height": 256,
+      "status": "truncated",
+      "native_status": "api_truncated",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 3072; output tokens 3072.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-acac006-07c387f3f6139e4f",
+      "title": "Cyberpunk robot demon · Matched 3,072 cap · detail · 256×256",
+      "trial": "ACAC-006",
+      "model": "qwen/qwen4-35b-a3b",
+      "route": "NVIDIA Build",
+      "cohort": "Matched 3,072 cap",
+      "treatment": "detail",
+      "replicate": 1,
+      "resolution": "256×256",
+      "shape": "Square",
+      "width": 256,
+      "height": 256,
+      "status": "completed",
+      "native_status": "scope_refused",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 3072; output tokens 2854.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-acac006-0f92e27e8f58889a",
+      "title": "Cyberpunk robot demon · Matched 3,072 cap · original · 512×1024",
+      "trial": "ACAC-006",
+      "model": "qwen/qwen4-35b-a3b",
+      "route": "NVIDIA Build",
+      "cohort": "Matched 3,072 cap",
+      "treatment": "original",
+      "replicate": 2,
+      "resolution": "512×1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "truncated",
+      "native_status": "api_truncated",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 3072; output tokens 3072.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-acac006-75c7cb75ecb5275c",
+      "title": "Cyberpunk robot demon · Matched 3,072 cap · detail · 512×1024",
+      "trial": "ACAC-006",
+      "model": "qwen/qwen4-35b-a3b",
+      "route": "NVIDIA Build",
+      "cohort": "Matched 3,072 cap",
+      "treatment": "detail",
+      "replicate": 1,
+      "resolution": "512×1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "truncated",
+      "native_status": "api_truncated",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 3072; output tokens 3072.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-acac006-6a62fd934f8f00ba",
+      "title": "Cyberpunk robot demon · Matched 3,072 cap · detail · 256×256",
+      "trial": "ACAC-006",
+      "model": "qwen/qwen4-35b-a3b",
+      "route": "NVIDIA Build",
+      "cohort": "Matched 3,072 cap",
+      "treatment": "detail",
+      "replicate": 3,
+      "resolution": "256×256",
+      "shape": "Square",
+      "width": 256,
+      "height": 256,
+      "status": "truncated",
+      "native_status": "api_truncated",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 3072; output tokens 3072.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-acac006-e0e948d04b079eed",
+      "title": "Cyberpunk robot demon · Matched 3,072 cap · detail · 512×1024",
+      "trial": "ACAC-006",
+      "model": "qwen/qwen4-35b-a3b",
+      "route": "NVIDIA Build",
+      "cohort": "Matched 3,072 cap",
+      "treatment": "detail",
+      "replicate": 2,
+      "resolution": "512×1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "truncated",
+      "native_status": "api_truncated",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 3072; output tokens 3072.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-acac006-2ef5bc2e098df923",
+      "title": "Cyberpunk robot demon · Matched 3,072 cap · original · 512×1024",
+      "trial": "ACAC-006",
+      "model": "qwen/qwen4-35b-a3b",
+      "route": "NVIDIA Build",
+      "cohort": "Matched 3,072 cap",
+      "treatment": "original",
+      "replicate": 3,
+      "resolution": "512×1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "truncated",
+      "native_status": "api_truncated",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 3072; output tokens 3072.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-acac006-090e32a36181c0a8",
+      "title": "Cyberpunk robot demon · Matched 3,072 cap · original · 256×256",
+      "trial": "ACAC-006",
+      "model": "qwen/qwen4-35b-a3b",
+      "route": "NVIDIA Build",
+      "cohort": "Matched 3,072 cap",
+      "treatment": "original",
+      "replicate": 2,
+      "resolution": "256×256",
+      "shape": "Square",
+      "width": 256,
+      "height": 256,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 3072; output tokens 2938.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ],
+      "artwork": "media/demon-acac006-090e32a36181c0a8.png"
+    },
+    {
+      "id": "demon-acac006-11b9c6d68a37f8fa",
+      "title": "Cyberpunk robot demon · Matched 3,072 cap · original · 512×1024",
+      "trial": "ACAC-006",
+      "model": "qwen/qwen4-35b-a3b",
+      "route": "NVIDIA Build",
+      "cohort": "Matched 3,072 cap",
+      "treatment": "original",
+      "replicate": 1,
+      "resolution": "512×1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 3072; output tokens 2904.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ],
+      "artwork": "media/demon-acac006-11b9c6d68a37f8fa.png"
+    },
+    {
+      "id": "demon-acac006-3f53873e4b35477e",
+      "title": "Cyberpunk robot demon · Matched 3,072 cap · detail · 512×1024",
+      "trial": "ACAC-006",
+      "model": "qwen/qwen4-35b-a3b",
+      "route": "NVIDIA Build",
+      "cohort": "Matched 3,072 cap",
+      "treatment": "detail",
+      "replicate": 3,
+      "resolution": "512×1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "truncated",
+      "native_status": "api_truncated",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 3072; output tokens 3072.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-acac006-213c8d073898df1d",
+      "title": "Cyberpunk robot demon · Matched 3,072 cap · original · 256×256",
+      "trial": "ACAC-006",
+      "model": "qwen/qwen4-35b-a3b",
+      "route": "NVIDIA Build",
+      "cohort": "Matched 3,072 cap",
+      "treatment": "original",
+      "replicate": 1,
+      "resolution": "256×256",
+      "shape": "Square",
+      "width": 256,
+      "height": 256,
+      "status": "completed",
+      "native_status": "geometry_refused",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 3072; output tokens 2733.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-acac006-166a2f4987cabc5d",
+      "title": "Cyberpunk robot demon · Geometry exemplars · exemplar · 256×256",
+      "trial": "ACAC-006",
+      "model": "qwen/qwen4-35b-a3b",
+      "route": "NVIDIA Build",
+      "cohort": "Geometry exemplars",
+      "treatment": "exemplar",
+      "replicate": 2,
+      "resolution": "256×256",
+      "shape": "Square",
+      "width": 256,
+      "height": 256,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 8192; output tokens 2480.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ],
+      "artwork": "media/demon-acac006-166a2f4987cabc5d.png"
+    },
+    {
+      "id": "demon-acac006-138cee3a9332bb60",
+      "title": "Cyberpunk robot demon · Geometry exemplars · control · 256×256",
+      "trial": "ACAC-006",
+      "model": "qwen/qwen4-35b-a3b",
+      "route": "NVIDIA Build",
+      "cohort": "Geometry exemplars",
+      "treatment": "control",
+      "replicate": 3,
+      "resolution": "256×256",
+      "shape": "Square",
+      "width": 256,
+      "height": 256,
+      "status": "completed",
+      "native_status": "geometry_refused",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 8192; output tokens 3350.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-acac006-99972533f1e51884",
+      "title": "Cyberpunk robot demon · Geometry exemplars · exemplar · 256×256",
+      "trial": "ACAC-006",
+      "model": "qwen/qwen4-35b-a3b",
+      "route": "NVIDIA Build",
+      "cohort": "Geometry exemplars",
+      "treatment": "exemplar",
+      "replicate": 1,
+      "resolution": "256×256",
+      "shape": "Square",
+      "width": 256,
+      "height": 256,
+      "status": "completed",
+      "native_status": "geometry_refused",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 8192; output tokens 3920.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-acac006-f8e70aaea38d235d",
+      "title": "Cyberpunk robot demon · Geometry exemplars · control · 512×1024",
+      "trial": "ACAC-006",
+      "model": "qwen/qwen4-35b-a3b",
+      "route": "NVIDIA Build",
+      "cohort": "Geometry exemplars",
+      "treatment": "control",
+      "replicate": 2,
+      "resolution": "512×1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 8192; output tokens 4467.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ],
+      "artwork": "media/demon-acac006-f8e70aaea38d235d.png"
+    },
+    {
+      "id": "demon-acac006-766a606b7c8500ee",
+      "title": "Cyberpunk robot demon · Geometry exemplars · exemplar · 512×1024",
+      "trial": "ACAC-006",
+      "model": "qwen/qwen4-35b-a3b",
+      "route": "NVIDIA Build",
+      "cohort": "Geometry exemplars",
+      "treatment": "exemplar",
+      "replicate": 1,
+      "resolution": "512×1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 8192; output tokens 3277.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ],
+      "artwork": "media/demon-acac006-766a606b7c8500ee.png"
+    },
+    {
+      "id": "demon-acac006-8b7a7e697c18fde8",
+      "title": "Cyberpunk robot demon · Geometry exemplars · exemplar · 256×256",
+      "trial": "ACAC-006",
+      "model": "qwen/qwen4-35b-a3b",
+      "route": "NVIDIA Build",
+      "cohort": "Geometry exemplars",
+      "treatment": "exemplar",
+      "replicate": 3,
+      "resolution": "256×256",
+      "shape": "Square",
+      "width": 256,
+      "height": 256,
+      "status": "completed",
+      "native_status": "geometry_refused",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 8192; output tokens 2924.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-acac006-179514c276aeeb05",
+      "title": "Cyberpunk robot demon · Geometry exemplars · exemplar · 512×1024",
+      "trial": "ACAC-006",
+      "model": "qwen/qwen4-35b-a3b",
+      "route": "NVIDIA Build",
+      "cohort": "Geometry exemplars",
+      "treatment": "exemplar",
+      "replicate": 2,
+      "resolution": "512×1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "completed",
+      "native_status": "parse_refused",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 8192; output tokens 3456.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-acac006-3795d1f64860845a",
+      "title": "Cyberpunk robot demon · Geometry exemplars · control · 512×1024",
+      "trial": "ACAC-006",
+      "model": "qwen/qwen4-35b-a3b",
+      "route": "NVIDIA Build",
+      "cohort": "Geometry exemplars",
+      "treatment": "control",
+      "replicate": 3,
+      "resolution": "512×1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "transport_uncertain",
+      "native_status": "api_transport_uncertain",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 8192; output tokens unavailable. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-acac006-8897ef9e1f144007",
+      "title": "Cyberpunk robot demon · Geometry exemplars · control · 256×256",
+      "trial": "ACAC-006",
+      "model": "qwen/qwen4-35b-a3b",
+      "route": "NVIDIA Build",
+      "cohort": "Geometry exemplars",
+      "treatment": "control",
+      "replicate": 2,
+      "resolution": "256×256",
+      "shape": "Square",
+      "width": 256,
+      "height": 256,
+      "status": "not_run_provider_hold",
+      "native_status": "api_not_run_provider_hold",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 8192; output tokens unavailable. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-acac006-7b88b4cfa33589dd",
+      "title": "Cyberpunk robot demon · Geometry exemplars · control · 512×1024",
+      "trial": "ACAC-006",
+      "model": "qwen/qwen4-35b-a3b",
+      "route": "NVIDIA Build",
+      "cohort": "Geometry exemplars",
+      "treatment": "control",
+      "replicate": 1,
+      "resolution": "512×1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "not_run_provider_hold",
+      "native_status": "api_not_run_provider_hold",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 8192; output tokens unavailable. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-acac006-73747a141901c172",
+      "title": "Cyberpunk robot demon · Geometry exemplars · exemplar · 512×1024",
+      "trial": "ACAC-006",
+      "model": "qwen/qwen4-35b-a3b",
+      "route": "NVIDIA Build",
+      "cohort": "Geometry exemplars",
+      "treatment": "exemplar",
+      "replicate": 3,
+      "resolution": "512×1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "not_run_provider_hold",
+      "native_status": "api_not_run_provider_hold",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 8192; output tokens unavailable. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-acac006-c42c06d21433d395",
+      "title": "Cyberpunk robot demon · Geometry exemplars · control · 256×256",
+      "trial": "ACAC-006",
+      "model": "qwen/qwen4-35b-a3b",
+      "route": "NVIDIA Build",
+      "cohort": "Geometry exemplars",
+      "treatment": "control",
+      "replicate": 1,
+      "resolution": "256×256",
+      "shape": "Square",
+      "width": 256,
+      "height": 256,
+      "status": "not_run_provider_hold",
+      "native_status": "api_not_run_provider_hold",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 8192; output tokens unavailable. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-acac006-e20b7f0f73fe2aff",
+      "title": "Cyberpunk robot demon · Matched 3,072 cap · detail · 256×256",
+      "trial": "ACAC-006",
+      "model": "qwen-local-reap",
+      "route": "DevRig local REAP192",
+      "cohort": "Matched 3,072 cap",
+      "treatment": "detail",
+      "replicate": 2,
+      "resolution": "256×256",
+      "shape": "Square",
+      "width": 256,
+      "height": 256,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 3072; output tokens 3018.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ],
+      "artwork": "media/demon-acac006-e20b7f0f73fe2aff.png"
+    },
+    {
+      "id": "demon-acac006-11a70178cdf9f6ec",
+      "title": "Cyberpunk robot demon · Matched 3,072 cap · original · 256×256",
+      "trial": "ACAC-006",
+      "model": "qwen-local-reap",
+      "route": "DevRig local REAP192",
+      "cohort": "Matched 3,072 cap",
+      "treatment": "original",
+      "replicate": 3,
+      "resolution": "256×256",
+      "shape": "Square",
+      "width": 256,
+      "height": 256,
+      "status": "completed",
+      "native_status": "geometry_refused",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 3072; output tokens 2952.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-acac006-0a98b3497a260447",
+      "title": "Cyberpunk robot demon · Matched 3,072 cap · detail · 256×256",
+      "trial": "ACAC-006",
+      "model": "qwen-local-reap",
+      "route": "DevRig local REAP192",
+      "cohort": "Matched 3,072 cap",
+      "treatment": "detail",
+      "replicate": 1,
+      "resolution": "256×256",
+      "shape": "Square",
+      "width": 256,
+      "height": 256,
+      "status": "truncated",
+      "native_status": "api_truncated",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 3072; output tokens 3072.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-acac006-6b2bb393fe2c434b",
+      "title": "Cyberpunk robot demon · Matched 3,072 cap · original · 512×1024",
+      "trial": "ACAC-006",
+      "model": "qwen-local-reap",
+      "route": "DevRig local REAP192",
+      "cohort": "Matched 3,072 cap",
+      "treatment": "original",
+      "replicate": 2,
+      "resolution": "512×1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "truncated",
+      "native_status": "api_truncated",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 3072; output tokens 3072.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-acac006-435105bf069e3dc8",
+      "title": "Cyberpunk robot demon · Matched 3,072 cap · detail · 512×1024",
+      "trial": "ACAC-006",
+      "model": "qwen-local-reap",
+      "route": "DevRig local REAP192",
+      "cohort": "Matched 3,072 cap",
+      "treatment": "detail",
+      "replicate": 1,
+      "resolution": "512×1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "truncated",
+      "native_status": "api_truncated",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 3072; output tokens 3072.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-acac006-7d4f272f40571504",
+      "title": "Cyberpunk robot demon · Matched 3,072 cap · detail · 256×256",
+      "trial": "ACAC-006",
+      "model": "qwen-local-reap",
+      "route": "DevRig local REAP192",
+      "cohort": "Matched 3,072 cap",
+      "treatment": "detail",
+      "replicate": 3,
+      "resolution": "256×256",
+      "shape": "Square",
+      "width": 256,
+      "height": 256,
+      "status": "truncated",
+      "native_status": "api_truncated",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 3072; output tokens 3072.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-acac006-839c72e0c33f73df",
+      "title": "Cyberpunk robot demon · Matched 3,072 cap · detail · 512×1024",
+      "trial": "ACAC-006",
+      "model": "qwen-local-reap",
+      "route": "DevRig local REAP192",
+      "cohort": "Matched 3,072 cap",
+      "treatment": "detail",
+      "replicate": 2,
+      "resolution": "512×1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "truncated",
+      "native_status": "api_truncated",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 3072; output tokens 3072.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-acac006-19ca25776e9b3e2e",
+      "title": "Cyberpunk robot demon · Matched 3,072 cap · original · 512×1024",
+      "trial": "ACAC-006",
+      "model": "qwen-local-reap",
+      "route": "DevRig local REAP192",
+      "cohort": "Matched 3,072 cap",
+      "treatment": "original",
+      "replicate": 3,
+      "resolution": "512×1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "truncated",
+      "native_status": "api_truncated",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 3072; output tokens 3072.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-acac006-8136d997f6fb0620",
+      "title": "Cyberpunk robot demon · Matched 3,072 cap · original · 256×256",
+      "trial": "ACAC-006",
+      "model": "qwen-local-reap",
+      "route": "DevRig local REAP192",
+      "cohort": "Matched 3,072 cap",
+      "treatment": "original",
+      "replicate": 2,
+      "resolution": "256×256",
+      "shape": "Square",
+      "width": 256,
+      "height": 256,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 3072; output tokens 2209.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ],
+      "artwork": "media/demon-acac006-8136d997f6fb0620.png"
+    },
+    {
+      "id": "demon-acac006-7a54d1785c5c8197",
+      "title": "Cyberpunk robot demon · Matched 3,072 cap · original · 512×1024",
+      "trial": "ACAC-006",
+      "model": "qwen-local-reap",
+      "route": "DevRig local REAP192",
+      "cohort": "Matched 3,072 cap",
+      "treatment": "original",
+      "replicate": 1,
+      "resolution": "512×1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "truncated",
+      "native_status": "api_truncated",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 3072; output tokens 3072.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-acac006-e929c4bd9d2f2fce",
+      "title": "Cyberpunk robot demon · Matched 3,072 cap · detail · 512×1024",
+      "trial": "ACAC-006",
+      "model": "qwen-local-reap",
+      "route": "DevRig local REAP192",
+      "cohort": "Matched 3,072 cap",
+      "treatment": "detail",
+      "replicate": 3,
+      "resolution": "512×1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "truncated",
+      "native_status": "api_truncated",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 3072; output tokens 3072.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-acac006-18d9c18434cf52f3",
+      "title": "Cyberpunk robot demon · Matched 3,072 cap · original · 256×256",
+      "trial": "ACAC-006",
+      "model": "qwen-local-reap",
+      "route": "DevRig local REAP192",
+      "cohort": "Matched 3,072 cap",
+      "treatment": "original",
+      "replicate": 1,
+      "resolution": "256×256",
+      "shape": "Square",
+      "width": 256,
+      "height": 256,
+      "status": "truncated",
+      "native_status": "api_truncated",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 3072; output tokens 3072.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-acac006-192674dbf323d735",
+      "title": "Cyberpunk robot demon · Matched 3,072 cap · detail · 256×256",
+      "trial": "ACAC-006",
+      "model": "qwen-local-mac",
+      "route": "DevRig local MACaQ-R",
+      "cohort": "Matched 3,072 cap",
+      "treatment": "detail",
+      "replicate": 2,
+      "resolution": "256×256",
+      "shape": "Square",
+      "width": 256,
+      "height": 256,
+      "status": "truncated",
+      "native_status": "api_truncated",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 3072; output tokens 3072.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-acac006-8f3c4716cb59ec03",
+      "title": "Cyberpunk robot demon · Matched 3,072 cap · original · 256×256",
+      "trial": "ACAC-006",
+      "model": "qwen-local-mac",
+      "route": "DevRig local MACaQ-R",
+      "cohort": "Matched 3,072 cap",
+      "treatment": "original",
+      "replicate": 3,
+      "resolution": "256×256",
+      "shape": "Square",
+      "width": 256,
+      "height": 256,
+      "status": "completed",
+      "native_status": "geometry_refused",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 3072; output tokens 2416.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-acac006-e828d2024cd5883b",
+      "title": "Cyberpunk robot demon · Matched 3,072 cap · detail · 256×256",
+      "trial": "ACAC-006",
+      "model": "qwen-local-mac",
+      "route": "DevRig local MACaQ-R",
+      "cohort": "Matched 3,072 cap",
+      "treatment": "detail",
+      "replicate": 1,
+      "resolution": "256×256",
+      "shape": "Square",
+      "width": 256,
+      "height": 256,
+      "status": "completed",
+      "native_status": "parse_refused",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 3072; output tokens 2735.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-acac006-f697089916f8252b",
+      "title": "Cyberpunk robot demon · Matched 3,072 cap · original · 512×1024",
+      "trial": "ACAC-006",
+      "model": "qwen-local-mac",
+      "route": "DevRig local MACaQ-R",
+      "cohort": "Matched 3,072 cap",
+      "treatment": "original",
+      "replicate": 2,
+      "resolution": "512×1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "truncated",
+      "native_status": "api_truncated",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 3072; output tokens 3072.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-acac006-4b62a1f855adb2a7",
+      "title": "Cyberpunk robot demon · Matched 3,072 cap · detail · 512×1024",
+      "trial": "ACAC-006",
+      "model": "qwen-local-mac",
+      "route": "DevRig local MACaQ-R",
+      "cohort": "Matched 3,072 cap",
+      "treatment": "detail",
+      "replicate": 1,
+      "resolution": "512×1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "truncated",
+      "native_status": "api_truncated",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 3072; output tokens 3072.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-acac006-449cd9a906e72d53",
+      "title": "Cyberpunk robot demon · Matched 3,072 cap · detail · 256×256",
+      "trial": "ACAC-006",
+      "model": "qwen-local-mac",
+      "route": "DevRig local MACaQ-R",
+      "cohort": "Matched 3,072 cap",
+      "treatment": "detail",
+      "replicate": 3,
+      "resolution": "256×256",
+      "shape": "Square",
+      "width": 256,
+      "height": 256,
+      "status": "truncated",
+      "native_status": "api_truncated",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 3072; output tokens 3072.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-acac006-cde28318a95bd6b1",
+      "title": "Cyberpunk robot demon · Matched 3,072 cap · detail · 512×1024",
+      "trial": "ACAC-006",
+      "model": "qwen-local-mac",
+      "route": "DevRig local MACaQ-R",
+      "cohort": "Matched 3,072 cap",
+      "treatment": "detail",
+      "replicate": 2,
+      "resolution": "512×1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "truncated",
+      "native_status": "api_truncated",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 3072; output tokens 3072.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-acac006-3d327436b2795907",
+      "title": "Cyberpunk robot demon · Matched 3,072 cap · original · 512×1024",
+      "trial": "ACAC-006",
+      "model": "qwen-local-mac",
+      "route": "DevRig local MACaQ-R",
+      "cohort": "Matched 3,072 cap",
+      "treatment": "original",
+      "replicate": 3,
+      "resolution": "512×1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "truncated",
+      "native_status": "api_truncated",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 3072; output tokens 3072.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-acac006-29aa8f89bb4b29cb",
+      "title": "Cyberpunk robot demon · Matched 3,072 cap · original · 256×256",
+      "trial": "ACAC-006",
+      "model": "qwen-local-mac",
+      "route": "DevRig local MACaQ-R",
+      "cohort": "Matched 3,072 cap",
+      "treatment": "original",
+      "replicate": 2,
+      "resolution": "256×256",
+      "shape": "Square",
+      "width": 256,
+      "height": 256,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 3072; output tokens 2632.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ],
+      "artwork": "media/demon-acac006-29aa8f89bb4b29cb.png"
+    },
+    {
+      "id": "demon-acac006-e0e716ddff7994fa",
+      "title": "Cyberpunk robot demon · Matched 3,072 cap · original · 512×1024",
+      "trial": "ACAC-006",
+      "model": "qwen-local-mac",
+      "route": "DevRig local MACaQ-R",
+      "cohort": "Matched 3,072 cap",
+      "treatment": "original",
+      "replicate": 1,
+      "resolution": "512×1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "truncated",
+      "native_status": "api_truncated",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 3072; output tokens 3072.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-acac006-7b6fbee21fc9d755",
+      "title": "Cyberpunk robot demon · Matched 3,072 cap · detail · 512×1024",
+      "trial": "ACAC-006",
+      "model": "qwen-local-mac",
+      "route": "DevRig local MACaQ-R",
+      "cohort": "Matched 3,072 cap",
+      "treatment": "detail",
+      "replicate": 3,
+      "resolution": "512×1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "truncated",
+      "native_status": "api_truncated",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 3072; output tokens 3072.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-acac006-f3c9d77866af8565",
+      "title": "Cyberpunk robot demon · Matched 3,072 cap · original · 256×256",
+      "trial": "ACAC-006",
+      "model": "qwen-local-mac",
+      "route": "DevRig local MACaQ-R",
+      "cohort": "Matched 3,072 cap",
+      "treatment": "original",
+      "replicate": 1,
+      "resolution": "256×256",
+      "shape": "Square",
+      "width": 256,
+      "height": 256,
+      "status": "truncated",
+      "native_status": "api_truncated",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Original ACAC-006 arm; output cap 3072; output tokens 3072.0. No rescue retries included.",
+      "evidence": [
+        {
+          "label": "ACAC-006 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
         }
       ]
     }

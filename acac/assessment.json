@@ -3823,6 +3823,381 @@
       },
       "mean": 2.33,
       "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-acac006-efbf2370eb3d82a2": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-006-original-blind",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 3.5,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 3.5,
+        "originality": 3.0
+      },
+      "mean": 3.58,
+      "note": "Two independent blind ratings of the verified native artwork. Matched-cap, geometry and prompt arms are separate."
+    },
+    "demon-acac006-ea785b6df3f762ba": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-006-original-blind",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.5,
+        "composition": 5.0,
+        "detail": 4.5,
+        "coherence": 4.0,
+        "originality": 4.0
+      },
+      "mean": 4.33,
+      "note": "Two independent blind ratings of the verified native artwork. Matched-cap, geometry and prompt arms are separate."
+    },
+    "demon-acac006-c31dfd6f6d56b75d": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-006-original-blind",
+      "scores": {
+        "prompt_fit": 2.0,
+        "silhouette": 2.5,
+        "composition": 2.5,
+        "detail": 2.0,
+        "coherence": 2.0,
+        "originality": 2.0
+      },
+      "mean": 2.17,
+      "note": "Two independent blind ratings of the verified native artwork. Matched-cap, geometry and prompt arms are separate."
+    },
+    "demon-acac006-2e19bb3c1bddff44": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-006-original-blind",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 5.0,
+        "composition": 5.0,
+        "detail": 5.0,
+        "coherence": 5.0,
+        "originality": 5.0
+      },
+      "mean": 4.83,
+      "note": "Two independent blind ratings of the verified native artwork. Matched-cap, geometry and prompt arms are separate."
+    },
+    "demon-acac006-90c1836d90d41ae7": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-006-original-blind",
+      "scores": {
+        "prompt_fit": 4.5,
+        "silhouette": 5.0,
+        "composition": 5.0,
+        "detail": 5.0,
+        "coherence": 4.5,
+        "originality": 5.0
+      },
+      "mean": 4.83,
+      "note": "Two independent blind ratings of the verified native artwork. Matched-cap, geometry and prompt arms are separate."
+    },
+    "demon-acac006-faf03a7c3c6c09a7": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-006-original-blind",
+      "scores": {
+        "prompt_fit": 2.5,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 2.0,
+        "coherence": 3.0,
+        "originality": 3.0
+      },
+      "mean": 2.92,
+      "note": "Two independent blind ratings of the verified native artwork. Matched-cap, geometry and prompt arms are separate."
+    },
+    "demon-acac006-9eb5eb25f2e7635d": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-006-original-blind",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.75,
+      "note": "Two independent blind ratings of the verified native artwork. Matched-cap, geometry and prompt arms are separate."
+    },
+    "demon-acac006-e87142d3e993e27c": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-006-original-blind",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 5.0,
+        "detail": 4.5,
+        "coherence": 4.5,
+        "originality": 4.0
+      },
+      "mean": 4.33,
+      "note": "Two independent blind ratings of the verified native artwork. Matched-cap, geometry and prompt arms are separate."
+    },
+    "demon-acac006-5b448aa68293ec18": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-006-original-blind",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 3.5
+      },
+      "mean": 3.92,
+      "note": "Two independent blind ratings of the verified native artwork. Matched-cap, geometry and prompt arms are separate."
+    },
+    "demon-acac006-0a281a85b9c1c416": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-006-original-blind",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.5,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 4.0
+      },
+      "mean": 4.08,
+      "note": "Two independent blind ratings of the verified native artwork. Matched-cap, geometry and prompt arms are separate."
+    },
+    "demon-acac006-83a8dc22c4360d61": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-006-original-blind",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.5,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 4.0
+      },
+      "mean": 4.08,
+      "note": "Two independent blind ratings of the verified native artwork. Matched-cap, geometry and prompt arms are separate."
+    },
+    "demon-acac006-1b23f566a1782145": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-006-original-blind",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.5,
+        "composition": 5.0,
+        "detail": 4.5,
+        "coherence": 4.0,
+        "originality": 4.0
+      },
+      "mean": 4.33,
+      "note": "Two independent blind ratings of the verified native artwork. Matched-cap, geometry and prompt arms are separate."
+    },
+    "demon-acac006-61cf6d2b2baf1c92": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-006-original-blind",
+      "scores": {
+        "prompt_fit": 3.0,
+        "silhouette": 4.0,
+        "composition": 3.5,
+        "detail": 2.0,
+        "coherence": 3.0,
+        "originality": 2.5
+      },
+      "mean": 3.0,
+      "note": "Two independent blind ratings of the verified native artwork. Matched-cap, geometry and prompt arms are separate."
+    },
+    "demon-acac006-55afb9e673a1bf14": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-006-original-blind",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 3.5,
+        "composition": 4.0,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 4.0
+      },
+      "mean": 3.83,
+      "note": "Two independent blind ratings of the verified native artwork. Matched-cap, geometry and prompt arms are separate."
+    },
+    "demon-acac006-68a21004b0c4497b": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-006-original-blind",
+      "scores": {
+        "prompt_fit": 2.0,
+        "silhouette": 2.0,
+        "composition": 2.5,
+        "detail": 1.0,
+        "coherence": 2.0,
+        "originality": 2.0
+      },
+      "mean": 1.92,
+      "note": "Two independent blind ratings of the verified native artwork. Matched-cap, geometry and prompt arms are separate."
+    },
+    "demon-acac006-b556e9949d9a9ece": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-006-original-blind",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 4.0
+      },
+      "mean": 4.0,
+      "note": "Two independent blind ratings of the verified native artwork. Matched-cap, geometry and prompt arms are separate."
+    },
+    "demon-acac006-00b3b5841cdf7ef5": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-006-original-blind",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 4.0
+      },
+      "mean": 4.0,
+      "note": "Two independent blind ratings of the verified native artwork. Matched-cap, geometry and prompt arms are separate."
+    },
+    "demon-acac006-090e32a36181c0a8": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-006-original-blind",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.58,
+      "note": "Two independent blind ratings of the verified native artwork. Matched-cap, geometry and prompt arms are separate."
+    },
+    "demon-acac006-11b9c6d68a37f8fa": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-006-original-blind",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.67,
+      "note": "Two independent blind ratings of the verified native artwork. Matched-cap, geometry and prompt arms are separate."
+    },
+    "demon-acac006-166a2f4987cabc5d": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-006-original-blind",
+      "scores": {
+        "prompt_fit": 3.0,
+        "silhouette": 3.5,
+        "composition": 3.0,
+        "detail": 2.5,
+        "coherence": 3.0,
+        "originality": 2.5
+      },
+      "mean": 2.92,
+      "note": "Two independent blind ratings of the verified native artwork. Matched-cap, geometry and prompt arms are separate."
+    },
+    "demon-acac006-f8e70aaea38d235d": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-006-original-blind",
+      "scores": {
+        "prompt_fit": 3.0,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 3.5,
+        "coherence": 3.0,
+        "originality": 3.0
+      },
+      "mean": 3.25,
+      "note": "Two independent blind ratings of the verified native artwork. Matched-cap, geometry and prompt arms are separate."
+    },
+    "demon-acac006-766a606b7c8500ee": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-006-original-blind",
+      "scores": {
+        "prompt_fit": 3.0,
+        "silhouette": 3.0,
+        "composition": 3.0,
+        "detail": 2.5,
+        "coherence": 3.0,
+        "originality": 2.5
+      },
+      "mean": 2.83,
+      "note": "Two independent blind ratings of the verified native artwork. Matched-cap, geometry and prompt arms are separate."
+    },
+    "demon-acac006-e20b7f0f73fe2aff": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-006-original-blind",
+      "scores": {
+        "prompt_fit": 2.0,
+        "silhouette": 2.0,
+        "composition": 2.0,
+        "detail": 1.5,
+        "coherence": 2.0,
+        "originality": 2.0
+      },
+      "mean": 1.92,
+      "note": "Two independent blind ratings of the verified native artwork. Matched-cap, geometry and prompt arms are separate."
+    },
+    "demon-acac006-8136d997f6fb0620": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-006-original-blind",
+      "scores": {
+        "prompt_fit": 1.0,
+        "silhouette": 1.5,
+        "composition": 1.5,
+        "detail": 1.0,
+        "coherence": 2.0,
+        "originality": 2.0
+      },
+      "mean": 1.5,
+      "note": "Two independent blind ratings of the verified native artwork. Matched-cap, geometry and prompt arms are separate."
+    },
+    "demon-acac006-29aa8f89bb4b29cb": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-006-original-blind",
+      "scores": {
+        "prompt_fit": 3.0,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 3.0,
+        "coherence": 3.0,
+        "originality": 2.5
+      },
+      "mean": 3.08,
+      "note": "Two independent blind ratings of the verified native artwork. Matched-cap, geometry and prompt arms are separate."
     }
   },
   "representation_notice": "These ratings assess the published monochrome occupancy images, not material colour or the full in-engine appearance."
