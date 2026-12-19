@@ -243,6 +243,2087 @@
       },
       "mean": 2.7,
       "note": "Long antennae and angular fingertips make a distinctive insectoid shape; the blank head and cropped feet soften the read."
+    },
+    "demon-e7f70d3ccf2e6a5c": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4,
+        "composition": 3.5,
+        "detail": 3.5,
+        "coherence": 4,
+        "originality": 3.5
+      },
+      "mean": 3.7,
+      "note": "Slot eyes and teeth above a tie-shaped yoke, with square lights in each abdomen plate."
+    },
+    "demon-6d9c5515444dff38": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 2.5,
+        "silhouette": 4,
+        "composition": 3.5,
+        "detail": 2.5,
+        "coherence": 3.5,
+        "originality": 3.5
+      },
+      "mean": 3.3,
+      "note": "Forked horns and lightning wings frame slot eyes; diagonal rods end in rings."
+    },
+    "demon-ba32575bdac6103c": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 3,
+        "silhouette": 3.5,
+        "composition": 2.5,
+        "detail": 2,
+        "coherence": 2.5,
+        "originality": 2.5
+      },
+      "mean": 2.7,
+      "note": "Tall horns top a blank face and dotted grille; bent claws frame split legs."
+    },
+    "demon-4425524f6669ea91": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 0,
+        "silhouette": 0,
+        "composition": 0.5,
+        "detail": 0,
+        "coherence": 0,
+        "originality": 0
+      },
+      "mean": 0.1,
+      "note": "Nearly solid inset white square with tiny edge steps and no interior drawing."
+    },
+    "demon-ff4274f41a601436": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 3,
+        "silhouette": 4,
+        "composition": 3.5,
+        "detail": 3,
+        "coherence": 4,
+        "originality": 3.5
+      },
+      "mean": 3.5,
+      "note": "Floating forked hands and lightning wings surround a skull face and twin blades."
+    },
+    "demon-79b0ff868bb39ec9": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 2.5,
+        "silhouette": 3,
+        "composition": 2.5,
+        "detail": 1,
+        "coherence": 2.5,
+        "originality": 2
+      },
+      "mean": 2.3,
+      "note": "Featureless rectangular head above block limbs; spear-tipped tail approaches edge."
+    },
+    "demon-4753c67764c332c7": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 2.5,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 2,
+        "coherence": 3,
+        "originality": 2.5
+      },
+      "mean": 2.8,
+      "note": "Pointed crown and floating polygon shoulders flank a squat figure with tiny signals."
+    },
+    "demon-3a9c17ed8ca3ff81": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 1.5,
+        "silhouette": 3,
+        "composition": 2.5,
+        "detail": 1,
+        "coherence": 2.5,
+        "originality": 2
+      },
+      "mean": 2.1,
+      "note": "Pointed oval head with angled rods, box torso and trailing cord."
+    },
+    "demon-5fa76c5c824b8955": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 1,
+        "silhouette": 1.5,
+        "composition": 2.5,
+        "detail": 1.5,
+        "coherence": 2.5,
+        "originality": 2
+      },
+      "mean": 1.8,
+      "note": "Twin arrows and circuit node crown a faceless tower-like stack."
+    },
+    "demon-daf679108c2cb078": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 2,
+        "silhouette": 3,
+        "composition": 2,
+        "detail": 1,
+        "coherence": 2.5,
+        "originality": 2
+      },
+      "mean": 2.1,
+      "note": "Round blank antenna head over torso, wrist ticks and drooping cable."
+    },
+    "demon-69435b250fd393ac": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 0,
+        "silhouette": 0,
+        "composition": 0,
+        "detail": 0,
+        "coherence": 0,
+        "originality": 0
+      },
+      "mean": 0,
+      "note": "Entire image is an uninterrupted white square."
+    },
+    "demon-bae4d3baf73d1671": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 1,
+        "silhouette": 2,
+        "composition": 2.5,
+        "detail": 1.5,
+        "coherence": 2.5,
+        "originality": 1.5
+      },
+      "mean": 1.8,
+      "note": "Stepped pedestal holds blank oval with dot-tipped aerials."
+    },
+    "demon-799c785fed740d48": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 1,
+        "silhouette": 2,
+        "composition": 2,
+        "detail": 1,
+        "coherence": 2,
+        "originality": 1
+      },
+      "mean": 1.5,
+      "note": "Blank column between stepped arms and two thin diagonals."
+    },
+    "demon-e520d1c2a4d4465b": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 1,
+        "silhouette": 2,
+        "composition": 2,
+        "detail": 1,
+        "coherence": 2,
+        "originality": 2
+      },
+      "mean": 1.7,
+      "note": "Dot-topped taper and stair-step struts frame a dangling block."
+    },
+    "demon-9081fe858ef7c632": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 1,
+        "silhouette": 1,
+        "composition": 2,
+        "detail": 2,
+        "coherence": 2,
+        "originality": 2.5
+      },
+      "mean": 1.8,
+      "note": "Half-disc and bar meet a small ladder with dots and zigzag traces."
+    },
+    "demon-1d14a0bb2bbe225a": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 2,
+        "silhouette": 3,
+        "composition": 2.5,
+        "detail": 1,
+        "coherence": 2.5,
+        "originality": 1.5
+      },
+      "mean": 2.1,
+      "note": "Rectangular head and aerials top raised arms; one diagonal cable."
+    },
+    "demon-a6e6bddd45856cbb": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 4,
+        "silhouette": 4,
+        "composition": 4,
+        "detail": 4,
+        "coherence": 4,
+        "originality": 3.5
+      },
+      "mean": 3.9,
+      "note": "Swept horns and tooth grille above a plus chest module with seams."
+    },
+    "demon-89c7aee0666ff148": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 0,
+        "silhouette": 1,
+        "composition": 1,
+        "detail": 0,
+        "coherence": 1,
+        "originality": 1
+      },
+      "mean": 0.7,
+      "note": "Double-chevron and small bulb float high over blank space."
+    },
+    "demon-193631f3fa98ef44": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 1,
+        "silhouette": 2,
+        "composition": 1.5,
+        "detail": 0.5,
+        "coherence": 1.5,
+        "originality": 1
+      },
+      "mean": 1.3,
+      "note": "Two touching discs crown a blank body narrowing at the bottom."
+    },
+    "demon-63d745d90c2f7911": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 2,
+        "silhouette": 3,
+        "composition": 2.5,
+        "detail": 1,
+        "coherence": 2.5,
+        "originality": 2
+      },
+      "mean": 2.2,
+      "note": "Forked antennae hover above squared shoulders."
+    },
+    "demon-1c1643cea48f0c4c": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 0,
+        "silhouette": 0,
+        "composition": 0,
+        "detail": 0,
+        "coherence": 0,
+        "originality": 0
+      },
+      "mean": 0,
+      "note": "Entire portrait is featureless white."
+    },
+    "demon-655031748d455b33": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 0,
+        "silhouette": 0,
+        "composition": 0,
+        "detail": 0,
+        "coherence": 0,
+        "originality": 0
+      },
+      "mean": 0,
+      "note": "Entire square is featureless white."
+    },
+    "demon-fa0b6bc86423b2be": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4,
+        "composition": 3,
+        "detail": 3.5,
+        "coherence": 3.5,
+        "originality": 2.5
+      },
+      "mean": 3.3,
+      "note": "Visor bars and loop aerial framed by jagged horned armor."
+    },
+    "demon-ad7deeccded9920e": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 3,
+        "silhouette": 4,
+        "composition": 3,
+        "detail": 2,
+        "coherence": 3,
+        "originality": 3
+      },
+      "mean": 3,
+      "note": "Elbow-like traces bracket a horned shell with a crisp waist break."
+    },
+    "demon-0c47a61748af827c": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 1,
+        "silhouette": 1,
+        "composition": 2.5,
+        "detail": 1.5,
+        "coherence": 2.5,
+        "originality": 1.5
+      },
+      "mean": 1.7,
+      "note": "A stair-step band cuts across a disc with socket cutouts."
+    },
+    "demon-540ee12a0f49a9ee": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 2,
+        "silhouette": 3,
+        "composition": 2.5,
+        "detail": 1,
+        "coherence": 2,
+        "originality": 1.5
+      },
+      "mean": 2,
+      "note": "Twin horns echoed by separate bent wires outside blank head."
+    },
+    "demon-1c9076f14c3e2c52": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4,
+        "composition": 4,
+        "detail": 3.5,
+        "coherence": 4,
+        "originality": 3
+      },
+      "mean": 3.7,
+      "note": "Concentric chest target, ladder limbs and fanglike fingertips."
+    },
+    "demon-19f1e03c93209718": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4,
+        "composition": 4,
+        "detail": 3.5,
+        "coherence": 4,
+        "originality": 3.5
+      },
+      "mean": 3.8,
+      "note": "Forked branching horns over square eyes and angular feet."
+    },
+    "demon-3301b5c53bd7004c": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 3,
+        "silhouette": 4,
+        "composition": 4,
+        "detail": 2,
+        "coherence": 3,
+        "originality": 4
+      },
+      "mean": 3.3,
+      "note": "Tall horns sit inside stepped rails above blade-like shoulders and jointed appendages."
+    },
+    "demon-346f386331d8723b": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 1,
+        "silhouette": 2,
+        "composition": 1.5,
+        "detail": 0.5,
+        "coherence": 1.5,
+        "originality": 1
+      },
+      "mean": 1.3,
+      "note": "Detached rectangles flank a blank head over rounded shoulders."
+    },
+    "demon-f81d02ed9ff63caa": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 2,
+        "silhouette": 3,
+        "composition": 3,
+        "detail": 2,
+        "coherence": 3,
+        "originality": 3
+      },
+      "mean": 2.7,
+      "note": "Twin horns and needle-thin splayed legs, with little visible machinery."
+    },
+    "demon-727913ddc417f95e": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 1,
+        "silhouette": 1,
+        "composition": 1.5,
+        "detail": 0,
+        "coherence": 1,
+        "originality": 1
+      },
+      "mean": 0.9,
+      "note": "Blank head floats above a disconnected stair-step U."
+    },
+    "demon-da3230c863934708": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 4,
+        "silhouette": 4,
+        "composition": 4,
+        "detail": 3.5,
+        "coherence": 4,
+        "originality": 4
+      },
+      "mean": 3.9,
+      "note": "Four-prong crown and faceted face over mirrored lightning shoulders."
+    },
+    "demon-5b06ef84fe2cd0f5": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 3,
+        "silhouette": 4,
+        "composition": 4,
+        "detail": 4,
+        "coherence": 4,
+        "originality": 3.5
+      },
+      "mean": 3.8,
+      "note": "Box eyes and tooth-bar mouth over round ribbed chassis."
+    },
+    "demon-caaf8f90172d34c2": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 3,
+        "silhouette": 4,
+        "composition": 3.5,
+        "detail": 2.5,
+        "coherence": 3.5,
+        "originality": 2.5
+      },
+      "mean": 3.2,
+      "note": "Forehead cross and inset eyes above grinning jaw."
+    },
+    "demon-a9c4da99f8da8f3f": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 0,
+        "silhouette": 0,
+        "composition": 1,
+        "detail": 0,
+        "coherence": 0.5,
+        "originality": 0
+      },
+      "mean": 0.3,
+      "note": "A solid white disc centered in a black square."
+    },
+    "demon-57fa58712f860059": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 0,
+        "silhouette": 0,
+        "composition": 0,
+        "detail": 0,
+        "coherence": 0,
+        "originality": 0
+      },
+      "mean": 0,
+      "note": "Flat white with no internal divisions."
+    },
+    "demon-61b13c6f4596d1ad": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4,
+        "composition": 3.5,
+        "detail": 3,
+        "coherence": 3.5,
+        "originality": 2.5
+      },
+      "mean": 3.3,
+      "note": "Crown points, black facial openings and layered fins."
+    },
+    "demon-6cd860031d367c0e": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 1,
+        "silhouette": 0,
+        "composition": 2,
+        "detail": 1,
+        "coherence": 2,
+        "originality": 1.5
+      },
+      "mean": 1.3,
+      "note": "Six big and three small circles share thin grid lines."
+    },
+    "demon-ce5d5d895bf2c259": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 2,
+        "silhouette": 3,
+        "composition": 2.5,
+        "detail": 1.5,
+        "coherence": 2.5,
+        "originality": 2
+      },
+      "mean": 2.3,
+      "note": "Short horns, empty face, stepped boots and lifted terminals."
+    },
+    "demon-fac4c44ba6d344af": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 0,
+        "silhouette": 0,
+        "composition": 1,
+        "detail": 0,
+        "coherence": 0.5,
+        "originality": 0
+      },
+      "mean": 0.3,
+      "note": "Featureless white circle nearly fills square."
+    },
+    "demon-96d1f2df6e829231": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 2.5,
+        "silhouette": 4,
+        "composition": 3.5,
+        "detail": 2,
+        "coherence": 3,
+        "originality": 3.5
+      },
+      "mean": 3.1,
+      "note": "Flamelike horns and sharp whisker lines frame compact face."
+    },
+    "demon-279b89cb2d90abaf": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 0,
+        "silhouette": 0,
+        "composition": 1,
+        "detail": 0,
+        "coherence": 0.5,
+        "originality": 0
+      },
+      "mean": 0.3,
+      "note": "Small white disc centered in a tall black field."
+    },
+    "demon-72c67f79a11af9c6": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 2,
+        "silhouette": 3,
+        "composition": 2,
+        "detail": 1,
+        "coherence": 2.5,
+        "originality": 2
+      },
+      "mean": 2.1,
+      "note": "Blank round head on box body with pointed wedge at right."
+    },
+    "demon-d709a5efe186ca09": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 0,
+        "silhouette": 0,
+        "composition": 0,
+        "detail": 0,
+        "coherence": 0,
+        "originality": 0
+      },
+      "mean": 0,
+      "note": "Uniform white field."
+    },
+    "demon-a57b6b31b0426605": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 1,
+        "silhouette": 1.5,
+        "composition": 2,
+        "detail": 0.5,
+        "coherence": 2,
+        "originality": 1
+      },
+      "mean": 1.3,
+      "note": "White box with two pointed loops and short feet."
+    },
+    "demon-b0bb14f01e4b8550": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 2,
+        "silhouette": 3,
+        "composition": 3,
+        "detail": 1,
+        "coherence": 3,
+        "originality": 2
+      },
+      "mean": 2.3,
+      "note": "Forked crowns and serrated shoulders; blank body merges into head."
+    },
+    "demon-a840603d28745282": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 3,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 2,
+        "coherence": 3.5,
+        "originality": 2.5
+      },
+      "mean": 3,
+      "note": "Dangling angular limbs framed by circuitlike lines."
+    },
+    "demon-2d5e7bbd6b0022f1": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 2,
+        "silhouette": 3,
+        "composition": 2.5,
+        "detail": 1,
+        "coherence": 2,
+        "originality": 2
+      },
+      "mean": 2.1,
+      "note": "Stepped horned head and squat body with no discernible face."
+    },
+    "demon-5e6e2fd9cc4f071c": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 0,
+        "silhouette": 0,
+        "composition": 0,
+        "detail": 0,
+        "coherence": 0,
+        "originality": 0
+      },
+      "mean": 0,
+      "note": "Uniform white field."
+    },
+    "demon-cb5bc0ef610a600a": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4,
+        "composition": 4,
+        "detail": 3,
+        "coherence": 4,
+        "originality": 4
+      },
+      "mean": 3.8,
+      "note": "Crowned angular mask in a wide lightning-shard surround."
+    },
+    "demon-35aad45f0e0bd484": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 3,
+        "silhouette": 4,
+        "composition": 3.5,
+        "detail": 3.5,
+        "coherence": 4,
+        "originality": 2
+      },
+      "mean": 3.3,
+      "note": "Square console ports and target chest give retro toy quality."
+    },
+    "demon-280c4e7689be36f1": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 2.5,
+        "silhouette": 3,
+        "composition": 3,
+        "detail": 1,
+        "coherence": 3,
+        "originality": 3
+      },
+      "mean": 2.6,
+      "note": "Raised forked implements around featureless central mass."
+    },
+    "demon-0d822abe6e1b4cea": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 4,
+        "silhouette": 4,
+        "composition": 4,
+        "detail": 3,
+        "coherence": 4,
+        "originality": 4
+      },
+      "mean": 3.8,
+      "note": "Horned circular mask, terminal neck and reticle corners."
+    },
+    "demon-b71c084813934186": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 0,
+        "silhouette": 0,
+        "composition": 0,
+        "detail": 0,
+        "coherence": 0,
+        "originality": 0
+      },
+      "mean": 0,
+      "note": "Uniform white field."
+    },
+    "demon-05ad1daec02175f1": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 0,
+        "silhouette": 1,
+        "composition": 1.5,
+        "detail": 0,
+        "coherence": 1,
+        "originality": 0
+      },
+      "mean": 0.6,
+      "note": "Stepped tree-like blob and short vertical stalk."
+    },
+    "demon-9faa9a437b247b9e": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 3,
+        "silhouette": 4,
+        "composition": 3,
+        "detail": 3,
+        "coherence": 3,
+        "originality": 3
+      },
+      "mean": 3.2,
+      "note": "Scowling machine with toothed grille and raised shoulder wedges."
+    },
+    "demon-df004ae325b9ac47": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 2,
+        "silhouette": 3,
+        "composition": 3,
+        "detail": 1,
+        "coherence": 3,
+        "originality": 2.5
+      },
+      "mean": 2.4,
+      "note": "Blank horned helmet and serrated armour silhouette."
+    },
+    "demon-4f1e1e430ecfb3c1": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 1,
+        "silhouette": 2,
+        "composition": 2,
+        "detail": 1,
+        "coherence": 2,
+        "originality": 1
+      },
+      "mean": 1.5,
+      "note": "Stepped column with visor slit; limited demon cues."
+    },
+    "demon-561ed80d49b7761c": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 4,
+        "silhouette": 4,
+        "composition": 4,
+        "detail": 4,
+        "coherence": 4,
+        "originality": 4
+      },
+      "mean": 4,
+      "note": "Forked crown, mechanical grin and inset chest circuit."
+    },
+    "demon-184417705129630d": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 3,
+        "silhouette": 4,
+        "composition": 3,
+        "detail": 3,
+        "coherence": 3.5,
+        "originality": 3
+      },
+      "mean": 3.3,
+      "note": "Elongated head with drilled grille and lightning claw forearms."
+    },
+    "demon-01933cd3d8954057": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 3,
+        "silhouette": 3.5,
+        "composition": 3,
+        "detail": 2,
+        "coherence": 3,
+        "originality": 3.5
+      },
+      "mean": 3,
+      "note": "Insectile horned contour with cable limbs and blank face."
+    },
+    "demon-242464877916ca0b": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 4,
+        "silhouette": 4,
+        "composition": 4,
+        "detail": 4,
+        "coherence": 4,
+        "originality": 3
+      },
+      "mean": 3.8,
+      "note": "Pixel automaton with plates, ragged claws and signal lines."
+    },
+    "demon-9e3ecff6a767d171": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 3,
+        "silhouette": 4,
+        "composition": 3,
+        "detail": 3.5,
+        "coherence": 4,
+        "originality": 2.5
+      },
+      "mean": 3.3,
+      "note": "Ribs, segmented shins and fork-like hands."
+    },
+    "demon-e6347e29e992ad7e": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 3,
+        "silhouette": 4,
+        "composition": 4,
+        "detail": 4,
+        "coherence": 4,
+        "originality": 3
+      },
+      "mean": 3.7,
+      "note": "Chest reactor and vents; demon cues mostly two spikes."
+    },
+    "demon-ad47b1b505f79e7d": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 3,
+        "silhouette": 3.5,
+        "composition": 4,
+        "detail": 2,
+        "coherence": 3,
+        "originality": 3
+      },
+      "mean": 3.1,
+      "note": "Horned imp within circuit frame; interior blank."
+    },
+    "demon-1327ac72bf8ca731": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 2.5,
+        "silhouette": 4,
+        "composition": 3.5,
+        "detail": 3.5,
+        "coherence": 3.5,
+        "originality": 3.5
+      },
+      "mean": 3.4,
+      "note": "Gear eyes, crown spikes and tiers of bent limbs."
+    },
+    "demon-4612192fc2f22cee": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 0,
+        "silhouette": 0.5,
+        "composition": 1,
+        "detail": 0,
+        "coherence": 1,
+        "originality": 0
+      },
+      "mean": 0.4,
+      "note": "White stepped upright; feet only suggested by notch."
+    },
+    "demon-f1c4576da54c64fd": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 2,
+        "silhouette": 3,
+        "composition": 3,
+        "detail": 1,
+        "coherence": 2.5,
+        "originality": 2.5
+      },
+      "mean": 2.3,
+      "note": "Long horns, claw fingers and curling tail; face blank."
+    },
+    "demon-b497a8b405e637a6": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 4,
+        "silhouette": 4,
+        "composition": 4,
+        "detail": 3.5,
+        "coherence": 4,
+        "originality": 3.5
+      },
+      "mean": 3.8,
+      "note": "Horns, slit visor and armor framed by circuit traces."
+    },
+    "demon-8c3bb6765eee1fca": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 0,
+        "silhouette": 0.5,
+        "composition": 1,
+        "detail": 0,
+        "coherence": 1,
+        "originality": 0
+      },
+      "mean": 0.4,
+      "note": "Plain white disc dominates black field."
+    },
+    "demon-6d90fbacacc03c3b": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 2,
+        "silhouette": 3,
+        "composition": 3,
+        "detail": 1,
+        "coherence": 2,
+        "originality": 2
+      },
+      "mean": 2.2,
+      "note": "Square antenna head, cable hands and tiny cross-shaped opening."
+    },
+    "demon-da2f66c66d91ddcc": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 2.5,
+        "silhouette": 4,
+        "composition": 3.5,
+        "detail": 3.5,
+        "coherence": 3.5,
+        "originality": 2.5
+      },
+      "mean": 3.3,
+      "note": "Skull dots, ring core, deployed claws and ladder legs."
+    },
+    "demon-c8ce893a49a1002a": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 1,
+        "silhouette": 2,
+        "composition": 2,
+        "detail": 0.5,
+        "coherence": 1.5,
+        "originality": 1
+      },
+      "mean": 1.3,
+      "note": "Blank elongated head with thin arm cuts and split feet."
+    },
+    "demon-4a3d9e682ddccce1": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 0,
+        "silhouette": 0.5,
+        "composition": 1,
+        "detail": 0,
+        "coherence": 1,
+        "originality": 0
+      },
+      "mean": 0.4,
+      "note": "Plain disc near top of black portrait."
+    },
+    "demon-9ab31d62e344375c": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 2.5,
+        "silhouette": 4,
+        "composition": 4,
+        "detail": 3.5,
+        "coherence": 4,
+        "originality": 3.5
+      },
+      "mean": 3.6,
+      "note": "Pin-eyed head over vented shell and hanging arrow hands."
+    },
+    "demon-c059a4c3703484e7": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 2,
+        "silhouette": 3,
+        "composition": 3,
+        "detail": 1,
+        "coherence": 2,
+        "originality": 2
+      },
+      "mean": 2.2,
+      "note": "Floating horn particles over long-legged blank robot."
+    },
+    "demon-159473ec039a0a16": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4,
+        "composition": 4,
+        "detail": 3.5,
+        "coherence": 4,
+        "originality": 4
+      },
+      "mean": 3.8,
+      "note": "Claw wings, square eyes, squat boots and crooked tail."
+    },
+    "demon-61bfde1f5cde8c3c": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4,
+        "composition": 3.5,
+        "detail": 3.5,
+        "coherence": 4,
+        "originality": 2.5
+      },
+      "mean": 3.5,
+      "note": "Ring horns enclosing toothed skull; cross chest and outlined limbs."
+    },
+    "demon-50f0faddc94d77f0": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 3,
+        "silhouette": 3,
+        "composition": 3,
+        "detail": 2.5,
+        "coherence": 3,
+        "originality": 2.5
+      },
+      "mean": 2.8,
+      "note": "Giant sorrowful horned face on cross-panel chassis."
+    },
+    "demon-5e0f91cc6282a490": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 0,
+        "silhouette": 1,
+        "composition": 2,
+        "detail": 0.5,
+        "coherence": 1.5,
+        "originality": 1
+      },
+      "mean": 1,
+      "note": "Black bracket around small white square with isolated marks."
+    },
+    "demon-10666b25ac62f7ba": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 0,
+        "silhouette": 0.5,
+        "composition": 1,
+        "detail": 0,
+        "coherence": 1,
+        "originality": 0
+      },
+      "mean": 0.4,
+      "note": "Solid column caps into merged circular shape."
+    },
+    "demon-cf00ea8d9ab5801f": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 2.5,
+        "silhouette": 4,
+        "composition": 3.5,
+        "detail": 3.5,
+        "coherence": 3.5,
+        "originality": 2.5
+      },
+      "mean": 3.3,
+      "note": "Slit mouth, forked antennae, bent arms and vented chest."
+    },
+    "demon-07b64766616bd036": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4,
+        "composition": 4,
+        "detail": 2.5,
+        "coherence": 4,
+        "originality": 3.5
+      },
+      "mean": 3.6,
+      "note": "Slant horns, hollow eyes and zigzag cable tail."
+    },
+    "demon-198381c12ed14aac": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 2,
+        "silhouette": 3,
+        "composition": 3,
+        "detail": 0.5,
+        "coherence": 2,
+        "originality": 3
+      },
+      "mean": 2.3,
+      "note": "Horned spider silhouette with jagged satellites and blank center."
+    },
+    "demon-7de6af95fec1bc27": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 3,
+        "silhouette": 4,
+        "composition": 4,
+        "detail": 3,
+        "coherence": 4,
+        "originality": 3
+      },
+      "mean": 3.5,
+      "note": "Needle horns, hard shoulders and ring chest in thin HUD."
+    },
+    "demon-04e6614e577d3271": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 2,
+        "silhouette": 2.5,
+        "composition": 2,
+        "detail": 1,
+        "coherence": 2,
+        "originality": 2.5
+      },
+      "mean": 2,
+      "note": "Blank chassis with angular antlers and crowded bottom."
+    },
+    "demon-d5a2099fda9df6c9": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4,
+        "composition": 3,
+        "detail": 3.5,
+        "coherence": 3.5,
+        "originality": 3.5
+      },
+      "mean": 3.5,
+      "note": "Crowned skull, rectangular ribs, pincers and loop antenna."
+    },
+    "demon-3f9d9be374c2567a": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 0,
+        "silhouette": 0,
+        "composition": 0,
+        "detail": 0,
+        "coherence": 0,
+        "originality": 0
+      },
+      "mean": 0,
+      "note": "Uniform white edge to edge."
+    },
+    "demon-ab057ebd8e8848cf": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 0,
+        "silhouette": 0,
+        "composition": 0,
+        "detail": 0,
+        "coherence": 0,
+        "originality": 0
+      },
+      "mean": 0,
+      "note": "Unmarked white square."
+    },
+    "demon-7f327b485d1a285f": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 1.5,
+        "silhouette": 2,
+        "composition": 2,
+        "detail": 1,
+        "coherence": 2,
+        "originality": 1
+      },
+      "mean": 1.6,
+      "note": "Stepped crest with three tiny pits over squared shoulders."
+    },
+    "demon-eb685a00f2edfa28": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 2,
+        "silhouette": 3,
+        "composition": 3,
+        "detail": 1,
+        "coherence": 2,
+        "originality": 2
+      },
+      "mean": 2.2,
+      "note": "Broad head with squared aerials and short hooked arms."
+    },
+    "demon-dfd225f89deaa1ec": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 1,
+        "silhouette": 1,
+        "composition": 2,
+        "detail": 1.5,
+        "coherence": 2,
+        "originality": 1.5
+      },
+      "mean": 1.5,
+      "note": "Circle caps suspended blocks ending in wireframe triangles."
+    },
+    "demon-61ca67e405e76692": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 3,
+        "silhouette": 4,
+        "composition": 4,
+        "detail": 4,
+        "coherence": 4,
+        "originality": 3
+      },
+      "mean": 3.7,
+      "note": "Vented shoulder towers, concentric chest and open wrists."
+    },
+    "demon-e3d753e19e1130b5": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 1,
+        "silhouette": 2,
+        "composition": 2,
+        "detail": 0.5,
+        "coherence": 1.5,
+        "originality": 1
+      },
+      "mean": 1.3,
+      "note": "Rounded lateral lobes and very long legs hit the lower edge."
+    },
+    "demon-fcb2f412dab17238": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 1,
+        "silhouette": 2,
+        "composition": 1,
+        "detail": 1,
+        "coherence": 1.5,
+        "originality": 1.5
+      },
+      "mean": 1.3,
+      "note": "Diagonal wires beside stacked blocks; capsules cropped."
+    },
+    "demon-c3e1a5d74541daaa": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 1,
+        "silhouette": 1.5,
+        "composition": 2,
+        "detail": 1,
+        "coherence": 1.5,
+        "originality": 1
+      },
+      "mean": 1.3,
+      "note": "Detached fists flank blank head and torso."
+    },
+    "demon-04895a46f10129f9": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 2.5,
+        "silhouette": 4,
+        "composition": 4,
+        "detail": 3,
+        "coherence": 4,
+        "originality": 2.5
+      },
+      "mean": 3.3,
+      "note": "Horns and ring aerials frame round eyes and ring-naveled casing."
+    },
+    "demon-8b700ed3e1c75677": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 3,
+        "silhouette": 4,
+        "composition": 3.5,
+        "detail": 1,
+        "coherence": 3,
+        "originality": 3.5
+      },
+      "mean": 3,
+      "note": "Four horns, riblike spikes and barbed tail over blank body."
+    },
+    "demon-bd4249299f95dd6a": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 1,
+        "silhouette": 1,
+        "composition": 1,
+        "detail": 0,
+        "coherence": 1,
+        "originality": 1
+      },
+      "mean": 0.8,
+      "note": "Broad lower stem extends off frame between channels."
+    },
+    "demon-473fd1874102c6b4": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 3,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 2,
+        "coherence": 3,
+        "originality": 4
+      },
+      "mean": 3.2,
+      "note": "Lightning horns, diamond hips and looped cables."
+    },
+    "demon-179ce3619a682136": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 3,
+        "silhouette": 4,
+        "composition": 3.5,
+        "detail": 3,
+        "coherence": 3.5,
+        "originality": 3
+      },
+      "mean": 3.3,
+      "note": "Split crest and repeated armor cavities taper into small feet."
+    },
+    "demon-7e83a6e0e8a2f049": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 4,
+        "silhouette": 4.5,
+        "composition": 4,
+        "detail": 3.5,
+        "coherence": 4,
+        "originality": 4
+      },
+      "mean": 4,
+      "note": "Blade horns and thorny gauntlets frame tiny bright eyes."
+    },
+    "demon-42cecb138dbc40b1": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 2,
+        "silhouette": 3,
+        "composition": 2,
+        "detail": 0.5,
+        "coherence": 2,
+        "originality": 2
+      },
+      "mean": 1.9,
+      "note": "Thin horns and right-side curled cable around blank head."
+    },
+    "demon-1640d688ac0c73f0": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 0,
+        "silhouette": 0,
+        "composition": 0,
+        "detail": 0,
+        "coherence": 0,
+        "originality": 0
+      },
+      "mean": 0,
+      "note": "White strip with no subject."
+    },
+    "demon-790e04c0b33976ef": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 3,
+        "silhouette": 4,
+        "composition": 3.5,
+        "detail": 3,
+        "coherence": 3.5,
+        "originality": 2.5
+      },
+      "mean": 3.3,
+      "note": "Small crown, concentric chest port and thick arms."
+    },
+    "demon-c48afb99ac1876fa": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 1,
+        "silhouette": 1,
+        "composition": 1,
+        "detail": 1,
+        "coherence": 1,
+        "originality": 1.5
+      },
+      "mean": 1.1,
+      "note": "Vertical totem crosses both edges above rectangular opening."
+    },
+    "demon-067fe6fce9dffe5b": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 1.5,
+        "silhouette": 2.5,
+        "composition": 2,
+        "detail": 2,
+        "coherence": 2,
+        "originality": 2
+      },
+      "mean": 2,
+      "note": "Black square face, white eyes and diagonal collar."
+    },
+    "demon-cf8527fb8dff552b": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 2,
+        "silhouette": 3.5,
+        "composition": 3,
+        "detail": 1.5,
+        "coherence": 2.5,
+        "originality": 2
+      },
+      "mean": 2.4,
+      "note": "Squared prongs and fine leads over blank torso."
+    },
+    "demon-a06bef72957c45fe": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 0,
+        "silhouette": 0,
+        "composition": 1,
+        "detail": 0,
+        "coherence": 1,
+        "originality": 0
+      },
+      "mean": 0.3,
+      "note": "Centered white disc, no figure."
+    },
+    "demon-657c4ab634012ec6": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 0,
+        "silhouette": 0,
+        "composition": 0.5,
+        "detail": 0,
+        "coherence": 0.5,
+        "originality": 0
+      },
+      "mean": 0.2,
+      "note": "Inset solid white slab with tiny side bumps."
+    },
+    "demon-b5857cea10dcbc83": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 1,
+        "silhouette": 2,
+        "composition": 2,
+        "detail": 1,
+        "coherence": 2,
+        "originality": 1.5
+      },
+      "mean": 1.6,
+      "note": "Circle head, paired rails and taper into bottom edge."
+    },
+    "demon-02bf6c111453017b": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 3,
+        "silhouette": 4,
+        "composition": 4,
+        "detail": 3,
+        "coherence": 4,
+        "originality": 3
+      },
+      "mean": 3.5,
+      "note": "Two-horned mask, stacked vents and paired side plates."
+    },
+    "demon-374deb2498708999": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4,
+        "composition": 3.5,
+        "detail": 4,
+        "coherence": 4,
+        "originality": 3.5
+      },
+      "mean": 3.8,
+      "note": "Stacked vented masks over block-jointed arms."
+    },
+    "demon-2f5cc55d756bd653": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 3,
+        "silhouette": 4,
+        "composition": 2.5,
+        "detail": 3,
+        "coherence": 3,
+        "originality": 2
+      },
+      "mean": 2.9,
+      "note": "Forked helmet, chest cross and vented limbs above empty space."
+    },
+    "demon-1000bef6118c53d2": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 4,
+        "silhouette": 4,
+        "composition": 4,
+        "detail": 3,
+        "coherence": 4,
+        "originality": 4
+      },
+      "mean": 3.8,
+      "note": "Horned grille and flared appendages with circuit corners."
+    },
+    "demon-049006b8bb2dfc42": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 1,
+        "silhouette": 2,
+        "composition": 1,
+        "detail": 0.5,
+        "coherence": 1.5,
+        "originality": 1
+      },
+      "mean": 1.2,
+      "note": "Stair-step body with bowed rails cut off at bottom."
+    },
+    "demon-2fc02c54f2dbbef7": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 3,
+        "silhouette": 4,
+        "composition": 3.5,
+        "detail": 3,
+        "coherence": 3.5,
+        "originality": 2.5
+      },
+      "mean": 3.3,
+      "note": "Needle horns, a pixel grille and banded neck."
+    },
+    "demon-ace4f2dd95c18116": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 2.5,
+        "silhouette": 4,
+        "composition": 3,
+        "detail": 1,
+        "coherence": 3,
+        "originality": 2.5
+      },
+      "mean": 2.7,
+      "note": "Four blades over brackets and shoulders with blank face."
+    },
+    "demon-defa48c30428a993": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 2.5,
+        "silhouette": 3.5,
+        "composition": 2.5,
+        "detail": 2,
+        "coherence": 3,
+        "originality": 2.5
+      },
+      "mean": 2.7,
+      "note": "Stepped horns and wire limbs around featureless torso."
+    },
+    "demon-c49dbb23bce612a6": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 0,
+        "silhouette": 0,
+        "composition": 0,
+        "detail": 0,
+        "coherence": 0,
+        "originality": 0
+      },
+      "mean": 0,
+      "note": "Uniform white rectangle."
+    },
+    "demon-eaffabdde7e100a7": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 0,
+        "silhouette": 0,
+        "composition": 0,
+        "detail": 0,
+        "coherence": 0,
+        "originality": 0
+      },
+      "mean": 0,
+      "note": "Uniform white square."
+    },
+    "demon-c722e070555715c9": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 1,
+        "silhouette": 2.5,
+        "composition": 2,
+        "detail": 1,
+        "coherence": 2,
+        "originality": 1
+      },
+      "mean": 1.6,
+      "note": "Circular head and narrow rails flank a chest aperture."
+    },
+    "demon-ccfa6bdf28b60123": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 3,
+        "silhouette": 4,
+        "composition": 3,
+        "detail": 2,
+        "coherence": 3,
+        "originality": 2.5
+      },
+      "mean": 2.9,
+      "note": "Needle horns crown pronged fingertips and stepped body."
+    },
+    "demon-75ec6c67edd99a89": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 0,
+        "silhouette": 1,
+        "composition": 1.5,
+        "detail": 0.5,
+        "coherence": 1,
+        "originality": 1
+      },
+      "mean": 0.8,
+      "note": "Large disc with small lobes and hairline protrusions."
+    },
+    "demon-581fd45ba7b4cd9c": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4,
+        "composition": 4,
+        "detail": 4,
+        "coherence": 4,
+        "originality": 3.5
+      },
+      "mean": 3.8,
+      "note": "Crosshatched sockets, branching blades and layered armor."
+    },
+    "demon-8c399242654f8b28": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 0,
+        "silhouette": 0,
+        "composition": 1,
+        "detail": 0,
+        "coherence": 1,
+        "originality": 1
+      },
+      "mean": 0.5,
+      "note": "Plain four-lobed seal-like shape."
+    },
+    "demon-881cbcec197135d0": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 1,
+        "silhouette": 1.5,
+        "composition": 2,
+        "detail": 1,
+        "coherence": 2,
+        "originality": 1.5
+      },
+      "mean": 1.5,
+      "note": "Small centered totem with thin crossbar and leg gap."
+    },
+    "demon-7f44b2af12dc97d0": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4.5,
+        "composition": 4,
+        "detail": 4,
+        "coherence": 4,
+        "originality": 4.5
+      },
+      "mean": 4.1,
+      "note": "Crown spikes, split blades, slit eye and ladder-rib core."
+    },
+    "demon-634589a2b7b27b4f": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "gallery-coverage-pass",
+      "representation": "binary-occupancy",
+      "scores": {
+        "prompt_fit": 0,
+        "silhouette": 0,
+        "composition": 0,
+        "detail": 0,
+        "coherence": 0,
+        "originality": 0
+      },
+      "mean": 0,
+      "note": "Uniform white rectangle."
     }
-  }
+  },
+  "representation_notice": "These ratings assess the published monochrome occupancy images, not material colour or the full in-engine appearance."
 }
