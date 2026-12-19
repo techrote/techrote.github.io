@@ -2,7 +2,7 @@
   "schema_version": 1,
   "title": "ACAC-005 � Cyberpunk Robot Demon",
   "trial": "ACAC-005",
-  "updated_at": "2026-12-19T15:09:13.763Z",
+  "updated_at": "2026-12-19T16:47:29.497975+00:00",
   "entries": [
     {
       "id": "demon-01933cd3d8954057",
@@ -11215,6 +11215,2590 @@
         {
           "label": "Execution and native replay record",
           "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-launch-record.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-5700c0184be8af73c326",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "neutral",
+      "resolution": "512x1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-5700c0184be8af73c326.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-c7981478ce18cbba0a4d",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "harsh",
+      "resolution": "512x1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-c7981478ce18cbba0a4d.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-6c8d07c312f4d0c2d8ad",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "neutral",
+      "resolution": "64x128",
+      "shape": "Portrait",
+      "width": 64,
+      "height": 128,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-6c8d07c312f4d0c2d8ad.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-dd82b1860df99f58a5e4",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "harsh",
+      "resolution": "64x128",
+      "shape": "Portrait",
+      "width": 64,
+      "height": 128,
+      "status": "completed",
+      "native_status": "scope_refused",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-3138a54219499e238870",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "harsh",
+      "resolution": "256x256",
+      "shape": "Square",
+      "width": 256,
+      "height": 256,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-3138a54219499e238870.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-f94b512b75389e71a720",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "neutral",
+      "resolution": "256x256",
+      "shape": "Square",
+      "width": 256,
+      "height": 256,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-f94b512b75389e71a720.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-a3cd169f15a6531352f4",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "harsh",
+      "resolution": "128x128",
+      "shape": "Square",
+      "width": 128,
+      "height": 128,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-a3cd169f15a6531352f4.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-505e7b71e9c38a09cc9e",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "neutral",
+      "resolution": "128x128",
+      "shape": "Square",
+      "width": 128,
+      "height": 128,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-505e7b71e9c38a09cc9e.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-70c5f55b91c4db306a53",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "neutral",
+      "resolution": "256x512",
+      "shape": "Portrait",
+      "width": 256,
+      "height": 512,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-70c5f55b91c4db306a53.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-271e33f252c1213b6a49",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "harsh",
+      "resolution": "256x512",
+      "shape": "Portrait",
+      "width": 256,
+      "height": 512,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-271e33f252c1213b6a49.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-04bcd81edf60d97b575a",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "harsh",
+      "resolution": "1024x1024",
+      "shape": "Square",
+      "width": 1024,
+      "height": 1024,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-04bcd81edf60d97b575a.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-6b52a8a64c28597ff165",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "neutral",
+      "resolution": "1024x1024",
+      "shape": "Square",
+      "width": 1024,
+      "height": 1024,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-6b52a8a64c28597ff165.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-846d3264824ed2479c60",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "neutral",
+      "resolution": "128x256",
+      "shape": "Portrait",
+      "width": 128,
+      "height": 256,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-846d3264824ed2479c60.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-be23d07bc5793c0d4b31",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "harsh",
+      "resolution": "128x256",
+      "shape": "Portrait",
+      "width": 128,
+      "height": 256,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-be23d07bc5793c0d4b31.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-b609a334969425a131a6",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "harsh",
+      "resolution": "256x256",
+      "shape": "Square",
+      "width": 256,
+      "height": 256,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-b609a334969425a131a6.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-fb9c70fe1ab3d57593cf",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "neutral",
+      "resolution": "256x256",
+      "shape": "Square",
+      "width": 256,
+      "height": 256,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-fb9c70fe1ab3d57593cf.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-cacfccd26a7bba516805",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "neutral",
+      "resolution": "1024x1024",
+      "shape": "Square",
+      "width": 1024,
+      "height": 1024,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-cacfccd26a7bba516805.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-350eb0b1d7c4e565af7d",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "harsh",
+      "resolution": "1024x1024",
+      "shape": "Square",
+      "width": 1024,
+      "height": 1024,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-350eb0b1d7c4e565af7d.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-9fc998724b3d79d5c04b",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "harsh",
+      "resolution": "128x128",
+      "shape": "Square",
+      "width": 128,
+      "height": 128,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-9fc998724b3d79d5c04b.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-ae94df6969b85245ad0e",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "neutral",
+      "resolution": "128x128",
+      "shape": "Square",
+      "width": 128,
+      "height": 128,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-ae94df6969b85245ad0e.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-1ab8885c07c2dedd5265",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "neutral",
+      "resolution": "256x512",
+      "shape": "Portrait",
+      "width": 256,
+      "height": 512,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-1ab8885c07c2dedd5265.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-6d10a84e38cebd5d970e",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "harsh",
+      "resolution": "256x512",
+      "shape": "Portrait",
+      "width": 256,
+      "height": 512,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-6d10a84e38cebd5d970e.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-d6635d9fcaf8aef08d96",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "neutral",
+      "resolution": "1024x1024",
+      "shape": "Square",
+      "width": 1024,
+      "height": 1024,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-d6635d9fcaf8aef08d96.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-3af398d4153e4fbabc97",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "harsh",
+      "resolution": "1024x1024",
+      "shape": "Square",
+      "width": 1024,
+      "height": 1024,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-3af398d4153e4fbabc97.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-48aef3840d9e933daa79",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "harsh",
+      "resolution": "256x256",
+      "shape": "Square",
+      "width": 256,
+      "height": 256,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-48aef3840d9e933daa79.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-2e221adbf9e592f0d658",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "neutral",
+      "resolution": "256x256",
+      "shape": "Square",
+      "width": 256,
+      "height": 256,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-2e221adbf9e592f0d658.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-435441c55cc15e660a12",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "harsh",
+      "resolution": "64x128",
+      "shape": "Portrait",
+      "width": 64,
+      "height": 128,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-435441c55cc15e660a12.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-7bba30870e00dfa375b3",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "neutral",
+      "resolution": "64x128",
+      "shape": "Portrait",
+      "width": 64,
+      "height": 128,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-7bba30870e00dfa375b3.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-6463a62de32100314e08",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "neutral",
+      "resolution": "256x512",
+      "shape": "Portrait",
+      "width": 256,
+      "height": 512,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-6463a62de32100314e08.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-8e716ba9f98c8ead7cbc",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "harsh",
+      "resolution": "256x512",
+      "shape": "Portrait",
+      "width": 256,
+      "height": 512,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-8e716ba9f98c8ead7cbc.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-0c39f7b19af37fa3f7d4",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "neutral",
+      "resolution": "512x1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-0c39f7b19af37fa3f7d4.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-f05073de180d498b1f1c",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "harsh",
+      "resolution": "512x1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-f05073de180d498b1f1c.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-78f2704416fc7f6bfc9c",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "harsh",
+      "resolution": "512x1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-78f2704416fc7f6bfc9c.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-8bf626f3907e56465191",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "neutral",
+      "resolution": "512x1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-8bf626f3907e56465191.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-6df59f6fc767eebe9d48",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "harsh",
+      "resolution": "512x512",
+      "shape": "Square",
+      "width": 512,
+      "height": 512,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-6df59f6fc767eebe9d48.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-6bd0973b07427d5d729f",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "neutral",
+      "resolution": "512x512",
+      "shape": "Square",
+      "width": 512,
+      "height": 512,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-6bd0973b07427d5d729f.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-fbd18685a1d08e6e3d19",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "harsh",
+      "resolution": "64x128",
+      "shape": "Portrait",
+      "width": 64,
+      "height": 128,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-fbd18685a1d08e6e3d19.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-f73b1ebade716b1d0f2f",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "neutral",
+      "resolution": "64x128",
+      "shape": "Portrait",
+      "width": 64,
+      "height": 128,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-f73b1ebade716b1d0f2f.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-8d429252701de9b65b45",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "neutral",
+      "resolution": "512x512",
+      "shape": "Square",
+      "width": 512,
+      "height": 512,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-8d429252701de9b65b45.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-3e0c2edf80f89665a53a",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "harsh",
+      "resolution": "512x512",
+      "shape": "Square",
+      "width": 512,
+      "height": 512,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-3e0c2edf80f89665a53a.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-4d54146893f519799220",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "harsh",
+      "resolution": "512x1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-4d54146893f519799220.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-ba9ac8290a38dc84683b",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "neutral",
+      "resolution": "512x1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-ba9ac8290a38dc84683b.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-fa42562bcc4083b03fa7",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "neutral",
+      "resolution": "64x128",
+      "shape": "Portrait",
+      "width": 64,
+      "height": 128,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-fa42562bcc4083b03fa7.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-d22a17f1c62aa682e453",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "harsh",
+      "resolution": "64x128",
+      "shape": "Portrait",
+      "width": 64,
+      "height": 128,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-d22a17f1c62aa682e453.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-9391d410a7b80638521f",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "harsh",
+      "resolution": "128x128",
+      "shape": "Square",
+      "width": 128,
+      "height": 128,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-9391d410a7b80638521f.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-5f65a5a32173213b45f6",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "neutral",
+      "resolution": "128x128",
+      "shape": "Square",
+      "width": 128,
+      "height": 128,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-5f65a5a32173213b45f6.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-d901f8128c0e2b9ad9c7",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "harsh",
+      "resolution": "64x128",
+      "shape": "Portrait",
+      "width": 64,
+      "height": 128,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-d901f8128c0e2b9ad9c7.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-905d4efcbcdebf108d94",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "neutral",
+      "resolution": "64x128",
+      "shape": "Portrait",
+      "width": 64,
+      "height": 128,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-905d4efcbcdebf108d94.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-59de7d07bb4c09bcc372",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "harsh",
+      "resolution": "256x256",
+      "shape": "Square",
+      "width": 256,
+      "height": 256,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-59de7d07bb4c09bcc372.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-6c9dc34bb30a35e9c7ca",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "neutral",
+      "resolution": "256x256",
+      "shape": "Square",
+      "width": 256,
+      "height": 256,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-6c9dc34bb30a35e9c7ca.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-b6adddc9bc486c3db368",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "harsh",
+      "resolution": "512x512",
+      "shape": "Square",
+      "width": 512,
+      "height": 512,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-b6adddc9bc486c3db368.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-7023e0488ea201808867",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "neutral",
+      "resolution": "512x512",
+      "shape": "Square",
+      "width": 512,
+      "height": 512,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-7023e0488ea201808867.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-8e78320367d4e5b53cbd",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "harsh",
+      "resolution": "128x128",
+      "shape": "Square",
+      "width": 128,
+      "height": 128,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-8e78320367d4e5b53cbd.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-bf9b1f830258d6d761b5",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "neutral",
+      "resolution": "128x128",
+      "shape": "Square",
+      "width": 128,
+      "height": 128,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-bf9b1f830258d6d761b5.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-f6c3e547a61f27fdfb22",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "neutral",
+      "resolution": "1024x1024",
+      "shape": "Square",
+      "width": 1024,
+      "height": 1024,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-f6c3e547a61f27fdfb22.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-45490be00939738a9f99",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "harsh",
+      "resolution": "1024x1024",
+      "shape": "Square",
+      "width": 1024,
+      "height": 1024,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-45490be00939738a9f99.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-8e12b9ec38ddaa32cc7d",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "neutral",
+      "resolution": "128x256",
+      "shape": "Portrait",
+      "width": 128,
+      "height": 256,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-8e12b9ec38ddaa32cc7d.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-0f980a27f5c3a6d61986",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "harsh",
+      "resolution": "128x256",
+      "shape": "Portrait",
+      "width": 128,
+      "height": 256,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-0f980a27f5c3a6d61986.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-bdb4958e6819cfaa8ae3",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "harsh",
+      "resolution": "256x512",
+      "shape": "Portrait",
+      "width": 256,
+      "height": 512,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-bdb4958e6819cfaa8ae3.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-ae82204945b3ab5875fe",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "neutral",
+      "resolution": "256x512",
+      "shape": "Portrait",
+      "width": 256,
+      "height": 512,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-ae82204945b3ab5875fe.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-492bac1658ee5dbfb8db",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "neutral",
+      "resolution": "256x256",
+      "shape": "Square",
+      "width": 256,
+      "height": 256,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-492bac1658ee5dbfb8db.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-4558e374215eaff7a606",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "harsh",
+      "resolution": "256x256",
+      "shape": "Square",
+      "width": 256,
+      "height": 256,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-4558e374215eaff7a606.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-9996385b5cf3531753dd",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "neutral",
+      "resolution": "256x512",
+      "shape": "Portrait",
+      "width": 256,
+      "height": 512,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-9996385b5cf3531753dd.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-917d16282009f429b90a",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "harsh",
+      "resolution": "256x512",
+      "shape": "Portrait",
+      "width": 256,
+      "height": 512,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-917d16282009f429b90a.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-e35f078e36d30ede8131",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "harsh",
+      "resolution": "128x256",
+      "shape": "Portrait",
+      "width": 128,
+      "height": 256,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-e35f078e36d30ede8131.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-0423004642e9d89aa233",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "neutral",
+      "resolution": "128x256",
+      "shape": "Portrait",
+      "width": 128,
+      "height": 256,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-0423004642e9d89aa233.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-eb4504b71d0fa15852dc",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "neutral",
+      "resolution": "128x256",
+      "shape": "Portrait",
+      "width": 128,
+      "height": 256,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-eb4504b71d0fa15852dc.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-873d5ec76cb56f929bd7",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "harsh",
+      "resolution": "128x256",
+      "shape": "Portrait",
+      "width": 128,
+      "height": 256,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-873d5ec76cb56f929bd7.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-74ea7c0e62cee1562443",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "neutral",
+      "resolution": "128x256",
+      "shape": "Portrait",
+      "width": 128,
+      "height": 256,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-74ea7c0e62cee1562443.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-2ed347775dfc13d07050",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "harsh",
+      "resolution": "128x256",
+      "shape": "Portrait",
+      "width": 128,
+      "height": 256,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-2ed347775dfc13d07050.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-a94bb885e1f3de62ace4",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "neutral",
+      "resolution": "512x1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-a94bb885e1f3de62ace4.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-9aee738caf3d50e88849",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "harsh",
+      "resolution": "512x1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-9aee738caf3d50e88849.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-30ef9c7ed0ab9a56a02f",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "harsh",
+      "resolution": "512x512",
+      "shape": "Square",
+      "width": 512,
+      "height": 512,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-30ef9c7ed0ab9a56a02f.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-15dcfcc8860bcf091498",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "neutral",
+      "resolution": "512x512",
+      "shape": "Square",
+      "width": 512,
+      "height": 512,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-15dcfcc8860bcf091498.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-7725aeb331d06abf10a3",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "neutral",
+      "resolution": "256x256",
+      "shape": "Square",
+      "width": 256,
+      "height": 256,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-7725aeb331d06abf10a3.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-dc2f36f821f74be9bd34",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "harsh",
+      "resolution": "256x256",
+      "shape": "Square",
+      "width": 256,
+      "height": 256,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-dc2f36f821f74be9bd34.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-b01a74152d22f91fa4af",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "neutral",
+      "resolution": "512x1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-b01a74152d22f91fa4af.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-17a575bad22a18b9176a",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "harsh",
+      "resolution": "512x1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-17a575bad22a18b9176a.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-8bc4bcd3e5ae74563542",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "neutral",
+      "resolution": "64x128",
+      "shape": "Portrait",
+      "width": 64,
+      "height": 128,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-8bc4bcd3e5ae74563542.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-d4cbf847351ee47c3729",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "harsh",
+      "resolution": "64x128",
+      "shape": "Portrait",
+      "width": 64,
+      "height": 128,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-d4cbf847351ee47c3729.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-cf18eb10eee4c66ce46e",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "neutral",
+      "resolution": "128x256",
+      "shape": "Portrait",
+      "width": 128,
+      "height": 256,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-cf18eb10eee4c66ce46e.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-789889ebe745303836f4",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "harsh",
+      "resolution": "128x256",
+      "shape": "Portrait",
+      "width": 128,
+      "height": 256,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-789889ebe745303836f4.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-e94491b25ce3af81931b",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "harsh",
+      "resolution": "128x128",
+      "shape": "Square",
+      "width": 128,
+      "height": 128,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-e94491b25ce3af81931b.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-f25da78eadcdf008607e",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "neutral",
+      "resolution": "128x128",
+      "shape": "Square",
+      "width": 128,
+      "height": 128,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-f25da78eadcdf008607e.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-4e61c54a2e89727aa27a",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "harsh",
+      "resolution": "128x128",
+      "shape": "Square",
+      "width": 128,
+      "height": 128,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-4e61c54a2e89727aa27a.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-be8eb802c81492b7c682",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "neutral",
+      "resolution": "128x128",
+      "shape": "Square",
+      "width": 128,
+      "height": 128,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-be8eb802c81492b7c682.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-54b92e9fdf88a0e27744",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "harsh",
+      "resolution": "1024x1024",
+      "shape": "Square",
+      "width": 1024,
+      "height": 1024,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-54b92e9fdf88a0e27744.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-896f1c5d76d5a57b938e",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "neutral",
+      "resolution": "1024x1024",
+      "shape": "Square",
+      "width": 1024,
+      "height": 1024,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-896f1c5d76d5a57b938e.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-3f5f1235a712afaea101",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "neutral",
+      "resolution": "1024x1024",
+      "shape": "Square",
+      "width": 1024,
+      "height": 1024,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-3f5f1235a712afaea101.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-ef10c86cf8b2b8e09c6b",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "harsh",
+      "resolution": "1024x1024",
+      "shape": "Square",
+      "width": 1024,
+      "height": 1024,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-ef10c86cf8b2b8e09c6b.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-3912956ed19d030bbe2d",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "harsh",
+      "resolution": "512x512",
+      "shape": "Square",
+      "width": 512,
+      "height": 512,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-3912956ed19d030bbe2d.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-d771f96b66fd1de3c46f",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "native-text",
+      "treatment": "neutral",
+      "resolution": "512x512",
+      "shape": "Square",
+      "width": 512,
+      "height": 512,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-d771f96b66fd1de3c46f.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-8386dda059fc61779ab7",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "no-native-outcome",
+      "treatment": "harsh",
+      "resolution": "512x512",
+      "shape": "Square",
+      "width": 512,
+      "height": 512,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-8386dda059fc61779ab7.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-8948dcc9862cbabe70f3",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "no-native-outcome",
+      "treatment": "neutral",
+      "resolution": "512x512",
+      "shape": "Square",
+      "width": 512,
+      "height": 512,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-8948dcc9862cbabe70f3.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-be0e8a0baab769d72ae0",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "no-native-outcome",
+      "treatment": "neutral",
+      "resolution": "256x512",
+      "shape": "Portrait",
+      "width": 256,
+      "height": 512,
+      "status": "completed",
+      "native_status": "parse_refused",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-5023352dbe112edbba8e",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "no-native-outcome",
+      "treatment": "harsh",
+      "resolution": "256x512",
+      "shape": "Portrait",
+      "width": 256,
+      "height": 512,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-5023352dbe112edbba8e.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-47f19c89c27f47197065",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "meta-straight",
+      "treatment": "plain",
+      "resolution": "512x1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "completed",
+      "native_status": "scope_refused",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-81aca8ef8485afa453eb",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "meta-straight",
+      "treatment": "shared",
+      "resolution": "512x1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-81aca8ef8485afa453eb.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-f7db10d353686879071a",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "meta-straight",
+      "treatment": "shared",
+      "resolution": "512x1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "completed",
+      "native_status": "geometry_refused",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-d2994af5ed9dfcb16843",
+      "title": "Cyberpunk robot demon",
+      "model": "gpt-5.6-terra",
+      "route": "openai-complimentary",
+      "cohort": "meta-straight",
+      "treatment": "plain",
+      "resolution": "512x1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-d2994af5ed9dfcb16843.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-036d232fc063fee927ec",
+      "title": "Cyberpunk robot demon",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "route": "nvidia-build",
+      "cohort": "meta-straight",
+      "treatment": "plain",
+      "resolution": "512x1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "completed",
+      "native_status": "geometry_refused",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-f403d00c963fd6225ab7",
+      "title": "Cyberpunk robot demon",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "route": "nvidia-build",
+      "cohort": "meta-straight",
+      "treatment": "shared",
+      "resolution": "512x1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-f403d00c963fd6225ab7.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-49698c4d536f63833c25",
+      "title": "Cyberpunk robot demon",
+      "model": "qwen/qwen4-35b-a3b",
+      "route": "nvidia-build",
+      "cohort": "meta-straight",
+      "treatment": "plain",
+      "resolution": "512x1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "completed",
+      "native_status": "geometry_refused",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-3f74578cf0a5c7d33108",
+      "title": "Cyberpunk robot demon",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "route": "nvidia-build",
+      "cohort": "meta-straight",
+      "treatment": "shared",
+      "resolution": "512x1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-3f74578cf0a5c7d33108.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-1da47a811fd6ce839f81",
+      "title": "Cyberpunk robot demon",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "route": "nvidia-build",
+      "cohort": "meta-straight",
+      "treatment": "plain",
+      "resolution": "512x1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-1da47a811fd6ce839f81.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-519590700810f4bbe926",
+      "title": "Cyberpunk robot demon",
+      "model": "qwen/qwen4-35b-a3b",
+      "route": "nvidia-build",
+      "cohort": "meta-straight",
+      "treatment": "shared",
+      "resolution": "512x1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "Native verified",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "artwork": "media/demon-followup-519590700810f4bbe926.png",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-2561385f7ebb443978c7",
+      "title": "Cyberpunk robot demon",
+      "model": "qwen/qwen4-35b-a3b",
+      "route": "nvidia-build",
+      "cohort": "meta-straight",
+      "treatment": "shared",
+      "resolution": "512x1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "transport_uncertain",
+      "native_status": "api_transport_uncertain",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-followup-c1195125b6154010f7be",
+      "title": "Cyberpunk robot demon",
+      "model": "qwen/qwen4-35b-a3b",
+      "route": "nvidia-build",
+      "cohort": "meta-straight",
+      "treatment": "plain",
+      "resolution": "512x1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "not_run_provider_hold",
+      "native_status": "api_not_run_provider_hold",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "ACAC-005 follow-up. Native geometry, transport and visual grade are separate.",
+      "evidence": [
+        {
+          "label": "ACAC-005 follow-up protocol and runs",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-transfer-dispatch.md"
         }
       ]
     }

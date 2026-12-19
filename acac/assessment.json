@@ -2323,6 +2323,1506 @@
       },
       "mean": 0,
       "note": "Uniform white rectangle."
+    },
+    "demon-followup-0c39f7b19af37fa3f7d4": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 4.5,
+        "coherence": 4.0,
+        "originality": 3.5
+      },
+      "mean": 4.0,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-f05073de180d498b1f1c": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.5,
+        "composition": 5.0,
+        "detail": 4.5,
+        "coherence": 4.0,
+        "originality": 3.5
+      },
+      "mean": 4.25,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-b609a334969425a131a6": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.5
+      },
+      "mean": 3.83,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-fb9c70fe1ab3d57593cf": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 4.0
+      },
+      "mean": 4.0,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-74ea7c0e62cee1562443": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 4.5,
+        "coherence": 4.0,
+        "originality": 4.0
+      },
+      "mean": 4.08,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-2ed347775dfc13d07050": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.5
+      },
+      "mean": 3.67,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-bdb4958e6819cfaa8ae3": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 3,
+        "silhouette": 3,
+        "composition": 3,
+        "detail": 2,
+        "coherence": 3,
+        "originality": 2
+      },
+      "mean": 2.67,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-ae82204945b3ab5875fe": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 2.5,
+        "silhouette": 3.0,
+        "composition": 3.5,
+        "detail": 2.0,
+        "coherence": 3.0,
+        "originality": 2.5
+      },
+      "mean": 2.75,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-8bf626f3907e56465191": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 2.0,
+        "silhouette": 3.0,
+        "composition": 2.5,
+        "detail": 2.0,
+        "coherence": 2.0,
+        "originality": 2.0
+      },
+      "mean": 2.25,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-78f2704416fc7f6bfc9c": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 3.0,
+        "silhouette": 3.5,
+        "composition": 3.0,
+        "detail": 3.0,
+        "coherence": 3.0,
+        "originality": 2.5
+      },
+      "mean": 3.0,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-59de7d07bb4c09bcc372": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.75,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-6c9dc34bb30a35e9c7ca": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4,
+        "silhouette": 4,
+        "composition": 4,
+        "detail": 4,
+        "coherence": 4,
+        "originality": 4
+      },
+      "mean": 4.0,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-6463a62de32100314e08": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 2.5,
+        "silhouette": 3.5,
+        "composition": 3.0,
+        "detail": 2.0,
+        "coherence": 3.0,
+        "originality": 2.0
+      },
+      "mean": 2.67,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-8e716ba9f98c8ead7cbc": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 2.5,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 2.5,
+        "coherence": 3.0,
+        "originality": 2.5
+      },
+      "mean": 2.92,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-846d3264824ed2479c60": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 3.0,
+        "silhouette": 4.0,
+        "composition": 3.0,
+        "detail": 3.0,
+        "coherence": 3.0,
+        "originality": 2.0
+      },
+      "mean": 3.0,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-be23d07bc5793c0d4b31": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 2.0,
+        "silhouette": 3.0,
+        "composition": 2.5,
+        "detail": 2.0,
+        "coherence": 2.5,
+        "originality": 2.0
+      },
+      "mean": 2.33,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-30ef9c7ed0ab9a56a02f": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 3.5,
+        "originality": 3.5
+      },
+      "mean": 3.67,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-15dcfcc8860bcf091498": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.75,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-3f5f1235a712afaea101": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 2.0,
+        "silhouette": 3.0,
+        "composition": 2.0,
+        "detail": 2.0,
+        "coherence": 2.0,
+        "originality": 2.0
+      },
+      "mean": 2.17,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-ef10c86cf8b2b8e09c6b": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 3.5,
+        "detail": 3.0,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.58,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-cf18eb10eee4c66ce46e": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 2.5,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 2.0,
+        "coherence": 3.0,
+        "originality": 2.5
+      },
+      "mean": 2.83,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-789889ebe745303836f4": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.75,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-48aef3840d9e933daa79": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 4.5,
+        "coherence": 4.0,
+        "originality": 4.0
+      },
+      "mean": 4.08,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-2e221adbf9e592f0d658": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.5,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.83,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-350eb0b1d7c4e565af7d": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 3.0,
+        "silhouette": 3.0,
+        "composition": 3.5,
+        "detail": 3.0,
+        "coherence": 3.0,
+        "originality": 2.5
+      },
+      "mean": 3.0,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-cacfccd26a7bba516805": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 3.5,
+        "originality": 3.0
+      },
+      "mean": 3.58,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-ba9ac8290a38dc84683b": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 3.5
+      },
+      "mean": 3.92,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-4d54146893f519799220": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 3.0,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 3.0,
+        "coherence": 3.5,
+        "originality": 2.5
+      },
+      "mean": 3.17,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-8bc4bcd3e5ae74563542": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 3.5,
+        "originality": 3.0
+      },
+      "mean": 3.67,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-d4cbf847351ee47c3729": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.67,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-6b52a8a64c28597ff165": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.67,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-04bcd81edf60d97b575a": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.67,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-271e33f252c1213b6a49": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 4.5,
+        "coherence": 4.0,
+        "originality": 4.0
+      },
+      "mean": 4.08,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-70c5f55b91c4db306a53": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 3.0,
+        "coherence": 3.5,
+        "originality": 2.5
+      },
+      "mean": 3.25,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-5700c0184be8af73c326": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 3.0,
+        "silhouette": 3.0,
+        "composition": 3.5,
+        "detail": 2.5,
+        "coherence": 3.0,
+        "originality": 3.5
+      },
+      "mean": 3.08,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-c7981478ce18cbba0a4d": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 3.0,
+        "silhouette": 3.5,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 3.0,
+        "originality": 4.0
+      },
+      "mean": 3.5,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-fa42562bcc4083b03fa7": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 2.5,
+        "silhouette": 2.5,
+        "composition": 2.5,
+        "detail": 2.0,
+        "coherence": 2.5,
+        "originality": 3.0
+      },
+      "mean": 2.5,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-d22a17f1c62aa682e453": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 2.5,
+        "silhouette": 3.0,
+        "composition": 3.0,
+        "detail": 2.5,
+        "coherence": 3.0,
+        "originality": 3.0
+      },
+      "mean": 2.83,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-1da47a811fd6ce839f81": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 1.0,
+        "silhouette": 1.5,
+        "composition": 1.5,
+        "detail": 1.0,
+        "coherence": 1.5,
+        "originality": 1.5
+      },
+      "mean": 1.33,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-3f74578cf0a5c7d33108": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 2.0,
+        "silhouette": 2.5,
+        "composition": 3.5,
+        "detail": 2.5,
+        "coherence": 3.0,
+        "originality": 3.5
+      },
+      "mean": 2.83,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-3912956ed19d030bbe2d": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.5,
+        "composition": 4.5,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 4.0
+      },
+      "mean": 4.17,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-d771f96b66fd1de3c46f": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.67,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-a3cd169f15a6531352f4": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.75,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-505e7b71e9c38a09cc9e": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 3.5,
+        "composition": 3.0,
+        "detail": 3.5,
+        "coherence": 3.5,
+        "originality": 3.0
+      },
+      "mean": 3.42,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-a94bb885e1f3de62ace4": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 4.5,
+        "coherence": 4.0,
+        "originality": 4.0
+      },
+      "mean": 4.08,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-9aee738caf3d50e88849": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.5,
+        "composition": 4.5,
+        "detail": 4.5,
+        "coherence": 4.0,
+        "originality": 4.0
+      },
+      "mean": 4.25,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-17a575bad22a18b9176a": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.5,
+        "detail": 4.5,
+        "coherence": 4.0,
+        "originality": 4.5
+      },
+      "mean": 4.25,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-b01a74152d22f91fa4af": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 2.5,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 2.5,
+        "coherence": 3.5,
+        "originality": 3.0
+      },
+      "mean": 3.08,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-3af398d4153e4fbabc97": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.67,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-d6635d9fcaf8aef08d96": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.5
+      },
+      "mean": 3.83,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-8386dda059fc61779ab7": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 2.5,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 2.0,
+        "coherence": 3.0,
+        "originality": 2.0
+      },
+      "mean": 2.75,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-8948dcc9862cbabe70f3": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.67,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-8e12b9ec38ddaa32cc7d": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 4.0
+      },
+      "mean": 4.0,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-0f980a27f5c3a6d61986": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 3.0,
+        "coherence": 3.5,
+        "originality": 3.0
+      },
+      "mean": 3.33,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-7725aeb331d06abf10a3": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4.0,
+        "composition": 3.5,
+        "detail": 3.0,
+        "coherence": 3.5,
+        "originality": 2.5
+      },
+      "mean": 3.33,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-dc2f36f821f74be9bd34": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.5
+      },
+      "mean": 3.83,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-54b92e9fdf88a0e27744": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 4.0
+      },
+      "mean": 4.0,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-896f1c5d76d5a57b938e": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.5,
+        "composition": 4.5,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 4.0
+      },
+      "mean": 4.17,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-917d16282009f429b90a": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.75,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-9996385b5cf3531753dd": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 2.5,
+        "silhouette": 3.5,
+        "composition": 3.0,
+        "detail": 2.0,
+        "coherence": 3.0,
+        "originality": 2.5
+      },
+      "mean": 2.75,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-3138a54219499e238870": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.75,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-f94b512b75389e71a720": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.5,
+        "silhouette": 4.5,
+        "composition": 4.5,
+        "detail": 5.0,
+        "coherence": 5.0,
+        "originality": 4.0
+      },
+      "mean": 4.58,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-f25da78eadcdf008607e": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.5
+      },
+      "mean": 3.83,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-e94491b25ce3af81931b": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.67,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-4558e374215eaff7a606": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.5,
+        "detail": 4.5,
+        "coherence": 4.0,
+        "originality": 4.0
+      },
+      "mean": 4.17,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-492bac1658ee5dbfb8db": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 3.0,
+        "silhouette": 3.0,
+        "composition": 3.5,
+        "detail": 2.5,
+        "coherence": 3.0,
+        "originality": 3.5
+      },
+      "mean": 3.08,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-0423004642e9d89aa233": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 3.5
+      },
+      "mean": 3.92,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-e35f078e36d30ede8131": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.83,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-be8eb802c81492b7c682": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.5,
+        "composition": 4.5,
+        "detail": 4.5,
+        "coherence": 4.0,
+        "originality": 4.0
+      },
+      "mean": 4.25,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-4e61c54a2e89727aa27a": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 4.5,
+        "coherence": 4.0,
+        "originality": 4.0
+      },
+      "mean": 4.08,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-5f65a5a32173213b45f6": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 3.0,
+        "silhouette": 3.0,
+        "composition": 3.0,
+        "detail": 3.0,
+        "coherence": 3.0,
+        "originality": 2.5
+      },
+      "mean": 2.92,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-9391d410a7b80638521f": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.75,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-6df59f6fc767eebe9d48": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 4.0,
+        "originality": 4.0
+      },
+      "mean": 3.83,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-6bd0973b07427d5d729f": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 4.5,
+        "coherence": 4.0,
+        "originality": 4.0
+      },
+      "mean": 4.08,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-ae94df6969b85245ad0e": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.75,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-9fc998724b3d79d5c04b": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.75,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-f73b1ebade716b1d0f2f": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 3.5,
+        "coherence": 3.5,
+        "originality": 3.0
+      },
+      "mean": 3.42,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-fbd18685a1d08e6e3d19": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 3.0,
+        "coherence": 3.5,
+        "originality": 2.5
+      },
+      "mean": 3.25,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-7023e0488ea201808867": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 4.0
+      },
+      "mean": 3.92,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-b6adddc9bc486c3db368": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.5,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 3.5
+      },
+      "mean": 4.0,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-eb4504b71d0fa15852dc": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 3.5,
+        "originality": 4.0
+      },
+      "mean": 3.83,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-873d5ec76cb56f929bd7": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 2.5,
+        "silhouette": 3.5,
+        "composition": 3.0,
+        "detail": 2.0,
+        "coherence": 3.0,
+        "originality": 3.0
+      },
+      "mean": 2.83,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-6d10a84e38cebd5d970e": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 3.0,
+        "coherence": 3.5,
+        "originality": 3.0
+      },
+      "mean": 3.33,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-1ab8885c07c2dedd5265": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 3.5,
+        "coherence": 3.5,
+        "originality": 2.5
+      },
+      "mean": 3.33,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-7bba30870e00dfa375b3": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 2.5,
+        "silhouette": 3.5,
+        "composition": 3.0,
+        "detail": 2.5,
+        "coherence": 3.0,
+        "originality": 2.5
+      },
+      "mean": 2.83,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-435441c55cc15e660a12": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.5,
+        "detail": 4.5,
+        "coherence": 4.0,
+        "originality": 4.5
+      },
+      "mean": 4.25,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-8e78320367d4e5b53cbd": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.75,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-bf9b1f830258d6d761b5": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 3.5,
+        "coherence": 3.5,
+        "originality": 4.0
+      },
+      "mean": 3.58,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-3e0c2edf80f89665a53a": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 2.5,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 2.5,
+        "coherence": 3.0,
+        "originality": 2.5
+      },
+      "mean": 2.92,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-8d429252701de9b65b45": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 3.5
+      },
+      "mean": 3.92,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-d901f8128c0e2b9ad9c7": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 4.5,
+        "coherence": 4.0,
+        "originality": 4.0
+      },
+      "mean": 4.08,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-905d4efcbcdebf108d94": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.5,
+        "detail": 4.5,
+        "coherence": 4.0,
+        "originality": 4.5
+      },
+      "mean": 4.25,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-45490be00939738a9f99": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 4.0
+      },
+      "mean": 3.92,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-f6c3e547a61f27fdfb22": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.5,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 4.0
+      },
+      "mean": 4.08,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-81aca8ef8485afa453eb": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 3.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 2.0,
+        "coherence": 3.0,
+        "originality": 3.0
+      },
+      "mean": 3.17,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-519590700810f4bbe926": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.5,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 3.5
+      },
+      "mean": 4.0,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-d2994af5ed9dfcb16843": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 3.0,
+        "silhouette": 4.0,
+        "composition": 3.5,
+        "detail": 2.0,
+        "coherence": 3.0,
+        "originality": 2.5
+      },
+      "mean": 3.0,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-5023352dbe112edbba8e": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.67,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-6c8d07c312f4d0c2d8ad": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 3.5,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 3.5,
+        "originality": 4.0
+      },
+      "mean": 3.75,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
+    },
+    "demon-followup-f403d00c963fd6225ab7": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-005-followup-blind-round-02",
+      "scores": {
+        "prompt_fit": 2,
+        "silhouette": 2,
+        "composition": 2,
+        "detail": 2,
+        "coherence": 3,
+        "originality": 3
+      },
+      "mean": 2.33,
+      "note": "Blind review of the verified native artwork. Two independent ballots; third ballot on major disagreements."
     }
   },
   "representation_notice": "These ratings assess the published monochrome occupancy images, not material colour or the full in-engine appearance."
