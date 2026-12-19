@@ -2,7 +2,7 @@
   "schema_version": 1,
   "title": "ACAC-005 � Cyberpunk Robot Demon",
   "trial": "ACAC-005",
-  "updated_at": "2026-12-19T17:46:16.019735+00:00",
+  "updated_at": "2026-12-19T20:08:52.811Z",
   "entries": [
     {
       "id": "demon-01933cd3d8954057",
@@ -15474,6 +15474,696 @@
         {
           "label": "ACAC-006 protocol",
           "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-006-detail-first-qwen-compression.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-acac006b-mac-256x256-r02-detail-cap12288",
+      "title": "Cyberpunk robot demon · Higher-cap rescue · detail · 256×256",
+      "trial": "ACAC-006",
+      "model": "qwen-local-mac",
+      "route": "DevRig local MACaQ-R",
+      "cohort": "Higher-cap rescue · 12,288",
+      "treatment": "detail",
+      "replicate": 2,
+      "resolution": "256×256",
+      "shape": "Square",
+      "width": 256,
+      "height": 256,
+      "status": "Native verified · blind reviewed",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon. Keep the face dominant; repeat one angular motif through the armor and circuitry.",
+      "pair_id": "cap-rescue-256x256-r2-detail",
+      "notes": "Verified binary native occupancy.",
+      "evidence": [
+        {
+          "label": "ACAC-006B cap rescue",
+          "url": "https://github.com/techrote/ACAC/blob/e89a95e1e598aee2248228e09c1ad6e6e6fb74e7/research/trials/ACAC-006b-higher-cap-rescue.md"
+        }
+      ],
+      "artwork": "media/demon-acac006b-mac-256x256-r02-detail-cap12288.png"
+    },
+    {
+      "id": "demon-acac006b-mac-512x1024-r02-original-cap12288",
+      "title": "Cyberpunk robot demon · Higher-cap rescue · original · 512×1024",
+      "trial": "ACAC-006",
+      "model": "qwen-local-mac",
+      "route": "DevRig local MACaQ-R",
+      "cohort": "Higher-cap rescue · 12,288",
+      "treatment": "original",
+      "replicate": 2,
+      "resolution": "512×1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "api truncated",
+      "native_status": "api_truncated",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "pair_id": "cap-rescue-512x1024-r2-original",
+      "notes": "Terminal retry without a verified image.",
+      "evidence": [
+        {
+          "label": "ACAC-006B cap rescue",
+          "url": "https://github.com/techrote/ACAC/blob/e89a95e1e598aee2248228e09c1ad6e6e6fb74e7/research/trials/ACAC-006b-higher-cap-rescue.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-acac006b-mac-512x1024-r01-detail-cap12288",
+      "title": "Cyberpunk robot demon · Higher-cap rescue · detail · 512×1024",
+      "trial": "ACAC-006",
+      "model": "qwen-local-mac",
+      "route": "DevRig local MACaQ-R",
+      "cohort": "Higher-cap rescue · 12,288",
+      "treatment": "detail",
+      "replicate": 1,
+      "resolution": "512×1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "Native verified · blind reviewed",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon. Keep the face dominant; repeat one angular motif through the armor and circuitry.",
+      "pair_id": "cap-rescue-512x1024-r1-detail",
+      "notes": "Verified binary native occupancy.",
+      "evidence": [
+        {
+          "label": "ACAC-006B cap rescue",
+          "url": "https://github.com/techrote/ACAC/blob/e89a95e1e598aee2248228e09c1ad6e6e6fb74e7/research/trials/ACAC-006b-higher-cap-rescue.md"
+        }
+      ],
+      "artwork": "media/demon-acac006b-mac-512x1024-r01-detail-cap12288.png"
+    },
+    {
+      "id": "demon-acac006b-mac-256x256-r03-detail-cap12288",
+      "title": "Cyberpunk robot demon · Higher-cap rescue · detail · 256×256",
+      "trial": "ACAC-006",
+      "model": "qwen-local-mac",
+      "route": "DevRig local MACaQ-R",
+      "cohort": "Higher-cap rescue · 12,288",
+      "treatment": "detail",
+      "replicate": 3,
+      "resolution": "256×256",
+      "shape": "Square",
+      "width": 256,
+      "height": 256,
+      "status": "Native verified · blind reviewed",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon. Keep the face dominant; repeat one angular motif through the armor and circuitry.",
+      "pair_id": "cap-rescue-256x256-r3-detail",
+      "notes": "Verified binary native occupancy.",
+      "evidence": [
+        {
+          "label": "ACAC-006B cap rescue",
+          "url": "https://github.com/techrote/ACAC/blob/e89a95e1e598aee2248228e09c1ad6e6e6fb74e7/research/trials/ACAC-006b-higher-cap-rescue.md"
+        }
+      ],
+      "artwork": "media/demon-acac006b-mac-256x256-r03-detail-cap12288.png"
+    },
+    {
+      "id": "demon-acac006b-mac-512x1024-r02-detail-cap12288",
+      "title": "Cyberpunk robot demon · Higher-cap rescue · detail · 512×1024",
+      "trial": "ACAC-006",
+      "model": "qwen-local-mac",
+      "route": "DevRig local MACaQ-R",
+      "cohort": "Higher-cap rescue · 12,288",
+      "treatment": "detail",
+      "replicate": 2,
+      "resolution": "512×1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "Native verified · blind reviewed",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon. Keep the face dominant; repeat one angular motif through the armor and circuitry.",
+      "pair_id": "cap-rescue-512x1024-r2-detail",
+      "notes": "Verified binary native occupancy.",
+      "evidence": [
+        {
+          "label": "ACAC-006B cap rescue",
+          "url": "https://github.com/techrote/ACAC/blob/e89a95e1e598aee2248228e09c1ad6e6e6fb74e7/research/trials/ACAC-006b-higher-cap-rescue.md"
+        }
+      ],
+      "artwork": "media/demon-acac006b-mac-512x1024-r02-detail-cap12288.png"
+    },
+    {
+      "id": "demon-acac006b-mac-512x1024-r03-original-cap12288",
+      "title": "Cyberpunk robot demon · Higher-cap rescue · original · 512×1024",
+      "trial": "ACAC-006",
+      "model": "qwen-local-mac",
+      "route": "DevRig local MACaQ-R",
+      "cohort": "Higher-cap rescue · 12,288",
+      "treatment": "original",
+      "replicate": 3,
+      "resolution": "512×1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "Native verified · blind reviewed",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "pair_id": "cap-rescue-512x1024-r3-original",
+      "notes": "Verified binary native occupancy.",
+      "evidence": [
+        {
+          "label": "ACAC-006B cap rescue",
+          "url": "https://github.com/techrote/ACAC/blob/e89a95e1e598aee2248228e09c1ad6e6e6fb74e7/research/trials/ACAC-006b-higher-cap-rescue.md"
+        }
+      ],
+      "artwork": "media/demon-acac006b-mac-512x1024-r03-original-cap12288.png"
+    },
+    {
+      "id": "demon-acac006b-mac-512x1024-r01-original-cap12288",
+      "title": "Cyberpunk robot demon · Higher-cap rescue · original · 512×1024",
+      "trial": "ACAC-006",
+      "model": "qwen-local-mac",
+      "route": "DevRig local MACaQ-R",
+      "cohort": "Higher-cap rescue · 12,288",
+      "treatment": "original",
+      "replicate": 1,
+      "resolution": "512×1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "Native verified · blind reviewed",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "pair_id": "cap-rescue-512x1024-r1-original",
+      "notes": "Verified binary native occupancy.",
+      "evidence": [
+        {
+          "label": "ACAC-006B cap rescue",
+          "url": "https://github.com/techrote/ACAC/blob/e89a95e1e598aee2248228e09c1ad6e6e6fb74e7/research/trials/ACAC-006b-higher-cap-rescue.md"
+        }
+      ],
+      "artwork": "media/demon-acac006b-mac-512x1024-r01-original-cap12288.png"
+    },
+    {
+      "id": "demon-acac006b-mac-512x1024-r03-detail-cap12288",
+      "title": "Cyberpunk robot demon · Higher-cap rescue · detail · 512×1024",
+      "trial": "ACAC-006",
+      "model": "qwen-local-mac",
+      "route": "DevRig local MACaQ-R",
+      "cohort": "Higher-cap rescue · 12,288",
+      "treatment": "detail",
+      "replicate": 3,
+      "resolution": "512×1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "Native verified · blind reviewed",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon. Keep the face dominant; repeat one angular motif through the armor and circuitry.",
+      "pair_id": "cap-rescue-512x1024-r3-detail",
+      "notes": "Verified binary native occupancy.",
+      "evidence": [
+        {
+          "label": "ACAC-006B cap rescue",
+          "url": "https://github.com/techrote/ACAC/blob/e89a95e1e598aee2248228e09c1ad6e6e6fb74e7/research/trials/ACAC-006b-higher-cap-rescue.md"
+        }
+      ],
+      "artwork": "media/demon-acac006b-mac-512x1024-r03-detail-cap12288.png"
+    },
+    {
+      "id": "demon-acac006b-mac-256x256-r01-original-cap12288",
+      "title": "Cyberpunk robot demon · Higher-cap rescue · original · 256×256",
+      "trial": "ACAC-006",
+      "model": "qwen-local-mac",
+      "route": "DevRig local MACaQ-R",
+      "cohort": "Higher-cap rescue · 12,288",
+      "treatment": "original",
+      "replicate": 1,
+      "resolution": "256×256",
+      "shape": "Square",
+      "width": 256,
+      "height": 256,
+      "status": "geometry refused",
+      "native_status": "geometry_refused",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "pair_id": "cap-rescue-256x256-r1-original",
+      "notes": "Terminal retry without a verified image.",
+      "evidence": [
+        {
+          "label": "ACAC-006B cap rescue",
+          "url": "https://github.com/techrote/ACAC/blob/e89a95e1e598aee2248228e09c1ad6e6e6fb74e7/research/trials/ACAC-006b-higher-cap-rescue.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-acac006b-reap-256x256-r01-detail-cap12288",
+      "title": "Cyberpunk robot demon · Higher-cap rescue · detail · 256×256",
+      "trial": "ACAC-006",
+      "model": "qwen-local-reap",
+      "route": "DevRig local REAP192",
+      "cohort": "Higher-cap rescue · 12,288",
+      "treatment": "detail",
+      "replicate": 1,
+      "resolution": "256×256",
+      "shape": "Square",
+      "width": 256,
+      "height": 256,
+      "status": "not exact direct ops",
+      "native_status": "not_exact_direct_ops",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon. Keep the face dominant; repeat one angular motif through the armor and circuitry.",
+      "pair_id": "cap-rescue-256x256-r1-detail",
+      "notes": "Terminal retry without a verified image.",
+      "evidence": [
+        {
+          "label": "ACAC-006B cap rescue",
+          "url": "https://github.com/techrote/ACAC/blob/e89a95e1e598aee2248228e09c1ad6e6e6fb74e7/research/trials/ACAC-006b-higher-cap-rescue.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-acac006b-reap-512x1024-r02-original-cap12288",
+      "title": "Cyberpunk robot demon · Higher-cap rescue · original · 512×1024",
+      "trial": "ACAC-006",
+      "model": "qwen-local-reap",
+      "route": "DevRig local REAP192",
+      "cohort": "Higher-cap rescue · 12,288",
+      "treatment": "original",
+      "replicate": 2,
+      "resolution": "512×1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "Native verified · blind reviewed",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "pair_id": "cap-rescue-512x1024-r2-original",
+      "notes": "Verified binary native occupancy.",
+      "evidence": [
+        {
+          "label": "ACAC-006B cap rescue",
+          "url": "https://github.com/techrote/ACAC/blob/e89a95e1e598aee2248228e09c1ad6e6e6fb74e7/research/trials/ACAC-006b-higher-cap-rescue.md"
+        }
+      ],
+      "artwork": "media/demon-acac006b-reap-512x1024-r02-original-cap12288.png"
+    },
+    {
+      "id": "demon-acac006b-reap-512x1024-r01-detail-cap12288",
+      "title": "Cyberpunk robot demon · Higher-cap rescue · detail · 512×1024",
+      "trial": "ACAC-006",
+      "model": "qwen-local-reap",
+      "route": "DevRig local REAP192",
+      "cohort": "Higher-cap rescue · 12,288",
+      "treatment": "detail",
+      "replicate": 1,
+      "resolution": "512×1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "Native verified · blind reviewed",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon. Keep the face dominant; repeat one angular motif through the armor and circuitry.",
+      "pair_id": "cap-rescue-512x1024-r1-detail",
+      "notes": "Verified binary native occupancy.",
+      "evidence": [
+        {
+          "label": "ACAC-006B cap rescue",
+          "url": "https://github.com/techrote/ACAC/blob/e89a95e1e598aee2248228e09c1ad6e6e6fb74e7/research/trials/ACAC-006b-higher-cap-rescue.md"
+        }
+      ],
+      "artwork": "media/demon-acac006b-reap-512x1024-r01-detail-cap12288.png"
+    },
+    {
+      "id": "demon-acac006b-reap-256x256-r03-detail-cap12288",
+      "title": "Cyberpunk robot demon · Higher-cap rescue · detail · 256×256",
+      "trial": "ACAC-006",
+      "model": "qwen-local-reap",
+      "route": "DevRig local REAP192",
+      "cohort": "Higher-cap rescue · 12,288",
+      "treatment": "detail",
+      "replicate": 3,
+      "resolution": "256×256",
+      "shape": "Square",
+      "width": 256,
+      "height": 256,
+      "status": "Native verified · blind reviewed",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon. Keep the face dominant; repeat one angular motif through the armor and circuitry.",
+      "pair_id": "cap-rescue-256x256-r3-detail",
+      "notes": "Verified binary native occupancy.",
+      "evidence": [
+        {
+          "label": "ACAC-006B cap rescue",
+          "url": "https://github.com/techrote/ACAC/blob/e89a95e1e598aee2248228e09c1ad6e6e6fb74e7/research/trials/ACAC-006b-higher-cap-rescue.md"
+        }
+      ],
+      "artwork": "media/demon-acac006b-reap-256x256-r03-detail-cap12288.png"
+    },
+    {
+      "id": "demon-acac006b-reap-512x1024-r02-detail-cap12288",
+      "title": "Cyberpunk robot demon · Higher-cap rescue · detail · 512×1024",
+      "trial": "ACAC-006",
+      "model": "qwen-local-reap",
+      "route": "DevRig local REAP192",
+      "cohort": "Higher-cap rescue · 12,288",
+      "treatment": "detail",
+      "replicate": 2,
+      "resolution": "512×1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "scope refused",
+      "native_status": "scope_refused",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon. Keep the face dominant; repeat one angular motif through the armor and circuitry.",
+      "pair_id": "cap-rescue-512x1024-r2-detail",
+      "notes": "Terminal retry without a verified image.",
+      "evidence": [
+        {
+          "label": "ACAC-006B cap rescue",
+          "url": "https://github.com/techrote/ACAC/blob/e89a95e1e598aee2248228e09c1ad6e6e6fb74e7/research/trials/ACAC-006b-higher-cap-rescue.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-acac006b-reap-512x1024-r03-original-cap12288",
+      "title": "Cyberpunk robot demon · Higher-cap rescue · original · 512×1024",
+      "trial": "ACAC-006",
+      "model": "qwen-local-reap",
+      "route": "DevRig local REAP192",
+      "cohort": "Higher-cap rescue · 12,288",
+      "treatment": "original",
+      "replicate": 3,
+      "resolution": "512×1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "Native verified · blind reviewed",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "pair_id": "cap-rescue-512x1024-r3-original",
+      "notes": "Verified binary native occupancy.",
+      "evidence": [
+        {
+          "label": "ACAC-006B cap rescue",
+          "url": "https://github.com/techrote/ACAC/blob/e89a95e1e598aee2248228e09c1ad6e6e6fb74e7/research/trials/ACAC-006b-higher-cap-rescue.md"
+        }
+      ],
+      "artwork": "media/demon-acac006b-reap-512x1024-r03-original-cap12288.png"
+    },
+    {
+      "id": "demon-acac006b-reap-512x1024-r01-original-cap12288",
+      "title": "Cyberpunk robot demon · Higher-cap rescue · original · 512×1024",
+      "trial": "ACAC-006",
+      "model": "qwen-local-reap",
+      "route": "DevRig local REAP192",
+      "cohort": "Higher-cap rescue · 12,288",
+      "treatment": "original",
+      "replicate": 1,
+      "resolution": "512×1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "Native verified · blind reviewed",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "pair_id": "cap-rescue-512x1024-r1-original",
+      "notes": "Verified binary native occupancy.",
+      "evidence": [
+        {
+          "label": "ACAC-006B cap rescue",
+          "url": "https://github.com/techrote/ACAC/blob/e89a95e1e598aee2248228e09c1ad6e6e6fb74e7/research/trials/ACAC-006b-higher-cap-rescue.md"
+        }
+      ],
+      "artwork": "media/demon-acac006b-reap-512x1024-r01-original-cap12288.png"
+    },
+    {
+      "id": "demon-acac006b-reap-512x1024-r03-detail-cap12288",
+      "title": "Cyberpunk robot demon · Higher-cap rescue · detail · 512×1024",
+      "trial": "ACAC-006",
+      "model": "qwen-local-reap",
+      "route": "DevRig local REAP192",
+      "cohort": "Higher-cap rescue · 12,288",
+      "treatment": "detail",
+      "replicate": 3,
+      "resolution": "512×1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "Native verified · blind reviewed",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon. Keep the face dominant; repeat one angular motif through the armor and circuitry.",
+      "pair_id": "cap-rescue-512x1024-r3-detail",
+      "notes": "Verified binary native occupancy.",
+      "evidence": [
+        {
+          "label": "ACAC-006B cap rescue",
+          "url": "https://github.com/techrote/ACAC/blob/e89a95e1e598aee2248228e09c1ad6e6e6fb74e7/research/trials/ACAC-006b-higher-cap-rescue.md"
+        }
+      ],
+      "artwork": "media/demon-acac006b-reap-512x1024-r03-detail-cap12288.png"
+    },
+    {
+      "id": "demon-acac006b-reap-256x256-r01-original-cap12288",
+      "title": "Cyberpunk robot demon · Higher-cap rescue · original · 256×256",
+      "trial": "ACAC-006",
+      "model": "qwen-local-reap",
+      "route": "DevRig local REAP192",
+      "cohort": "Higher-cap rescue · 12,288",
+      "treatment": "original",
+      "replicate": 1,
+      "resolution": "256×256",
+      "shape": "Square",
+      "width": 256,
+      "height": 256,
+      "status": "Native verified · blind reviewed",
+      "native_status": "verified_native",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "pair_id": "cap-rescue-256x256-r1-original",
+      "notes": "Verified binary native occupancy.",
+      "evidence": [
+        {
+          "label": "ACAC-006B cap rescue",
+          "url": "https://github.com/techrote/ACAC/blob/e89a95e1e598aee2248228e09c1ad6e6e6fb74e7/research/trials/ACAC-006b-higher-cap-rescue.md"
+        }
+      ],
+      "artwork": "media/demon-acac006b-reap-256x256-r01-original-cap12288.png"
+    },
+    {
+      "id": "demon-acac006b-nv-256x256-r02-detail-cap12288",
+      "title": "Cyberpunk robot demon · Higher-cap rescue · detail · 256×256",
+      "trial": "ACAC-006",
+      "model": "qwen/qwen4-35b-a3b",
+      "route": "NVIDIA Qwen",
+      "cohort": "Higher-cap rescue · 12,288",
+      "treatment": "detail",
+      "replicate": 2,
+      "resolution": "256×256",
+      "shape": "Square",
+      "width": 256,
+      "height": 256,
+      "status": "Held · not submitted",
+      "native_status": "api_not_run_provider_hold",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon. Keep the face dominant; repeat one angular motif through the armor and circuitry.",
+      "pair_id": "cap-rescue-256x256-r2-detail",
+      "notes": "Held, not submitted. Excluded from attempts.",
+      "evidence": [
+        {
+          "label": "ACAC-006B cap rescue",
+          "url": "https://github.com/techrote/ACAC/blob/e89a95e1e598aee2248228e09c1ad6e6e6fb74e7/research/trials/ACAC-006b-higher-cap-rescue.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-acac006b-nv-256x256-r03-original-cap12288",
+      "title": "Cyberpunk robot demon · Higher-cap rescue · original · 256×256",
+      "trial": "ACAC-006",
+      "model": "qwen/qwen4-35b-a3b",
+      "route": "NVIDIA Qwen",
+      "cohort": "Higher-cap rescue · 12,288",
+      "treatment": "original",
+      "replicate": 3,
+      "resolution": "256×256",
+      "shape": "Square",
+      "width": 256,
+      "height": 256,
+      "status": "Held · not submitted",
+      "native_status": "api_not_run_provider_hold",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "pair_id": "cap-rescue-256x256-r3-original",
+      "notes": "Held, not submitted. Excluded from attempts.",
+      "evidence": [
+        {
+          "label": "ACAC-006B cap rescue",
+          "url": "https://github.com/techrote/ACAC/blob/e89a95e1e598aee2248228e09c1ad6e6e6fb74e7/research/trials/ACAC-006b-higher-cap-rescue.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-acac006b-nv-512x1024-r02-original-cap12288",
+      "title": "Cyberpunk robot demon · Higher-cap rescue · original · 512×1024",
+      "trial": "ACAC-006",
+      "model": "qwen/qwen4-35b-a3b",
+      "route": "NVIDIA Qwen",
+      "cohort": "Higher-cap rescue · 12,288",
+      "treatment": "original",
+      "replicate": 2,
+      "resolution": "512×1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "Held · not submitted",
+      "native_status": "api_not_run_provider_hold",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "pair_id": "cap-rescue-512x1024-r2-original",
+      "notes": "Held, not submitted. Excluded from attempts.",
+      "evidence": [
+        {
+          "label": "ACAC-006B cap rescue",
+          "url": "https://github.com/techrote/ACAC/blob/e89a95e1e598aee2248228e09c1ad6e6e6fb74e7/research/trials/ACAC-006b-higher-cap-rescue.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-acac006b-nv-512x1024-r01-detail-cap12288",
+      "title": "Cyberpunk robot demon · Higher-cap rescue · detail · 512×1024",
+      "trial": "ACAC-006",
+      "model": "qwen/qwen4-35b-a3b",
+      "route": "NVIDIA Qwen",
+      "cohort": "Higher-cap rescue · 12,288",
+      "treatment": "detail",
+      "replicate": 1,
+      "resolution": "512×1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "Held · not submitted",
+      "native_status": "api_not_run_provider_hold",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon. Keep the face dominant; repeat one angular motif through the armor and circuitry.",
+      "pair_id": "cap-rescue-512x1024-r1-detail",
+      "notes": "Held, not submitted. Excluded from attempts.",
+      "evidence": [
+        {
+          "label": "ACAC-006B cap rescue",
+          "url": "https://github.com/techrote/ACAC/blob/e89a95e1e598aee2248228e09c1ad6e6e6fb74e7/research/trials/ACAC-006b-higher-cap-rescue.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-acac006b-nv-256x256-r03-detail-cap12288",
+      "title": "Cyberpunk robot demon · Higher-cap rescue · detail · 256×256",
+      "trial": "ACAC-006",
+      "model": "qwen/qwen4-35b-a3b",
+      "route": "NVIDIA Qwen",
+      "cohort": "Higher-cap rescue · 12,288",
+      "treatment": "detail",
+      "replicate": 3,
+      "resolution": "256×256",
+      "shape": "Square",
+      "width": 256,
+      "height": 256,
+      "status": "Held · not submitted",
+      "native_status": "api_not_run_provider_hold",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon. Keep the face dominant; repeat one angular motif through the armor and circuitry.",
+      "pair_id": "cap-rescue-256x256-r3-detail",
+      "notes": "Held, not submitted. Excluded from attempts.",
+      "evidence": [
+        {
+          "label": "ACAC-006B cap rescue",
+          "url": "https://github.com/techrote/ACAC/blob/e89a95e1e598aee2248228e09c1ad6e6e6fb74e7/research/trials/ACAC-006b-higher-cap-rescue.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-acac006b-nv-512x1024-r02-detail-cap12288",
+      "title": "Cyberpunk robot demon · Higher-cap rescue · detail · 512×1024",
+      "trial": "ACAC-006",
+      "model": "qwen/qwen4-35b-a3b",
+      "route": "NVIDIA Qwen",
+      "cohort": "Higher-cap rescue · 12,288",
+      "treatment": "detail",
+      "replicate": 2,
+      "resolution": "512×1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "Held · not submitted",
+      "native_status": "api_not_run_provider_hold",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon. Keep the face dominant; repeat one angular motif through the armor and circuitry.",
+      "pair_id": "cap-rescue-512x1024-r2-detail",
+      "notes": "Held, not submitted. Excluded from attempts.",
+      "evidence": [
+        {
+          "label": "ACAC-006B cap rescue",
+          "url": "https://github.com/techrote/ACAC/blob/e89a95e1e598aee2248228e09c1ad6e6e6fb74e7/research/trials/ACAC-006b-higher-cap-rescue.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-acac006b-nv-512x1024-r03-original-cap12288",
+      "title": "Cyberpunk robot demon · Higher-cap rescue · original · 512×1024",
+      "trial": "ACAC-006",
+      "model": "qwen/qwen4-35b-a3b",
+      "route": "NVIDIA Qwen",
+      "cohort": "Higher-cap rescue · 12,288",
+      "treatment": "original",
+      "replicate": 3,
+      "resolution": "512×1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "Held · not submitted",
+      "native_status": "api_not_run_provider_hold",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon",
+      "pair_id": "cap-rescue-512x1024-r3-original",
+      "notes": "Held, not submitted. Excluded from attempts.",
+      "evidence": [
+        {
+          "label": "ACAC-006B cap rescue",
+          "url": "https://github.com/techrote/ACAC/blob/e89a95e1e598aee2248228e09c1ad6e6e6fb74e7/research/trials/ACAC-006b-higher-cap-rescue.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-acac006b-nv-512x1024-r03-detail-cap12288",
+      "title": "Cyberpunk robot demon · Higher-cap rescue · detail · 512×1024",
+      "trial": "ACAC-006",
+      "model": "qwen/qwen4-35b-a3b",
+      "route": "NVIDIA Qwen",
+      "cohort": "Higher-cap rescue · 12,288",
+      "treatment": "detail",
+      "replicate": 3,
+      "resolution": "512×1024",
+      "shape": "Portrait",
+      "width": 512,
+      "height": 1024,
+      "status": "Held · not submitted",
+      "native_status": "api_not_run_provider_hold",
+      "score": null,
+      "prompt": "draw cyberpunk robot demon. Keep the face dominant; repeat one angular motif through the armor and circuitry.",
+      "pair_id": "cap-rescue-512x1024-r3-detail",
+      "notes": "Held, not submitted. Excluded from attempts.",
+      "evidence": [
+        {
+          "label": "ACAC-006B cap rescue",
+          "url": "https://github.com/techrote/ACAC/blob/e89a95e1e598aee2248228e09c1ad6e6e6fb74e7/research/trials/ACAC-006b-higher-cap-rescue.md"
         }
       ]
     }
