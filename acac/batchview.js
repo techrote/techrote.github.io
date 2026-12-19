@@ -223,7 +223,7 @@
     if(addons[0].status!=="fulfilled")throw addons[0].reason;
     const review=addons[0].value;
     if(review)[axes,results]=official(review);
-    assessmentLabel=review?"Only published visual assessments count. Review mean is /5.":"No assessment published yet; all drawings are unreviewed.";
+    assessmentLabel=review?"Ratings evaluate the published monochrome occupancy images, not material colour. Review mean is /5.":"No assessment published yet; all drawings are unreviewed.";
    }catch{
     assessmentLabel="Assessment unavailable or invalid; drawings are shown as unreviewed.";
    }
