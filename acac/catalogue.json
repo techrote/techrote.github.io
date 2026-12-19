@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "title": "Cyberpunk Demon Lab · early preview",
+  "trial": "ACAC-005",
+  "updated_at": "2026-12-19T14:04:15.571Z",
+  "entries": [
+    {
+      "id": "demon-049006b8bb2dfc42",
+      "title": "Cyberpunk robot demon",
+      "model": "Nemotron 3.5 Super VL",
+      "route": "NVIDIA Build",
+      "width": 256,
+      "height": 256,
+      "resolution": "256×256",
+      "shape": "Square",
+      "status": "Preview sample · ungraded",
+      "native_status": "verified_native",
+      "score": null,
+      "pair_id": "256x256",
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Early arrival sample; not representative of the full experiment.",
+      "evidence": [
+        {
+          "label": "ACAC-005 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-demon-context-transfer.md"
+        }
+      ],
+      "artwork": "media/demon-049006b8bb2dfc42.png"
+    },
+    {
+      "id": "demon-10666b25ac62f7ba",
+      "title": "Cyberpunk robot demon",
+      "model": "Nemotron 3.5 Lightning",
+      "route": "NVIDIA Build",
+      "width": 128,
+      "height": 256,
+      "resolution": "128×256",
+      "shape": "1:2 portrait",
+      "status": "Preview sample · ungraded",
+      "native_status": "verified_native",
+      "score": null,
+      "pair_id": "128x256",
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Early arrival sample; not representative of the full experiment.",
+      "evidence": [
+        {
+          "label": "ACAC-005 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-demon-context-transfer.md"
+        }
+      ],
+      "artwork": "media/demon-10666b25ac62f7ba.png"
+    },
+    {
+      "id": "demon-10a1dfaa9466d81c",
+      "title": "Cyberpunk robot demon",
+      "model": "Nemotron 3.5 Lightning",
+      "route": "NVIDIA Build",
+      "width": 256,
+      "height": 512,
+      "resolution": "256×512",
+      "shape": "1:2 portrait",
+      "status": "Preview sample · ungraded",
+      "native_status": "geometry_refused",
+      "score": null,
+      "pair_id": "256x512",
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Early arrival sample; not representative of the full experiment.",
+      "evidence": [
+        {
+          "label": "ACAC-005 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-demon-context-transfer.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-1c1643cea48f0c4c",
+      "title": "Cyberpunk robot demon",
+      "model": "Nemotron 3.5 Super VL",
+      "route": "NVIDIA Build",
+      "width": 256,
+      "height": 512,
+      "resolution": "256×512",
+      "shape": "1:2 portrait",
+      "status": "Preview sample · ungraded",
+      "native_status": "verified_native",
+      "score": null,
+      "pair_id": "256x512",
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Early arrival sample; not representative of the full experiment.",
+      "evidence": [
+        {
+          "label": "ACAC-005 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-demon-context-transfer.md"
+        }
+      ],
+      "artwork": "media/demon-1c1643cea48f0c4c.png"
+    },
+    {
+      "id": "demon-346f386331d8723b",
+      "title": "Cyberpunk robot demon",
+      "model": "Nemotron 3.5 Super VL",
+      "route": "NVIDIA Build",
+      "width": 1024,
+      "height": 1024,
+      "resolution": "1024×1024",
+      "shape": "Square",
+      "status": "Preview sample · ungraded",
+      "native_status": "verified_native",
+      "score": null,
+      "pair_id": "1024x1024",
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Early arrival sample; not representative of the full experiment.",
+      "evidence": [
+        {
+          "label": "ACAC-005 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-demon-context-transfer.md"
+        }
+      ],
+      "artwork": "media/demon-346f386331d8723b.png"
+    },
+    {
+      "id": "demon-5cc57a742c808fb8",
+      "title": "Cyberpunk robot demon",
+      "model": "Qwen4-35B-A3B",
+      "route": "NVIDIA Build",
+      "width": 512,
+      "height": 512,
+      "resolution": "512×512",
+      "shape": "Square",
+      "status": "Preview sample · ungraded",
+      "native_status": "geometry_refused",
+      "score": null,
+      "pair_id": "512x512",
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Early arrival sample; not representative of the full experiment.",
+      "evidence": [
+        {
+          "label": "ACAC-005 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-demon-context-transfer.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-69435b250fd393ac",
+      "title": "Cyberpunk robot demon",
+      "model": "Nemotron 3.5 Super VL",
+      "route": "NVIDIA Build",
+      "width": 128,
+      "height": 128,
+      "resolution": "128×128",
+      "shape": "Square",
+      "status": "Preview sample · ungraded",
+      "native_status": "verified_native",
+      "score": null,
+      "pair_id": "128x128",
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Early arrival sample; not representative of the full experiment.",
+      "evidence": [
+        {
+          "label": "ACAC-005 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-demon-context-transfer.md"
+        }
+      ],
+      "artwork": "media/demon-69435b250fd393ac.png"
+    },
+    {
+      "id": "demon-6cd860031d367c0e",
+      "title": "Cyberpunk robot demon",
+      "model": "Nemotron 3.5 Lightning",
+      "route": "NVIDIA Build",
+      "width": 1024,
+      "height": 1024,
+      "resolution": "1024×1024",
+      "shape": "Square",
+      "status": "Preview sample · ungraded",
+      "native_status": "verified_native",
+      "score": null,
+      "pair_id": "1024x1024",
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Early arrival sample; not representative of the full experiment.",
+      "evidence": [
+        {
+          "label": "ACAC-005 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-demon-context-transfer.md"
+        }
+      ],
+      "artwork": "media/demon-6cd860031d367c0e.png"
+    },
+    {
+      "id": "demon-88834de50dd84862",
+      "title": "Cyberpunk robot demon",
+      "model": "Nemotron 3.5 Lightning",
+      "route": "NVIDIA Build",
+      "width": 512,
+      "height": 512,
+      "resolution": "512×512",
+      "shape": "Square",
+      "status": "Preview sample · ungraded",
+      "native_status": "verified_native",
+      "score": null,
+      "pair_id": "512x512",
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Early arrival sample; not representative of the full experiment.",
+      "evidence": [
+        {
+          "label": "ACAC-005 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-demon-context-transfer.md"
+        }
+      ],
+      "artwork": "media/demon-88834de50dd84862.png"
+    },
+    {
+      "id": "demon-8c3bb6765eee1fca",
+      "title": "Cyberpunk robot demon",
+      "model": "Nemotron 3.5 Lightning",
+      "route": "NVIDIA Build",
+      "width": 256,
+      "height": 256,
+      "resolution": "256×256",
+      "shape": "Square",
+      "status": "Preview sample · ungraded",
+      "native_status": "verified_native",
+      "score": null,
+      "pair_id": "256x256",
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Early arrival sample; not representative of the full experiment.",
+      "evidence": [
+        {
+          "label": "ACAC-005 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-demon-context-transfer.md"
+        }
+      ],
+      "artwork": "media/demon-8c3bb6765eee1fca.png"
+    },
+    {
+      "id": "demon-e38878652d142a7a",
+      "title": "Cyberpunk robot demon",
+      "model": "Nemotron 3.5 Lightning",
+      "route": "NVIDIA Build",
+      "width": 512,
+      "height": 1024,
+      "resolution": "512×1024",
+      "shape": "1:2 portrait",
+      "status": "Preview sample · ungraded",
+      "native_status": "verified_native",
+      "score": null,
+      "pair_id": "512x1024",
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Early arrival sample; not representative of the full experiment.",
+      "evidence": [
+        {
+          "label": "ACAC-005 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-demon-context-transfer.md"
+        }
+      ],
+      "artwork": "media/demon-e38878652d142a7a.png"
+    },
+    {
+      "id": "demon-f2fa65d66c078353",
+      "title": "Cyberpunk robot demon",
+      "model": "Nemotron 3.5 Lightning",
+      "route": "NVIDIA Build",
+      "width": 128,
+      "height": 128,
+      "resolution": "128×128",
+      "shape": "Square",
+      "status": "Preview sample · ungraded",
+      "native_status": "geometry_refused",
+      "score": null,
+      "pair_id": "128x128",
+      "prompt": "draw cyberpunk robot demon",
+      "notes": "Early arrival sample; not representative of the full experiment.",
+      "evidence": [
+        {
+          "label": "ACAC-005 protocol",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-demon-context-transfer.md"
+        }
+      ]
+    }
+  ]
+}
