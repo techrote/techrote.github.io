@@ -1170,6 +1170,42 @@
       "input_tokens": 323,
       "output_tokens": 1816,
       "wall_ms": 20007
+    },
+    "demon-ff4274f41a601436": {
+      "attempt": 1,
+      "input_tokens": 367,
+      "output_tokens": 2177,
+      "wall_ms": 22536
+    },
+    "demon-6d9c5515444dff38": {
+      "attempt": 1,
+      "input_tokens": 367,
+      "output_tokens": 1869,
+      "wall_ms": 19968
+    },
+    "demon-8b116dbe131adeba": {
+      "attempt": 2,
+      "input_tokens": 367,
+      "output_tokens": 1461,
+      "wall_ms": 15087
+    },
+    "demon-cb5bc0ef610a600a": {
+      "attempt": 2,
+      "input_tokens": 367,
+      "output_tokens": 1896,
+      "wall_ms": 18889
+    },
+    "demon-7f44b2af12dc97d0": {
+      "attempt": 3,
+      "input_tokens": 367,
+      "output_tokens": 1956,
+      "wall_ms": 19162
+    },
+    "demon-198381c12ed14aac": {
+      "attempt": 3,
+      "input_tokens": 367,
+      "output_tokens": 1755,
+      "wall_ms": 18584
     }
   }
 }

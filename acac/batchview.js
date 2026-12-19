@@ -69,7 +69,7 @@
    if(!path)continue;
    const [w,h]=dimensions(r), size=w&&h?w+" × "+h:text(r.resolution,"Unknown dimensions");
    const aspect=w&&h?(w===h?"Square":(w<h?"Portrait":"Landscape")):text(r.shape,"Unknown");
-   const record={id:r.id,i,path,w,h,size,aspect,model:text(r.model,"Unknown model"),route:text(r.route,"Unknown route"),
+   const record={id:r.id,i,path,thumbnail:urlPolicy(r.thumbnail),w,h,size,aspect,model:text(r.model,"Unknown model"),route:text(r.route,"Unknown route"),
       title:text(r.title,r.id),prompt:text(r.prompt),native:text(r.native_status,"Unverified"),review:review.get(r.id)||null,generation:telemetry.get(r.id)||null};
    record.assessment=record.review?.status||"unreviewed";
    record.query=[record.id,record.title,record.model,record.route,record.size,record.aspect,record.prompt,record.native,record.assessment].join(" ").toLowerCase();
@@ -124,8 +124,8 @@
   link.setAttribute("aria-label","Inspect "+r.title+" · "+r.model);
   const im=node("img");im.alt=r.title;im.loading="lazy";im.decoding="async";
   if(r.w&&r.h){im.width=r.w;im.height=r.h;}
-  im.src=r.path;
-  im.addEventListener("error",()=>{im.remove();link.append(node("p","Image could not load","broken"));},{once:true});
+  im.src=r.thumbnail||r.path;
+  im.addEventListener("error",()=>{if(r.thumbnail&&im.src!==r.path){im.src=r.path;return;}im.remove();link.append(node("p","Image could not load","broken"));});
   link.append(im);
   const by=node("button","i","peek");by.type="button";
   by.setAttribute("aria-label","Generation details for "+r.title);

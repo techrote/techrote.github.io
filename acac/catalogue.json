@@ -2,7 +2,7 @@
   "schema_version": 1,
   "title": "ACAC-005 � Cyberpunk Robot Demon",
   "trial": "ACAC-005",
-  "updated_at": "2026-12-19T14:32:33.479983+00:00",
+  "updated_at": "2026-12-19T14:51:22.698Z",
   "entries": [
     {
       "id": "demon-01933cd3d8954057",
@@ -1485,6 +1485,121 @@
         },
         {
           "label": "Launch and control evidence",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-launch-record.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-ff4274f41a601436",
+      "title": "Cyberpunk robot demon · large 2048×2048 · attempt 1",
+      "model": "gpt-5.6-terra",
+      "route": "Terra Free",
+      "width": 2048,
+      "height": 2048,
+      "resolution": "2048×2048",
+      "shape": "Square",
+      "status": "Native verified - ungraded",
+      "native_status": "verified_native",
+      "prompt": "draw cyberpunk robot demon",
+      "pair_id": "large-blank-2048x2048-r1",
+      "notes": "One-turn large blank canvas. Separate from the 432-assignment baseline; no visual grade yet.",
+      "artwork": "media/demon-ff4274f41a601436.png",
+      "thumbnail": "media/demon-ff4274f41a601436-thumb.png",
+      "evidence": [
+        {
+          "label": "Large-canvas execution and scope controls",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-launch-record.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-6d9c5515444dff38",
+      "title": "Cyberpunk robot demon · large 4096×2048 · attempt 1",
+      "model": "gpt-5.6-terra",
+      "route": "Terra Free",
+      "width": 4096,
+      "height": 2048,
+      "resolution": "4096×2048",
+      "shape": "Landscape",
+      "status": "Native verified - ungraded",
+      "native_status": "verified_native",
+      "prompt": "draw cyberpunk robot demon",
+      "pair_id": "large-blank-4096x2048-r1",
+      "notes": "One-turn large blank canvas. Separate from the 432-assignment baseline; no visual grade yet.",
+      "artwork": "media/demon-6d9c5515444dff38.png",
+      "thumbnail": "media/demon-6d9c5515444dff38-thumb.png",
+      "evidence": [
+        {
+          "label": "Large-canvas execution and scope controls",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-launch-record.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-cb5bc0ef610a600a",
+      "title": "Cyberpunk robot demon · large 4096×2048 · attempt 2",
+      "model": "gpt-5.6-terra",
+      "route": "Terra Free",
+      "width": 4096,
+      "height": 2048,
+      "resolution": "4096×2048",
+      "shape": "Landscape",
+      "status": "Native verified - ungraded",
+      "native_status": "verified_native",
+      "prompt": "draw cyberpunk robot demon",
+      "pair_id": "large-blank-4096x2048-r2",
+      "notes": "One-turn large blank canvas. Separate from the 432-assignment baseline; no visual grade yet.",
+      "artwork": "media/demon-cb5bc0ef610a600a.png",
+      "thumbnail": "media/demon-cb5bc0ef610a600a-thumb.png",
+      "evidence": [
+        {
+          "label": "Large-canvas execution and scope controls",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-launch-record.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-7f44b2af12dc97d0",
+      "title": "Cyberpunk robot demon · large 2048×2048 · attempt 3",
+      "model": "gpt-5.6-terra",
+      "route": "Terra Free",
+      "width": 2048,
+      "height": 2048,
+      "resolution": "2048×2048",
+      "shape": "Square",
+      "status": "Native verified - ungraded",
+      "native_status": "verified_native",
+      "prompt": "draw cyberpunk robot demon",
+      "pair_id": "large-blank-2048x2048-r3",
+      "notes": "One-turn large blank canvas. Separate from the 432-assignment baseline; no visual grade yet.",
+      "artwork": "media/demon-7f44b2af12dc97d0.png",
+      "thumbnail": "media/demon-7f44b2af12dc97d0-thumb.png",
+      "evidence": [
+        {
+          "label": "Large-canvas execution and scope controls",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-launch-record.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-198381c12ed14aac",
+      "title": "Cyberpunk robot demon · large 4096×2048 · attempt 3",
+      "model": "gpt-5.6-terra",
+      "route": "Terra Free",
+      "width": 4096,
+      "height": 2048,
+      "resolution": "4096×2048",
+      "shape": "Landscape",
+      "status": "Native verified - ungraded",
+      "native_status": "verified_native",
+      "prompt": "draw cyberpunk robot demon",
+      "pair_id": "large-blank-4096x2048-r3",
+      "notes": "One-turn large blank canvas. Separate from the 432-assignment baseline; no visual grade yet.",
+      "artwork": "media/demon-198381c12ed14aac.png",
+      "thumbnail": "media/demon-198381c12ed14aac-thumb.png",
+      "evidence": [
+        {
+          "label": "Large-canvas execution and scope controls",
           "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-launch-record.md"
         }
       ]
@@ -10910,6 +11025,27 @@
         },
         {
           "label": "Launch and control evidence",
+          "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-launch-record.md"
+        }
+      ]
+    },
+    {
+      "id": "demon-8b116dbe131adeba",
+      "title": "Cyberpunk robot demon · large 2048×2048 · attempt 2",
+      "model": "gpt-5.6-terra",
+      "route": "Terra Free",
+      "width": 2048,
+      "height": 2048,
+      "resolution": "2048×2048",
+      "shape": "Square",
+      "status": "Native parser refused",
+      "native_status": "parse_refused",
+      "prompt": "draw cyberpunk robot demon",
+      "pair_id": "large-blank-2048x2048-r2",
+      "notes": "One-turn large blank canvas. Separate from the 432-assignment baseline; no visual grade yet.",
+      "evidence": [
+        {
+          "label": "Large-canvas execution and scope controls",
           "url": "https://github.com/techrote/ACAC/blob/main/research/trials/ACAC-005-launch-record.md"
         }
       ]
