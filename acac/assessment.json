@@ -93,6 +93,156 @@
       },
       "mean": 2.4,
       "note": "Forked horns, a visor slit and separated blocky legs give a readable silhouette. The almost blank torso limits the intricacy."
+    },
+    "demon-a2322afda20d80e2": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "meta-palette-screen",
+      "scores": {
+        "prompt_fit": 1,
+        "silhouette": 1,
+        "composition": 2,
+        "detail": 2,
+        "coherence": 2,
+        "originality": 2
+      },
+      "mean": 1.7,
+      "note": "Circular cutouts give the isolated mechanical modules a shared pattern; the missing middle breaks the figure."
+    },
+    "demon-f54a68a1d502122e": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "meta-palette-screen",
+      "scores": {
+        "prompt_fit": 3,
+        "silhouette": 4,
+        "composition": 3,
+        "detail": 3,
+        "coherence": 4,
+        "originality": 3
+      },
+      "mean": 3.3,
+      "note": "Segmented horns, a circular chest core and hanging cables are legible; the large neutral face takes away some menace."
+    },
+    "demon-e38878652d142a7a": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "meta-palette-screen",
+      "scores": {
+        "prompt_fit": 0,
+        "silhouette": 0.5,
+        "composition": 1.5,
+        "detail": 0,
+        "coherence": 1.5,
+        "originality": 1.5
+      },
+      "mean": 0.8,
+      "note": "A strong ellipse-and-wedge contrast, but no recognizable demon, robot, or internal details."
+    },
+    "demon-88834de50dd84862": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "meta-palette-screen",
+      "scores": {
+        "prompt_fit": 0,
+        "silhouette": 0.5,
+        "composition": 2,
+        "detail": 0.5,
+        "coherence": 1.5,
+        "originality": 1
+      },
+      "mean": 0.9,
+      "note": "Fine registration marks frame a bright square; the center does not resolve into the requested subject."
+    },
+    "demon-28a1eef99e0c4b78": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "meta-palette-screen",
+      "scores": {
+        "prompt_fit": 3,
+        "silhouette": 4,
+        "composition": 4,
+        "detail": 3.5,
+        "coherence": 4,
+        "originality": 3
+      },
+      "mean": 3.6,
+      "note": "Blade-like horns, claw hands and visible joints form a readable robot demon; little in the setting reads as cyberpunk."
+    },
+    "demon-8c126503531e277d": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "meta-palette-screen",
+      "scores": {
+        "prompt_fit": 3,
+        "silhouette": 3,
+        "composition": 3.5,
+        "detail": 2.5,
+        "coherence": 3.5,
+        "originality": 4
+      },
+      "mean": 3.3,
+      "note": "Circuit traces make a distinctive graphic halo, but the face and torso read as a single blank mass."
+    },
+    "demon-96e0084524c98e19": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "meta-palette-screen",
+      "scores": {
+        "prompt_fit": 0,
+        "silhouette": 1,
+        "composition": 1,
+        "detail": 0,
+        "coherence": 1.5,
+        "originality": 1
+      },
+      "mean": 0.8,
+      "note": "Stair-step edges are crisp; the cropped form offers no clear character cues."
+    },
+    "demon-94fa4387844d9e45": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "meta-palette-screen",
+      "scores": {
+        "prompt_fit": 4.5,
+        "silhouette": 4,
+        "composition": 4,
+        "detail": 4,
+        "coherence": 4,
+        "originality": 4
+      },
+      "mean": 4.1,
+      "note": "Fanged face, horns, mechanical chest ornament and circuit frame integrate the brief; symmetry and a tight border crowd the limbs."
+    },
+    "demon-eedae9647b0a3d21": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "meta-palette-screen",
+      "scores": {
+        "prompt_fit": 2.5,
+        "silhouette": 4,
+        "composition": 3.5,
+        "detail": 2,
+        "coherence": 3.5,
+        "originality": 4
+      },
+      "mean": 3.3,
+      "note": "Blade wings give a strong demon silhouette, but the face and torso merge and lose mechanical detail."
+    },
+    "demon-e0641f0912639343": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "meta-palette-screen",
+      "scores": {
+        "prompt_fit": 2,
+        "silhouette": 3.5,
+        "composition": 2.5,
+        "detail": 1.5,
+        "coherence": 3,
+        "originality": 3.5
+      },
+      "mean": 2.7,
+      "note": "Long antennae and angular fingertips make a distinctive insectoid shape; the blank head and cropped feet soften the read."
     }
   }
 }
