@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark">
+<meta name="description" content="Browse all published ACAC drawings in a continuous wall, with generation metadata and independent visual review.">
+<title>Batchview · ACAC</title><link rel="stylesheet" href="batchview.css"><script src="batchview.js" defer></script></head>
+<body>
+<a class="skip" href="#wall">Skip to drawings</a>
+<header class="bench">
+ <div class="mast">
+  <a class="wordmark" href="./" aria-label="ACAC inspector">ACAC<span aria-hidden="true">/</span></a>
+  <h1>Batchview</h1>
+  <nav aria-label="ACAC views"><a href="./">Inspector</a><a href="https://github.com/techrote/ACAC/blob/main/docs/VISUAL-REVIEW-RUBRIC.md">Rubric ↗</a></nav>
+ </div>
+ <form id="controls" aria-label="Filter the drawing wall">
+  <label class="search">Search <input id="search" type="search" placeholder="Model, ID, prompt…" autocomplete="off"></label>
+  <label>Model <select id="model"><option value="">All models</option></select></label>
+  <label>Route <select id="route"><option value="">All routes</option></select></label>
+  <label>Dimensions <select id="size"><option value="">All dimensions</option></select></label>
+  <label>Aspect <select id="aspect"><option value="">All aspects</option></select></label>
+  <label>Assessment <select id="assessment"><option value="">All states</option><option value="reviewed">Reviewed</option><option value="provisional">Provisional</option><option value="unreviewed">Unreviewed</option></select></label>
+  <label>Sort <select id="sort"><option value="catalogue">Catalogue order</option><option value="model">Model A–Z</option><option value="big">Resolution: largest</option><option value="small">Resolution: smallest</option><option value="score">Review mean: high first</option></select></label>
+  <label class="slider">Tile height <output id="tile-readout" for="tile">164 px</output><input id="tile" type="range" min="82" max="360" step="2" value="164"></label>
+  <button id="reset" type="button">Reset</button>
+ </form>
+ <div class="status"><p id="readout" role="status">Loading published artwork…</p><p id="assessment-note"></p></div>
+</header>
+<main id="main"><div id="wall" class="wall" tabindex="-1" role="list" aria-label="Published artwork"></div>
+ <p id="empty" class="empty" hidden>No drawings match the current filters.</p>
+ <noscript><p class="empty">Enable JavaScript to load the drawing wall, or open the <a href="./">inspector</a>.</p></noscript>
+</main><footer>ACAC · Select artwork for the full inspector. Hover, focus an image, or tap <strong>i</strong> for generation details. Native status and visual assessment are independent.</footer>
+</body></html>

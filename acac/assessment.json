@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "rubric_version": "ACAC-VISUAL-1",
+  "dimensions": [
+    {
+      "id": "prompt_fit",
+      "label": "Prompt fit",
+      "description": "How clearly does the picture deliver a cyberpunk robot demon, not merely one of the three ideas?"
+    },
+    {
+      "id": "silhouette",
+      "label": "Silhouette & readability",
+      "description": "Is the subject readable at a glance, with a clear pose and distinct major forms?"
+    },
+    {
+      "id": "composition",
+      "label": "Composition",
+      "description": "Do framing, focal hierarchy, balance and negative space feel intentional for this aspect ratio?"
+    },
+    {
+      "id": "detail",
+      "label": "Detail & intricacy",
+      "description": "Are fine structures purposeful and layered, rather than blank regions or repetitive filler?"
+    },
+    {
+      "id": "coherence",
+      "label": "Aesthetic coherence",
+      "description": "Do value, pattern, rhythm and edge treatment work together as one visual language?"
+    },
+    {
+      "id": "originality",
+      "label": "Originality",
+      "description": "Does the design make distinctive choices that go beyond generic horns, eyes and circuit marks?"
+    }
+  ],
+  "entries": {
+    "demon-75338e6505c5af75": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "calibration",
+      "scores": {
+        "prompt_fit": 3,
+        "silhouette": 4,
+        "composition": 3,
+        "detail": 3,
+        "coherence": 4,
+        "originality": 3
+      },
+      "mean": 3.3,
+      "note": "Square eye sockets, mirrored shoulder spikes and stacked chevrons make a clear emblem. It reads more robot-demon than cyberpunk."
+    },
+    "demon-44044211739b91d4": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "calibration",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 3.5,
+        "coherence": 3.5,
+        "originality": 3.5
+      },
+      "mean": 3.5,
+      "note": "Angular horns, segmented legs and a floating chevron give the little sprite a distinctive full-body shape; some torso detail crowds together."
+    },
+    "demon-e748386a659739b0": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "calibration",
+      "scores": {
+        "prompt_fit": 2,
+        "silhouette": 3,
+        "composition": 3,
+        "detail": 2,
+        "coherence": 3,
+        "originality": 2.5
+      },
+      "mean": 2.6,
+      "note": "Stepped eye sockets and an inverted triangular face cavity read cleanly up close, but the cyberpunk and mechanical cues are sparse."
+    },
+    "demon-d3cda75beb6bcdf5": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "calibration",
+      "scores": {
+        "prompt_fit": 2,
+        "silhouette": 3.5,
+        "composition": 3,
+        "detail": 1,
+        "coherence": 3,
+        "originality": 2
+      },
+      "mean": 2.4,
+      "note": "Forked horns, a visor slit and separated blocky legs give a readable silhouette. The almost blank torso limits the intricacy."
+    }
+  }
+}
