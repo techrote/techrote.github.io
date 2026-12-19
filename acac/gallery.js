@@ -10,6 +10,7 @@ let rows=[],visible=[],byId=new Map(),state={active:null,compare:null,page:0,bli
 const picks=new Map();
 const params=new URLSearchParams(location.search);
 state.blind=params.get("blind")==="1";
+$("art-only").checked=params.get("all")!=="1";
 const S=(x,f="Not supplied")=>typeof x==="string"&&x.trim()?x:(typeof x==="number"&&Number.isFinite(x)?String(x):f);
 const dim=(x)=>Number.isSafeInteger(x)&&x>0&&x<=16384?x:null;
 const metric=(x)=>typeof x==="number"&&Number.isFinite(x)&&x>=0&&x<=5?x:null;
@@ -46,6 +47,7 @@ function syncURL(){
  if(state.active&&!state.blind)p.set("drawing",state.active);
  if(state.compare&&!state.blind)p.set("compare",state.compare);
  if(state.blind)p.set("blind","1");
+ if(!$("art-only").checked)p.set("all","1");
  history.replaceState(null,"",location.pathname+(p.size?"?"+p:"")+location.hash);
 }
 function pick(id){if(!visible.some(r=>r.id===id))return;state.active=id;state.reveal=false;state.page=Math.floor(visible.findIndex(r=>r.id===id)/perPage);if(state.compare===id)state.compare=null;render();syncURL();}
@@ -54,7 +56,7 @@ function applyFilters(resetPage=true){
  const q=$("search").value.trim().toLowerCase().split(/\s+/).filter(Boolean);
  visible=rows.filter(r=>{
   const hay=(state.blind?[r.blind_id,r.shape,r.resolution]:[r.id,r.title,r.model,r.route,r.resolution,r.shape,r.status]).join(" ").toLowerCase();
-  return q.every(word=>hay.includes(word))&&fields.every(([k])=>(state.blind&&fieldsBlind.has(k))||!picks.get(k).value||picks.get(k).value===r[k]);
+  return (!$('art-only').checked||Boolean(r.artwork))&&q.every(word=>hay.includes(word))&&fields.every(([k])=>(state.blind&&fieldsBlind.has(k))||!picks.get(k).value||picks.get(k).value===r[k]);
  });
  if(!visible.some(r=>r.id===state.active)){state.active=visible[0]?.id??null;state.reveal=false;}
  if(!visible.some(r=>r.id===state.compare)||state.active===state.compare)state.compare=null;
@@ -133,7 +135,8 @@ function buildFacets(){
  }
 }
 $("search").addEventListener("input",()=>applyFilters());
-$("reset").addEventListener("click",()=>{$("search").value="";for(const s of picks.values())s.value="";applyFilters();});
+$("art-only").addEventListener("change",()=>applyFilters());
+$("reset").addEventListener("click",()=>{$("search").value="";$("art-only").checked=true;for(const s of picks.values())s.value="";applyFilters();});
 $("blind").addEventListener("click",()=>{
  state.blind=!state.blind;state.reveal=false;
  if(state.blind)$("search").value="";
@@ -155,6 +158,7 @@ async function load(){
   if(!response.ok)throw Error("HTTP "+response.status);
   const data=await response.json();rows=normalize(data);byId=new Map(rows.map(x=>[x.id,x]));visible=rows;
   state.active=params.get("drawing")||rows[0]?.id||null;state.compare=params.get("compare");
+  if((params.get("drawing")&&rows.some(r=>r.id===state.active&&!r.artwork))||(state.compare&&rows.some(r=>r.id===state.compare&&!r.artwork)))$("art-only").checked=false;
   $("total").textContent=rows.length;$("verified").textContent=rows.filter(x=>/^(pass|passed|verified_native|native[- ]pass)$/i.test(x.native_status)).length;$("scored").textContent=rows.filter(x=>x.score!==null||Object.values(x.scores).some(v=>v!==null)).length;
   $("catalogueStatus").textContent=(typeof data.trial==="string"?data.trial+" · ":"")+(typeof data.updated_at==="string"?"Catalogue updated "+data.updated_at:"Catalogue awaiting reviewed data.");
   buildFacets();loadOk=true;$("blind").setAttribute("aria-pressed",String(state.blind));hint();applyFilters();
