@@ -5,7 +5,7 @@
     {
       "id": "prompt_fit",
       "label": "Prompt fit",
-      "description": "How clearly does the picture deliver a cyberpunk robot demon, not merely one of the three ideas?"
+      "description": "How clearly does the artwork deliver its own supplied brief?"
     },
     {
       "id": "silhouette",
@@ -30,7 +30,7 @@
     {
       "id": "originality",
       "label": "Originality",
-      "description": "Does the design make distinctive choices that go beyond generic horns, eyes and circuit marks?"
+      "description": "Does the artwork make distinctive and purposeful choices for its subject?"
     }
   ],
   "entries": {
@@ -4408,7 +4408,6968 @@
       },
       "mean": 3.6,
       "note": "Two independent blinded ballots. Native binary occupancy: 13,525 filled cells."
+    },
+    "demon-acac-f206505bb10fe8d3048e": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Astra top-40 replay",
+      "scores": {
+        "silhouette": 5.0,
+        "composition": 4.5,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 3.5
+      },
+      "mean": 4.2,
+      "note": "2 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "art-acac-ec34e02b6f054dcca772ce": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 2.5,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 3.5,
+        "originality": 2.5
+      },
+      "mean": 3.17,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-930d2f1843f11767688e": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Astra top-40 replay",
+      "scores": {
+        "silhouette": 5.0,
+        "composition": 5.0,
+        "detail": 5.0,
+        "coherence": 4.5,
+        "originality": 4.0
+      },
+      "mean": 4.7,
+      "note": "2 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "demon-acac-88638ac1dc5061118c41": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-008",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4.5,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 3.5,
+        "originality": 2.5
+      },
+      "mean": 3.58,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-db6e1da0b810a62f5ecc": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-008",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 3.5,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 3.5,
+        "originality": 2.5
+      },
+      "mean": 3.33,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-3692a2337fb1559bfc38": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 2,
+        "silhouette": 2,
+        "composition": 2,
+        "detail": 1,
+        "coherence": 2,
+        "originality": 1
+      },
+      "mean": 1.67,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-aa2ff2881d3f5163181f": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-010",
+      "scores": {
+        "prompt_fit": 2.5,
+        "silhouette": 3.0,
+        "composition": 4.0,
+        "detail": 2.0,
+        "coherence": 2.5,
+        "originality": 2.5
+      },
+      "mean": 2.75,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-8efcef28fdee30838d5d": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-009",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4.0,
+        "composition": 3.5,
+        "detail": 2.5,
+        "coherence": 3.5,
+        "originality": 3.0
+      },
+      "mean": 3.33,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-a329a6d785623c98eab372": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 2.5,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 3.5,
+        "originality": 2.5
+      },
+      "mean": 3.17,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-4481fbb94f7d30459ddb01": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 2.5,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 3.5,
+        "originality": 2.5
+      },
+      "mean": 3.17,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-cea18cf588924deb397e": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 4.5,
+        "silhouette": 5.0,
+        "composition": 4.5,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 4.5
+      },
+      "mean": 4.42,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-46a1cd5cf089a03e19ce": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Astra top-40 replay",
+      "scores": {
+        "silhouette": 5.0,
+        "composition": 4.5,
+        "detail": 4.5,
+        "coherence": 4.5,
+        "originality": 3.5
+      },
+      "mean": 4.4,
+      "note": "2 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "art-acac-a43620faa3aa12a705ce2a": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 2.5,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 3.5,
+        "originality": 2.5
+      },
+      "mean": 3.17,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-71a956dcf4f1a52086c2": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-008",
+      "scores": {
+        "prompt_fit": 3,
+        "silhouette": 4,
+        "composition": 3,
+        "detail": 1,
+        "coherence": 3,
+        "originality": 2
+      },
+      "mean": 2.67,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-42d2701dfc638805a889": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 2.5,
+        "silhouette": 3.0,
+        "composition": 3.0,
+        "detail": 1.0,
+        "coherence": 2.0,
+        "originality": 1.5
+      },
+      "mean": 2.17,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-4493da5bd562b924f8ab": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-014",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 4.0,
+        "originality": 2.5
+      },
+      "mean": 3.58,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-ae28f172749be05e639f03": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra parallel ramp",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 2.5,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 3.5,
+        "originality": 2.5
+      },
+      "mean": 3.25,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-03639f8c8bc9d8ee4712": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 2.5,
+        "silhouette": 3.0,
+        "composition": 2.5,
+        "detail": 1.0,
+        "coherence": 2.0,
+        "originality": 2.0
+      },
+      "mean": 2.17,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-1c48080cc10835dfb4875e": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "Terra parallel ramp",
+      "scores": {
+        "prompt_fit": 4,
+        "silhouette": 3,
+        "composition": 4,
+        "detail": 3,
+        "coherence": 4,
+        "originality": 2
+      },
+      "mean": 3.33,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-9809a7b254d7ec8f7376c1": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "Terra layered 2K",
+      "scores": {
+        "silhouette": 3,
+        "composition": 3,
+        "detail": 2,
+        "coherence": 3,
+        "originality": 2
+      },
+      "mean": 2.6,
+      "note": "3 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "demon-acac-3a79b003c7730a2f2cf3": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-014",
+      "scores": {
+        "prompt_fit": 4,
+        "silhouette": 4,
+        "composition": 4,
+        "detail": 3,
+        "coherence": 4,
+        "originality": 3
+      },
+      "mean": 3.67,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-5aeb457bb69583a3efc2e9": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 3.0,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 3.5,
+        "originality": 3.0
+      },
+      "mean": 3.5,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-2c280392a6da4da7b8eb": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-010",
+      "scores": {
+        "prompt_fit": 2.5,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 1.5,
+        "coherence": 3.0,
+        "originality": 3.0
+      },
+      "mean": 3.0,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-8a685c8cbcf1834c08aa": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-012",
+      "scores": {
+        "prompt_fit": 3,
+        "silhouette": 4,
+        "composition": 3,
+        "detail": 3,
+        "coherence": 3,
+        "originality": 3
+      },
+      "mean": 3.17,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-3b531f3410b34579ce87": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-010",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 3.5,
+        "originality": 3.0
+      },
+      "mean": 3.58,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-2743fb0a3c34b9b7d0a6": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-014",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4.5,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 3.5,
+        "originality": 3.0
+      },
+      "mean": 3.67,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-48a3dac790dffbb8261321": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 2.5,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 3.5,
+        "originality": 2.5
+      },
+      "mean": 3.25,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-b96d3825271488cbe7b6": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-009",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4.5,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 2.5
+      },
+      "mean": 3.67,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-9ea91e6381f726acde2e6f": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 3.0,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.58,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-edb7ebc15d77040356fe2c": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "Terra layered 2K",
+      "scores": {
+        "silhouette": 4,
+        "composition": 4,
+        "detail": 3,
+        "coherence": 4,
+        "originality": 3
+      },
+      "mean": 3.6,
+      "note": "3 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "demon-acac-8c6f7ba7fc2f60a40059": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-014",
+      "scores": {
+        "prompt_fit": 3,
+        "silhouette": 3,
+        "composition": 3,
+        "detail": 2,
+        "coherence": 3,
+        "originality": 2
+      },
+      "mean": 2.67,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-926e24a18d7ecc4b1861": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-008",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4.5,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 3.5,
+        "originality": 2.5
+      },
+      "mean": 3.58,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-0fbc9eafe7bcb2293df6": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-010",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 2.5,
+        "coherence": 3.0,
+        "originality": 2.5
+      },
+      "mean": 3.08,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-8ebb44e682cfb3f89d37": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-013",
+      "scores": {
+        "prompt_fit": 3,
+        "silhouette": 4,
+        "composition": 4,
+        "detail": 3,
+        "coherence": 3,
+        "originality": 3
+      },
+      "mean": 3.33,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-9edafadcc57b196e5f53": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-008",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 3.5,
+        "originality": 2.5
+      },
+      "mean": 3.58,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-c629ff55740ae86f780662": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 2.5,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 3.5,
+        "originality": 2.5
+      },
+      "mean": 3.17,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-aa682977ea24599eb8e6": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-009",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4.0,
+        "composition": 3.5,
+        "detail": 2.5,
+        "coherence": 3.5,
+        "originality": 3.0
+      },
+      "mean": 3.33,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-0fae0406cc343174ae9c": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 3,
+        "silhouette": 3,
+        "composition": 3,
+        "detail": 3,
+        "coherence": 3,
+        "originality": 3
+      },
+      "mean": 3.0,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-b71171de06d66432d8fb": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-012",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4.0,
+        "composition": 3.5,
+        "detail": 2.5,
+        "coherence": 3.0,
+        "originality": 3.0
+      },
+      "mean": 3.25,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-1254a40fc8d7f4945d81": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 2.5,
+        "coherence": 3.5,
+        "originality": 2.5
+      },
+      "mean": 3.33,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-85ef104a3a1d029b1a23": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-013",
+      "scores": {
+        "prompt_fit": 2.5,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 1.0,
+        "coherence": 2.5,
+        "originality": 2.0
+      },
+      "mean": 2.5,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-76d531a45b21510a4ed6": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-009",
+      "scores": {
+        "prompt_fit": 2,
+        "silhouette": 3,
+        "composition": 3,
+        "detail": 1,
+        "coherence": 2,
+        "originality": 2
+      },
+      "mean": 2.17,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-f05c486c76fe539e01d9": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Astra top-40 replay",
+      "scores": {
+        "silhouette": 5.0,
+        "composition": 5.0,
+        "detail": 5.0,
+        "coherence": 4.5,
+        "originality": 4.0
+      },
+      "mean": 4.7,
+      "note": "2 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "demon-acac-02179a5fd50cfebc1799": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 5.0,
+        "composition": 5.0,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 4.0
+      },
+      "mean": 4.33,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-f548005d327b9115ce24": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 3.5,
+        "originality": 3.0
+      },
+      "mean": 3.67,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-ac285e3bd4522c2cf5461e": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra inlays",
+      "scores": {
+        "silhouette": 2.5,
+        "composition": 4.0,
+        "detail": 2.5,
+        "coherence": 3.5,
+        "originality": 2.0
+      },
+      "mean": 2.9,
+      "note": "2 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "art-acac-f55ffd35441d0a9beb3d96": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 2.5,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 3.5,
+        "originality": 2.5
+      },
+      "mean": 3.17,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-f3f216ff50ef4a4e77c1": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Astra top-40 replay",
+      "scores": {
+        "silhouette": 5.0,
+        "composition": 5.0,
+        "detail": 5.0,
+        "coherence": 4.5,
+        "originality": 4.0
+      },
+      "mean": 4.7,
+      "note": "2 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "demon-acac-73d82b78c244728eda00": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 4.5,
+        "silhouette": 4.5,
+        "composition": 4.5,
+        "detail": 4.5,
+        "coherence": 4.0,
+        "originality": 3.5
+      },
+      "mean": 4.25,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-61afbf008b4523de9e34": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 3.0,
+        "silhouette": 3.0,
+        "composition": 3.0,
+        "detail": 2.0,
+        "coherence": 3.0,
+        "originality": 2.0
+      },
+      "mean": 2.67,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-430d01c465985dd4a732": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-009",
+      "scores": {
+        "prompt_fit": 2,
+        "silhouette": 3,
+        "composition": 2,
+        "detail": 2,
+        "coherence": 3,
+        "originality": 2
+      },
+      "mean": 2.33,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-3563ac74916c6ac26f00": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-009",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 2.5,
+        "coherence": 3.0,
+        "originality": 3.0
+      },
+      "mean": 3.17,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-1c1d7c16ffe085e814faf1": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 2.5,
+        "composition": 4.0,
+        "detail": 2.5,
+        "coherence": 3.5,
+        "originality": 2.0
+      },
+      "mean": 3.0,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-9c439781b94dbaad10cb1b": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 4,
+        "silhouette": 3,
+        "composition": 4,
+        "detail": 3,
+        "coherence": 4,
+        "originality": 2
+      },
+      "mean": 3.33,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-eecd0b8e78ddf2b48965": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-008",
+      "scores": {
+        "prompt_fit": 1.5,
+        "silhouette": 2.5,
+        "composition": 2.5,
+        "detail": 1.0,
+        "coherence": 2.0,
+        "originality": 1.5
+      },
+      "mean": 1.83,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-274594441635ef3a2d58": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 3.5,
+        "originality": 3.5
+      },
+      "mean": 3.67,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-765210add1c6bc1136cf": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-014",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 5.0,
+        "composition": 4.5,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 4.0
+      },
+      "mean": 4.17,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-e85b6e7586bd5a9ea998": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-009",
+      "scores": {
+        "prompt_fit": 4,
+        "silhouette": 4,
+        "composition": 4,
+        "detail": 3,
+        "coherence": 3,
+        "originality": 3
+      },
+      "mean": 3.5,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-4fd62dac561f4050faa5": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 5.0,
+        "silhouette": 5.0,
+        "composition": 4.5,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 4.0
+      },
+      "mean": 4.42,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-dfef11473271dfad44da": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 2.5,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 2.5,
+        "coherence": 3.5,
+        "originality": 3.0
+      },
+      "mean": 3.08,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-2bd5f80ac75e875f3c28b7": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 2.5,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 3.5,
+        "originality": 2.5
+      },
+      "mean": 3.17,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-39ccc62b886152612da8": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-007",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4.5,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 3.5,
+        "originality": 2.5
+      },
+      "mean": 3.58,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-c5db4475f37fab26bb58": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 2.5,
+        "coherence": 3.5,
+        "originality": 2.5
+      },
+      "mean": 3.33,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-5fd0a62badf095be4859": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-011",
+      "scores": {
+        "prompt_fit": 2,
+        "silhouette": 3,
+        "composition": 3,
+        "detail": 1,
+        "coherence": 2,
+        "originality": 2
+      },
+      "mean": 2.17,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-08fff504e8949f17974e": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-014",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.5,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.83,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-b300ef732a32e0680752": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-008",
+      "scores": {
+        "prompt_fit": 1.5,
+        "silhouette": 2.5,
+        "composition": 2.5,
+        "detail": 1.0,
+        "coherence": 2.0,
+        "originality": 1.5
+      },
+      "mean": 1.83,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-b5d6a76ba4c7fd709620fb": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "Terra layered 1K",
+      "scores": {
+        "silhouette": 4,
+        "composition": 4,
+        "detail": 4,
+        "coherence": 4,
+        "originality": 3
+      },
+      "mean": 3.8,
+      "note": "3 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "art-acac-a82ee5db74b32133921fbe": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra layered 1K",
+      "scores": {
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 3.5,
+        "coherence": 3.5,
+        "originality": 3.5
+      },
+      "mean": 3.5,
+      "note": "2 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "art-acac-03110669313a61f76cca6f": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 2.5,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 3.5,
+        "originality": 2.5
+      },
+      "mean": 3.25,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-0caa778b2770cbb8b02b": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 5.0,
+        "silhouette": 5.0,
+        "composition": 5.0,
+        "detail": 4.0,
+        "coherence": 4.5,
+        "originality": 4.5
+      },
+      "mean": 4.67,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-4b805fb3dbc3f7b5ff75": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-010",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4.0,
+        "composition": 3.5,
+        "detail": 2.5,
+        "coherence": 3.0,
+        "originality": 3.0
+      },
+      "mean": 3.25,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-cb93a6144a63668cf014d5": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 2.5,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 3.5,
+        "originality": 2.5
+      },
+      "mean": 3.17,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-8130f83c98d3bb65da0744": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 2.5,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 3.5,
+        "originality": 2.5
+      },
+      "mean": 3.17,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-8cf219db8700d8b3e643c9": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 2.5,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 3.5,
+        "originality": 2.5
+      },
+      "mean": 3.17,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-b34c00a919ab372a95a19c": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 2.5,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 3.5,
+        "originality": 2.5
+      },
+      "mean": 3.17,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-a7066ea1869b2df5f070": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-008",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 3.5,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 3.5,
+        "originality": 2.5
+      },
+      "mean": 3.33,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-05f346cb20440dce0057": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.5,
+        "composition": 4.5,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 4.0
+      },
+      "mean": 4.17,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-f897383bd2ce24b46921": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-009",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 2.5,
+        "coherence": 4.0,
+        "originality": 2.5
+      },
+      "mean": 3.42,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-faca87c2dc52481fa884": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-010",
+      "scores": {
+        "prompt_fit": 2.5,
+        "silhouette": 3.5,
+        "composition": 4.5,
+        "detail": 1.5,
+        "coherence": 3.0,
+        "originality": 3.0
+      },
+      "mean": 3.0,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-886021721f049710ee54": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-009",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 2.5,
+        "coherence": 3.5,
+        "originality": 3.0
+      },
+      "mean": 3.42,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-2001c29fa3afa7b2a0be66": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 3.0,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.5,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-7aed13bd814b9f2975ec3a": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 3.0,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.5,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-a8c92837ba5f6cb71c77": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Astra top-40 replay",
+      "scores": {
+        "silhouette": 5.0,
+        "composition": 5.0,
+        "detail": 5.0,
+        "coherence": 5.0,
+        "originality": 4.5
+      },
+      "mean": 4.9,
+      "note": "2 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "demon-acac-4710dcbbd512d0d9712f": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 4.0
+      },
+      "mean": 4.0,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-ee6d6f1fb8d433c92eab": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-010",
+      "scores": {
+        "prompt_fit": 2,
+        "silhouette": 3,
+        "composition": 3,
+        "detail": 1,
+        "coherence": 2,
+        "originality": 2
+      },
+      "mean": 2.17,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-cf284956ad0de4844ae6": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Astra top-40 replay",
+      "scores": {
+        "silhouette": 5.0,
+        "composition": 5.0,
+        "detail": 4.5,
+        "coherence": 4.5,
+        "originality": 4.0
+      },
+      "mean": 4.6,
+      "note": "2 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "demon-acac-521d606d0dcb551e7150": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Astra top-40 replay",
+      "scores": {
+        "silhouette": 5.0,
+        "composition": 5.0,
+        "detail": 5.0,
+        "coherence": 5.0,
+        "originality": 4.0
+      },
+      "mean": 4.8,
+      "note": "2 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "art-acac-7e55745db7273a3d4be82c": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 3.0,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 3.0,
+        "coherence": 3.5,
+        "originality": 2.5
+      },
+      "mean": 3.17,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-017207771335d8dca538": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 3.5,
+        "originality": 3.0
+      },
+      "mean": 3.58,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-a067223ae55122fdf4df": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Astra top-40 replay",
+      "scores": {
+        "silhouette": 5.0,
+        "composition": 5.0,
+        "detail": 5.0,
+        "coherence": 5.0,
+        "originality": 4.5
+      },
+      "mean": 4.9,
+      "note": "2 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "demon-acac-1f92f5377ba3388161b7": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-010",
+      "scores": {
+        "prompt_fit": 2,
+        "silhouette": 3,
+        "composition": 4,
+        "detail": 1,
+        "coherence": 2,
+        "originality": 2
+      },
+      "mean": 2.33,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-68c9b1adfa2dbe928643": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-011",
+      "scores": {
+        "prompt_fit": 2,
+        "silhouette": 3,
+        "composition": 4,
+        "detail": 1,
+        "coherence": 2,
+        "originality": 3
+      },
+      "mean": 2.5,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-98ede24df2079dc51fe6": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 2,
+        "silhouette": 3,
+        "composition": 3,
+        "detail": 1,
+        "coherence": 2,
+        "originality": 2
+      },
+      "mean": 2.17,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-35cba7355f311036f92ec9": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 3.0,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.42,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-8ac52b36756b5f708874": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-012",
+      "scores": {
+        "prompt_fit": 3.0,
+        "silhouette": 3.5,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 3.5,
+        "originality": 3.0
+      },
+      "mean": 3.33,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-b974e56681dadfee9fca": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-008",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.5,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 4.0
+      },
+      "mean": 4.08,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-82d8099ce296213a750a61": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 3.0,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.5,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-ef51022aa17dcf921bccd9": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 3.0,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.42,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-b51706c27f679b7e7216": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 5.0,
+        "silhouette": 5.0,
+        "composition": 4.5,
+        "detail": 4.5,
+        "coherence": 5.0,
+        "originality": 4.0
+      },
+      "mean": 4.67,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-3a3a4fb6d411a094a9f6": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-012",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.58,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-6bf25b77f945fcc30e0f": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-007",
+      "scores": {
+        "prompt_fit": 4,
+        "silhouette": 4,
+        "composition": 4,
+        "detail": 3,
+        "coherence": 4,
+        "originality": 4
+      },
+      "mean": 3.83,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-fcd662a5c33956bd2480e9": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "Astra architecture",
+      "scores": {
+        "silhouette": 3,
+        "composition": 3,
+        "detail": 4,
+        "coherence": 3,
+        "originality": 2
+      },
+      "mean": 3.0,
+      "note": "3 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "art-acac-c474b3e4cfd16404ae179e": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 3.0,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 2.5,
+        "coherence": 3.5,
+        "originality": 2.0
+      },
+      "mean": 3.0,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-50489feacabeac76e6f265": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 4,
+        "silhouette": 4,
+        "composition": 4,
+        "detail": 4,
+        "coherence": 4,
+        "originality": 4
+      },
+      "mean": 4.0,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-6067739ec8e5e26645db": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 4.5,
+        "silhouette": 5.0,
+        "composition": 5.0,
+        "detail": 4.0,
+        "coherence": 4.5,
+        "originality": 4.0
+      },
+      "mean": 4.5,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-4dbf56c8a46f5e948c16": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 4.5,
+        "silhouette": 4.5,
+        "composition": 4.5,
+        "detail": 4.5,
+        "coherence": 4.5,
+        "originality": 4.5
+      },
+      "mean": 4.5,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-b75bce53c2dc61eff629": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 3,
+        "silhouette": 3,
+        "composition": 3,
+        "detail": 2,
+        "coherence": 3,
+        "originality": 2
+      },
+      "mean": 2.67,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-ca45184ed8c8012db497": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 2,
+        "silhouette": 3,
+        "composition": 3,
+        "detail": 1,
+        "coherence": 2,
+        "originality": 2
+      },
+      "mean": 2.17,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-23036ca765e341feccc33e": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 3.0,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 2.5,
+        "coherence": 3.5,
+        "originality": 2.0
+      },
+      "mean": 3.0,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-e3924ea96c343c88972e26": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 3.0,
+        "coherence": 3.5,
+        "originality": 2.5
+      },
+      "mean": 3.25,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-b8cb0dc60fa22767f718": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-014",
+      "scores": {
+        "prompt_fit": 2,
+        "silhouette": 3,
+        "composition": 3,
+        "detail": 1,
+        "coherence": 2,
+        "originality": 2
+      },
+      "mean": 2.17,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-b7788e4f810d45252456": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 2.5,
+        "silhouette": 3.0,
+        "composition": 3.0,
+        "detail": 2.5,
+        "coherence": 3.0,
+        "originality": 2.5
+      },
+      "mean": 2.75,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-0eb1a2326b41605801ee": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-010",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.58,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-be96983b7b13207a7c52": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-010",
+      "scores": {
+        "prompt_fit": 3,
+        "silhouette": 3,
+        "composition": 3,
+        "detail": 2,
+        "coherence": 3,
+        "originality": 2
+      },
+      "mean": 2.67,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-8c47064d0a78a5da13dbaf": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "Terra layered 2K",
+      "scores": {
+        "silhouette": 4,
+        "composition": 4,
+        "detail": 2,
+        "coherence": 3,
+        "originality": 3
+      },
+      "mean": 3.2,
+      "note": "3 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "art-acac-61e88c3a3766390679afbb": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "Astra architecture scale",
+      "scores": {
+        "silhouette": 3,
+        "composition": 3,
+        "detail": 4,
+        "coherence": 3,
+        "originality": 2
+      },
+      "mean": 3.0,
+      "note": "3 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "art-acac-fccaeedbe4ab12be3d7fec": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "Terra layered 1K",
+      "scores": {
+        "silhouette": 3,
+        "composition": 3,
+        "detail": 2,
+        "coherence": 3,
+        "originality": 3
+      },
+      "mean": 2.8,
+      "note": "3 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "demon-acac-27207202cb51edd06786": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-008",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 4.0
+      },
+      "mean": 3.83,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-8bba551f7cfc3fec79d1f6": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 3.0,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.42,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-9ef726e84427e0441a30": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 2.5,
+        "coherence": 2.5,
+        "originality": 3.0
+      },
+      "mean": 3.08,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-aa1c466d524787f1c58a": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-013",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 4.0
+      },
+      "mean": 3.92,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-a3fd7c755d89594c8a31": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Astra top-40 replay",
+      "scores": {
+        "silhouette": 5.0,
+        "composition": 4.5,
+        "detail": 4.0,
+        "coherence": 4.5,
+        "originality": 4.0
+      },
+      "mean": 4.4,
+      "note": "2 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "demon-acac-38461d2313ba75c04504": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 5.0,
+        "silhouette": 5.0,
+        "composition": 5.0,
+        "detail": 5.0,
+        "coherence": 5.0,
+        "originality": 4.0
+      },
+      "mean": 4.83,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-02e48e7e47aa603170e379": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "Astra architecture scale",
+      "scores": {
+        "silhouette": 3,
+        "composition": 3,
+        "detail": 4,
+        "coherence": 3,
+        "originality": 2
+      },
+      "mean": 3.0,
+      "note": "3 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "art-acac-9aaa9bb2adfb5652f4111a": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "Terra inlays",
+      "scores": {
+        "silhouette": 3,
+        "composition": 3,
+        "detail": 4,
+        "coherence": 3,
+        "originality": 2
+      },
+      "mean": 3.0,
+      "note": "3 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "demon-acac-66f398e18d629382d3cd": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 3,
+        "silhouette": 3,
+        "composition": 3,
+        "detail": 2,
+        "coherence": 3,
+        "originality": 3
+      },
+      "mean": 2.83,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-1c69e7d2982f9a79863f": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 3,
+        "silhouette": 3,
+        "composition": 3,
+        "detail": 2,
+        "coherence": 3,
+        "originality": 3
+      },
+      "mean": 2.83,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-f8ef02084ddc0c713e4c": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-008",
+      "scores": {
+        "prompt_fit": 4.5,
+        "silhouette": 4.5,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 2.5
+      },
+      "mean": 3.83,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-57beae5bdd3344d3e4b3": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-008",
+      "scores": {
+        "prompt_fit": 2,
+        "silhouette": 3,
+        "composition": 3,
+        "detail": 1,
+        "coherence": 2,
+        "originality": 2
+      },
+      "mean": 2.17,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-99de25a6fce4a0363d96": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4.0,
+        "composition": 3.5,
+        "detail": 2.5,
+        "coherence": 3.0,
+        "originality": 2.5
+      },
+      "mean": 3.17,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-c9cb80de6285d40800d445": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 3.0,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.5,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-ca998c407c6bcc3f6f4f": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 3,
+        "silhouette": 4,
+        "composition": 3,
+        "detail": 1,
+        "coherence": 2,
+        "originality": 3
+      },
+      "mean": 2.67,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-2a862db90805d675d0ad": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-011",
+      "scores": {
+        "prompt_fit": 2.5,
+        "silhouette": 3.5,
+        "composition": 4.5,
+        "detail": 2.5,
+        "coherence": 2.5,
+        "originality": 2.5
+      },
+      "mean": 3.0,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-a916430bb4077fa8431d68": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "Terra inlays",
+      "scores": {
+        "silhouette": 3,
+        "composition": 3,
+        "detail": 4,
+        "coherence": 3,
+        "originality": 2
+      },
+      "mean": 3.0,
+      "note": "3 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "demon-acac-12eb535d14d599f02028": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-009",
+      "scores": {
+        "prompt_fit": 4,
+        "silhouette": 4,
+        "composition": 4,
+        "detail": 4,
+        "coherence": 4,
+        "originality": 4
+      },
+      "mean": 4.0,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-929c8c07e2e11517db5967": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra layered 2K",
+      "scores": {
+        "silhouette": 3.0,
+        "composition": 3.5,
+        "detail": 2.5,
+        "coherence": 2.5,
+        "originality": 4.0
+      },
+      "mean": 3.1,
+      "note": "2 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "demon-acac-75740ec47552de7715d9": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 5.0,
+        "silhouette": 4.5,
+        "composition": 4.5,
+        "detail": 4.5,
+        "coherence": 4.5,
+        "originality": 4.5
+      },
+      "mean": 4.58,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-ad355c06326b1b008ed9": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-012",
+      "scores": {
+        "prompt_fit": 4,
+        "silhouette": 4,
+        "composition": 4,
+        "detail": 3,
+        "coherence": 4,
+        "originality": 4
+      },
+      "mean": 3.83,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-54112a5282a7e75537bc": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 2,
+        "silhouette": 2,
+        "composition": 2,
+        "detail": 1,
+        "coherence": 2,
+        "originality": 2
+      },
+      "mean": 1.83,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-b68e6f662c23c680ceaf": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-008",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.5,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 4.0
+      },
+      "mean": 4.08,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-1476ebe96afcd0ae0f5741": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "Terra layered 1K",
+      "scores": {
+        "silhouette": 3,
+        "composition": 3,
+        "detail": 2,
+        "coherence": 3,
+        "originality": 3
+      },
+      "mean": 2.8,
+      "note": "3 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "demon-acac-dbf084c7db9cb705a401": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-014",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.5
+      },
+      "mean": 3.83,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-769a1513f1ca1c0226ef": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 3.5,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 3.0,
+        "originality": 3.0
+      },
+      "mean": 3.33,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-0b3c24dd4433a9f5e61132": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra layered 2K",
+      "scores": {
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.5
+      },
+      "mean": 3.8,
+      "note": "2 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "art-acac-e707eb3d3a0c7a951f03d5": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "Astra architecture",
+      "scores": {
+        "silhouette": 3,
+        "composition": 3,
+        "detail": 4,
+        "coherence": 3,
+        "originality": 2
+      },
+      "mean": 3.0,
+      "note": "3 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "art-acac-dd079806092dd2e92f85f5": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 4,
+        "silhouette": 3,
+        "composition": 4,
+        "detail": 3,
+        "coherence": 3,
+        "originality": 3
+      },
+      "mean": 3.33,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-d2a5fbb3c56d861755af": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-008",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 3.0,
+        "composition": 3.5,
+        "detail": 3.0,
+        "coherence": 3.0,
+        "originality": 3.0
+      },
+      "mean": 3.25,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-27c56e838f5f5095072f": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-014",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 3.5,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 3.0,
+        "originality": 3.5
+      },
+      "mean": 3.5,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-d8ac15b610df7f2b4231": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.5,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 3.5
+      },
+      "mean": 4.0,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-83263ffda45a69291847": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-013",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 3.5
+      },
+      "mean": 3.92,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-9f3b224bd3c35dd57558": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-009",
+      "scores": {
+        "prompt_fit": 4.5,
+        "silhouette": 3.5,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 3.5,
+        "originality": 3.5
+      },
+      "mean": 3.75,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-cf03e849b8ebf65249c4": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-012",
+      "scores": {
+        "prompt_fit": 3.0,
+        "silhouette": 3.0,
+        "composition": 3.5,
+        "detail": 2.0,
+        "coherence": 3.0,
+        "originality": 2.5
+      },
+      "mean": 2.83,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-9180a8ac2e474ca4c7fa": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-012",
+      "scores": {
+        "prompt_fit": 1,
+        "silhouette": 2,
+        "composition": 3,
+        "detail": 1,
+        "coherence": 2,
+        "originality": 2
+      },
+      "mean": 1.83,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-751f53176d6791f68381": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 4,
+        "silhouette": 5,
+        "composition": 4,
+        "detail": 4,
+        "coherence": 4,
+        "originality": 4
+      },
+      "mean": 4.17,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-de12a1a6c027165dde87": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 3.0,
+        "composition": 3.5,
+        "detail": 3.0,
+        "coherence": 3.0,
+        "originality": 3.0
+      },
+      "mean": 3.17,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-18d0c4a70bd80b64be4d": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-010",
+      "scores": {
+        "prompt_fit": 3.0,
+        "silhouette": 3.0,
+        "composition": 3.0,
+        "detail": 2.0,
+        "coherence": 3.0,
+        "originality": 3.5
+      },
+      "mean": 2.92,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-af84bc40c9f131f51574": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 5.0,
+        "composition": 4.5,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 4.5
+      },
+      "mean": 4.33,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-b21f384615c8d644051c57": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 4,
+        "silhouette": 3,
+        "composition": 4,
+        "detail": 3,
+        "coherence": 3,
+        "originality": 3
+      },
+      "mean": 3.33,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-a795807567ab3c410bd3": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-009",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 3.0,
+        "coherence": 3.0,
+        "originality": 3.0
+      },
+      "mean": 3.33,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-6c754f597adfadec6221": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 3.0,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 2.5,
+        "coherence": 2.5,
+        "originality": 3.0
+      },
+      "mean": 3.0,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-5049e16ab6882421aa52": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-011",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 3.5,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 3.0,
+        "originality": 3.5
+      },
+      "mean": 3.5,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-8398de535e50f23e38a6": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 3.0,
+        "coherence": 3.0,
+        "originality": 3.0
+      },
+      "mean": 3.33,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-bb45330c9ab67b75648e11": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "Terra inlays",
+      "scores": {
+        "silhouette": 2,
+        "composition": 4,
+        "detail": 3,
+        "coherence": 3,
+        "originality": 2
+      },
+      "mean": 2.8,
+      "note": "3 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "demon-acac-d55ef800596024b548a2": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 2,
+        "silhouette": 2,
+        "composition": 3,
+        "detail": 1,
+        "coherence": 2,
+        "originality": 2
+      },
+      "mean": 2.0,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-22cd7f8b52d298a0bc1a": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Astra top-40 replay",
+      "scores": {
+        "silhouette": 4.0,
+        "composition": 4.5,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 3.5
+      },
+      "mean": 4.0,
+      "note": "2 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "demon-acac-805b70e41832ffcf3be4": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Astra top-40 replay",
+      "scores": {
+        "silhouette": 5.0,
+        "composition": 4.5,
+        "detail": 4.5,
+        "coherence": 4.5,
+        "originality": 4.5
+      },
+      "mean": 4.6,
+      "note": "2 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "demon-acac-7a39d7d0c794eec34155": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 3.0,
+        "silhouette": 2.5,
+        "composition": 2.5,
+        "detail": 1.5,
+        "coherence": 2.0,
+        "originality": 2.0
+      },
+      "mean": 2.25,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-79f93a7df88b02c6c218": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-013",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 3.5,
+        "originality": 3.5
+      },
+      "mean": 3.75,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-6618d0e675df7261573a": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-014",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 3.5,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 3.0,
+        "originality": 3.5
+      },
+      "mean": 3.5,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-1ab9c92f24697a9f0698": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-007",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.5
+      },
+      "mean": 3.83,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-1377c770895a50e934e0": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 4.5,
+        "silhouette": 5.0,
+        "composition": 4.5,
+        "detail": 4.0,
+        "coherence": 4.5,
+        "originality": 4.5
+      },
+      "mean": 4.5,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-cb5e3f9cf636fc0083d6e0": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Astra mural continuation",
+      "scores": {
+        "prompt_fit": 4.5,
+        "silhouette": 3.5,
+        "composition": 4.0,
+        "detail": 4.0,
+        "coherence": 3.5,
+        "originality": 3.5
+      },
+      "mean": 3.83,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-2f267c9a7abd576e0973": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 4.5,
+        "silhouette": 4.5,
+        "composition": 4.0,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 3.5
+      },
+      "mean": 4.08,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-7d78980309cf4737e545": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-010",
+      "scores": {
+        "prompt_fit": 2,
+        "silhouette": 3,
+        "composition": 3,
+        "detail": 1,
+        "coherence": 2,
+        "originality": 2
+      },
+      "mean": 2.17,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-b2890477be6d0df7d33b": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-014",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 3.5,
+        "originality": 3.5
+      },
+      "mean": 3.75,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-636063127e685bbbd784": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-007",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 3.0,
+        "coherence": 3.0,
+        "originality": 3.0
+      },
+      "mean": 3.25,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-92c1fca8935213bff4cb": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-007",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 3.5,
+        "originality": 3.5
+      },
+      "mean": 3.75,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-6432e7acfedafbc9d5ab": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 2,
+        "silhouette": 2,
+        "composition": 3,
+        "detail": 1,
+        "coherence": 2,
+        "originality": 2
+      },
+      "mean": 2.0,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-d1ff0230540c6d7783c8b7": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Astra eight-round mural",
+      "scores": {
+        "prompt_fit": 4.5,
+        "silhouette": 3.5,
+        "composition": 4.0,
+        "detail": 4.0,
+        "coherence": 3.5,
+        "originality": 3.5
+      },
+      "mean": 3.83,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-3531addfebb546255ccf": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 4,
+        "silhouette": 5,
+        "composition": 4,
+        "detail": 4,
+        "coherence": 4,
+        "originality": 4
+      },
+      "mean": 4.17,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-47a3d390038a19316858": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-009",
+      "scores": {
+        "prompt_fit": 1,
+        "silhouette": 3,
+        "composition": 3,
+        "detail": 1,
+        "coherence": 2,
+        "originality": 2
+      },
+      "mean": 2.0,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-868325b29da6936dbbea": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-013",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 3.0,
+        "coherence": 3.0,
+        "originality": 3.0
+      },
+      "mean": 3.25,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-7e549462d8f343a51dab": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-014",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 3.5,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 3.0,
+        "originality": 3.5
+      },
+      "mean": 3.5,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-1aa365dff0fa4abd80b0": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 2,
+        "silhouette": 3,
+        "composition": 3,
+        "detail": 2,
+        "coherence": 2,
+        "originality": 2
+      },
+      "mean": 2.33,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-2a387818ed1fa8c3d20c81": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 4,
+        "silhouette": 3,
+        "composition": 4,
+        "detail": 3,
+        "coherence": 3,
+        "originality": 3
+      },
+      "mean": 3.33,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-e21b045ee52c3274ada231": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra layered 2K",
+      "scores": {
+        "silhouette": 4.0,
+        "composition": 3.0,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 3.5
+      },
+      "mean": 3.7,
+      "note": "2 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "demon-acac-ebe06f11dc01a4440e61": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-012",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 2.5,
+        "coherence": 3.0,
+        "originality": 3.0
+      },
+      "mean": 3.17,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-81445f053e3ba6fb8890": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 5.0,
+        "silhouette": 5.0,
+        "composition": 4.5,
+        "detail": 4.0,
+        "coherence": 4.5,
+        "originality": 4.5
+      },
+      "mean": 4.58,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-215660a0a50663413dc4": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-014",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 3.0,
+        "composition": 3.0,
+        "detail": 2.0,
+        "coherence": 3.0,
+        "originality": 2.5
+      },
+      "mean": 2.83,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-34c48e50c159ae051e3a": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 4.5,
+        "silhouette": 5.0,
+        "composition": 4.5,
+        "detail": 4.0,
+        "coherence": 4.5,
+        "originality": 4.0
+      },
+      "mean": 4.42,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-3e45174895e34f51a6a9": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-008",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 3.0,
+        "coherence": 3.0,
+        "originality": 3.0
+      },
+      "mean": 3.25,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-0d28cdea33700e0e91ec": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-014",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 3.5,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 3.5,
+        "originality": 3.5
+      },
+      "mean": 3.58,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-964348816c8e7a668d37": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-013",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.5,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 4.0,
+        "originality": 3.5
+      },
+      "mean": 3.83,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-d3c68b64cf7b82fc732d": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-013",
+      "scores": {
+        "prompt_fit": 2.5,
+        "silhouette": 2.0,
+        "composition": 2.5,
+        "detail": 1.0,
+        "coherence": 1.5,
+        "originality": 2.0
+      },
+      "mean": 1.92,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-80ef46bd8af9c4f7025b": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-014",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.5
+      },
+      "mean": 3.83,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-835a832686723a53087c9c": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 4,
+        "silhouette": 3,
+        "composition": 4,
+        "detail": 3,
+        "coherence": 3,
+        "originality": 3
+      },
+      "mean": 3.33,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-04a591cab48f8b9c6b48": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 2.5,
+        "silhouette": 2.5,
+        "composition": 2.5,
+        "detail": 1.0,
+        "coherence": 2.0,
+        "originality": 2.0
+      },
+      "mean": 2.08,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-bf145fec4634e6cb851ea7": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 4,
+        "silhouette": 3,
+        "composition": 4,
+        "detail": 3,
+        "coherence": 3,
+        "originality": 2
+      },
+      "mean": 3.17,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-5e178ef5c506fa4be947": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "Astra top-40 replay",
+      "scores": {
+        "silhouette": 5,
+        "composition": 4,
+        "detail": 5,
+        "coherence": 5,
+        "originality": 4
+      },
+      "mean": 4.6,
+      "note": "3 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "art-acac-88aef1ff8e7dfbc450d39c": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 4,
+        "silhouette": 3,
+        "composition": 4,
+        "detail": 3,
+        "coherence": 3,
+        "originality": 2
+      },
+      "mean": 3.17,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-b0edda83ddd6c6d4d756": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-014",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 3.5,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 3.0,
+        "originality": 3.5
+      },
+      "mean": 3.42,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-c9c2303a62edaa16d46c": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-009",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.5,
+        "composition": 4.0,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 3.5
+      },
+      "mean": 4.0,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-ed43de317c85ad406059b5": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "Terra parallel ramp",
+      "scores": {
+        "prompt_fit": 4,
+        "silhouette": 3,
+        "composition": 4,
+        "detail": 3,
+        "coherence": 3,
+        "originality": 2
+      },
+      "mean": 3.17,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-c284f173a61e51af3158": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 3.5,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 3.0,
+        "originality": 3.5
+      },
+      "mean": 3.5,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-f34920f2abf8915d386dd8": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 4,
+        "silhouette": 3,
+        "composition": 4,
+        "detail": 3,
+        "coherence": 3,
+        "originality": 3
+      },
+      "mean": 3.33,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-7ecdb7815fc2bd4ffe2f": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-010",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 2.5,
+        "coherence": 3.0,
+        "originality": 3.5
+      },
+      "mean": 3.25,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-20edc49ffe004d8a1463": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-008",
+      "scores": {
+        "prompt_fit": 4,
+        "silhouette": 4,
+        "composition": 4,
+        "detail": 4,
+        "coherence": 4,
+        "originality": 3
+      },
+      "mean": 3.83,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-7da1303e3e1f57e0299d": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-010",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 3.5,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 3.0,
+        "originality": 3.5
+      },
+      "mean": 3.5,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-45a82688936489a7a8e2": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-009",
+      "scores": {
+        "prompt_fit": 4,
+        "silhouette": 5,
+        "composition": 4,
+        "detail": 4,
+        "coherence": 4,
+        "originality": 3
+      },
+      "mean": 4.0,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-f3f308b1c7ad3a8ad8db": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 1,
+        "silhouette": 2,
+        "composition": 2,
+        "detail": 1,
+        "coherence": 1,
+        "originality": 2
+      },
+      "mean": 1.5,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-a1e0ed73e706cc7d738426": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 4,
+        "silhouette": 3,
+        "composition": 4,
+        "detail": 3,
+        "coherence": 3,
+        "originality": 3
+      },
+      "mean": 3.33,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-38494fcbeeba214bc2f143": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "Astra architecture scale",
+      "scores": {
+        "silhouette": 2,
+        "composition": 4,
+        "detail": 3,
+        "coherence": 3,
+        "originality": 2
+      },
+      "mean": 2.8,
+      "note": "3 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "demon-acac-7a0ca6812e1d79ff84e8": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-007",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.5,
+        "composition": 4.0,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 3.5
+      },
+      "mean": 4.0,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-83bcc44dfead15b01cd5e1": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 4,
+        "silhouette": 3,
+        "composition": 4,
+        "detail": 3,
+        "coherence": 3,
+        "originality": 2
+      },
+      "mean": 3.17,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-4dd28eb4c4fd1f4d1fe32d": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 4,
+        "silhouette": 3,
+        "composition": 4,
+        "detail": 3,
+        "coherence": 3,
+        "originality": 2
+      },
+      "mean": 3.17,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-9a5bfb0613ffcc60e083a2": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "Astra architecture scale",
+      "scores": {
+        "silhouette": 3,
+        "composition": 4,
+        "detail": 3,
+        "coherence": 3,
+        "originality": 2
+      },
+      "mean": 3.0,
+      "note": "3 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "art-acac-ae69cd3cdd8ee7139488aa": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 4,
+        "silhouette": 3,
+        "composition": 4,
+        "detail": 3,
+        "coherence": 3,
+        "originality": 3
+      },
+      "mean": 3.33,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-906096431138395d643b": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-014",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 5.0,
+        "composition": 4.0,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 3.5
+      },
+      "mean": 4.08,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-7b2f49f69ba6b8284d6351": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra patch",
+      "scores": {
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.5
+      },
+      "mean": 3.6,
+      "note": "2 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "demon-acac-7a82999b57e9cfbc7067": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-008",
+      "scores": {
+        "prompt_fit": 1,
+        "silhouette": 2,
+        "composition": 2,
+        "detail": 1,
+        "coherence": 1,
+        "originality": 2
+      },
+      "mean": 1.5,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-6d9ef806e44fe33d7dac": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 2.5,
+        "coherence": 3.0,
+        "originality": 2.5
+      },
+      "mean": 3.08,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-8b35fb57b1829391828b": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.5,
+        "composition": 3.5,
+        "detail": 3.5,
+        "coherence": 3.5,
+        "originality": 3.0
+      },
+      "mean": 3.67,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-31a01f9f05475320a982a4": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 4,
+        "silhouette": 3,
+        "composition": 4,
+        "detail": 4,
+        "coherence": 3,
+        "originality": 4
+      },
+      "mean": 3.67,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-beb605eff3a859c7ff32": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-013",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 3.5,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 3.0,
+        "originality": 3.5
+      },
+      "mean": 3.5,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-9216ebd878f99a558b8d": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-011",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 3.5,
+        "originality": 3.5
+      },
+      "mean": 3.67,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-fb992e196ee75e27f57a4d": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "Terra parallel ramp",
+      "scores": {
+        "prompt_fit": 4,
+        "silhouette": 3,
+        "composition": 4,
+        "detail": 3,
+        "coherence": 3,
+        "originality": 2
+      },
+      "mean": 3.17,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-0f9d6c7ebefbb0ef7ed7": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-010",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 2.5,
+        "coherence": 3.0,
+        "originality": 3.0
+      },
+      "mean": 3.17,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-579661f47b0cc3668b33": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 5.0,
+        "silhouette": 5.0,
+        "composition": 4.5,
+        "detail": 4.0,
+        "coherence": 4.5,
+        "originality": 4.5
+      },
+      "mean": 4.58,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-7ae67920cbc913b58a8b": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-007",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 3.0,
+        "composition": 3.5,
+        "detail": 3.0,
+        "coherence": 3.0,
+        "originality": 3.0
+      },
+      "mean": 3.25,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-e4fcba116029a13cdcf2": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-014",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 3.0,
+        "composition": 3.0,
+        "detail": 2.0,
+        "coherence": 2.5,
+        "originality": 2.5
+      },
+      "mean": 2.75,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-be104168a2a51d0150cfa2": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra layered 2K",
+      "scores": {
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 2.5,
+        "coherence": 3.5,
+        "originality": 3.5
+      },
+      "mean": 3.3,
+      "note": "2 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "demon-acac-f4841fe8807b5fd1b87c": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 3.5,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 3.0,
+        "originality": 3.5
+      },
+      "mean": 3.5,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-9c81ad29fd6a1567b914": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.5,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.5
+      },
+      "mean": 3.92,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-873200c0afd6ece79d71": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-010",
+      "scores": {
+        "prompt_fit": 3,
+        "silhouette": 4,
+        "composition": 4,
+        "detail": 3,
+        "coherence": 4,
+        "originality": 4
+      },
+      "mean": 3.67,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-57773a02bcbf5efa0b29": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-008",
+      "scores": {
+        "prompt_fit": 1,
+        "silhouette": 2,
+        "composition": 2,
+        "detail": 1,
+        "coherence": 1,
+        "originality": 2
+      },
+      "mean": 1.5,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-11b6b60b8b1db92f9ebfb9": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 4,
+        "silhouette": 3,
+        "composition": 4,
+        "detail": 3,
+        "coherence": 3,
+        "originality": 2
+      },
+      "mean": 3.17,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-6dd5eee748a0ab0d73be": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 2.5,
+        "silhouette": 2.5,
+        "composition": 2.5,
+        "detail": 1.0,
+        "coherence": 2.0,
+        "originality": 2.0
+      },
+      "mean": 2.08,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-f352f050e7e884e6dcce": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-013",
+      "scores": {
+        "prompt_fit": 2,
+        "silhouette": 3,
+        "composition": 3,
+        "detail": 1,
+        "coherence": 2,
+        "originality": 2
+      },
+      "mean": 2.17,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-ae585e6a71ef9ac7483c2a": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "Terra inlays",
+      "scores": {
+        "silhouette": 2,
+        "composition": 4,
+        "detail": 3,
+        "coherence": 3,
+        "originality": 2
+      },
+      "mean": 2.8,
+      "note": "3 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "demon-acac-eb1f875e1da560b34f43": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-008",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.5
+      },
+      "mean": 3.83,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-9d2d58825999b168da0c": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 3.5
+      },
+      "mean": 3.92,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-44b5a2701c49c2118248": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-011",
+      "scores": {
+        "prompt_fit": 1,
+        "silhouette": 2,
+        "composition": 3,
+        "detail": 1,
+        "coherence": 2,
+        "originality": 2
+      },
+      "mean": 1.83,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-4eed219c3f53a8128ce0": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-008",
+      "scores": {
+        "prompt_fit": 3,
+        "silhouette": 4,
+        "composition": 4,
+        "detail": 4,
+        "coherence": 4,
+        "originality": 4
+      },
+      "mean": 3.83,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-197355f68b41c1746ac9": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 3.0,
+        "silhouette": 3.0,
+        "composition": 3.0,
+        "detail": 2.0,
+        "coherence": 3.0,
+        "originality": 2.5
+      },
+      "mean": 2.75,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-f953f01fbfce2ec4fd3ba4": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Astra layered 1K",
+      "scores": {
+        "silhouette": 4.5,
+        "composition": 5.0,
+        "detail": 4.0,
+        "coherence": 4.5,
+        "originality": 4.0
+      },
+      "mean": 4.4,
+      "note": "2 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "demon-acac-d571c2d64638d0253431": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 4.5,
+        "silhouette": 5.0,
+        "composition": 4.5,
+        "detail": 4.0,
+        "coherence": 4.5,
+        "originality": 4.5
+      },
+      "mean": 4.5,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-76096b51e910fbad380c": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-009",
+      "scores": {
+        "prompt_fit": 2.5,
+        "silhouette": 2.5,
+        "composition": 2.5,
+        "detail": 1.0,
+        "coherence": 2.0,
+        "originality": 2.0
+      },
+      "mean": 2.08,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-6fd43f537329287492c4": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 3.5,
+        "originality": 3.5
+      },
+      "mean": 3.67,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-658474162296394c520959": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 4,
+        "silhouette": 3,
+        "composition": 4,
+        "detail": 3,
+        "coherence": 3,
+        "originality": 3
+      },
+      "mean": 3.33,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-2c3cd9c49ba5d8da20d8": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.5,
+        "composition": 4.0,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 3.5
+      },
+      "mean": 4.0,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-b54407ec29cba795376b": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-014",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 5.0,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 4.0
+      },
+      "mean": 4.08,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-b33dd381f28ed0363bca": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-014",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 5.0,
+        "composition": 4.0,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 3.5
+      },
+      "mean": 4.08,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-2ce6b89d33f6d20cd403": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 2.0,
+        "silhouette": 2.0,
+        "composition": 2.0,
+        "detail": 1.0,
+        "coherence": 1.5,
+        "originality": 2.0
+      },
+      "mean": 1.75,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-7153de40e1a60fb3531e": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 3.0,
+        "coherence": 3.0,
+        "originality": 3.0
+      },
+      "mean": 3.25,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-55e5790f96b850bb3b4358": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Astra layered 1K",
+      "scores": {
+        "silhouette": 5.0,
+        "composition": 5.0,
+        "detail": 4.5,
+        "coherence": 4.5,
+        "originality": 4.5
+      },
+      "mean": 4.7,
+      "note": "2 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "art-acac-cb3e145e94f7e87581822b": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Astra layered 1K",
+      "scores": {
+        "silhouette": 4.5,
+        "composition": 4.5,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 4.0
+      },
+      "mean": 4.1,
+      "note": "2 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "demon-acac-8cf35aa31b2a8cb730eb": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 2.5,
+        "coherence": 3.0,
+        "originality": 3.0
+      },
+      "mean": 3.17,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-10c551ff622c543de8af": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-011",
+      "scores": {
+        "prompt_fit": 2.5,
+        "silhouette": 2.5,
+        "composition": 2.5,
+        "detail": 1.0,
+        "coherence": 1.5,
+        "originality": 2.0
+      },
+      "mean": 2.0,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-b3c9877901ade59a7e54e9": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra layered 2K",
+      "scores": {
+        "silhouette": 3.5,
+        "composition": 3.0,
+        "detail": 2.0,
+        "coherence": 3.0,
+        "originality": 2.5
+      },
+      "mean": 2.8,
+      "note": "2 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "art-acac-73e171b176da24c103632d": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 4,
+        "silhouette": 3,
+        "composition": 4,
+        "detail": 3,
+        "coherence": 3,
+        "originality": 3
+      },
+      "mean": 3.33,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-a1da56fb00a169bcf45e6f": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Astra layered 1K",
+      "scores": {
+        "silhouette": 5.0,
+        "composition": 4.5,
+        "detail": 4.5,
+        "coherence": 4.5,
+        "originality": 4.5
+      },
+      "mean": 4.6,
+      "note": "2 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "demon-acac-844b0758e8c6bc483059": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-010",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 3.0,
+        "coherence": 3.0,
+        "originality": 3.0
+      },
+      "mean": 3.25,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-fcec458ce5925d4fed8e": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-008",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.5
+      },
+      "mean": 3.83,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-768015d85463993a3585": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-008",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.5
+      },
+      "mean": 3.83,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-99bb669dfc2660c8c298": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 4.5,
+        "silhouette": 5.0,
+        "composition": 4.5,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 4.5
+      },
+      "mean": 4.42,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-2dc64e6878df06cd708c": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.5,
+        "composition": 4.0,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 3.5
+      },
+      "mean": 4.0,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-107f47717addc559638e": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-012",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.5,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 4.0
+      },
+      "mean": 4.0,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-80c67e6279093f8fed2d": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 5.0,
+        "silhouette": 5.0,
+        "composition": 4.5,
+        "detail": 4.0,
+        "coherence": 4.5,
+        "originality": 4.5
+      },
+      "mean": 4.58,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-64c32b238c86af06938d09": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Astra 1K masterpieces",
+      "scores": {
+        "prompt_fit": 5.0,
+        "silhouette": 5.0,
+        "composition": 5.0,
+        "detail": 5.0,
+        "coherence": 5.0,
+        "originality": 5.0
+      },
+      "mean": 5.0,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-576a396ebd8c3db09cc5": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-014",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 3.0,
+        "coherence": 3.0,
+        "originality": 3.0
+      },
+      "mean": 3.33,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-bf9492a555343614cf6540": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 4,
+        "silhouette": 3,
+        "composition": 4,
+        "detail": 3,
+        "coherence": 3,
+        "originality": 3
+      },
+      "mean": 3.33,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-f2eedd57165e1e7a1d1a": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 2.5,
+        "coherence": 3.0,
+        "originality": 3.0
+      },
+      "mean": 3.17,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-c02e643745552f1ccd77a1": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 4,
+        "silhouette": 3,
+        "composition": 4,
+        "detail": 3,
+        "coherence": 3,
+        "originality": 2
+      },
+      "mean": 3.17,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-7ba4c273e4fbbdfadcbe": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-009",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 3.5,
+        "originality": 3.5
+      },
+      "mean": 3.75,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-6aad75db003607593ff8": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 5.0,
+        "silhouette": 5.0,
+        "composition": 4.5,
+        "detail": 4.0,
+        "coherence": 4.5,
+        "originality": 4.5
+      },
+      "mean": 4.58,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-f5ef4935cb2eb454395d": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 2.5,
+        "coherence": 3.0,
+        "originality": 3.0
+      },
+      "mean": 3.17,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-bde19d66312a2eff8351f8": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 4,
+        "silhouette": 3,
+        "composition": 4,
+        "detail": 3,
+        "coherence": 3,
+        "originality": 3
+      },
+      "mean": 3.33,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-b300beb161282f482735": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-009",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 3.5,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 3.0,
+        "originality": 3.0
+      },
+      "mean": 3.33,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-c6cac637b8b9f55d9477": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 3.5,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 3.0,
+        "originality": 3.5
+      },
+      "mean": 3.5,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-80cdd7717abca3f371fd": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-007",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 3.0,
+        "coherence": 3.0,
+        "originality": 3.0
+      },
+      "mean": 3.25,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-3de902d069ec1e475501": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 3.5,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 3.0,
+        "originality": 3.5
+      },
+      "mean": 3.5,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-6c6d0aa4f178a292712f": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 4.5,
+        "silhouette": 5.0,
+        "composition": 4.5,
+        "detail": 4.0,
+        "coherence": 4.5,
+        "originality": 4.5
+      },
+      "mean": 4.5,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-99d8cc60d7ab701954705f": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "Terra parallel ramp",
+      "scores": {
+        "prompt_fit": 4,
+        "silhouette": 3,
+        "composition": 4,
+        "detail": 3,
+        "coherence": 3,
+        "originality": 2
+      },
+      "mean": 3.17,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-605720e4915058ee4c48ac": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "Astra layered 1K",
+      "scores": {
+        "silhouette": 3,
+        "composition": 4,
+        "detail": 3,
+        "coherence": 3,
+        "originality": 2
+      },
+      "mean": 3.0,
+      "note": "3 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "demon-acac-867b6ba43b01cf4ab08e": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 2.5,
+        "silhouette": 2.5,
+        "composition": 2.5,
+        "detail": 1.0,
+        "coherence": 2.0,
+        "originality": 2.0
+      },
+      "mean": 2.08,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-658bc5b121df1c74ada2": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-013",
+      "scores": {
+        "prompt_fit": 4,
+        "silhouette": 4,
+        "composition": 4,
+        "detail": 3,
+        "coherence": 4,
+        "originality": 3
+      },
+      "mean": 3.67,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-2d32edc65cb0f06f29fcf0": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "Astra layered 1K",
+      "scores": {
+        "silhouette": 3,
+        "composition": 4,
+        "detail": 3,
+        "coherence": 3,
+        "originality": 3
+      },
+      "mean": 3.2,
+      "note": "3 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "art-acac-884fa8ea139cbeedc0c96b": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 4,
+        "silhouette": 3,
+        "composition": 4,
+        "detail": 3,
+        "coherence": 3,
+        "originality": 2
+      },
+      "mean": 3.17,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-4bb7f5fbce3343677bf0": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 2,
+        "silhouette": 2,
+        "composition": 2,
+        "detail": 2,
+        "coherence": 2,
+        "originality": 3
+      },
+      "mean": 2.17,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-224d6bd6e48bee2ef8bb": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-014",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 3.5,
+        "composition": 3.0,
+        "detail": 2.5,
+        "coherence": 3.0,
+        "originality": 3.0
+      },
+      "mean": 3.08,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-947aa44f5bd94d63dbcf": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 5.0,
+        "silhouette": 5.0,
+        "composition": 4.5,
+        "detail": 4.5,
+        "coherence": 4.5,
+        "originality": 4.5
+      },
+      "mean": 4.67,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-721d3a1bcb5648fa0086": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-012",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 3.5,
+        "composition": 3.0,
+        "detail": 2.5,
+        "coherence": 3.0,
+        "originality": 2.0
+      },
+      "mean": 2.92,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-c62eab5083d6070f71b0": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-014",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 3.0,
+        "coherence": 3.0,
+        "originality": 3.0
+      },
+      "mean": 3.25,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-7b501f3a37a40bd8b19c": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-008",
+      "scores": {
+        "prompt_fit": 1,
+        "silhouette": 2,
+        "composition": 2,
+        "detail": 1,
+        "coherence": 1,
+        "originality": 2
+      },
+      "mean": 1.5,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-5ff11da73c7f39c60c41": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 5.0,
+        "silhouette": 4.5,
+        "composition": 5.0,
+        "detail": 4.5,
+        "coherence": 5.0,
+        "originality": 4.0
+      },
+      "mean": 4.67,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-ce7b6ceec4c9505a4f5d": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-011",
+      "scores": {
+        "prompt_fit": 1.5,
+        "silhouette": 2.5,
+        "composition": 1.5,
+        "detail": 1.5,
+        "coherence": 1.5,
+        "originality": 1.5
+      },
+      "mean": 1.67,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-bef489365b6818a093d39d": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Astra architecture",
+      "scores": {
+        "silhouette": 3.0,
+        "composition": 2.5,
+        "detail": 3.5,
+        "coherence": 3.5,
+        "originality": 2.0
+      },
+      "mean": 2.9,
+      "note": "2 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "art-acac-1a9d1bbf0efea62688c712": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 3.5,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.67,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-da79a1eaf80be286b2de": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 3.5,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 3.5,
+        "originality": 3.0
+      },
+      "mean": 3.5,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-333b066dc02b382e5ded": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 3.5,
+        "coherence": 3.5,
+        "originality": 4.0
+      },
+      "mean": 3.67,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-982f360f525c22bb8f0c": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-014",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 3.5,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.58,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-d4f0625a04f8e12b588992": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Astra architecture",
+      "scores": {
+        "silhouette": 3.0,
+        "composition": 2.5,
+        "detail": 3.5,
+        "coherence": 3.5,
+        "originality": 2.0
+      },
+      "mean": 2.9,
+      "note": "2 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "art-acac-d760be2fb508114877f2a8": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 3.5,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.67,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-dc314aa409926c325d81": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-009",
+      "scores": {
+        "prompt_fit": 2.5,
+        "silhouette": 3.0,
+        "composition": 2.5,
+        "detail": 2.5,
+        "coherence": 3.0,
+        "originality": 2.0
+      },
+      "mean": 2.58,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-4299493cc00619d3b744f8": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4.0,
+        "composition": 3.5,
+        "detail": 3.5,
+        "coherence": 3.5,
+        "originality": 2.5
+      },
+      "mean": 3.42,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-3d61bc389ab289c12db1": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 5.0,
+        "silhouette": 5.0,
+        "composition": 4.0,
+        "detail": 5.0,
+        "coherence": 4.5,
+        "originality": 4.5
+      },
+      "mean": 4.67,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-b59c8f3b44e97a62f6d2": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 4.5,
+        "silhouette": 4.5,
+        "composition": 4.0,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 4.0,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-7efe8566d5cbcc8674c5": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-010",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.75,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-f4a8ab414af72243e758": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 3.5,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.67,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-f8c363cdbb207f2f9ed70e": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "Terra layered 1K",
+      "scores": {
+        "silhouette": 3,
+        "composition": 3,
+        "detail": 3,
+        "coherence": 2,
+        "originality": 2
+      },
+      "mean": 2.6,
+      "note": "3 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "art-acac-a64d135834d5fe79b7d788": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 4,
+        "silhouette": 4,
+        "composition": 4,
+        "detail": 4,
+        "coherence": 3,
+        "originality": 3
+      },
+      "mean": 3.67,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-8bff709f32e2487362ccef": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "Terra layered 2K",
+      "scores": {
+        "silhouette": 4,
+        "composition": 3,
+        "detail": 3,
+        "coherence": 3,
+        "originality": 3
+      },
+      "mean": 3.2,
+      "note": "3 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "art-acac-bf574021f49b66db394edb": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Astra architecture",
+      "scores": {
+        "silhouette": 3.0,
+        "composition": 2.5,
+        "detail": 3.5,
+        "coherence": 3.5,
+        "originality": 2.0
+      },
+      "mean": 2.9,
+      "note": "2 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "art-acac-109176a92fcce29b2bb5c7": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra layered 2K",
+      "scores": {
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 4.0
+      },
+      "mean": 4.0,
+      "note": "2 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "demon-acac-905493c4fabc7d74eed0": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-014",
+      "scores": {
+        "prompt_fit": 4.5,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 4.0
+      },
+      "mean": 4.08,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-941d357a067920eff4fc": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-008",
+      "scores": {
+        "prompt_fit": 1,
+        "silhouette": 2,
+        "composition": 2,
+        "detail": 1,
+        "coherence": 1,
+        "originality": 2
+      },
+      "mean": 1.5,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-2e613f7350200123c9b4": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 2.5,
+        "coherence": 3.0,
+        "originality": 3.0
+      },
+      "mean": 3.17,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-4cf6bf7b8414c99503d1": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 5.0,
+        "silhouette": 5.0,
+        "composition": 4.5,
+        "detail": 4.0,
+        "coherence": 4.5,
+        "originality": 4.0
+      },
+      "mean": 4.5,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-164d7d37b615a2a71ebc": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 5.0,
+        "silhouette": 4.5,
+        "composition": 4.5,
+        "detail": 4.0,
+        "coherence": 4.5,
+        "originality": 4.5
+      },
+      "mean": 4.5,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-35f46fcaa2525496c93a": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 3.0,
+        "silhouette": 3.0,
+        "composition": 2.5,
+        "detail": 2.0,
+        "coherence": 3.0,
+        "originality": 2.5
+      },
+      "mean": 2.67,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-2f4f88470178716e8413": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-009",
+      "scores": {
+        "prompt_fit": 3.0,
+        "silhouette": 3.0,
+        "composition": 3.5,
+        "detail": 3.5,
+        "coherence": 3.0,
+        "originality": 2.5
+      },
+      "mean": 3.08,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-308ad579bbca2749c24d": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 3.5,
+        "originality": 3.0
+      },
+      "mean": 3.67,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-400f9d6e8e5e408ea79807": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "Terra layered 1K",
+      "scores": {
+        "silhouette": 4,
+        "composition": 3,
+        "detail": 3,
+        "coherence": 3,
+        "originality": 3
+      },
+      "mean": 3.2,
+      "note": "3 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "demon-acac-ec3173f71c63f2816d0f": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-010",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 3.5,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.58,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-2631ff1f2e54efdd93fe": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-010",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.75,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-b3c8ae52f534fd4193b1d2": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 3.0,
+        "silhouette": 4.0,
+        "composition": 3.5,
+        "detail": 3.5,
+        "coherence": 3.5,
+        "originality": 2.5
+      },
+      "mean": 3.33,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-77eca3d9ae22b2d381e0": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-013",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.75,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-6e52c00206d94a6e1b12": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 5.0,
+        "silhouette": 5.0,
+        "composition": 5.0,
+        "detail": 4.5,
+        "coherence": 4.5,
+        "originality": 4.5
+      },
+      "mean": 4.75,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-1980f40328372d31e3f6": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-011",
+      "scores": {
+        "prompt_fit": 2,
+        "silhouette": 3,
+        "composition": 2,
+        "detail": 1,
+        "coherence": 1,
+        "originality": 2
+      },
+      "mean": 1.83,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-5d9246fadeafcb4e52e8cb": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4.0,
+        "composition": 3.5,
+        "detail": 3.5,
+        "coherence": 3.5,
+        "originality": 2.5
+      },
+      "mean": 3.42,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-3bc01e4d2ef6ba932f3a": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-010",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 3.5,
+        "originality": 3.0
+      },
+      "mean": 3.58,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-9b864cda60e6b0edf9c3": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 3.0,
+        "silhouette": 3.5,
+        "composition": 3.0,
+        "detail": 2.5,
+        "coherence": 2.5,
+        "originality": 2.0
+      },
+      "mean": 2.75,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-3ba6c1326c7d7a03ab9d": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-009",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 3.5,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 3.0,
+        "originality": 2.5
+      },
+      "mean": 3.25,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-69078d81fa96e3a228b1": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 5.0,
+        "silhouette": 5.0,
+        "composition": 4.5,
+        "detail": 5.0,
+        "coherence": 4.5,
+        "originality": 4.5
+      },
+      "mean": 4.75,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-48de646323677da6d6e4": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-008",
+      "scores": {
+        "prompt_fit": 2,
+        "silhouette": 3,
+        "composition": 3,
+        "detail": 1,
+        "coherence": 2,
+        "originality": 2
+      },
+      "mean": 2.17,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-8d5f770805c49091b3f2": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Astra top-40 replay",
+      "scores": {
+        "silhouette": 5.0,
+        "composition": 5.0,
+        "detail": 5.0,
+        "coherence": 5.0,
+        "originality": 4.5
+      },
+      "mean": 4.9,
+      "note": "2 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "art-acac-6f1c932a9d332b51b31243": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4.0,
+        "composition": 3.5,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.58,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-ccfc1dcd215b7af44703": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-011",
+      "scores": {
+        "prompt_fit": 2,
+        "silhouette": 3,
+        "composition": 2,
+        "detail": 1,
+        "coherence": 2,
+        "originality": 2
+      },
+      "mean": 2.0,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-d0c5ff585cabb558b486": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-013",
+      "scores": {
+        "prompt_fit": 3,
+        "silhouette": 4,
+        "composition": 3,
+        "detail": 2,
+        "coherence": 2,
+        "originality": 3
+      },
+      "mean": 2.83,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-69fbf53b3a2a2f5f365d": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 3.5,
+        "composition": 3.0,
+        "detail": 2.5,
+        "coherence": 3.0,
+        "originality": 3.5
+      },
+      "mean": 3.25,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-88a1af4aedd57bbf1daba8": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4.0,
+        "composition": 3.5,
+        "detail": 3.5,
+        "coherence": 3.5,
+        "originality": 3.0
+      },
+      "mean": 3.5,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-2ad266d27c066247572f": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-014",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.67,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-17b50c09eb1464d7d726": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.75,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-573c2bbd690869c88252": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 3.5,
+        "detail": 3.5,
+        "coherence": 3.5,
+        "originality": 3.0
+      },
+      "mean": 3.58,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-4d020a579a1179d88913": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Astra top-40 replay",
+      "scores": {
+        "silhouette": 5.0,
+        "composition": 5.0,
+        "detail": 5.0,
+        "coherence": 5.0,
+        "originality": 4.5
+      },
+      "mean": 4.9,
+      "note": "2 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "art-acac-3978f04bf2d183a171de3d": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Astra architecture scale",
+      "scores": {
+        "silhouette": 3.0,
+        "composition": 2.5,
+        "detail": 4.0,
+        "coherence": 3.5,
+        "originality": 2.5
+      },
+      "mean": 3.1,
+      "note": "2 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "art-acac-9cbd866a056e6be681e722": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 3.0,
+        "silhouette": 4.0,
+        "composition": 3.5,
+        "detail": 3.5,
+        "coherence": 3.5,
+        "originality": 2.5
+      },
+      "mean": 3.33,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-990a98b6b563333f5e1582": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra layered 1K",
+      "scores": {
+        "silhouette": 3.0,
+        "composition": 3.0,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 2.5
+      },
+      "mean": 3.3,
+      "note": "2 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "demon-acac-662bb7ad9109eba82a80": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-008",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 3.0,
+        "composition": 3.5,
+        "detail": 3.5,
+        "coherence": 3.5,
+        "originality": 3.0
+      },
+      "mean": 3.33,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-d14caa4e25807af4d03194": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4.0,
+        "composition": 3.5,
+        "detail": 3.0,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.5,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-def2884d011c8159477c": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 3.5,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 3.5,
+        "originality": 3.0
+      },
+      "mean": 3.42,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-718ae61d949805689ba6": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-013",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4.0,
+        "composition": 3.5,
+        "detail": 3.5,
+        "coherence": 3.5,
+        "originality": 2.5
+      },
+      "mean": 3.42,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-28853591c6038f55dc2855": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4.0,
+        "composition": 3.5,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.58,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-d65a21cf89dac737d150": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 4.5,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 3.5
+      },
+      "mean": 4.0,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-ea6835756f5c3c27cf43": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.67,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-b1133c147697b1cc8bef2f": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Astra layered 1K",
+      "scores": {
+        "silhouette": 5.0,
+        "composition": 5.0,
+        "detail": 4.5,
+        "coherence": 4.5,
+        "originality": 4.0
+      },
+      "mean": 4.6,
+      "note": "2 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "demon-acac-0e6f0a54b56be096175e": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.67,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-603da885b8fad860499b": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-011",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.67,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-25110d0f31870c4f8d42": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-008",
+      "scores": {
+        "prompt_fit": 3,
+        "silhouette": 3,
+        "composition": 3,
+        "detail": 1,
+        "coherence": 3,
+        "originality": 2
+      },
+      "mean": 2.5,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-1c81595066c5d68031d9": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-010",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.75,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-859145646c81527c3bb21f": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra layered 2K",
+      "scores": {
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 4.0,
+        "coherence": 3.5,
+        "originality": 3.5
+      },
+      "mean": 3.8,
+      "note": "2 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "art-acac-564e07789c31fac8345857": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4.0,
+        "composition": 3.5,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.58,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-c963254646dbc4dfe1464c": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4.5,
+        "composition": 3.5,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.67,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-42acc07e091e09abd4fc5f": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4.0,
+        "composition": 3.5,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.58,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-66d6aa195e5c7ab0b121": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-011",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.75,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-1904ac3bf9e0fec857995c": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "Terra inlays",
+      "scores": {
+        "silhouette": 4,
+        "composition": 3,
+        "detail": 4,
+        "coherence": 4,
+        "originality": 4
+      },
+      "mean": 3.8,
+      "note": "3 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "demon-acac-94a690a6b346b5e464d5": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Astra top-40 replay",
+      "scores": {
+        "silhouette": 5.0,
+        "composition": 5.0,
+        "detail": 5.0,
+        "coherence": 5.0,
+        "originality": 5.0
+      },
+      "mean": 5.0,
+      "note": "2 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "demon-acac-9440b84f4ac70bdb27f7": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-009",
+      "scores": {
+        "prompt_fit": 2,
+        "silhouette": 3,
+        "composition": 2,
+        "detail": 1,
+        "coherence": 2,
+        "originality": 2
+      },
+      "mean": 2.0,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-f170de5ff065f36e6adc": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 3,
+        "silhouette": 3,
+        "composition": 3,
+        "detail": 2,
+        "coherence": 2,
+        "originality": 2
+      },
+      "mean": 2.5,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-9bfe2b46e03a67fedfeb": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 3.0,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 3.0,
+        "coherence": 3.5,
+        "originality": 2.5
+      },
+      "mean": 3.17,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-f5f1b44309397926f37e": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-011",
+      "scores": {
+        "prompt_fit": 3,
+        "silhouette": 3,
+        "composition": 3,
+        "detail": 2,
+        "coherence": 3,
+        "originality": 3
+      },
+      "mean": 2.83,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-f173be24643efcdcabfb": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 4.0
+      },
+      "mean": 4.0,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-658e2e95ee2a8f4df637": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-012",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.75,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-7b7ff765ede9f06ee576c3": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 3.0,
+        "silhouette": 4.0,
+        "composition": 3.5,
+        "detail": 3.5,
+        "coherence": 3.5,
+        "originality": 2.5
+      },
+      "mean": 3.33,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-a0731700824e68c23d5f": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 5.0,
+        "silhouette": 5.0,
+        "composition": 4.5,
+        "detail": 5.0,
+        "coherence": 4.5,
+        "originality": 4.5
+      },
+      "mean": 4.75,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-b2bd7f98845c513e36f9a8": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Astra layered 1K",
+      "scores": {
+        "silhouette": 4.0,
+        "composition": 4.5,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 3.5
+      },
+      "mean": 4.0,
+      "note": "2 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "demon-acac-f1cec03307c2f3e98e39": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 2,
+        "silhouette": 2,
+        "composition": 2,
+        "detail": 1,
+        "coherence": 1,
+        "originality": 2
+      },
+      "mean": 1.67,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-65465ee96fa1d375ee23": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 5.0,
+        "silhouette": 5.0,
+        "composition": 4.5,
+        "detail": 5.0,
+        "coherence": 4.5,
+        "originality": 4.5
+      },
+      "mean": 4.75,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-0dc05a6922b13374895c": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 2,
+        "silhouette": 3,
+        "composition": 3,
+        "detail": 1,
+        "coherence": 2,
+        "originality": 2
+      },
+      "mean": 2.17,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-a888d50f85e463f2c503": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-011",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 4.0
+      },
+      "mean": 4.0,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-f7925418bec43e98b71f52": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 4.5,
+        "silhouette": 4.5,
+        "composition": 3.5,
+        "detail": 3.5,
+        "coherence": 4.5,
+        "originality": 3.5
+      },
+      "mean": 4.0,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-2e7e20f1803c6734f674a4": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "Terra layered 2K",
+      "scores": {
+        "silhouette": 4,
+        "composition": 3,
+        "detail": 3,
+        "coherence": 3,
+        "originality": 4
+      },
+      "mean": 3.4,
+      "note": "3 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "art-acac-2b8e11586c7971dcfa4912": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4.0,
+        "composition": 3.5,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.58,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-50d6d0624876cb7dae7e": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Astra top-40 replay",
+      "scores": {
+        "silhouette": 5.0,
+        "composition": 5.0,
+        "detail": 5.0,
+        "coherence": 5.0,
+        "originality": 4.0
+      },
+      "mean": 4.8,
+      "note": "2 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "demon-acac-0052fdd90a1583cf4e24": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 3.5,
+        "composition": 3.0,
+        "detail": 2.5,
+        "coherence": 3.0,
+        "originality": 2.5
+      },
+      "mean": 3.0,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-01893aecf415b3202000": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 4,
+        "silhouette": 4,
+        "composition": 4,
+        "detail": 4,
+        "coherence": 4,
+        "originality": 4
+      },
+      "mean": 4.0,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-4c9d27d9b732857f9197": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-014",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.75,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-5e6479ab0558e4b1319dd0": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Astra shared mural",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 3.5,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.67,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-36c5bfafe1a9fca2eb88c2": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 3.5,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.67,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-3c70851a1a0b7ddbacad": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 5.0,
+        "silhouette": 5.0,
+        "composition": 4.0,
+        "detail": 4.5,
+        "coherence": 4.5,
+        "originality": 4.0
+      },
+      "mean": 4.5,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-5c906873e40839217289": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 4,
+        "silhouette": 4,
+        "composition": 4,
+        "detail": 4,
+        "coherence": 4,
+        "originality": 4
+      },
+      "mean": 4.0,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-408c4e1db02c9ef7581c": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-008",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 3.5,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.5
+      },
+      "mean": 3.75,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-6562f26c354f40cf5be423": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4.0,
+        "composition": 3.5,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.58,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-41098af7aef2d75e3f9a": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 3.5
+      },
+      "mean": 3.92,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-54f0d7444016c49bbd61": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 5.0,
+        "silhouette": 5.0,
+        "composition": 5.0,
+        "detail": 4.5,
+        "coherence": 5.0,
+        "originality": 4.0
+      },
+      "mean": 4.75,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-ae417440d6bc1f43110f": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-010",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 3.5,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.67,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-5a449b325cfdbf7b6e0a8c": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4.0,
+        "composition": 3.5,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.58,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-4fe2c49b99b2df581b1b": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 4.5,
+        "silhouette": 4.5,
+        "composition": 4.0,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 3.5
+      },
+      "mean": 4.08,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-98a2551afc71923b25fa": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-013",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.83,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-d62de9f6e1017471d0f027": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Astra architecture",
+      "scores": {
+        "silhouette": 3.0,
+        "composition": 2.5,
+        "detail": 4.0,
+        "coherence": 3.5,
+        "originality": 2.5
+      },
+      "mean": 3.1,
+      "note": "2 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "demon-acac-0425de709e612f0dd209": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Astra top-40 replay",
+      "scores": {
+        "silhouette": 5.0,
+        "composition": 5.0,
+        "detail": 5.0,
+        "coherence": 5.0,
+        "originality": 4.5
+      },
+      "mean": 4.9,
+      "note": "2 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "demon-acac-e1db103dbe40885f3710": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-014",
+      "scores": {
+        "prompt_fit": 3,
+        "silhouette": 3,
+        "composition": 3,
+        "detail": 2,
+        "coherence": 2,
+        "originality": 2
+      },
+      "mean": 2.5,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-20b0f417628f7da8ddf1": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "ACAC-011",
+      "scores": {
+        "prompt_fit": 3,
+        "silhouette": 3,
+        "composition": 3,
+        "detail": 2,
+        "coherence": 2,
+        "originality": 2
+      },
+      "mean": 2.5,
+      "note": "3 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-318a946b032199a1d4d2": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-009",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.75,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-bf7d41c52e159858cd20ea": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4.0,
+        "composition": 3.5,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.58,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-997bbf01ce2d76a23138": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-012",
+      "scores": {
+        "prompt_fit": 3.0,
+        "silhouette": 3.5,
+        "composition": 3.0,
+        "detail": 2.5,
+        "coherence": 3.0,
+        "originality": 2.0
+      },
+      "mean": 2.83,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-2b54b95f82c13f6c7c5b74": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4.0,
+        "composition": 3.5,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.58,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-c0bf1c9f59ad30a451dd": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Astra top-40 replay",
+      "scores": {
+        "silhouette": 5.0,
+        "composition": 4.5,
+        "detail": 4.5,
+        "coherence": 4.5,
+        "originality": 4.0
+      },
+      "mean": 4.5,
+      "note": "2 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "demon-acac-5616c8c5e7ecd577557b": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 5.0,
+        "silhouette": 5.0,
+        "composition": 5.0,
+        "detail": 4.5,
+        "coherence": 5.0,
+        "originality": 4.0
+      },
+      "mean": 4.75,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-f682be6158d496b72529": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-010",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.75,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-6e1a5a7b2283a7f315cacc": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra layered 1K",
+      "scores": {
+        "silhouette": 3.0,
+        "composition": 3.5,
+        "detail": 4.0,
+        "coherence": 3.5,
+        "originality": 2.5
+      },
+      "mean": 3.3,
+      "note": "2 independent blind visual ratings. Prompt fit not scored because the original brief was unavailable.",
+      "unscored_axes": [
+        "prompt_fit"
+      ]
+    },
+    "art-acac-3b17170216e55370f03e10": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4.0,
+        "composition": 3.5,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.58,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-b69e77c6d7722ba2ac3f": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-012",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4.0,
+        "composition": 3.5,
+        "detail": 3.0,
+        "coherence": 3.5,
+        "originality": 2.5
+      },
+      "mean": 3.33,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-6b678160c697c6ba96dde6": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4.0,
+        "composition": 3.5,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.58,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-873f99b4b8a3720e83ca": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 5.0,
+        "silhouette": 5.0,
+        "composition": 4.5,
+        "detail": 4.5,
+        "coherence": 4.5,
+        "originality": 4.5
+      },
+      "mean": 4.67,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-9a7c065a3980852af8e1": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 5.0,
+        "silhouette": 5.0,
+        "composition": 4.5,
+        "detail": 4.5,
+        "coherence": 4.5,
+        "originality": 4.5
+      },
+      "mean": 4.67,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-37c96c81ec28a1aa7d3505": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4.0,
+        "composition": 3.5,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.58,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-836f99e72e397fabf260": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-012",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.83,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-de7c42a0fdb10e687e0e0b": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4.0,
+        "composition": 3.5,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.58,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-1aec5b1fcaa9a0c5c7ef": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-007",
+      "scores": {
+        "prompt_fit": 5.0,
+        "silhouette": 5.0,
+        "composition": 4.0,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 3.5
+      },
+      "mean": 4.25,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-355accd21ee480326182": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 3.0,
+        "coherence": 2.5,
+        "originality": 2.5
+      },
+      "mean": 3.08,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-d439b204be7732564a717f": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Astra mural refinement",
+      "scores": {
+        "prompt_fit": 4.5,
+        "silhouette": 4.5,
+        "composition": 4.5,
+        "detail": 4.5,
+        "coherence": 4.5,
+        "originality": 4.0
+      },
+      "mean": 4.42,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac-8684a5929a8abc7e3afaf9": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Terra mural swarm",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4.0,
+        "composition": 3.5,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.58,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "demon-acac-f7aef9cbc15395eb1027": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "ACAC-016",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 4.0,
+        "composition": 3.0,
+        "detail": 2.5,
+        "coherence": 2.5,
+        "originality": 2.5
+      },
+      "mean": 3.0,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac034-6fdafae72ed183f6c1196a": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Astra ordered-stroke recovery",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 5.0,
+        "composition": 5.0,
+        "detail": 4.0,
+        "coherence": 5.0,
+        "originality": 4.5
+      },
+      "mean": 4.58,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac034-05c4ebeb58de2cb6b1bf62": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Astra ordered-stroke recovery",
+      "scores": {
+        "prompt_fit": 4.5,
+        "silhouette": 5.0,
+        "composition": 4.0,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 5.0
+      },
+      "mean": 4.42,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac034-1778403d33748e60307f9b": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Astra ordered-stroke recovery",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.5,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 4.0
+      },
+      "mean": 4.0,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac034-7dc844492b14f258a38d2c": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Astra ordered-stroke recovery",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 3.5,
+        "composition": 4.5,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 5.0
+      },
+      "mean": 4.17,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac034-0e03f3a0c4e559f36c568d": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Astra ordered-stroke recovery",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 4.0
+      },
+      "mean": 4.0,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac034-55e27238a5eb70bafaf6f0": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Astra ordered-stroke recovery",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 5.0,
+        "composition": 4.0,
+        "detail": 4.0,
+        "coherence": 5.0,
+        "originality": 4.5
+      },
+      "mean": 4.42,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
+    },
+    "art-acac034-b531dd8250c2f38f210d26": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "Astra ordered-stroke recovery",
+      "scores": {
+        "prompt_fit": 4.5,
+        "silhouette": 4.5,
+        "composition": 5.0,
+        "detail": 4.0,
+        "coherence": 4.5,
+        "originality": 4.5
+      },
+      "mean": 4.5,
+      "note": "2 independent blind visual ratings.",
+      "unscored_axes": []
     }
   },
-  "representation_notice": "These ratings assess the published monochrome occupancy images, not material colour or the full in-engine appearance."
+  "representation_notice": "Earlier scores evaluate published monochrome occupancy images; recent entries evaluate the exact published native rendering, which may contain material colours. Prompt fit is omitted where the brief is unavailable."
 }
