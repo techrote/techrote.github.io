@@ -1,0 +1,45 @@
+name: ACAC verified engine media integrity
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'acac/engine-captures.json'
+      - 'acac/engine/**'
+      - 'acac/catalogue.json'
+      - 'acac/asset-shelf/catalog.json'
+      - 'acac/material-kit/catalogue.json'
+      - 'acac/engine-renderer-pins.json'
+      - 'tools/acac_engine_ingest.py'
+      - '.github/workflows/acac-engine-integrity.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'acac/engine-captures.json'
+      - 'acac/engine/**'
+      - 'acac/catalogue.json'
+      - 'acac/asset-shelf/catalog.json'
+      - 'acac/material-kit/catalogue.json'
+      - 'acac/engine-renderer-pins.json'
+      - 'tools/acac_engine_ingest.py'
+      - '.github/workflows/acac-engine-integrity.yml'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Validate only verified graphical output; this job does not render
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ ! -f acac/engine-captures.json ]]; then
+            echo 'SKIP: no engine capture index; source previews are not engine evidence'
+            exit 0
+          fi
+          python3 -B tools/acac_engine_ingest.py check --acac acac \
+            --pins acac/engine-renderer-pins.json \
+            --asset-index acac/catalogue.json \
+            --asset-index acac/asset-shelf/catalog.json \
+            --asset-index acac/material-kit/catalogue.json

@@ -147,13 +147,14 @@ function render(){
   const item=el('article'),img=el('img'),a=el('a');item.dataset.id=e.asset_id;
   const verified=localCapture(captureMap.get(e.asset_id));
   const context=repeat.checked&&(verified||e.workbench||e.context_preview);
+  let full,evidenceLabel;
   let evidence=context?(verified||e.workbench?'Engine-rendered Workbench capture':'Source composite, not Workbench'):'Source preview';
   const aspect=(w,h)=>item.style.setProperty('--aspect',String(Math.max(.38,Math.min(3.15,Number(w)/Number(h)||1))));
   aspect(e.width,e.height);
   a.href=context||e.preview;img.src=a.href;img.loading='lazy';img.decoding='async';img.alt=e.subject+' — '+evidence;a.title=img.alt;
   img.addEventListener('load',()=>aspect(img.naturalWidth,img.naturalHeight));
   img.addEventListener('error',()=>{
-    if(context&&img.getAttribute('src')!==e.preview){a.href=e.preview;img.src=e.preview;img.alt=e.subject+' — Source preview; context image unavailable';a.title=img.alt;return}
+    if(context&&img.getAttribute('src')!==e.preview){a.href=e.preview;img.src=e.preview;evidence='Source preview; context image unavailable';img.alt=e.subject+' — '+evidence;a.title=img.alt;if(evidenceLabel)evidenceLabel.textContent=evidence;if(full)full.href=e.preview;return}
     img.hidden=true;a.append(el('span','Image unavailable','empty-art'));
   });
   a.append(img);item.append(a);
@@ -162,11 +163,11 @@ function render(){
   item.addEventListener('keydown',event=>{if(event.key==='Escape'){item.classList.remove('expanded');peek.setAttribute('aria-expanded','false');peek.focus();}});
   item.append(peek);
   const body=el('div');body.className='body';body.append(el('span',e.kind.toUpperCase()+' · '+e.width+' × '+e.height+' · '+e.review.replaceAll('-',' ')+' · '+e.model),el('h2',e.subject));
-  body.append(el('span',evidence,'evidence'));
+  evidenceLabel=el('span',evidence);evidenceLabel.className='evidence';body.append(evidenceLabel);
   const rated=ratingByID.get(e.asset_id);if(rated){const node=el('details');node.className='rating';node.append(el('summary','Dot ratings by axis'));const values=el('ul');for(const [k,n] of Object.entries(rated.scores))values.append(el('li',pretty(k)+': '+n+'/5'));node.append(values);if(rated.observation)node.append(el('p',rated.observation));body.append(node);}
   const judges=judgeByID.get(e.asset_id);if(judges){const note=el('details');note.append(el('summary','Generation-loop judge scores'));const list=el('ul');for(const j of judges)list.append(el('li',j.score+'/'+j.max_score+' · '+j.judge_model+' · '+j.rubric_id+' · '+j.receipt_ref));note.append(list);body.append(note);}
   const tags=el('div');tags.className='tags';for(const t of e.tags){const b=el('button',t);b.type='button';b.addEventListener('click',()=>{q.value=t;render()});tags.append(b)}body.append(tags);
-  const actions=el('div');actions.className='actions';const full=el('a','Open full preview');full.href=a.href;actions.append(full);const ref=el('small',e.asset_id);actions.append(ref);
+  const actions=el('div');actions.className='actions';full=el('a','Open full preview');full.href=a.href;actions.append(full);const ref=el('small',e.asset_id);actions.append(ref);
   if(recipe)body.append(el('div',relevance.get(e.asset_id).why));
   const details=el('details');details.append(el('summary','Placement & source'),el('p','Anchor '+e.anchor_xy.join(', ')+' · Materials '+e.material_ids.join(', ')+' · '+e.model+' / '+e.variant+' · '+e.job_id+(e.visual_note?' · '+e.visual_note:'')));body.append(actions,details);item.append(body);frag.append(item);
  }

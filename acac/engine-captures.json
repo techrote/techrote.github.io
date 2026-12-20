@@ -1,0 +1,22 @@
+{
+  "entries": {
+    "acac-38a14d71e502c46dce6d": {
+      "capture_key": "90259a2720ecf20aa82e3cb0b049b9878807636a25a54adb804b30435b29bbec",
+      "height": 542,
+      "href": "engine/90259a2720ecf20aa82e3cb0b049b9878807636a25a54adb804b30435b29bbec/037fdf4ec31be98d8a20fa6976f1f77bf71b08c146d523edb23935d5572a0458.png",
+      "mode": "workbench_graphical",
+      "png_sha256": "037fdf4ec31be98d8a20fa6976f1f77bf71b08c146d523edb23935d5572a0458",
+      "recipe": "brush-overlap-v1",
+      "renderer": {
+        "capture_script_sha256": "665ecf00b968d598c8191b4473f461a827671bca6e5a1b1082569331d1077517",
+        "godot_sha256": "b2ca888d5115a6cedee564764a2ee494a625f2ec2edbabd010fe33c9a88a6bf8",
+        "native_sha256": "7b1401437b74aebcba87acc744371931ef6c8fe18bc338d57e9ac178de8c44a0",
+        "rendering_method": "gl_compatibility",
+        "source": "7adacc8ca9d87f133f12cd40f6d6af0c6464c2a0",
+        "tree": "9787151d63c781bd9c29900ed4c72279fd5c9d98"
+      },
+      "width": 839
+    }
+  },
+  "schema_version": 1
+}

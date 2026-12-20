@@ -67,7 +67,7 @@
   const out=new Map();if(o?.schema_version!==1||!o.entries)return out;
   for(const [id,r] of Object.entries(o.entries)){
    if(r?.mode!=="workbench_graphical"||!/^engine\/[a-f0-9]{64}\/[a-f0-9]{64}\.png$/.test(r.href)||!r.href.endsWith("/"+r.png_sha256+".png"))continue;
-   const path=urlPolicy(r.href);if(path)out.set(id,path);
+   const path=urlPolicy(r.href);if(path)out.set(id,{path,recipe:r.recipe});
   }
   return out;
  }
@@ -152,7 +152,7 @@
   link.setAttribute("aria-label","Inspect "+r.title+" · "+r.model);
   const im=node("img");im.alt=r.title;im.loading="lazy";im.decoding="async";
   if(r.w&&r.h){im.width=r.w;im.height=r.h;}
-  im.src=useEngine||r.thumbnail||r.path;
+  im.src=useEngine?.path||r.thumbnail||r.path;
   im.addEventListener("error",()=>{if(im.src!==r.path){im.src=r.path;im.alt=r.title+" (original fallback)";kindLine.textContent="Preview: original; capture could not load";return;}im.remove();link.append(node("p","Image could not load","broken"));});
   link.append(im);
   const by=node("button","i","peek");by.type="button";
@@ -174,7 +174,8 @@
    if(recorded.length)line(recorded.join(" · "));
   }
   line("Native: "+r.native);
-  const kindLine=node("p",useEngine?"Preview: verified Workbench capture":"Preview: original artwork");m.append(kindLine);
+  const recipeName=useEngine?.recipe;
+  const kindLine=node("p",useEngine?(recipeName==="scene-occupancy-reconstruction-v1"?"Preview: verified Workbench occupancy reconstruction, not original colour":recipeName==="scene-offline-restored-plane-v1"?"Preview: verified Workbench capture of offline-restored material plane":"Preview: verified Workbench capture"):"Preview: original artwork");m.append(kindLine);
   line(r.review?labels[r.assessment]+" · "+r.review.mean.toFixed(2)+" / 5 · "+r.review.reviewers+" reviewer"+(r.review.reviewers===1?"":"s"):"Unreviewed","assessment");
   if(r.review){
    for(const dim of axes)if(r.review.scores[dim.id]!=null)line(dim.label+": "+r.review.scores[dim.id]+" / 5");
