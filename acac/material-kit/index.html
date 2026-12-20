@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Materials Kit · ACAC</title><meta name="description" content="CyberSand stamp, brush and tile studies, with checked geometry and visual notes.">
+<link rel="stylesheet" href="kit.css"><script defer src="kit.js"></script></head>
+<body>
+<header><a class="brand" href="../">ACAC <span>/ Materials Kit</span></a><nav aria-label="ACAC views"><a href="../">Inspector</a><a href="../batchview.html">Batchview</a></nav></header>
+<main>
+<section class="intro"><p class="eyebrow">CyberSand art research · First drop</p><h1>Materials Kit</h1><p>Small objects, surfaces and wear marks for hand-built maps. Browse exact-size artwork and check how tiles repeat before picking what to try.</p>
+<p id="summary" class="summary">Loading snapshot…</p><p class="scope">Geometry was checked against material pixels. Visual notes cover selected pieces only. These are previews, not installable assets; live Workbench import is untested.</p></section>
+<section class="controls" aria-label="Filter assets">
+<label class="search">Search <input id="query" type="search" placeholder="Try truss, rust or asset-097"></label>
+<label>Kind <select id="kind"><option value="">All kinds</option><option value="stamp">Stamps</option><option value="brush">Brushes</option><option value="tile">Tiles</option></select></label>
+<label>Geometry <select id="geometry"><option value="">All checks</option><option value="pass">Pass</option><option value="flagged">Flagged</option></select></label>
+<label>Visual review <select id="review"><option value="">All</option><option value="reviewed">Any reviewed</option><option value="recommended">Recommended</option><option value="caution">Use with care</option><option value="hold">Hold</option><option value="unreviewed">Unreviewed</option></select></label>
+<button id="reset" type="button">Clear filters</button></section>
+<p id="result-count" class="count" role="status" aria-live="polite"></p>
+<section id="grid" class="grid" aria-label="Asset results"></section>
+<noscript><p>This gallery needs JavaScript to load previews and filters.</p></noscript>
+<dialog id="detail" aria-labelledby="detail-title"><div class="detail-head"><div><p id="detail-id" class="eyebrow"></p><h2 id="detail-title"></h2></div><form method="dialog"><button type="submit" autofocus aria-label="Close details">Close</button></form></div>
+<div id="detail-content"></div></dialog>
+</main>
+<footer>Materials Kit is an independent asset-study gallery. <a href="https://github.com/techrote/ACAC">ACAC research record</a></footer>
+</body></html>
