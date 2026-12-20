@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "sets": [
+    {
+      "name": "Layered wear & fringe",
+      "all": [
+        [
+          "kind",
+          "brush"
+        ]
+      ],
+      "prefer": [
+        [
+          "review",
+          "workbench-pick"
+        ]
+      ],
+      "include": [
+        "brush-001"
+      ]
+    },
+    {
+      "name": "Continuous trim & paving",
+      "all": [
+        [
+          "tags",
+          "repeat:edge-matched"
+        ]
+      ],
+      "prefer": [
+        [
+          "review",
+          "workbench-pick"
+        ]
+      ],
+      "include": [],
+      "exclude": []
+    },
+    {
+      "name": "Grounded machinery shortlist",
+      "all": [
+        [
+          "kind",
+          "stamp"
+        ],
+        [
+          "review",
+          "workbench-pick"
+        ]
+      ],
+      "prefer": [
+        [
+          "material_ids",
+          27
+        ]
+      ],
+      "include": [
+        "stamp-010"
+      ],
+      "exclude": []
+    },
+    {
+      "name": "Flexible material 27 kit",
+      "all": [
+        [
+          "material_ids",
+          27
+        ]
+      ],
+      "prefer": [
+        [
+          "review",
+          "workbench-pick"
+        ],
+        [
+          "tags",
+          "mask:transparent"
+        ]
+      ],
+      "any": [
+        [
+          "kind",
+          "brush"
+        ],
+        [
+          "kind",
+          "stamp"
+        ],
+        [
+          "kind",
+          "tile"
+        ]
+      ],
+      "exclude": []
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+﻿asset_id,job_id,subject,kind,width,height,review,geometric_check,tags,material_ids
+acac-38a14d71e502c46dce6d,brush-029,cave water stain fingers,brush,48,48,workbench-pick,usable,place:dab|mask:transparent,9|13|27|28|29
+acac-60349b8ead5b30a6d111,brush-019,sediment plume stroke,brush,48,48,workbench-pick,usable,place:dab|mask:transparent,13|27|28|29
+acac-78f27d0597730350dd8a,brush-001,torn insulation fringe,brush,32,32,workbench-pick,usable,place:dab|mask:transparent,9|13|27|28|29
+acac-8128df69d2cf8411692a,brush-010,wet rope fiber tuft,brush,32,32,workbench-pick,usable,place:dab|mask:transparent,9|13|27|28|29
+acac-d220887739186444622a,stamp-029,burnt copper flue collar,stamp,64,64,workbench-pick,usable,place:bottom-seat|mask:transparent,13|27|28|29|58
+acac-023ee5bc407fde5de5a8,stamp-019,fractured canal buttress cap,stamp,64,64,workbench-pick,usable,place:bottom-seat|mask:transparent,13|27|28|29|58
+acac-274a8184baf1667c8472,stamp-010,small brass winch assembly,stamp,48,48,workbench-pick,usable,place:bottom-seat|mask:transparent,13|27|28|29
+acac-d45c806cbf47fc052bff,stamp-001,split conduit elbow,stamp,48,48,workbench-pick,usable,place:bottom-seat|mask:transparent,9|13|27|28|29|58
+acac-0c060e0417ae4ffa1433,tile-001,articulated chain trim,tile,32,32,workbench-pick,usable,place:repeat-xy|mask:full|repeat:edge-matched,9|13|27|28|29
+acac-b39a429710a5ba97247c,tile-019,river gravel pavement,tile,48,48,workbench-pick,usable,place:repeat-xy|mask:full|repeat:edge-matched,9|13|27|28|29|58
+acac-dd06bdfeac604294e439,tile-010,rolled riveted tread,tile,32,32,workbench-pick,usable,place:repeat-xy|mask:full|repeat:edge-matched,9|13|27|28|29|58
+acac-1d57711c247818f10c18,brush-030,cave water stain fingers,brush,48,48,visually-reviewed,usable,place:dab|mask:transparent,9|13|27|28|29
+acac-4ab8c00d346f10c4359e,brush-020,sediment plume stroke,brush,48,48,visually-reviewed,usable,place:dab|mask:transparent,13|27|28|29
+acac-15f7fe7c24c676a8f5fc,brush-002,torn insulation fringe,brush,32,32,visually-reviewed,usable,place:dab|mask:transparent,9|13|27|28|29
+acac-646090ee269d41545280,brush-009,wet rope fiber tuft,brush,32,32,visually-reviewed,usable,place:dab|mask:transparent,9|13|27|28|29
+acac-2c67b219902ca4a27df3,stamp-030,burnt copper flue collar,stamp,64,64,visually-reviewed,usable,place:bottom-seat|mask:transparent,13|27|28|29|58
+acac-a50b6c19d6d0fbc4da33,stamp-020,fractured canal buttress cap,stamp,64,64,visually-reviewed,usable,place:bottom-seat|mask:transparent,9|13|27|28|29|58
+acac-eb9d2f2afcf2185270de,stamp-009,small brass winch assembly,stamp,48,48,visually-reviewed,usable,place:bottom-seat|mask:transparent,9|13|27|28|29
+acac-1738f908502ec6e86cda,stamp-002,split conduit elbow,stamp,48,48,visually-reviewed,usable,place:bottom-seat|mask:transparent,9|13|27|28|29|58
+acac-c35d4ed6112b437f968e,tile-002,articulated chain trim,tile,32,32,visually-reviewed,usable,place:repeat-xy|mask:full|repeat:edge-matched,9|13|27|28|29|58
+acac-166a3492f47ac3586a60,tile-020,river gravel pavement,tile,48,48,visually-reviewed,usable,place:repeat-xy|mask:full|repeat:edge-matched,13|27|28|29|58
+acac-f6715ab14cc4803fbe78,tile-009,rolled riveted tread,tile,32,32,visually-reviewed,usable,place:repeat-xy|mask:full|repeat:edge-matched,9|13|27|28|29|58
+acac-df9e7dfbcb5f5999f237,tile-029,smoky glass ribbing,tile,48,48,visually-reviewed,usable,place:repeat-xy|mask:full|repeat:edge-matched,9|13|27|28|58
+acac-cc12ffa1fae4ba00b50d,tile-030,smoky glass ribbing,tile,48,48,visually-reviewed,usable,place:repeat-xy|mask:full|repeat:edge-matched,9|13|27|28|58
+acac-2628ad679dc4c64e03ad,brush-013,charred root splinters,brush,48,48,candidate,usable,place:dab|mask:transparent,13|27|28|29
+acac-95c08e17950040b67384,brush-014,charred root splinters,brush,48,48,candidate,usable,place:dab|mask:transparent,13|27|29|58
+acac-06bac6a8346ee238dadb,brush-025,coarse brush scour,brush,32,32,candidate,usable,place:dab|mask:transparent,9|13|27|28|29|58
+acac-a927cbd980c857667006,brush-026,coarse brush scour,brush,32,32,candidate,usable,place:dab|mask:transparent,13|27|28|29
+acac-6b4dfe82585d979b382f,brush-017,cracked enamel chip arc,brush,32,32,candidate,usable,place:dab|mask:transparent,9|13|27|28|29|58
+acac-41d16dd4db8eae2f88f8,brush-018,cracked enamel chip arc,brush,32,32,candidate,usable,place:dab|mask:transparent,9|13|27|28|29|58
+acac-316038330233ed19432b,brush-005,dangling kelp ribbons,brush,48,48,candidate,usable,place:dab|mask:transparent,13|27|28|29
+acac-9c0d37b3922cef0d83a8,brush-006,dangling kelp ribbons,brush,48,48,candidate,usable,place:dab|mask:transparent,9|13|27|28|58
+acac-f68d4614d1d578dbe8be,brush-007,dragged slag comb,brush,64,64,candidate,usable,place:dab|mask:transparent,13|27|28|29|58
+acac-7e05c02fe2aea2a768f9,brush-008,dragged slag comb,brush,64,64,candidate,usable,place:dab|mask:transparent,9|13|27|28|29|58
+acac-809693345b323ae16dfb,brush-031,dry lichen spread brush,brush,64,64,candidate,usable,place:dab|mask:transparent,13|27|28|29|58
+acac-036d024de01ba00d6e02,brush-032,dry lichen spread brush,brush,64,64,candidate,usable,place:dab|mask:transparent,13|27|28|29|58
+acac-3d92a9d18528bbd99cb6,brush-011,expanding sealant squeeze-out,brush,48,48,candidate,usable,place:dab|mask:transparent,9|13|27|28
+acac-2fbe1a00a660f90ee50c,brush-012,expanding sealant squeeze-out,brush,48,48,candidate,usable,place:dab|mask:transparent,9|13|27|28|58
+acac-2555cf1b42f00c1651d2,brush-027,fraying braided seal,brush,48,48,candidate,usable,place:dab|mask:transparent,9|13|27|28|29
+acac-7320da20264ed10a62d9,brush-028,fraying braided seal,brush,48,48,candidate,usable,place:dab|mask:transparent,9|13|27|28|29|58
+acac-23b961b4d1841b08c31d,brush-023,mica flake drift,brush,64,64,candidate,usable,place:dab|mask:transparent,9|13|27|28|29|58
+acac-3f81175c8cef0a568c32,brush-024,mica flake drift,brush,64,64,candidate,usable,place:dab|mask:transparent,9|13|27|28|29|58
+acac-6fa831358f8491cd1c52,brush-003,salt-crust shelf fringe,brush,48,48,candidate,usable,place:dab|mask:transparent,9|13|58
+acac-6f7eb3b970bb0c57aaa5,brush-004,salt-crust shelf fringe,brush,48,48,candidate,usable,place:dab|mask:transparent,9|13|27|28|29|58
+acac-910ca2da01d7186821c1,brush-021,scorched paper curl fringe,brush,48,48,candidate,usable,place:dab|mask:transparent,9|13|27|28|29
+acac-8e658004be3c8e5392b2,brush-022,scorched paper curl fringe,brush,48,48,candidate,usable,place:dab|mask:transparent,13|27|28|29
+acac-c819517baf58bcccfc16,brush-015,torn canvas threads,brush,64,64,candidate,usable,place:dab|mask:transparent,9|13|28
+acac-369b57b8fa4cc44a33cb,brush-016,torn canvas threads,brush,64,64,candidate,usable,place:dab|mask:transparent,9|13|28
+acac-705a1f7fa68fb1f70791,stamp-015,bent ladder remnant,stamp,96,96,candidate,usable,place:bottom-seat|mask:transparent,9|13|27|28|29
+acac-2507c14c153aaf48fef4,stamp-016,bent ladder remnant,stamp,96,96,candidate,usable,place:bottom-seat|mask:transparent,9|13|27|28|29
+acac-b773931537694d38882a,stamp-011,broken ceramic valve wheel,stamp,64,64,candidate,usable,place:bottom-seat|mask:transparent,9|13|27|28|29|58
+acac-5466a159eaee8bb51bd0,stamp-012,broken ceramic valve wheel,stamp,64,64,candidate,usable,place:bottom-seat|mask:transparent,9|13|27|28|29|58
+acac-d0df30287aba2b11d10d,stamp-007,chipped structural arch fragment,stamp,96,96,candidate,usable,place:bottom-seat|mask:transparent,9|13|27|28|29|58
+acac-84315aae6811f165f117,stamp-008,chipped structural arch fragment,stamp,96,96,candidate,usable,place:bottom-seat|mask:transparent,13|27|28|29|58
+acac-445f4910cee1f84eabee,stamp-003,corroded sluice mouth,stamp,64,64,candidate,usable,place:bottom-seat|mask:transparent,13|27|28|29|58
+acac-78507b5cb8995717f5b5,stamp-004,corroded sluice mouth,stamp,64,64,candidate,usable,place:bottom-seat|mask:transparent,9|13|27|28|29|58
+acac-1ab57a0416127ac4bb71,stamp-025,cracked cistern neck,stamp,48,48,candidate,usable,place:bottom-seat|mask:transparent,13|27|28|29|58
+acac-9116bfb87134f17b5129,stamp-026,cracked cistern neck,stamp,48,48,candidate,usable,place:bottom-seat|mask:transparent,13|27|28|29|58
+acac-15a8b4122d8728af40f1,stamp-023,damaged freestanding glass shield,stamp,96,96,candidate,usable,place:bottom-seat|mask:transparent,9|13|27|28|29|58
+acac-56dd95227d457af10730,stamp-024,damaged freestanding glass shield,stamp,96,96,candidate,usable,place:bottom-seat|mask:transparent,9|13|27|28|29
+acac-ac01e64ce8c28c3dec8c,stamp-031,fossilized shell rosette cluster,stamp,96,96,candidate,usable,place:bottom-seat|mask:transparent,9|13|27|28|29|58
+acac-7d490a0fb1f74cfc0867,stamp-032,fossilized shell rosette cluster,stamp,96,96,candidate,usable,place:bottom-seat|mask:transparent,9|13|27|28|29|58
+acac-6f4f0d67cc83c86f79ab,stamp-005,hanging coral bracket,stamp,64,64,candidate,usable,place:bottom-seat|mask:transparent,9|13|27|28|29|58
+acac-0b99a2cfee0d1561d815,stamp-006,hanging coral bracket,stamp,64,64,candidate,usable,place:bottom-seat|mask:transparent,9|13|27|28|29|58
+acac-62e63a8c1bea467634fb,stamp-027,hollow ochre rock shelf,stamp,64,64,candidate,usable,place:bottom-seat|mask:transparent,13|27|29|58
+acac-f14cd48759b4bc2a2385,stamp-028,hollow ochre rock shelf,stamp,64,64,candidate,usable,place:bottom-seat|mask:transparent,13|27|28|29|58
+acac-ac482b6f2002cb865f8f,stamp-017,shell-like condenser hood,stamp,48,48,candidate,usable,place:bottom-seat|mask:transparent,9|13|27|28|29
+acac-3396def970d199d0d868,stamp-018,shell-like condenser hood,stamp,48,48,candidate,usable,place:bottom-seat|mask:transparent,9|13|27|28|29|58
+acac-b5939c898fbcb04c81bd,stamp-021,split hoist counterweight,stamp,64,64,candidate,usable,place:bottom-seat|mask:transparent,9|13|27|28|29|58
+acac-576bc29c3bdb6cb02b4a,stamp-022,split hoist counterweight,stamp,64,64,candidate,usable,place:bottom-seat|mask:transparent,9|13|27|28|29|58
+acac-8708298eee9149311a66,stamp-013,vent bellows fragment,stamp,64,64,candidate,usable,place:bottom-seat|mask:transparent,9|13|27|28|29|58
+acac-113ee95add6828b9837a,stamp-014,vent bellows fragment,stamp,64,64,candidate,usable,place:bottom-seat|mask:transparent,9|13|27|28|29|58
+acac-a28d10dc7b43280b8bc3,tile-031,broken copper chainmail,tile,64,64,candidate,usable,place:repeat-xy|mask:full|repeat:edge-matched,13|27|28|29|58
+acac-670ae9594be3d6d9d0c4,tile-032,broken copper chainmail,tile,64,64,candidate,usable,place:repeat-xy|mask:full|repeat:edge-matched,13|27|28|29
+acac-bc997f6e74cce0c3cdb7,tile-023,cable bridge ribs,tile,64,64,candidate,usable,place:repeat-xy|mask:full|repeat:edge-matched,9|13|27|28|29|58
+acac-43ce1c81e7f06690186a,tile-024,cable bridge ribs,tile,64,64,candidate,usable,place:repeat-xy|mask:full|repeat:edge-matched,13|27|28|29|58
+acac-ae05501c791c4256f638,tile-003,ceramic trough relief,tile,48,48,candidate,usable,place:repeat-xy|mask:full|repeat:edge-matched,9|13|27|28|29|58
+acac-a2b02bdc37ecf47e7765,tile-004,ceramic trough relief,tile,48,48,candidate,usable,place:repeat-xy|mask:full|repeat:edge-matched,9|13|27|28|58
+acac-3683efb0d9357d03d82f,tile-027,checkerless traction kerbs,tile,48,48,candidate,usable,place:repeat-xy|mask:full|repeat:edge-matched,9|13|27|28|29|58
+acac-19939bb378a73de77fe6,tile-028,checkerless traction kerbs,tile,48,48,candidate,usable,place:repeat-xy|mask:full|repeat:edge-matched,13|27|28|29|58
+acac-166c9daf74cf4980b1da,tile-015,cracked ceramic glaze,tile,64,64,candidate,usable,place:repeat-xy|mask:full|repeat:edge-matched,9|13|27|28
+acac-b1e0bff160913458d394,tile-016,cracked ceramic glaze,tile,64,64,candidate,usable,place:repeat-xy|mask:full|repeat:edge-matched,9|13|27|29|58
+acac-af446649d0b8798a84cb,tile-021,cut-stone basketweave,tile,48,48,candidate,usable,place:repeat-xy|mask:full|repeat:edge-matched,13|27|28|58
+acac-09f2a0968c964e0127ba,tile-022,cut-stone basketweave,tile,48,48,candidate,usable,place:repeat-xy|mask:full|repeat:edge-matched,13|27|28|58
+acac-95f78d01776007ef76bb,tile-011,fluted watershed brickwork,tile,48,48,candidate,usable,place:repeat-xy|mask:full|repeat:edge-matched,13|27|28|29|58
+acac-42de14d1718b799a8998,tile-012,fluted watershed brickwork,tile,48,48,candidate,usable,place:repeat-xy|mask:full|repeat:edge-matched,9|13|27|28|29|58
+acac-cc38ee43b19b70fa878e,tile-005,industrial drain grate,tile,48,48,candidate,usable,place:repeat-xy|mask:full|repeat:edge-matched,9|13|27|28|29|58
+acac-4583c3ee95b3ef36d09e,tile-006,industrial drain grate,tile,48,48,candidate,usable,place:repeat-xy|mask:full|repeat:edge-matched,13|27|28|29|58
+acac-c9c424bf8a3270197f0e,tile-007,layered sediment facade,tile,64,64,candidate,usable,place:repeat-xy|mask:full|repeat:edge-matched,13|27|28|29|58
+acac-8543879992dfd6182200,tile-008,layered sediment facade,tile,64,64,candidate,usable,place:repeat-xy|mask:full|repeat:edge-matched,13|27|28|29|58
+acac-13e72e9145a7f23e65a5,tile-017,overlapping enamel scales,tile,32,32,candidate,usable,place:repeat-xy|mask:full|repeat:edge-matched,9|13|28|29|58
+acac-ba560f3f4bfedbc88bea,tile-018,overlapping enamel scales,tile,32,32,candidate,usable,place:repeat-xy|mask:full|repeat:edge-matched,9|13|27|28|29
+acac-1193ed7d2a64e443d79b,tile-026,rippled obsidian inlay,tile,32,32,candidate,usable,place:repeat-xy|mask:full|repeat:edge-matched,13|27|28
+acac-7b31e06b2c101d5df08f,tile-013,woven pressure mat,tile,48,48,candidate,usable,place:repeat-xy|mask:full|repeat:edge-matched,9|13|27|28|29|58
+acac-dfb6662d4a84b16f35dd,tile-014,woven pressure mat,tile,48,48,candidate,usable,place:repeat-xy|mask:full|repeat:edge-matched,9|13|27|28|29|58
+acac-a06e76da7c1b04292e5d,tile-025,rippled obsidian inlay,tile,32,32,needs-fix,review_tile_edges_or_holes,place:repeat-xy|mask:full|repeat:review-needed,13|27|28|58

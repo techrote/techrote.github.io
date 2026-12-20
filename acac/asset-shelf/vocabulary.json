@@ -1,0 +1,36 @@
+{
+  "vocabulary_version": 1,
+  "kind": [
+    "brush",
+    "stamp",
+    "tile"
+  ],
+  "review": [
+    "candidate",
+    "visually-reviewed",
+    "workbench-pick",
+    "needs-fix"
+  ],
+  "controlled_tags": {
+    "place:dab": "Asset intended for single or repeated brush dabs; zero is transparent.",
+    "place:bottom-seat": "Use recorded anchor; bottom-seated in the Workbench review fixture.",
+    "place:repeat-xy": "Repeat in two axes at exact width and height; inspect visually.",
+    "mask:transparent": "Zero-valued cells must not overwrite the target.",
+    "mask:full": "No zero-valued cells.",
+    "repeat:edge-matched": "Exact opposite-edge IDs; not a claim of perceptual seamlessness.",
+    "repeat:review-needed": "Holes or edge mismatch reported by the asset check."
+  },
+  "planned_namespaces": [
+    "motif",
+    "style",
+    "connect",
+    "surface",
+    "behavior"
+  ],
+  "rules": [
+    "Do not infer interactive material behavior from an image.",
+    "Allow reviewer tags separately from model prompt claims.",
+    "Do not call preview-only or visually reviewed assets production-approved.",
+    "Namespace collisions require an explicit vocabulary revision."
+  ]
+}
