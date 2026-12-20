@@ -13,8 +13,22 @@
 <label>Geometry <select id="geometry"><option value="">All checks</option><option value="pass">Pass</option><option value="flagged">Flagged</option></select></label>
 <label>Visual review <select id="review"><option value="">All</option><option value="reviewed">Any reviewed</option><option value="recommended">Recommended</option><option value="caution">Use with care</option><option value="hold">Hold</option><option value="unreviewed">Unreviewed</option></select></label>
 <button id="reset" type="button">Clear filters</button></section>
-<p id="result-count" class="count" role="status" aria-live="polite"></p>
+<section class="view-controls" aria-label="Gallery layout">
+  <label>Per page <select id="page-size"><option value="48">48</option><option value="96" selected>96</option><option value="192">192</option><option value="384">384</option><option value="all">All</option></select></label>
+  <label class="toggle"><input id="captions" type="checkbox"> Show captions</label>
+  <label class="toggle"><input id="engine-preview" type="checkbox" disabled aria-describedby="engine-note"> Verified Engine previews</label>
+  <span id="engine-note" class="engine-note" role="status">Checking for verified Engine captures…</span>
+</section>
+<div class="results-bar">
+  <p id="result-count" class="count" role="status" aria-live="polite"></p>
+  <nav class="pager" aria-label="Asset pages" id="pagination">
+    <button id="page-prev" type="button" aria-controls="grid">Previous</button><span id="page-number"></span><button id="page-next" type="button" aria-controls="grid">Next</button>
+  </nav>
+</div>
 <section id="grid" class="grid" aria-label="Asset results"></section>
+<nav class="pager pager-end" aria-label="More asset pages" id="pagination-bottom">
+  <button id="page-prev-bottom" type="button" aria-controls="grid">Previous</button><button id="page-next-bottom" type="button" aria-controls="grid">Next</button>
+</nav>
 <noscript><p>This gallery needs JavaScript to load previews and filters.</p></noscript>
 <dialog id="detail" aria-labelledby="detail-title"><div class="detail-head"><div><p id="detail-id" class="eyebrow"></p><h2 id="detail-title"></h2></div><form method="dialog"><button type="submit" autofocus aria-label="Close details">Close</button></form></div>
 <div id="detail-content"></div></dialog>

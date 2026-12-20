@@ -21,9 +21,12 @@
   <details class="facet" id="native"><summary>Native status <span class="facet-count" aria-hidden="true">All</span><span class="sr-only facet-state">, all</span></summary><fieldset><legend class="sr-only">Native status</legend><div class="facet-options"></div></fieldset></details>
   <label>Sort <select id="sort"><option value="catalogue">Catalogue order</option><option value="model">Model A–Z</option><option value="big">Resolution: largest</option><option value="small">Resolution: smallest</option><option value="score">Review mean: high first</option></select></label>
   <label class="slider">Tile height <output id="tile-readout" for="tile">164 px</output><input id="tile" type="range" min="82" max="360" step="2" value="164"></label>
+  <label>Per page <select id="qty"><option value="48">48</option><option value="96">96</option><option value="192" selected>192</option><option value="384">384</option><option value="768">768</option><option value="all">All</option></select></label>
+  <label>Images <select id="fit"><option value="fill">Fill tiles</option><option value="fit">Show full image</option></select></label>
+  <label>Preview <select id="preview"><option value="engine">Engine first</option><option value="source">Original only</option></select></label>
   <button id="reset" type="button">Reset</button>
  </form>
- <div class="status"><p id="readout" role="status">Loading published artwork…</p><p id="assessment-note"></p></div>
+ <div class="status"><p id="readout" role="status">Loading published artwork…</p><nav id="wall-pages" aria-label="Drawing pages"><button id="back-page" type="button">Previous</button><span id="page-number" aria-live="polite"></span><button id="forward-page" type="button">Next</button></nav><p id="assessment-note"></p></div>
 </header>
 <main id="main"><div id="wall" class="wall" tabindex="-1" role="list" aria-label="Published artwork"></div>
  <p id="empty" class="empty" hidden>No drawings match the current filters.</p>

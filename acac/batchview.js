@@ -9,11 +9,11 @@
  const ins=new URL("./",location.href);
  const cmp=new Intl.Collator(undefined,{numeric:true,sensitivity:"base"});
  const filters=["model","route","stage","size","aspect","assessment","native"];
- const controlIds=["search",...filters,"sort","tile"];
- const defaults={search:"",sort:"catalogue",tile:"164"};
+ const controlIds=["search",...filters,"sort","tile","qty","fit","preview"];
+ const defaults={search:"",sort:"catalogue",tile:"164",qty:"192",fit:"fill",preview:"engine"};
  const isFacet=k=>filters.includes(k);
  let records=[], axes=[], panelState=null, assessmentLabel="Loading visual assessments…";
- let focusKey=null;
+ let focusKey=null,page=1,currentPages=1,previewMode="engine";
  const urlPolicy=value=>{
   if(typeof value!=="string"||!value.trim())return null;
   try{
@@ -63,7 +63,15 @@
   }
   return result;
  }
- function fromCatalogue(d,review,telemetry){
+ function captures(o){
+  const out=new Map();if(o?.schema_version!==1||!o.entries)return out;
+  for(const [id,r] of Object.entries(o.entries)){
+   if(r?.mode!=="workbench_graphical"||!/^engine\/[a-f0-9]{64}\/[a-f0-9]{64}\.png$/.test(r.href)||!r.href.endsWith("/"+r.png_sha256+".png"))continue;
+   const path=urlPolicy(r.href);if(path)out.set(id,path);
+  }
+  return out;
+ }
+ function fromCatalogue(d,review,telemetry,engine){
   if(d?.schema_version!==1||!Array.isArray(d.entries))throw Error("Unsupported catalogue format");
   const seen=new Set(),result=[];
   for(const [i,r] of d.entries.entries()){
@@ -74,7 +82,7 @@
    const [w,h]=dimensions(r), size=w&&h?w+" × "+h:text(r.resolution,"Unknown dimensions");
    const aspect=w&&h?(w===h?"Square":(w<h?"Portrait":"Landscape")):text(r.shape,"Unknown");
    const record={id:r.id,i,path,thumbnail:urlPolicy(r.thumbnail),w,h,size,aspect,model:text(r.model,"Unknown model"),route:text(r.route,"Unknown route"),
-      stage:text(r.stage,text(r.cohort,"Uncategorised")),title:text(r.title,r.id),prompt:text(r.prompt),native:text(r.native_status,"Unverified"),review:review.get(r.id)||null,generation:telemetry.get(r.id)||null};
+      stage:text(r.stage,text(r.cohort,"Uncategorised")),title:text(r.title,r.id),prompt:text(r.prompt),native:text(r.native_status,"Unverified"),review:review.get(r.id)||null,generation:telemetry.get(r.id)||null,engine:engine.get(r.id)||null};
    record.assessment=record.review?.status||"unreviewed";
    record.query=[record.id,record.title,record.model,record.route,record.stage,record.size,record.aspect,record.prompt,record.native,record.assessment].join(" ").toLowerCase();
    result.push(record);
@@ -114,6 +122,7 @@
  }
  function useParams(){
   const p=new URLSearchParams(location.search);
+  if(/^\d{1,4}$/.test(p.get("p")||""))page=Math.max(1,Number(p.get("p")));
   for(const k of controlIds){
    if(isFacet(k)){const selected=new Set(p.getAll(k));for(const o of choices(k))o.checked=selected.has(o.value);continue;}
    const v=p.get(k);if(v==null)continue;
@@ -128,10 +137,12 @@
    if(isFacet(key)){for(const v of s[key])q.append(key,v);}
    else if(s[key]!==defaults[key])q.set(key,s[key]);
   }
-  history.replaceState(null,"",location.pathname+(q.size?"?"+q:"")+location.hash);
+  if(page>1)q.set("p",page);history.replaceState(null,"",location.pathname+(q.size?"?"+q:"")+location.hash);
  }
  function article(r){
-  if(r.element)return r.element;
+  if(r.element&&r.elementMode===previewMode)return r.element;
+  r.meta?.remove();r.elementMode=previewMode;
+  const useEngine=previewMode==="engine"&&r.engine;
   const a=node("article",null,"tile");a.setAttribute("role","listitem");
   a.style.setProperty("--aspect",String(r.w&&r.h?Math.max(.35,Math.min(3,r.w/r.h)):1));
   const link=node("a");
@@ -141,8 +152,8 @@
   link.setAttribute("aria-label","Inspect "+r.title+" · "+r.model);
   const im=node("img");im.alt=r.title;im.loading="lazy";im.decoding="async";
   if(r.w&&r.h){im.width=r.w;im.height=r.h;}
-  im.src=r.thumbnail||r.path;
-  im.addEventListener("error",()=>{if(r.thumbnail&&im.src!==r.path){im.src=r.path;return;}im.remove();link.append(node("p","Image could not load","broken"));});
+  im.src=useEngine||r.thumbnail||r.path;
+  im.addEventListener("error",()=>{if(im.src!==r.path){im.src=r.path;im.alt=r.title+" (original fallback)";kindLine.textContent="Preview: original; capture could not load";return;}im.remove();link.append(node("p","Image could not load","broken"));});
   link.append(im);
   const by=node("button","i","peek");by.type="button";
   by.setAttribute("aria-label","Generation details for "+r.title);
@@ -163,6 +174,7 @@
    if(recorded.length)line(recorded.join(" · "));
   }
   line("Native: "+r.native);
+  const kindLine=node("p",useEngine?"Preview: verified Workbench capture":"Preview: original artwork");m.append(kindLine);
   line(r.review?labels[r.assessment]+" · "+r.review.mean.toFixed(2)+" / 5 · "+r.review.reviewers+" reviewer"+(r.review.reviewers===1?"":"s"):"Unreviewed","assessment");
   if(r.review){
    for(const dim of axes)if(r.review.scores[dim.id]!=null)line(dim.label+": "+r.review.scores[dim.id]+" / 5");
@@ -212,7 +224,7 @@
   m.addEventListener("pointerleave",e=>linger(e.relatedTarget));
   by.addEventListener("click",()=>{if(panelState?.element===a&&panelState.pinned)close();else show(true);});
   a.addEventListener("keydown",event=>{if(event.key==="Escape"&&panelState?.element===a){close();event.preventDefault();}});
-  a.append(link,by);document.body.append(m);r.element=a;return a;
+  a.append(link,by);document.body.append(m);r.meta=m;r.element=a;return a;
  }
  function apply(update=true){
   const s=selection(), selected=calc(s), wall=$("wall");
@@ -222,8 +234,14 @@
    group.querySelector(".facet-state").textContent=n?", "+n+" selected":", all";
   }
   const h=Math.max(82,Math.min(360,Number(s.tile)||164));document.documentElement.style.setProperty("--tile",h+"px");$("tile-readout").value=h+" px";
-  const next=selected.map(r=>r.id).join("\u0000");
-  if(next!==focusKey){panelState?.close();const f=document.createDocumentFragment();for(const r of selected)f.append(article(r));wall.replaceChildren(f);focusKey=next;}
+  const per=s.qty==="all"?Math.max(1,selected.length):Number(s.qty)||192;
+  currentPages=Math.max(1,Math.ceil(selected.length/per));page=Math.min(page,currentPages);previewMode=s.preview;
+  wall.classList.toggle("fit",s.fit==="fit");
+  const pageRows=selected.slice((page-1)*per,page*per);
+  const next=s.preview+"|"+pageRows.map(r=>r.id).join("\u0000");
+  if(next!==focusKey){panelState?.close();const f=document.createDocumentFragment();for(const r of pageRows)f.append(article(r));wall.replaceChildren(f);focusKey=next;}
+  $("page-number").textContent="Page "+page+" of "+currentPages;
+  $("back-page").disabled=page<=1;$("forward-page").disabled=page>=currentPages;
   const count=selected.filter(r=>r.review).length;
   $("readout").textContent=selected.length+" of "+records.length+" drawings · "+count+" with published assessment";
   $("empty").hidden=Boolean(selected.length);
@@ -240,7 +258,7 @@
   try{
    const catalogue=await request("catalogue.json");
    let results=new Map(), runs=new Map();
-   const addons=await Promise.allSettled([request("assessment.json",true),request("batch-generation.json",true)]);
+   const addons=await Promise.allSettled([request("assessment.json",true),request("batch-generation.json",true),request("engine-captures.json",true)]);
    try{
     if(addons[0].status!=="fulfilled")throw addons[0].reason;
     const review=addons[0].value;
@@ -250,14 +268,15 @@
     assessmentLabel="Assessment unavailable or invalid; drawings are shown as unreviewed.";
    }
    if(addons[1].status==="fulfilled")runs=generation(addons[1].value);
-   records=fromCatalogue(catalogue,results,runs);
+   records=fromCatalogue(catalogue,results,runs,captures(addons[2]?.value));
    for(const key of filters)populate(key);
    for(const dim of axes)$("sort").append(option(dim.label+": high first","axis:"+dim.id));
    useParams();
    $("assessment-note").textContent=assessmentLabel;
-   for(const key of controlIds)$(key).addEventListener(key==="search"||key==="tile"?"input":"change",()=>apply());
-   $("controls").addEventListener("submit",e=>{e.preventDefault();apply();});
-   $("reset").addEventListener("click",()=>{for(const k of controlIds){if(isFacet(k)){for(const o of choices(k))o.checked=false;}else $(k).value=defaults[k];}apply();});
+   for(const [id,delta] of [["back-page",-1],["forward-page",1]])$(id).addEventListener("click",()=>{page=Math.max(1,Math.min(currentPages,page+delta));apply();$("wall").focus({preventScroll:true});$("wall").scrollIntoView({block:"start"});});
+   for(const key of controlIds)$(key).addEventListener(key==="search"||key==="tile"?"input":"change",()=>{page=1;apply()});
+   $("controls").addEventListener("submit",e=>{e.preventDefault();page=1;apply();});
+   $("reset").addEventListener("click",()=>{page=1;for(const k of controlIds){if(isFacet(k)){for(const o of choices(k))o.checked=false;}else $(k).value=defaults[k];}apply();});
    document.addEventListener("pointerdown",e=>{if(panelState&&!panelState.element.contains(e.target)&&!panelState.meta.contains(e.target))panelState.close();});
    window.addEventListener("scroll",()=>panelState?.align(),{passive:true});
    window.addEventListener("resize",()=>panelState?.align());
