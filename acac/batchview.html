@@ -12,11 +12,13 @@
  </div>
  <form id="controls" aria-label="Filter the drawing wall">
   <label class="search">Search <input id="search" type="search" placeholder="Model, ID, prompt…" autocomplete="off"></label>
-  <label>Model <select id="model"><option value="">All models</option></select></label>
-  <label>Route <select id="route"><option value="">All routes</option></select></label>
-  <label>Dimensions <select id="size"><option value="">All dimensions</option></select></label>
-  <label>Aspect <select id="aspect"><option value="">All aspects</option></select></label>
-  <label>Assessment <select id="assessment"><option value="">All states</option><option value="reviewed">Reviewed</option><option value="provisional">Provisional</option><option value="unreviewed">Unreviewed</option></select></label>
+  <details class="facet" id="model"><summary>Model <span class="facet-count" aria-hidden="true">All</span><span class="sr-only facet-state">, all</span></summary><fieldset><legend class="sr-only">Model</legend><div class="facet-options"></div></fieldset></details>
+  <details class="facet" id="route"><summary>Route <span class="facet-count" aria-hidden="true">All</span><span class="sr-only facet-state">, all</span></summary><fieldset><legend class="sr-only">Route</legend><div class="facet-options"></div></fieldset></details>
+  <details class="facet" id="stage"><summary>Stage / cohort <span class="facet-count" aria-hidden="true">All</span><span class="sr-only facet-state">, all</span></summary><fieldset><legend class="sr-only">Stage / cohort</legend><div class="facet-options"></div></fieldset></details>
+  <details class="facet" id="size"><summary>Dimensions <span class="facet-count" aria-hidden="true">All</span><span class="sr-only facet-state">, all</span></summary><fieldset><legend class="sr-only">Dimensions</legend><div class="facet-options"></div></fieldset></details>
+  <details class="facet" id="aspect"><summary>Aspect <span class="facet-count" aria-hidden="true">All</span><span class="sr-only facet-state">, all</span></summary><fieldset><legend class="sr-only">Aspect</legend><div class="facet-options"></div></fieldset></details>
+  <details class="facet" id="assessment"><summary>Assessment <span class="facet-count" aria-hidden="true">All</span><span class="sr-only facet-state">, all</span></summary><fieldset><legend class="sr-only">Assessment</legend><div class="facet-options"></div></fieldset></details>
+  <details class="facet" id="native"><summary>Native status <span class="facet-count" aria-hidden="true">All</span><span class="sr-only facet-state">, all</span></summary><fieldset><legend class="sr-only">Native status</legend><div class="facet-options"></div></fieldset></details>
   <label>Sort <select id="sort"><option value="catalogue">Catalogue order</option><option value="model">Model A–Z</option><option value="big">Resolution: largest</option><option value="small">Resolution: smallest</option><option value="score">Review mean: high first</option></select></label>
   <label class="slider">Tile height <output id="tile-readout" for="tile">164 px</output><input id="tile" type="range" min="82" max="360" step="2" value="164"></label>
   <button id="reset" type="button">Reset</button>

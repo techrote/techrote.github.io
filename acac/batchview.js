@@ -8,9 +8,10 @@
  const labels={reviewed:"Reviewed",provisional:"Provisional",unreviewed:"Unreviewed"};
  const ins=new URL("./",location.href);
  const cmp=new Intl.Collator(undefined,{numeric:true,sensitivity:"base"});
- const controlIds=["search","model","route","size","aspect","assessment","sort","tile"];
- const defaults={search:"",model:"",route:"",size:"",aspect:"",assessment:"",sort:"catalogue",tile:"164"};
- const filters=["model","route","size","aspect","assessment"];
+ const filters=["model","route","stage","size","aspect","assessment","native"];
+ const controlIds=["search",...filters,"sort","tile"];
+ const defaults={search:"",sort:"catalogue",tile:"164"};
+ const isFacet=k=>filters.includes(k);
  let records=[], axes=[], panelState=null, assessmentLabel="Loading visual assessments…";
  let focusKey=null;
  const urlPolicy=value=>{
@@ -41,8 +42,11 @@
    const sc=Object.create(null);
    if(!v.scores||typeof v.scores!=="object"||Array.isArray(v.scores))continue;
    for(const d of dim){const a=scalar(v.scores[d.id]);if(a!==null)sc[d.id]=a;}
-   if(av===null||Object.keys(sc).length!==dim.length)continue;
-   const expected=Object.values(sc).reduce((a,b)=>a+b,0)/dim.length;
+   const absent=dim.filter(d=>!Object.hasOwn(sc,d.id)).map(d=>d.id);
+   const explicitlyUnscored=Array.isArray(v.unscored_axes)&&v.unscored_axes.length===1&&v.unscored_axes[0]==="prompt_fit";
+   if(av===null||(absent.length!==0&&!(absent.length===1&&absent[0]==="prompt_fit"&&explicitlyUnscored)))continue;
+   const measured=Object.values(sc);
+   const expected=measured.reduce((a,b)=>a+b,0)/measured.length;
    // Mean may be rounded at publication but cannot contradict its source scores.
    if(Math.abs(expected-av)>0.051)continue;
    out.set(id,{status:v.status,mean:av,scores:sc,reviewers:v.reviewer_count,note:text(v.note)});
@@ -70,24 +74,33 @@
    const [w,h]=dimensions(r), size=w&&h?w+" × "+h:text(r.resolution,"Unknown dimensions");
    const aspect=w&&h?(w===h?"Square":(w<h?"Portrait":"Landscape")):text(r.shape,"Unknown");
    const record={id:r.id,i,path,thumbnail:urlPolicy(r.thumbnail),w,h,size,aspect,model:text(r.model,"Unknown model"),route:text(r.route,"Unknown route"),
-      title:text(r.title,r.id),prompt:text(r.prompt),native:text(r.native_status,"Unverified"),review:review.get(r.id)||null,generation:telemetry.get(r.id)||null};
+      stage:text(r.stage,text(r.cohort,"Uncategorised")),title:text(r.title,r.id),prompt:text(r.prompt),native:text(r.native_status,"Unverified"),review:review.get(r.id)||null,generation:telemetry.get(r.id)||null};
    record.assessment=record.review?.status||"unreviewed";
-   record.query=[record.id,record.title,record.model,record.route,record.size,record.aspect,record.prompt,record.native,record.assessment].join(" ").toLowerCase();
+   record.query=[record.id,record.title,record.model,record.route,record.stage,record.size,record.aspect,record.prompt,record.native,record.assessment].join(" ").toLowerCase();
    result.push(record);
   }
   return result;
  }
  const option=(s,x)=>{const o=node("option",s);o.value=x;return o;};
+ function choices(k){return Array.from($(k).querySelectorAll('input[type="checkbox"]'));}
  function populate(k){
-  const set=[...new Set(records.map(r=>r[k]))];
-  for(const v of set.sort((a,b)=>cmp.compare(a,b)))$(k).append(option(v,v));
+  const set=k==="assessment"?Object.keys(labels):[...new Set(records.map(r=>r[k]))].sort((a,b)=>cmp.compare(a,b));
+  const target=$(k).querySelector(".facet-options");
+  for(const v of set){
+   const lab=node("label"),check=node("input");
+   check.type="checkbox";check.value=v;
+   lab.append(check,node("span",k==="assessment"?labels[v]:v));target.append(lab);
+  }
  }
  function selection(){
-  return Object.fromEntries(controlIds.map(key=>[key,$(key).value]));
+  return Object.fromEntries(controlIds.map(key=>[key,isFacet(key)?choices(key).filter(o=>o.checked).map(o=>o.value):$(key).value]));
+ }
+ function matches(r,parts,s){
+  return parts.every(p=>r.query.includes(p))&&filters.every(k=>!s[k].length||s[k].includes(r[k]));
  }
  function calc(s){
   const parts=s.search.trim().toLowerCase().split(/\s+/).filter(Boolean);
-  const chosen=records.filter(r=>parts.every(p=>r.query.includes(p))&&filters.every(k=>!s[k]||r[k]===s[k]));
+  const chosen=records.filter(r=>matches(r,parts,s));
   const val=r=>s.sort==="score"?r.review?.mean:r.review?.scores?.[s.sort.slice(5)];
   const pixels=r=>r.w&&r.h?r.w*r.h:null;
   function nullable(a,b,dir){
@@ -102,6 +115,7 @@
  function useParams(){
   const p=new URLSearchParams(location.search);
   for(const k of controlIds){
+   if(isFacet(k)){const selected=new Set(p.getAll(k));for(const o of choices(k))o.checked=selected.has(o.value);continue;}
    const v=p.get(k);if(v==null)continue;
    if(k==="search")$(k).value=v.slice(0,150);
    else if(k==="tile"&&/^\d{2,3}$/.test(v))$(k).value=String(Math.max(82,Math.min(360,Number(v))));
@@ -110,7 +124,10 @@
  }
  function sync(s){
   const q=new URLSearchParams();
-  for(const key of controlIds)if(s[key]!==defaults[key])q.set(key,s[key]);
+  for(const key of controlIds){
+   if(isFacet(key)){for(const v of s[key])q.append(key,v);}
+   else if(s[key]!==defaults[key])q.set(key,s[key]);
+  }
   history.replaceState(null,"",location.pathname+(q.size?"?"+q:"")+location.hash);
  }
  function article(r){
@@ -199,6 +216,11 @@
  }
  function apply(update=true){
   const s=selection(), selected=calc(s), wall=$("wall");
+  for(const k of filters){
+   const n=s[k].length, group=$(k);
+   group.querySelector(".facet-count").textContent=n?String(n):"All";
+   group.querySelector(".facet-state").textContent=n?", "+n+" selected":", all";
+  }
   const h=Math.max(82,Math.min(360,Number(s.tile)||164));document.documentElement.style.setProperty("--tile",h+"px");$("tile-readout").value=h+" px";
   const next=selected.map(r=>r.id).join("\u0000");
   if(next!==focusKey){panelState?.close();const f=document.createDocumentFragment();for(const r of selected)f.append(article(r));wall.replaceChildren(f);focusKey=next;}
@@ -223,19 +245,19 @@
     if(addons[0].status!=="fulfilled")throw addons[0].reason;
     const review=addons[0].value;
     if(review)[axes,results]=official(review);
-    assessmentLabel=review?"Ratings evaluate the published monochrome occupancy images, not material colour. Review mean is /5.":"No assessment published yet; all drawings are unreviewed.";
+    assessmentLabel=review?"Ratings evaluate the published artwork. Earlier monochrome studies are scored on occupancy; new renders may include material colour. Review mean is /5.":"No assessment published yet; all drawings are unreviewed.";
    }catch{
     assessmentLabel="Assessment unavailable or invalid; drawings are shown as unreviewed.";
    }
    if(addons[1].status==="fulfilled")runs=generation(addons[1].value);
    records=fromCatalogue(catalogue,results,runs);
-   for(const key of ["model","route","size","aspect"])populate(key);
+   for(const key of filters)populate(key);
    for(const dim of axes)$("sort").append(option(dim.label+": high first","axis:"+dim.id));
    useParams();
    $("assessment-note").textContent=assessmentLabel;
    for(const key of controlIds)$(key).addEventListener(key==="search"||key==="tile"?"input":"change",()=>apply());
    $("controls").addEventListener("submit",e=>{e.preventDefault();apply();});
-   $("reset").addEventListener("click",()=>{for(const k of controlIds)$(k).value=defaults[k];apply();});
+   $("reset").addEventListener("click",()=>{for(const k of controlIds){if(isFacet(k)){for(const o of choices(k))o.checked=false;}else $(k).value=defaults[k];}apply();});
    document.addEventListener("pointerdown",e=>{if(panelState&&!panelState.element.contains(e.target)&&!panelState.meta.contains(e.target))panelState.close();});
    window.addEventListener("scroll",()=>panelState?.align(),{passive:true});
    window.addEventListener("resize",()=>panelState?.align());
