@@ -1,0 +1,25 @@
+{
+  "cohort": "ACAC059",
+  "total": 96,
+  "rated": 12,
+  "pending": 84,
+  "files": {
+    "brush": "brush.json",
+    "tile": "tile.json",
+    "stamp": "stamp.json"
+  },
+  "summary": {
+    "brush": {
+      "rated": 4,
+      "pending": 28
+    },
+    "tile": {
+      "rated": 4,
+      "pending": 28
+    },
+    "stamp": {
+      "rated": 4,
+      "pending": 28
+    }
+  }
+}

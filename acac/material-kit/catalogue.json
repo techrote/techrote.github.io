@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "title": "Materials Kit",
-  "snapshot": "First drop",
+  "snapshot": "Incremental snapshot: 391 of 600 attempts",
   "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
   "verification": "Receipt-matched ordered-paint previews. Raw material planes were checked independently but are not distributed; no live import test or gameplay capability is claimed.",
   "summary": {
-    "completed": 264,
+    "completed": 391,
     "planned": 600,
-    "shown": 258,
-    "unrendered": 6,
-    "passes": 256,
-    "flagged": 2,
+    "shown": 380,
+    "unrendered": 11,
+    "passes": 376,
+    "flagged": 4,
     "reviewed": 19
   },
   "entries": [
@@ -9712,6 +9712,4583 @@
       },
       "art": "media/asset-264.png",
       "png_sha256": "a2ebb0074598438e7906ac131c3501225c4f3dd6c23871adc44a9710a9fd6628"
+    },
+    {
+      "id": "asset-265",
+      "kind": "stamp",
+      "subject": "winch and spool",
+      "category": "machine",
+      "variant": "salvage",
+      "width": 64,
+      "height": 96,
+      "filled": 1418,
+      "coverage": 0.230794,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 2,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        2,
+        24,
+        58,
+        63
+      ],
+      "anchor": [
+        30,
+        63
+      ],
+      "material_ids": [
+        9,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-265.png",
+      "png_sha256": "20939a6ce5a9427b74dcb4210ff94bbcb60110d821cff79822801ed484d8c1de"
+    },
+    {
+      "id": "asset-266",
+      "kind": "stamp",
+      "subject": "three stage gearbox",
+      "category": "machine",
+      "variant": "salvage",
+      "width": 64,
+      "height": 96,
+      "filled": 1568,
+      "coverage": 0.255208,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 11,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        12,
+        28,
+        52,
+        67
+      ],
+      "anchor": [
+        32,
+        67
+      ],
+      "material_ids": [
+        9,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-266.png",
+      "png_sha256": "16d13b1045823e7cb60e10697b0c650176469341ef29d5e16941312b71a083ed"
+    },
+    {
+      "id": "asset-267",
+      "kind": "stamp",
+      "subject": "weighted crank mechanism",
+      "category": "machine",
+      "variant": "salvage",
+      "width": 64,
+      "height": 96,
+      "filled": 548,
+      "coverage": 0.089193,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 3,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        4,
+        39,
+        60,
+        62
+      ],
+      "anchor": [
+        32,
+        62
+      ],
+      "material_ids": [
+        9,
+        13,
+        27,
+        28,
+        29
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-267.png",
+      "png_sha256": "48a739ea03a39b05050f049c7eba65cb056831cbff94cb87eedcfd064a02d91d"
+    },
+    {
+      "id": "asset-268",
+      "kind": "stamp",
+      "subject": "piston with mounting brackets",
+      "category": "machine",
+      "variant": "salvage",
+      "width": 64,
+      "height": 96,
+      "filled": 516,
+      "coverage": 0.083984,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 4,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        4,
+        38,
+        54,
+        58
+      ],
+      "anchor": [
+        29,
+        58
+      ],
+      "material_ids": [
+        9,
+        27,
+        28,
+        29
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-268.png",
+      "png_sha256": "1b0713c0bdfb4d6d8842cf7c1c3241e6b1bbc7ea52111574e45b1184a8f2303a"
+    },
+    {
+      "id": "asset-269",
+      "kind": "stamp",
+      "subject": "horizontal air compressor",
+      "category": "machine",
+      "variant": "salvage",
+      "width": 64,
+      "height": 96,
+      "filled": 834,
+      "coverage": 0.135742,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 4,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        4,
+        31,
+        58,
+        60
+      ],
+      "anchor": [
+        31,
+        60
+      ],
+      "material_ids": [
+        9,
+        27,
+        28,
+        29
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-269.png",
+      "png_sha256": "6eb39b5913e1b81ca09dd24b917bc09d4644b159fae8e702da7f4228cc5c03b8"
+    },
+    {
+      "id": "asset-270",
+      "kind": "stamp",
+      "subject": "flywheel cage",
+      "category": "machine",
+      "variant": "salvage",
+      "width": 64,
+      "height": 96,
+      "filled": 645,
+      "coverage": 0.10498,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 13,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        14,
+        28,
+        50,
+        67
+      ],
+      "anchor": [
+        32,
+        67
+      ],
+      "material_ids": [
+        9,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-270.png",
+      "png_sha256": "ba240b7230a3f4c4f61fdec4468dab4057c76261137f2131b81f1cc573ff23a7"
+    },
+    {
+      "id": "asset-271",
+      "kind": "stamp",
+      "subject": "small belt conveyor",
+      "category": "machine",
+      "variant": "salvage",
+      "width": 64,
+      "height": 96,
+      "filled": 988,
+      "coverage": 0.160807,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 3,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        4,
+        36,
+        60,
+        64
+      ],
+      "anchor": [
+        32,
+        64
+      ],
+      "material_ids": [
+        13,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-271.png",
+      "png_sha256": "850910d099604b961a10060e7ca7a2f11f0b97c588f3ef23080a9f130e6d2cb1"
+    },
+    {
+      "id": "asset-272",
+      "kind": "stamp",
+      "subject": "manual sluice actuator",
+      "category": "machine",
+      "variant": "salvage",
+      "width": 64,
+      "height": 96,
+      "filled": 699,
+      "coverage": 0.11377,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 6,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        6,
+        40,
+        48,
+        76
+      ],
+      "anchor": [
+        27,
+        76
+      ],
+      "material_ids": [
+        27,
+        28,
+        29
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-272.png",
+      "png_sha256": "5f9408e815edec655ff646509df64ce5298406304b8eb50289c74f13c47cdb1c"
+    },
+    {
+      "id": "asset-273",
+      "kind": "stamp",
+      "subject": "cable tension block",
+      "category": "machine",
+      "variant": "salvage",
+      "width": 64,
+      "height": 96,
+      "filled": 1174,
+      "coverage": 0.191081,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 6,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        18,
+        6,
+        46,
+        70
+      ],
+      "anchor": [
+        32,
+        70
+      ],
+      "material_ids": [
+        9,
+        27,
+        28,
+        29
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-273.png",
+      "png_sha256": "086c2acbfccf4f75850b9d189e4a2f95c81a0c5a52670c39cadc6e63871eefc4"
+    },
+    {
+      "id": "asset-274",
+      "kind": "stamp",
+      "subject": "twin inlet pump",
+      "category": "machine",
+      "variant": "salvage",
+      "width": 64,
+      "height": 96,
+      "filled": 1399,
+      "coverage": 0.227702,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 2,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        2,
+        22,
+        58,
+        60
+      ],
+      "anchor": [
+        30,
+        60
+      ],
+      "material_ids": [
+        9,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-274.png",
+      "png_sha256": "5d40aa366bdf799e0e7cba9eda798a81122be57373e869a6d63f011a10895803"
+    },
+    {
+      "id": "asset-275",
+      "kind": "stamp",
+      "subject": "inspection robot dock",
+      "category": "machine",
+      "variant": "salvage",
+      "width": 64,
+      "height": 96,
+      "filled": 736,
+      "coverage": 0.119792,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 3,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        18,
+        52,
+        52,
+        92
+      ],
+      "anchor": [
+        35,
+        92
+      ],
+      "material_ids": [
+        9,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-275.png",
+      "png_sha256": "9d3135d2dccc2405c3359e5bd6cfa041c9b1d426ace593aeedf50902f0ba3baa"
+    },
+    {
+      "id": "asset-276",
+      "kind": "stamp",
+      "subject": "industrial switch lever",
+      "category": "machine",
+      "variant": "salvage",
+      "width": 64,
+      "height": 96,
+      "filled": 1189,
+      "coverage": 0.193522,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 12,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        12,
+        26,
+        46,
+        78
+      ],
+      "anchor": [
+        29,
+        78
+      ],
+      "material_ids": [
+        9,
+        27,
+        28,
+        29
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-276.png",
+      "png_sha256": "d1833114181b5968a4fa3ca92fd35b8fab260267167eb05c8cb4235542958029"
+    },
+    {
+      "id": "asset-277",
+      "kind": "stamp",
+      "subject": "gremlin tool chest",
+      "category": "prop",
+      "variant": "salvage",
+      "width": 32,
+      "height": 48,
+      "filled": 329,
+      "coverage": 0.214193,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 6,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        10,
+        13,
+        22,
+        41
+      ],
+      "anchor": [
+        16,
+        41
+      ],
+      "material_ids": [
+        9,
+        27,
+        28,
+        29
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-277.png",
+      "png_sha256": "a7cc1a42979971de681684cd3f55746ed09e982b6d2b61372983b69b4b25f4d8"
+    },
+    {
+      "id": "asset-278",
+      "kind": "stamp",
+      "subject": "kerosene work lantern",
+      "category": "prop",
+      "variant": "salvage",
+      "width": 32,
+      "height": 48,
+      "filled": 519,
+      "coverage": 0.337891,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 4,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        6,
+        4,
+        26,
+        37
+      ],
+      "anchor": [
+        16,
+        37
+      ],
+      "material_ids": [
+        9,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-278.png",
+      "png_sha256": "933ab7d0883349206de40370a57d97ff6e5cb3f2d13664ad51956c4bcc6a7598"
+    },
+    {
+      "id": "asset-280",
+      "kind": "stamp",
+      "subject": "railway signal lamp",
+      "category": "prop",
+      "variant": "salvage",
+      "width": 32,
+      "height": 48,
+      "filled": 210,
+      "coverage": 0.136719,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 6,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        6,
+        14,
+        25,
+        32
+      ],
+      "anchor": [
+        15,
+        32
+      ],
+      "material_ids": [
+        9,
+        27,
+        28,
+        29
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-280.png",
+      "png_sha256": "aa0723212315f92d2a79a8e6c2c606dd17059189b639915fdeaa3ed3567e9d72"
+    },
+    {
+      "id": "asset-281",
+      "kind": "stamp",
+      "subject": "crate of pipe fittings",
+      "category": "prop",
+      "variant": "salvage",
+      "width": 32,
+      "height": 48,
+      "filled": 879,
+      "coverage": 0.572266,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 3,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        4,
+        8,
+        28,
+        44
+      ],
+      "anchor": [
+        16,
+        44
+      ],
+      "material_ids": [
+        9,
+        13,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-281.png",
+      "png_sha256": "086a5399bd4690022f98b23889d1f4791b2db8ef4f505fa6865c5a5a2df7980c"
+    },
+    {
+      "id": "asset-282",
+      "kind": "stamp",
+      "subject": "coiled cable on a reel",
+      "category": "prop",
+      "variant": "salvage",
+      "width": 32,
+      "height": 48,
+      "filled": 360,
+      "coverage": 0.234375,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 4,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        6,
+        14,
+        27,
+        34
+      ],
+      "anchor": [
+        16,
+        34
+      ],
+      "material_ids": [
+        9,
+        27,
+        28,
+        29
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-282.png",
+      "png_sha256": "cc850f35412c9e46eca480b29125296d53e2c41c8d4c6efcddda65347acb2469"
+    },
+    {
+      "id": "asset-283",
+      "kind": "stamp",
+      "subject": "broken stone gargoyle head",
+      "category": "prop",
+      "variant": "salvage",
+      "width": 32,
+      "height": 48,
+      "filled": 769,
+      "coverage": 0.500651,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 2,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        3,
+        4,
+        29,
+        44
+      ],
+      "anchor": [
+        16,
+        44
+      ],
+      "material_ids": [
+        13,
+        27,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-283.png",
+      "png_sha256": "f366d9e4695432d3662c7c6994259c34e0655e7a16d7f2c77cfe4937537f4e38"
+    },
+    {
+      "id": "asset-284",
+      "kind": "stamp",
+      "subject": "masonry chisels in a rack",
+      "category": "prop",
+      "variant": "salvage",
+      "width": 32,
+      "height": 48,
+      "filled": 240,
+      "coverage": 0.15625,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 4,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        8,
+        12,
+        27,
+        36
+      ],
+      "anchor": [
+        17,
+        36
+      ],
+      "material_ids": [
+        9,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-284.png",
+      "png_sha256": "43a5907ea208cc8d652d9c88aa48a1b0ecdb1d3acd25f0b226458360ee47a2e9"
+    },
+    {
+      "id": "asset-285",
+      "kind": "stamp",
+      "subject": "adjustable trestle",
+      "category": "prop",
+      "variant": "salvage",
+      "width": 32,
+      "height": 48,
+      "filled": 274,
+      "coverage": 0.178385,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 2,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        3,
+        6,
+        29,
+        45
+      ],
+      "anchor": [
+        16,
+        45
+      ],
+      "material_ids": [
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-285.png",
+      "png_sha256": "57b3f10e92a0fc67ad6d807bbaa06449b424bdea5d2cb64c93ae699a34cc45b6"
+    },
+    {
+      "id": "asset-286",
+      "kind": "stamp",
+      "subject": "rain gauge",
+      "category": "prop",
+      "variant": "salvage",
+      "width": 32,
+      "height": 48,
+      "filled": 310,
+      "coverage": 0.201823,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 7,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        9,
+        7,
+        22,
+        36
+      ],
+      "anchor": [
+        15,
+        36
+      ],
+      "material_ids": [
+        13,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-286.png",
+      "png_sha256": "8967b21b84c065443f11ff4b8aee6c0b76ab3b8466cf15782efb35760216785d"
+    },
+    {
+      "id": "asset-287",
+      "kind": "stamp",
+      "subject": "rescue buoy and hook",
+      "category": "prop",
+      "variant": "salvage",
+      "width": 32,
+      "height": 48,
+      "filled": 210,
+      "coverage": 0.136719,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 2,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        6,
+        14,
+        29,
+        32
+      ],
+      "anchor": [
+        17,
+        32
+      ],
+      "material_ids": [
+        9,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-287.png",
+      "png_sha256": "55d6d6ba6760770616c3d8c938988eb07fea79b49c6619c73cc0ce27949f7f06"
+    },
+    {
+      "id": "asset-288",
+      "kind": "stamp",
+      "subject": "mineral specimen tray",
+      "category": "prop",
+      "variant": "salvage",
+      "width": 32,
+      "height": 48,
+      "filled": 224,
+      "coverage": 0.145833,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 6,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        8,
+        24,
+        22,
+        41
+      ],
+      "anchor": [
+        15,
+        41
+      ],
+      "material_ids": [
+        13,
+        27,
+        28,
+        29
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-288.png",
+      "png_sha256": "6fbb7ba3e6fc054810c31894e1f0bab72d15c601ca253257e871a9cb35d4d907"
+    },
+    {
+      "id": "asset-289",
+      "kind": "stamp",
+      "subject": "recessed indicator cluster",
+      "category": "greeble",
+      "variant": "salvage",
+      "width": 48,
+      "height": 32,
+      "filled": 375,
+      "coverage": 0.244141,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 9,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        10,
+        10,
+        38,
+        22
+      ],
+      "anchor": [
+        24,
+        22
+      ],
+      "material_ids": [
+        9,
+        13,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-289.png",
+      "png_sha256": "1a98803d486961bf0736f97791215b47ab4b8795e5d16a66f131f755672d8fa1"
+    },
+    {
+      "id": "asset-290",
+      "kind": "stamp",
+      "subject": "dent and crease cluster in plating",
+      "category": "greeble",
+      "variant": "salvage",
+      "width": 48,
+      "height": 32,
+      "filled": 144,
+      "coverage": 0.09375,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 11,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        16,
+        12,
+        31,
+        20
+      ],
+      "anchor": [
+        23,
+        20
+      ],
+      "material_ids": [
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-290.png",
+      "png_sha256": "d33f2477af7942f67321987d352236316f698a20573220015593a1c8d28695a3"
+    },
+    {
+      "id": "asset-291",
+      "kind": "stamp",
+      "subject": "lockout panel",
+      "category": "greeble",
+      "variant": "salvage",
+      "width": 48,
+      "height": 32,
+      "filled": 1161,
+      "coverage": 0.755859,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 2,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        3,
+        3,
+        45,
+        29
+      ],
+      "anchor": [
+        24,
+        29
+      ],
+      "material_ids": [
+        9,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-291.png",
+      "png_sha256": "2eec2a55e8620820492ef0886b9f4f1e22794ad71ef06d116eb568adadd2377b"
+    },
+    {
+      "id": "asset-292",
+      "kind": "stamp",
+      "subject": "high voltage insulator comb",
+      "category": "greeble",
+      "variant": "salvage",
+      "width": 48,
+      "height": 32,
+      "filled": 206,
+      "coverage": 0.134115,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 3,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        18,
+        4,
+        30,
+        28
+      ],
+      "anchor": [
+        24,
+        28
+      ],
+      "material_ids": [
+        9,
+        13,
+        27,
+        28,
+        29
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-292.png",
+      "png_sha256": "6cf4f70515aad4177e05dad873aec4814be4859b2f409309ee255fdde22e2734"
+    },
+    {
+      "id": "asset-293",
+      "kind": "stamp",
+      "subject": "nested conduit clips",
+      "category": "greeble",
+      "variant": "salvage",
+      "width": 48,
+      "height": 32,
+      "filled": 211,
+      "coverage": 0.13737,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 7,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        12,
+        8,
+        30,
+        24
+      ],
+      "anchor": [
+        21,
+        24
+      ],
+      "material_ids": [
+        9,
+        27,
+        28,
+        29
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-293.png",
+      "png_sha256": "b78b78f874f2afaa861a117753b36a1a4a0ba1d76a7abd23633b2b24ebaee0f1"
+    },
+    {
+      "id": "asset-294",
+      "kind": "stamp",
+      "subject": "sealed maintenance port",
+      "category": "greeble",
+      "variant": "salvage",
+      "width": 48,
+      "height": 32,
+      "filled": 373,
+      "coverage": 0.242839,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 4,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        13,
+        5,
+        35,
+        27
+      ],
+      "anchor": [
+        24,
+        27
+      ],
+      "material_ids": [
+        9,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-294.png",
+      "png_sha256": "2cf8980e0d3bb2def3d68dbe6a2e688d82d6686fd5390649e6280a121af6329b"
+    },
+    {
+      "id": "asset-295",
+      "kind": "stamp",
+      "subject": "ribbed ventilation insert",
+      "category": "greeble",
+      "variant": "salvage",
+      "width": 48,
+      "height": 32,
+      "filled": 526,
+      "coverage": 0.342448,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 5,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        8,
+        6,
+        41,
+        26
+      ],
+      "anchor": [
+        24,
+        26
+      ],
+      "material_ids": [
+        9,
+        27,
+        28,
+        29
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-295.png",
+      "png_sha256": "9c513eff3a6db5e64b0670b44efc660ad9c8111587ce955bd34e5493ce4dc9f1"
+    },
+    {
+      "id": "asset-296",
+      "kind": "stamp",
+      "subject": "cracked instrument face",
+      "category": "greeble",
+      "variant": "salvage",
+      "width": 48,
+      "height": 32,
+      "filled": 515,
+      "coverage": 0.335286,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 2,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        11,
+        3,
+        37,
+        29
+      ],
+      "anchor": [
+        24,
+        29
+      ],
+      "material_ids": [
+        9,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-296.png",
+      "png_sha256": "30b2675d404d132ed415aeb60471a40a5a65d28b102a1b97ce24f1138d13e2cd"
+    },
+    {
+      "id": "asset-297",
+      "kind": "stamp",
+      "subject": "captive bolt group",
+      "category": "greeble",
+      "variant": "salvage",
+      "width": 48,
+      "height": 32,
+      "filled": 393,
+      "coverage": 0.255859,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 2,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        2,
+        12,
+        38,
+        26
+      ],
+      "anchor": [
+        20,
+        26
+      ],
+      "material_ids": [
+        9,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-297.png",
+      "png_sha256": "de49be75076fbe7380ce82ca490a779017f47697c00ac6e927f9592063a222e6"
+    },
+    {
+      "id": "asset-298",
+      "kind": "stamp",
+      "subject": "drainage scupper",
+      "category": "greeble",
+      "variant": "salvage",
+      "width": 48,
+      "height": 32,
+      "filled": 138,
+      "coverage": 0.089844,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 11,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        18,
+        12,
+        34,
+        20
+      ],
+      "anchor": [
+        26,
+        20
+      ],
+      "material_ids": [
+        9,
+        13,
+        27,
+        28,
+        29
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-298.png",
+      "png_sha256": "ad431bd085230f891e68fd6b6978f9cbcec77210c9acd9653545fb120579f081"
+    },
+    {
+      "id": "asset-299",
+      "kind": "stamp",
+      "subject": "weld bead and heat stain",
+      "category": "greeble",
+      "variant": "salvage",
+      "width": 48,
+      "height": 32,
+      "filled": 392,
+      "coverage": 0.255208,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 3,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        6,
+        18,
+        42,
+        28
+      ],
+      "anchor": [
+        24,
+        28
+      ],
+      "material_ids": [
+        9,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-299.png",
+      "png_sha256": "0e385ee932585fcc4bb84569023e18cdf809f0842c717a77ec2a20df66d5c99a"
+    },
+    {
+      "id": "asset-300",
+      "kind": "stamp",
+      "subject": "weathered serial plate without text",
+      "category": "greeble",
+      "variant": "salvage",
+      "width": 48,
+      "height": 32,
+      "filled": 125,
+      "coverage": 0.08138,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 11,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        14,
+        11,
+        31,
+        18
+      ],
+      "anchor": [
+        22,
+        18
+      ],
+      "material_ids": [
+        9,
+        27,
+        28,
+        29
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-300.png",
+      "png_sha256": "ef6d8630f77000d839101f59eae213fa4302e6b64cb71038e8e1e1b72980a789"
+    },
+    {
+      "id": "asset-301",
+      "kind": "stamp",
+      "subject": "rail switch frog",
+      "category": "rail-and-water",
+      "variant": "salvage",
+      "width": 64,
+      "height": 64,
+      "filled": 331,
+      "coverage": 0.080811,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 5,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        10,
+        9,
+        58,
+        34
+      ],
+      "anchor": [
+        34,
+        34
+      ],
+      "material_ids": [
+        9,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-301.png",
+      "png_sha256": "31e3de241d5705a8104787e682afbbea44addf859ef94ed35dfb2525aa7567c9"
+    },
+    {
+      "id": "asset-302",
+      "kind": "stamp",
+      "subject": "track buffer stop",
+      "category": "rail-and-water",
+      "variant": "salvage",
+      "width": 64,
+      "height": 64,
+      "filled": 224,
+      "coverage": 0.054688,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 14,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        14,
+        26,
+        47,
+        42
+      ],
+      "anchor": [
+        30,
+        42
+      ],
+      "material_ids": [
+        9,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-302.png",
+      "png_sha256": "1d226fba714d14a773b1d75eb5cddf61de38aa79f1215dda82054f541673413f"
+    },
+    {
+      "id": "asset-303",
+      "kind": "stamp",
+      "subject": "stacked bridge sleepers",
+      "category": "rail-and-water",
+      "variant": "salvage",
+      "width": 64,
+      "height": 64,
+      "filled": 945,
+      "coverage": 0.230713,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 8,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        12,
+        8,
+        51,
+        37
+      ],
+      "anchor": [
+        31,
+        37
+      ],
+      "material_ids": [
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-303.png",
+      "png_sha256": "5b718c835824e61cef815f6e2e0acc7b0de48816f7a9c330f0a9946c82ea7fd0"
+    },
+    {
+      "id": "asset-304",
+      "kind": "stamp",
+      "subject": "wet service ladder",
+      "category": "rail-and-water",
+      "variant": "salvage",
+      "width": 64,
+      "height": 64,
+      "filled": 223,
+      "coverage": 0.054443,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 6,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        29,
+        8,
+        34,
+        57
+      ],
+      "anchor": [
+        31,
+        57
+      ],
+      "material_ids": [
+        9,
+        27,
+        28,
+        29
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-304.png",
+      "png_sha256": "86b42afa449505b251188d9c34d560c1b09a3c0934a486c351290ac2b097d79d"
+    },
+    {
+      "id": "asset-305",
+      "kind": "stamp",
+      "subject": "fragmented rail segment",
+      "category": "rail-and-water",
+      "variant": "salvage",
+      "width": 64,
+      "height": 64,
+      "filled": 168,
+      "coverage": 0.041016,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 10,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        12,
+        30,
+        53,
+        41
+      ],
+      "anchor": [
+        32,
+        41
+      ],
+      "material_ids": [
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-305.png",
+      "png_sha256": "87cf9b37b9c8b1b2e769274f543b78c5d80eb5ebbb1a0c1557834f0694611829"
+    },
+    {
+      "id": "asset-306",
+      "kind": "stamp",
+      "subject": "braced pipe outlet",
+      "category": "rail-and-water",
+      "variant": "salvage",
+      "width": 64,
+      "height": 64,
+      "filled": 447,
+      "coverage": 0.109131,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 4,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        4,
+        16,
+        56,
+        44
+      ],
+      "anchor": [
+        30,
+        44
+      ],
+      "material_ids": [
+        9,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-306.png",
+      "png_sha256": "a33f0c68b2cb132d71afe982898e4eb113955c9d48c141ea1080f98b601e8ad9"
+    },
+    {
+      "id": "asset-307",
+      "kind": "stamp",
+      "subject": "strainer basket",
+      "category": "rail-and-water",
+      "variant": "salvage",
+      "width": 64,
+      "height": 64,
+      "filled": 414,
+      "coverage": 0.101074,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 16,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        23,
+        18,
+        41,
+        47
+      ],
+      "anchor": [
+        32,
+        47
+      ],
+      "material_ids": [
+        9,
+        27,
+        28,
+        29
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-307.png",
+      "png_sha256": "23da56b240342e034f6053b5a4ba2d67cab6862e2602ed80f9d07a3fe578375e"
+    },
+    {
+      "id": "asset-308",
+      "kind": "stamp",
+      "subject": "paired gate rollers",
+      "category": "rail-and-water",
+      "variant": "salvage",
+      "width": 64,
+      "height": 64,
+      "filled": 590,
+      "coverage": 0.144043,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 11,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        12,
+        18,
+        52,
+        42
+      ],
+      "anchor": [
+        32,
+        42
+      ],
+      "material_ids": [
+        9,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-308.png",
+      "png_sha256": "aacf16ae3245044321b5add5ceb53c4d15f583c0488a94e5084e1e5db8ac63a8"
+    },
+    {
+      "id": "asset-309",
+      "kind": "stamp",
+      "subject": "pier scour protection",
+      "category": "rail-and-water",
+      "variant": "salvage",
+      "width": 64,
+      "height": 64,
+      "filled": 369,
+      "coverage": 0.090088,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 5,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        20,
+        10,
+        44,
+        58
+      ],
+      "anchor": [
+        32,
+        58
+      ],
+      "material_ids": [
+        9,
+        13,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-309.png",
+      "png_sha256": "d0c1f8752d6432773b927d9905c9ebc6e00b5af35f36eb1752ab420acf8605a0"
+    },
+    {
+      "id": "asset-310",
+      "kind": "stamp",
+      "subject": "ribbed float platform",
+      "category": "rail-and-water",
+      "variant": "salvage",
+      "width": 64,
+      "height": 64,
+      "filled": 508,
+      "coverage": 0.124023,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 11,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        12,
+        32,
+        52,
+        44
+      ],
+      "anchor": [
+        32,
+        44
+      ],
+      "material_ids": [
+        9,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-310.png",
+      "png_sha256": "b3e99c3bd105929ebf3c00c557ddd8f9776f36e99ebe4ff3058e4225141b5095"
+    },
+    {
+      "id": "asset-311",
+      "kind": "stamp",
+      "subject": "stepped drain grille",
+      "category": "rail-and-water",
+      "variant": "salvage",
+      "width": 64,
+      "height": 64,
+      "filled": 277,
+      "coverage": 0.067627,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 11,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        14,
+        22,
+        50,
+        52
+      ],
+      "anchor": [
+        32,
+        52
+      ],
+      "material_ids": [
+        13,
+        27,
+        28,
+        29
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-311.png",
+      "png_sha256": "803139f2f388cfdb6ac15a3609de2ae1e9c05eafe70681ce4fa3262e6b69a3d8"
+    },
+    {
+      "id": "asset-312",
+      "kind": "stamp",
+      "subject": "tide marker without text",
+      "category": "rail-and-water",
+      "variant": "salvage",
+      "width": 64,
+      "height": 64,
+      "filled": 176,
+      "coverage": 0.042969,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 7,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        27,
+        8,
+        36,
+        56
+      ],
+      "anchor": [
+        31,
+        56
+      ],
+      "material_ids": [
+        13,
+        28,
+        29
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-312.png",
+      "png_sha256": "367ce60caf5c2849f0e98f085f9f2502dd53931fa3b3b36d2c6784857ab0f4b5"
+    },
+    {
+      "id": "asset-313",
+      "kind": "stamp",
+      "subject": "basalt outcrop",
+      "category": "terrain-stamp",
+      "variant": "salvage",
+      "width": 48,
+      "height": 64,
+      "filled": 618,
+      "coverage": 0.201172,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 9,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        14,
+        12,
+        32,
+        54
+      ],
+      "anchor": [
+        23,
+        54
+      ],
+      "material_ids": [
+        13,
+        27,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-313.png",
+      "png_sha256": "72e07f55eda7c5140ed88c4b266a8c37e1d0135c954746d31cc00b69ebb78e36"
+    },
+    {
+      "id": "asset-314",
+      "kind": "stamp",
+      "subject": "angular stone scree",
+      "category": "terrain-stamp",
+      "variant": "salvage",
+      "width": 48,
+      "height": 64,
+      "filled": 842,
+      "coverage": 0.274089,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 3,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        8,
+        24,
+        40,
+        60
+      ],
+      "anchor": [
+        24,
+        60
+      ],
+      "material_ids": [
+        13,
+        27,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-314.png",
+      "png_sha256": "4fa068d7143dc56ea6b7d611b20e47c031e585a2ab75e06dd6588fbd1b975019"
+    },
+    {
+      "id": "asset-315",
+      "kind": "stamp",
+      "subject": "broken red brick spill",
+      "category": "terrain-stamp",
+      "variant": "salvage",
+      "width": 48,
+      "height": 64,
+      "filled": 426,
+      "coverage": 0.138672,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 9,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        10,
+        28,
+        38,
+        54
+      ],
+      "anchor": [
+        24,
+        54
+      ],
+      "material_ids": [
+        27,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-315.png",
+      "png_sha256": "54cd679c6965248bb4aec9846fb383799ce18ef10f4d829d3e3d77d6802f3f6d"
+    },
+    {
+      "id": "asset-316",
+      "kind": "stamp",
+      "subject": "cracked concrete chunk",
+      "category": "terrain-stamp",
+      "variant": "salvage",
+      "width": 48,
+      "height": 64,
+      "filled": 697,
+      "coverage": 0.226888,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 11,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        12,
+        18,
+        36,
+        46
+      ],
+      "anchor": [
+        24,
+        46
+      ],
+      "material_ids": [
+        13,
+        27,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-316.png",
+      "png_sha256": "13591fddc2adfbf0cb659082d0eaaf1c4b1b7ffe9f854bcc1c5a1a2dbb3a7e53"
+    },
+    {
+      "id": "asset-317",
+      "kind": "stamp",
+      "subject": "stalactite cluster",
+      "category": "terrain-stamp",
+      "variant": "salvage",
+      "width": 48,
+      "height": 64,
+      "filled": 481,
+      "coverage": 0.156576,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 2,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        4,
+        2,
+        45,
+        27
+      ],
+      "anchor": [
+        24,
+        27
+      ],
+      "material_ids": [
+        9,
+        13,
+        27
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-317.png",
+      "png_sha256": "f0d28b89d11a8892b7cb3a5599581d50f2ee9d38a48d9dcf9f573675beda28b8"
+    },
+    {
+      "id": "asset-318",
+      "kind": "stamp",
+      "subject": "rust flakes at beam base",
+      "category": "terrain-stamp",
+      "variant": "salvage",
+      "width": 48,
+      "height": 64,
+      "filled": 243,
+      "coverage": 0.079102,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 7,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        19,
+        10,
+        31,
+        56
+      ],
+      "anchor": [
+        25,
+        56
+      ],
+      "material_ids": [
+        9,
+        27,
+        28,
+        29
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-318.png",
+      "png_sha256": "7e8149208c7e37f33f0041f77e7495a74529df4fd2fd7c1af997b3cc4b661756"
+    },
+    {
+      "id": "asset-319",
+      "kind": "stamp",
+      "subject": "gravel washout",
+      "category": "terrain-stamp",
+      "variant": "salvage",
+      "width": 48,
+      "height": 64,
+      "filled": 486,
+      "coverage": 0.158203,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 13,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        14,
+        22,
+        34,
+        46
+      ],
+      "anchor": [
+        24,
+        46
+      ],
+      "material_ids": [
+        13,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-319.png",
+      "png_sha256": "820c39e0f80345e4a0c8ccfbed9558677eedd0b38595e0938f8c0f49efa54a8e"
+    },
+    {
+      "id": "asset-320",
+      "kind": "stamp",
+      "subject": "raised cobble curb",
+      "category": "terrain-stamp",
+      "variant": "salvage",
+      "width": 48,
+      "height": 64,
+      "filled": 200,
+      "coverage": 0.065104,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 14,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        15,
+        25,
+        33,
+        35
+      ],
+      "anchor": [
+        24,
+        35
+      ],
+      "material_ids": [
+        9,
+        13,
+        27,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-320.png",
+      "png_sha256": "0cc18ee11abaa3ebb01f1860069035b8fd021e3bf388b363d47df04aaf6f04df"
+    },
+    {
+      "id": "asset-321",
+      "kind": "stamp",
+      "subject": "fractured shale shelf",
+      "category": "terrain-stamp",
+      "variant": "salvage",
+      "width": 48,
+      "height": 64,
+      "filled": 509,
+      "coverage": 0.16569,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 4,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        4,
+        20,
+        40,
+        34
+      ],
+      "anchor": [
+        22,
+        34
+      ],
+      "material_ids": [
+        13,
+        27,
+        28,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-321.png",
+      "png_sha256": "8393aee9b8fbcfac838eaf58ed988da28b4e198e791792608f6277bdbea57c8a"
+    },
+    {
+      "id": "asset-322",
+      "kind": "stamp",
+      "subject": "rock salt crust",
+      "category": "terrain-stamp",
+      "variant": "salvage",
+      "width": 48,
+      "height": 64,
+      "filled": 1159,
+      "coverage": 0.377279,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 9,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        10,
+        12,
+        38,
+        52
+      ],
+      "anchor": [
+        24,
+        52
+      ],
+      "material_ids": [
+        9,
+        13,
+        27,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-322.png",
+      "png_sha256": "50dbe2e9cf43732f005896f056fb6a99594b3e1b785d91e2e53e7760bc3ea096"
+    },
+    {
+      "id": "asset-323",
+      "kind": "stamp",
+      "subject": "frost bitten boulder",
+      "category": "terrain-stamp",
+      "variant": "salvage",
+      "width": 48,
+      "height": 64,
+      "filled": 796,
+      "coverage": 0.259115,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 9,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        10,
+        16,
+        38,
+        52
+      ],
+      "anchor": [
+        24,
+        52
+      ],
+      "material_ids": [
+        9,
+        13,
+        27,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-323.png",
+      "png_sha256": "475bd79d38a351aaa5b55491bf4d0c8c6ec4baeaa25fe240485215abe05eb1be"
+    },
+    {
+      "id": "asset-324",
+      "kind": "stamp",
+      "subject": "submerged pier rubble",
+      "category": "terrain-stamp",
+      "variant": "salvage",
+      "width": 48,
+      "height": 64,
+      "filled": 513,
+      "coverage": 0.166992,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 3,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        4,
+        8,
+        44,
+        55
+      ],
+      "anchor": [
+        24,
+        55
+      ],
+      "material_ids": [
+        9,
+        13,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-324.png",
+      "png_sha256": "4229eb80c2e9630fa4ea21e0107404ea7604e125913f19d33caed0b23d721b0c"
+    },
+    {
+      "id": "asset-325",
+      "kind": "stamp",
+      "subject": "ivy knot on a corner",
+      "category": "flora-and-organic",
+      "variant": "salvage",
+      "width": 32,
+      "height": 48,
+      "filled": 72,
+      "coverage": 0.046875,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 6,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        9,
+        6,
+        20,
+        18
+      ],
+      "anchor": [
+        14,
+        18
+      ],
+      "material_ids": [
+        9,
+        13,
+        27,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-325.png",
+      "png_sha256": "be292ce6de6f73c70b4a8fda50dea286262516d97230b2e7196ad8f2e06ed4f2"
+    },
+    {
+      "id": "asset-326",
+      "kind": "stamp",
+      "subject": "ferns growing from mortar",
+      "category": "flora-and-organic",
+      "variant": "salvage",
+      "width": 32,
+      "height": 48,
+      "filled": 453,
+      "coverage": 0.294922,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 8,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        9,
+        9,
+        23,
+        39
+      ],
+      "anchor": [
+        16,
+        39
+      ],
+      "material_ids": [
+        13,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-326.png",
+      "png_sha256": "86347e7991cf26d4204adea147ee68e493b53d30d919d5f27c5056b6e9fc60a7"
+    },
+    {
+      "id": "asset-327",
+      "kind": "stamp",
+      "subject": "moss cushion",
+      "category": "flora-and-organic",
+      "variant": "salvage",
+      "width": 32,
+      "height": 48,
+      "filled": 306,
+      "coverage": 0.199219,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 2,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        6,
+        25,
+        26,
+        45
+      ],
+      "anchor": [
+        16,
+        45
+      ],
+      "material_ids": [
+        9,
+        13,
+        27,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-327.png",
+      "png_sha256": "2578ab3e6a899511ac67744709d043171704adf03ef7c580f20e6fc5939dc4c8"
+    },
+    {
+      "id": "asset-329",
+      "kind": "stamp",
+      "subject": "reed clump",
+      "category": "flora-and-organic",
+      "variant": "salvage",
+      "width": 32,
+      "height": 48,
+      "filled": 173,
+      "coverage": 0.11263,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 3,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        9,
+        14,
+        21,
+        44
+      ],
+      "anchor": [
+        15,
+        44
+      ],
+      "material_ids": [
+        9,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-329.png",
+      "png_sha256": "ebf1ca04f0cf76590e99986afd38f6de623e21b87306fdae40d74ffd29e1f1a5"
+    },
+    {
+      "id": "asset-330",
+      "kind": "stamp",
+      "subject": "dry grass fringe",
+      "category": "flora-and-organic",
+      "variant": "salvage",
+      "width": 32,
+      "height": 48,
+      "filled": 119,
+      "coverage": 0.077474,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 6,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        6,
+        10,
+        25,
+        22
+      ],
+      "anchor": [
+        15,
+        22
+      ],
+      "material_ids": [
+        13,
+        27,
+        29
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-330.png",
+      "png_sha256": "e279f82e1d234d505029a1ffd43155078e5b1d0dc90be4aac8461c5205f786c5"
+    },
+    {
+      "id": "asset-331",
+      "kind": "stamp",
+      "subject": "hanging seed pods",
+      "category": "flora-and-organic",
+      "variant": "salvage",
+      "width": 32,
+      "height": 48,
+      "filled": 166,
+      "coverage": 0.108073,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 3,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        8,
+        3,
+        24,
+        24
+      ],
+      "anchor": [
+        16,
+        24
+      ],
+      "material_ids": [
+        9,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-331.png",
+      "png_sha256": "b79e1714a05eea5dc6b92b44c01b200d7ddd81fade50a4313378de7151eeebba"
+    },
+    {
+      "id": "asset-332",
+      "kind": "stamp",
+      "subject": "mushroom shelf",
+      "category": "flora-and-organic",
+      "variant": "salvage",
+      "width": 32,
+      "height": 48,
+      "filled": 241,
+      "coverage": 0.156901,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 5,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        6,
+        8,
+        26,
+        21
+      ],
+      "anchor": [
+        16,
+        21
+      ],
+      "material_ids": [
+        9,
+        27,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-332.png",
+      "png_sha256": "d3319b7a3dd784474a93fee0aa6ebb76f46cca50d44f94226634e7f17888ea84"
+    },
+    {
+      "id": "asset-333",
+      "kind": "stamp",
+      "subject": "lattice plant tendrils",
+      "category": "flora-and-organic",
+      "variant": "salvage",
+      "width": 32,
+      "height": 48,
+      "filled": 456,
+      "coverage": 0.296875,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 3,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        6,
+        6,
+        23,
+        44
+      ],
+      "anchor": [
+        14,
+        44
+      ],
+      "material_ids": [
+        13,
+        28,
+        29
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-333.png",
+      "png_sha256": "38a7d8d07f91bfec270c7560a78c1aa7e9925a8b2551883ad0d3528e55fc0dc6"
+    },
+    {
+      "id": "asset-334",
+      "kind": "stamp",
+      "subject": "dead branch cluster",
+      "category": "flora-and-organic",
+      "variant": "salvage",
+      "width": 32,
+      "height": 48,
+      "filled": 113,
+      "coverage": 0.073568,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 3,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        4,
+        14,
+        28,
+        35
+      ],
+      "anchor": [
+        16,
+        35
+      ],
+      "material_ids": [
+        13,
+        27,
+        29
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-334.png",
+      "png_sha256": "930ef95681605ccd9340105d9edd62dca8a763187843f528c17b396317d403af"
+    },
+    {
+      "id": "asset-335",
+      "kind": "stamp",
+      "subject": "weathered root mat",
+      "category": "flora-and-organic",
+      "variant": "salvage",
+      "width": 32,
+      "height": 48,
+      "filled": 149,
+      "coverage": 0.097005,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 5,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        5,
+        24,
+        24,
+        31
+      ],
+      "anchor": [
+        14,
+        31
+      ],
+      "material_ids": [
+        13,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-335.png",
+      "png_sha256": "23fa2766acf30f6b6524f879cf140ffeb8748c8ebfbc9522d9195dede57fb7de"
+    },
+    {
+      "id": "asset-338",
+      "kind": "tile",
+      "subject": "alternating patterned stone paving",
+      "category": "tile",
+      "variant": "salvage",
+      "width": 64,
+      "height": 64,
+      "filled": 4096,
+      "coverage": 1.0,
+      "full_coverage": true,
+      "geometry": "pass",
+      "blank_margin": null,
+      "opposite_edge_mismatches": 0,
+      "bounds": [
+        0,
+        0,
+        63,
+        63
+      ],
+      "anchor": [
+        31,
+        63
+      ],
+      "material_ids": [
+        9,
+        13,
+        27,
+        28,
+        29
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-338.png",
+      "png_sha256": "a5f297c3f41deba31c58b9dcc8165c91cd0827b3e5a08ba9c31e040143441a35"
+    },
+    {
+      "id": "asset-339",
+      "kind": "tile",
+      "subject": "riveted sheet metal grid",
+      "category": "tile",
+      "variant": "salvage",
+      "width": 64,
+      "height": 64,
+      "filled": 4096,
+      "coverage": 1.0,
+      "full_coverage": true,
+      "geometry": "pass",
+      "blank_margin": null,
+      "opposite_edge_mismatches": 0,
+      "bounds": [
+        0,
+        0,
+        63,
+        63
+      ],
+      "anchor": [
+        31,
+        63
+      ],
+      "material_ids": [
+        27,
+        28,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-339.png",
+      "png_sha256": "a125a66ef94bfb72b6a699716bdc38fc4663bd55f21dea1f538cf2ec59ecaa39"
+    },
+    {
+      "id": "asset-340",
+      "kind": "tile",
+      "subject": "diamond grip plate",
+      "category": "tile",
+      "variant": "salvage",
+      "width": 64,
+      "height": 64,
+      "filled": 4096,
+      "coverage": 1.0,
+      "full_coverage": true,
+      "geometry": "pass",
+      "blank_margin": null,
+      "opposite_edge_mismatches": 0,
+      "bounds": [
+        0,
+        0,
+        63,
+        63
+      ],
+      "anchor": [
+        31,
+        63
+      ],
+      "material_ids": [
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-340.png",
+      "png_sha256": "6a874aedc99ef241f87acc4e65c9eefbf56e44ed1faa060daba34453506f9979"
+    },
+    {
+      "id": "asset-341",
+      "kind": "tile",
+      "subject": "ribbed siding",
+      "category": "tile",
+      "variant": "salvage",
+      "width": 64,
+      "height": 64,
+      "filled": 4096,
+      "coverage": 1.0,
+      "full_coverage": true,
+      "geometry": "pass",
+      "blank_margin": null,
+      "opposite_edge_mismatches": 0,
+      "bounds": [
+        0,
+        0,
+        63,
+        63
+      ],
+      "anchor": [
+        31,
+        63
+      ],
+      "material_ids": [
+        9,
+        13,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-341.png",
+      "png_sha256": "17ed4011a7643c1b0dc1252fe08f55eee75672ed372d53036a3e8aa58abaa7a5"
+    },
+    {
+      "id": "asset-342",
+      "kind": "tile",
+      "subject": "porous clinker wall",
+      "category": "tile",
+      "variant": "salvage",
+      "width": 64,
+      "height": 64,
+      "filled": 4067,
+      "coverage": 0.99292,
+      "full_coverage": false,
+      "geometry": "flagged",
+      "blank_margin": null,
+      "opposite_edge_mismatches": 0,
+      "bounds": [
+        0,
+        0,
+        63,
+        63
+      ],
+      "anchor": [
+        31,
+        63
+      ],
+      "material_ids": [
+        13,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-342.png",
+      "png_sha256": "a4339743615d26318eeaf4d3d27b8d6e6becacc633e0d3cca445ad7ed062a9cc"
+    },
+    {
+      "id": "asset-343",
+      "kind": "tile",
+      "subject": "broken mosaic tesserae",
+      "category": "tile",
+      "variant": "salvage",
+      "width": 64,
+      "height": 64,
+      "filled": 4096,
+      "coverage": 1.0,
+      "full_coverage": true,
+      "geometry": "pass",
+      "blank_margin": null,
+      "opposite_edge_mismatches": 0,
+      "bounds": [
+        0,
+        0,
+        63,
+        63
+      ],
+      "anchor": [
+        31,
+        63
+      ],
+      "material_ids": [
+        9,
+        13,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-343.png",
+      "png_sha256": "d85a0238deaeb9c78f19f4090f0c715465c6d8bbfd21e425ba31c1e472b438e4"
+    },
+    {
+      "id": "asset-344",
+      "kind": "tile",
+      "subject": "checker brick infill",
+      "category": "tile",
+      "variant": "salvage",
+      "width": 64,
+      "height": 64,
+      "filled": 4096,
+      "coverage": 1.0,
+      "full_coverage": true,
+      "geometry": "pass",
+      "blank_margin": null,
+      "opposite_edge_mismatches": 0,
+      "bounds": [
+        0,
+        0,
+        63,
+        63
+      ],
+      "anchor": [
+        31,
+        63
+      ],
+      "material_ids": [
+        27,
+        28,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-344.png",
+      "png_sha256": "966f1bd17d9c8662149b4841f0cf0a558a16ff6d50f402dce7b613e77e32597a"
+    },
+    {
+      "id": "asset-345",
+      "kind": "tile",
+      "subject": "chipped glazed squares",
+      "category": "tile",
+      "variant": "salvage",
+      "width": 64,
+      "height": 64,
+      "filled": 4096,
+      "coverage": 1.0,
+      "full_coverage": true,
+      "geometry": "pass",
+      "blank_margin": null,
+      "opposite_edge_mismatches": 0,
+      "bounds": [
+        0,
+        0,
+        63,
+        63
+      ],
+      "anchor": [
+        31,
+        63
+      ],
+      "material_ids": [
+        9,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-345.png",
+      "png_sha256": "386985f4e26869e5ec3bbdf51715ada62582909c6092f8ffd9aa1f628388fabb"
+    },
+    {
+      "id": "asset-346",
+      "kind": "tile",
+      "subject": "aligned timber slats",
+      "category": "tile",
+      "variant": "salvage",
+      "width": 64,
+      "height": 64,
+      "filled": 4072,
+      "coverage": 0.994141,
+      "full_coverage": false,
+      "geometry": "flagged",
+      "blank_margin": null,
+      "opposite_edge_mismatches": 0,
+      "bounds": [
+        0,
+        0,
+        63,
+        63
+      ],
+      "anchor": [
+        31,
+        63
+      ],
+      "material_ids": [
+        13,
+        27,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-346.png",
+      "png_sha256": "d2fb49d640601fddce7d44bc6f2659ceb9de0937d7b3438be0d1746ae1f2fe51"
+    },
+    {
+      "id": "asset-347",
+      "kind": "tile",
+      "subject": "rust streaked shingle",
+      "category": "tile",
+      "variant": "salvage",
+      "width": 64,
+      "height": 64,
+      "filled": 4096,
+      "coverage": 1.0,
+      "full_coverage": true,
+      "geometry": "pass",
+      "blank_margin": null,
+      "opposite_edge_mismatches": 0,
+      "bounds": [
+        0,
+        0,
+        63,
+        63
+      ],
+      "anchor": [
+        31,
+        63
+      ],
+      "material_ids": [
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-347.png",
+      "png_sha256": "e74469fd1196b5c6af392c54cbfde51fc41390c1ca286e99c597570838508ebf"
+    },
+    {
+      "id": "asset-348",
+      "kind": "tile",
+      "subject": "braided ceramic frieze",
+      "category": "tile",
+      "variant": "salvage",
+      "width": 64,
+      "height": 64,
+      "filled": 4096,
+      "coverage": 1.0,
+      "full_coverage": true,
+      "geometry": "pass",
+      "blank_margin": null,
+      "opposite_edge_mismatches": 0,
+      "bounds": [
+        0,
+        0,
+        63,
+        63
+      ],
+      "anchor": [
+        31,
+        63
+      ],
+      "material_ids": [
+        13,
+        27,
+        28,
+        29
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-348.png",
+      "png_sha256": "ad16df090cefeef8b1af7dfb9b8b301ebf12118e5e026c34c8eaf277d4359d1e"
+    },
+    {
+      "id": "asset-349",
+      "kind": "brush",
+      "subject": "cracked mortar edge",
+      "category": "brush",
+      "variant": "salvage",
+      "width": 48,
+      "height": 48,
+      "filled": 80,
+      "coverage": 0.034722,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 18,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        19,
+        19,
+        29,
+        29
+      ],
+      "anchor": [
+        24,
+        29
+      ],
+      "material_ids": [
+        9,
+        13,
+        27,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-349.png",
+      "png_sha256": "ae5f139ecd5f5c09e463f43cc7a79a36859de74ff1a5d5540ea86959759530e9"
+    },
+    {
+      "id": "asset-350",
+      "kind": "brush",
+      "subject": "soft rust freckles",
+      "category": "brush",
+      "variant": "salvage",
+      "width": 48,
+      "height": 48,
+      "filled": 64,
+      "coverage": 0.027778,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 16,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        17,
+        17,
+        31,
+        31
+      ],
+      "anchor": [
+        24,
+        31
+      ],
+      "material_ids": [
+        27,
+        29
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-350.png",
+      "png_sha256": "d30e9c6f29a140862905c84bf038adb5e422fde3dd634e85c4a644e2da80ac93"
+    },
+    {
+      "id": "asset-351",
+      "kind": "brush",
+      "subject": "sparse gravel trail",
+      "category": "brush",
+      "variant": "salvage",
+      "width": 48,
+      "height": 48,
+      "filled": 58,
+      "coverage": 0.025174,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 13,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        14,
+        22,
+        34,
+        26
+      ],
+      "anchor": [
+        24,
+        26
+      ],
+      "material_ids": [
+        13,
+        27,
+        29
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-351.png",
+      "png_sha256": "c4f1c13f9ffe1933eed14f699f8e022f17b35683751d73db3bb33a6dc30a0778"
+    },
+    {
+      "id": "asset-352",
+      "kind": "brush",
+      "subject": "damp stipple bloom",
+      "category": "brush",
+      "variant": "salvage",
+      "width": 48,
+      "height": 48,
+      "filled": 172,
+      "coverage": 0.074653,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 14,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        16,
+        15,
+        31,
+        33
+      ],
+      "anchor": [
+        23,
+        33
+      ],
+      "material_ids": [
+        9,
+        13,
+        27
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-352.png",
+      "png_sha256": "9f2650336f7f02e1354f205df483ac36fbaf19e5f5761bedbc03fa71ec14e9e6"
+    },
+    {
+      "id": "asset-353",
+      "kind": "brush",
+      "subject": "soot buildup",
+      "category": "brush",
+      "variant": "salvage",
+      "width": 48,
+      "height": 48,
+      "filled": 39,
+      "coverage": 0.016927,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 19,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        19,
+        20,
+        27,
+        28
+      ],
+      "anchor": [
+        23,
+        28
+      ],
+      "material_ids": [
+        27,
+        29
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-353.png",
+      "png_sha256": "6864af4d1b4e4c8730373f395e22fb84cc0f1ea549e5922e5c49505eeafb16de"
+    },
+    {
+      "id": "asset-354",
+      "kind": "brush",
+      "subject": "clustered weld spatters",
+      "category": "brush",
+      "variant": "salvage",
+      "width": 48,
+      "height": 48,
+      "filled": 338,
+      "coverage": 0.146701,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 9,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        10,
+        10,
+        38,
+        38
+      ],
+      "anchor": [
+        24,
+        38
+      ],
+      "material_ids": [
+        9,
+        27,
+        28,
+        29
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-354.png",
+      "png_sha256": "d48670028afb98aa3b3f65e5cf1aab236bfcb211ce61f240d2c803138790c79e"
+    },
+    {
+      "id": "asset-355",
+      "kind": "brush",
+      "subject": "chipped paint tongue",
+      "category": "brush",
+      "variant": "salvage",
+      "width": 48,
+      "height": 48,
+      "filled": 116,
+      "coverage": 0.050347,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 16,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        16,
+        18,
+        31,
+        28
+      ],
+      "anchor": [
+        23,
+        28
+      ],
+      "material_ids": [
+        9,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-355.png",
+      "png_sha256": "687ce161f363a430ad840140f7bfa440120c60cedb90a1a885b5fce809f92c1b"
+    },
+    {
+      "id": "asset-356",
+      "kind": "brush",
+      "subject": "frost scumble",
+      "category": "brush",
+      "variant": "salvage",
+      "width": 48,
+      "height": 48,
+      "filled": 41,
+      "coverage": 0.017795,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 17,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        17,
+        18,
+        30,
+        30
+      ],
+      "anchor": [
+        23,
+        30
+      ],
+      "material_ids": [
+        9,
+        13,
+        27
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-356.png",
+      "png_sha256": "2c5f5ac26d23a56433e95d5f0dbf894c6ba6fbdbd1e13c213cc7ea32953f2b0c"
+    },
+    {
+      "id": "asset-357",
+      "kind": "brush",
+      "subject": "broken lichen stipple",
+      "category": "brush",
+      "variant": "salvage",
+      "width": 48,
+      "height": 48,
+      "filled": 78,
+      "coverage": 0.033854,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 15,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        17,
+        18,
+        32,
+        31
+      ],
+      "anchor": [
+        24,
+        31
+      ],
+      "material_ids": [
+        9,
+        13,
+        27,
+        29
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-357.png",
+      "png_sha256": "cff8e9efe76b6f76658e92a7a964bd8f856dc0491363fc7d27cb08a6884623b7"
+    },
+    {
+      "id": "asset-358",
+      "kind": "brush",
+      "subject": "edge wear scratches",
+      "category": "brush",
+      "variant": "salvage",
+      "width": 48,
+      "height": 48,
+      "filled": 228,
+      "coverage": 0.098958,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 13,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        15,
+        14,
+        34,
+        32
+      ],
+      "anchor": [
+        24,
+        32
+      ],
+      "material_ids": [
+        9,
+        13,
+        27,
+        29
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-358.png",
+      "png_sha256": "7bc996c9ad448666b7775ec95e4e304a7e5c6bc6db248b73ff0f7f472c43ac8e"
+    },
+    {
+      "id": "asset-359",
+      "kind": "brush",
+      "subject": "fine shallow gouge field",
+      "category": "brush",
+      "variant": "salvage",
+      "width": 48,
+      "height": 48,
+      "filled": 125,
+      "coverage": 0.054253,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 15,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        17,
+        17,
+        32,
+        30
+      ],
+      "anchor": [
+        24,
+        30
+      ],
+      "material_ids": [
+        9,
+        13,
+        27,
+        28,
+        29
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-359.png",
+      "png_sha256": "6d78c0143b9ea0e4e6fce555def728b0eb5e7cb571044eebe440b10e6c44fcff"
+    },
+    {
+      "id": "asset-360",
+      "kind": "brush",
+      "subject": "ash dust accumulation",
+      "category": "brush",
+      "variant": "salvage",
+      "width": 48,
+      "height": 48,
+      "filled": 90,
+      "coverage": 0.039062,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 17,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        18,
+        18,
+        29,
+        30
+      ],
+      "anchor": [
+        23,
+        30
+      ],
+      "material_ids": [
+        13,
+        27,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-360.png",
+      "png_sha256": "acff25ae0422526003c0716cf06a69661c3842b3454f6ae7cf17cf6ab81c5e97"
+    },
+    {
+      "id": "asset-361",
+      "kind": "stamp",
+      "subject": "masonry doorway",
+      "category": "structure",
+      "variant": "heavy",
+      "width": 96,
+      "height": 96,
+      "filled": 1335,
+      "coverage": 0.144857,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 16,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        24,
+        24,
+        71,
+        79
+      ],
+      "anchor": [
+        47,
+        79
+      ],
+      "material_ids": [
+        9,
+        13,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-361.png",
+      "png_sha256": "f1f110378fb92ed2097ec874919dd2457f71560b41be18bac6019bda4d095f29"
+    },
+    {
+      "id": "asset-362",
+      "kind": "stamp",
+      "subject": "gargoyle pedestal",
+      "category": "structure",
+      "variant": "heavy",
+      "width": 96,
+      "height": 96,
+      "filled": 3705,
+      "coverage": 0.402018,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 7,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        12,
+        32,
+        84,
+        88
+      ],
+      "anchor": [
+        48,
+        88
+      ],
+      "material_ids": [
+        9,
+        13,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-362.png",
+      "png_sha256": "2ee3998442472dcc5eb539426b42ac2d310a90914dbf9a8aad2dad15838fbb98"
+    },
+    {
+      "id": "asset-363",
+      "kind": "stamp",
+      "subject": "brick arch bridge",
+      "category": "structure",
+      "variant": "heavy",
+      "width": 96,
+      "height": 96,
+      "filled": 1944,
+      "coverage": 0.210938,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 9,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        10,
+        24,
+        86,
+        86
+      ],
+      "anchor": [
+        48,
+        86
+      ],
+      "material_ids": [
+        13,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-363.png",
+      "png_sha256": "6d2a1efd79d0787dd53a2a1f6fbbc0ab29a66bf5a8ff06e4bad697a833c06641"
+    },
+    {
+      "id": "asset-364",
+      "kind": "stamp",
+      "subject": "floodgate tower",
+      "category": "structure",
+      "variant": "heavy",
+      "width": 96,
+      "height": 96,
+      "filled": 2171,
+      "coverage": 0.235569,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 8,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        25,
+        8,
+        70,
+        80
+      ],
+      "anchor": [
+        47,
+        80
+      ],
+      "material_ids": [
+        9,
+        13,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-364.png",
+      "png_sha256": "c810a6b24fb90465bee64b3545bee9e9f6ac4d38dd36970287585c02cd7ab67e"
+    },
+    {
+      "id": "asset-365",
+      "kind": "stamp",
+      "subject": "water intake tower",
+      "category": "structure",
+      "variant": "heavy",
+      "width": 96,
+      "height": 96,
+      "filled": 1970,
+      "coverage": 0.213759,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 8,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        16,
+        8,
+        66,
+        72
+      ],
+      "anchor": [
+        41,
+        72
+      ],
+      "material_ids": [
+        9,
+        13,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-365.png",
+      "png_sha256": "e24076981e70d2f191ac5a10a42d0c0b95cd332162ee59b3b9a5651f43dfc86c"
+    },
+    {
+      "id": "asset-366",
+      "kind": "stamp",
+      "subject": "roofed rail shelter",
+      "category": "structure",
+      "variant": "heavy",
+      "width": 96,
+      "height": 96,
+      "filled": 1716,
+      "coverage": 0.186198,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 14,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        14,
+        20,
+        74,
+        81
+      ],
+      "anchor": [
+        44,
+        81
+      ],
+      "material_ids": [
+        9,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-366.png",
+      "png_sha256": "2441b6170122d7c5d362665260d03295aeacf07abaa95c38f8fc971b19945487"
+    },
+    {
+      "id": "asset-368",
+      "kind": "stamp",
+      "subject": "workshop facade",
+      "category": "structure",
+      "variant": "heavy",
+      "width": 96,
+      "height": 96,
+      "filled": 7056,
+      "coverage": 0.765625,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 6,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        6,
+        6,
+        89,
+        89
+      ],
+      "anchor": [
+        47,
+        89
+      ],
+      "material_ids": [
+        9,
+        13,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-368.png",
+      "png_sha256": "6917a0248fd2fd8d7db8a3db0315618ded60c6a3008e280deb288bd3a6594e27"
+    },
+    {
+      "id": "asset-369",
+      "kind": "stamp",
+      "subject": "stone buttress",
+      "category": "structure",
+      "variant": "heavy",
+      "width": 96,
+      "height": 96,
+      "filled": 1849,
+      "coverage": 0.200629,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 15,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        24,
+        24,
+        72,
+        80
+      ],
+      "anchor": [
+        48,
+        80
+      ],
+      "material_ids": [
+        9,
+        13,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-369.png",
+      "png_sha256": "1c9d864cac27bcfc7e8b6d95a851418b6449561ffad71f524ba98b414e5c68d4"
+    },
+    {
+      "id": "asset-370",
+      "kind": "stamp",
+      "subject": "truss footbridge",
+      "category": "structure",
+      "variant": "heavy",
+      "width": 96,
+      "height": 96,
+      "filled": 2665,
+      "coverage": 0.289171,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 7,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        8,
+        22,
+        88,
+        79
+      ],
+      "anchor": [
+        48,
+        79
+      ],
+      "material_ids": [
+        9,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-370.png",
+      "png_sha256": "864307dde8db9023196b61e437581b2f98a873c039338f6f76f5bfc420d84d4b"
+    },
+    {
+      "id": "asset-371",
+      "kind": "stamp",
+      "subject": "small ventilator stack",
+      "category": "structure",
+      "variant": "heavy",
+      "width": 96,
+      "height": 96,
+      "filled": 2132,
+      "coverage": 0.231337,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 12,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        28,
+        12,
+        69,
+        82
+      ],
+      "anchor": [
+        48,
+        82
+      ],
+      "material_ids": [
+        9,
+        13,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-371.png",
+      "png_sha256": "bc26d050f8d16efd6ccf8ad1838eb3cd211d3a5fcacf87f7d3cef730c54c7282"
+    },
+    {
+      "id": "asset-372",
+      "kind": "stamp",
+      "subject": "culvert mouth",
+      "category": "structure",
+      "variant": "heavy",
+      "width": 96,
+      "height": 96,
+      "filled": 3280,
+      "coverage": 0.355903,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 17,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        18,
+        18,
+        78,
+        78
+      ],
+      "anchor": [
+        48,
+        78
+      ],
+      "material_ids": [
+        9,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-372.png",
+      "png_sha256": "25fe1a5b659ae5d5f090fd03a61e3da12f820792577dbff99261cd985237c959"
+    },
+    {
+      "id": "asset-373",
+      "kind": "stamp",
+      "subject": "riveted junction plate",
+      "category": "structural-kit",
+      "variant": "heavy",
+      "width": 64,
+      "height": 64,
+      "filled": 857,
+      "coverage": 0.209229,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 12,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        15,
+        19,
+        51,
+        47
+      ],
+      "anchor": [
+        33,
+        47
+      ],
+      "material_ids": [
+        9,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-373.png",
+      "png_sha256": "b89d238a69bfb47c6a68ecd961400c36ea8a38478297ca5014ad4b99488eb65c"
+    },
+    {
+      "id": "asset-374",
+      "kind": "stamp",
+      "subject": "concrete beam end",
+      "category": "structural-kit",
+      "variant": "heavy",
+      "width": 64,
+      "height": 64,
+      "filled": 1322,
+      "coverage": 0.322754,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 9,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        12,
+        14,
+        54,
+        50
+      ],
+      "anchor": [
+        33,
+        50
+      ],
+      "material_ids": [
+        9,
+        13,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-374.png",
+      "png_sha256": "bb4878850808138ded2766470eb1c74b08bc86f59df677d3eeb248b42a005d32"
+    },
+    {
+      "id": "asset-375",
+      "kind": "stamp",
+      "subject": "corrugated bulkhead panel",
+      "category": "structural-kit",
+      "variant": "heavy",
+      "width": 64,
+      "height": 64,
+      "filled": 2209,
+      "coverage": 0.539307,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 8,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        9,
+        9,
+        55,
+        55
+      ],
+      "anchor": [
+        32,
+        55
+      ],
+      "material_ids": [
+        9,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-375.png",
+      "png_sha256": "6230dee595c57b75cfa316c020a0dd65072a8d7ba4f4b7827864fcf0438b0609"
+    },
+    {
+      "id": "asset-376",
+      "kind": "stamp",
+      "subject": "scaffold corner",
+      "category": "structural-kit",
+      "variant": "heavy",
+      "width": 64,
+      "height": 64,
+      "filled": 881,
+      "coverage": 0.215088,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 5,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        10,
+        6,
+        54,
+        58
+      ],
+      "anchor": [
+        32,
+        58
+      ],
+      "material_ids": [
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-376.png",
+      "png_sha256": "ecea5cd6842e7b9c2c1163317bb9374316bb108cf3b37bd08b4fdeacb6624e18"
+    },
+    {
+      "id": "asset-377",
+      "kind": "stamp",
+      "subject": "factory floor hatch surround",
+      "category": "structural-kit",
+      "variant": "heavy",
+      "width": 64,
+      "height": 64,
+      "filled": 1184,
+      "coverage": 0.289062,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 9,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        10,
+        10,
+        54,
+        54
+      ],
+      "anchor": [
+        32,
+        54
+      ],
+      "material_ids": [
+        9,
+        27,
+        28,
+        29
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-377.png",
+      "png_sha256": "1a5f66c7e1913ae1259b0dadb61af2c63e9a8392e30238508dd4d58163a8e889"
+    },
+    {
+      "id": "asset-378",
+      "kind": "stamp",
+      "subject": "crenellated parapet segment",
+      "category": "structural-kit",
+      "variant": "heavy",
+      "width": 64,
+      "height": 64,
+      "filled": 917,
+      "coverage": 0.223877,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 11,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        12,
+        18,
+        52,
+        44
+      ],
+      "anchor": [
+        32,
+        44
+      ],
+      "material_ids": [
+        9,
+        13,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-378.png",
+      "png_sha256": "c5a67c1af98f31403d6344f08bf26a5218e9b4e499787082755a45565363d5e9"
+    },
+    {
+      "id": "asset-379",
+      "kind": "stamp",
+      "subject": "reinforced I beam joint",
+      "category": "structural-kit",
+      "variant": "heavy",
+      "width": 64,
+      "height": 64,
+      "filled": 1385,
+      "coverage": 0.338135,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 7,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        10,
+        12,
+        54,
+        56
+      ],
+      "anchor": [
+        32,
+        56
+      ],
+      "material_ids": [
+        9,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-379.png",
+      "png_sha256": "99019ac1280f74c233dad4aa655a01924df56f163e76cf872ff7c50d8873fcf0"
+    },
+    {
+      "id": "asset-380",
+      "kind": "stamp",
+      "subject": "stepped retaining wall cap",
+      "category": "structural-kit",
+      "variant": "heavy",
+      "width": 64,
+      "height": 64,
+      "filled": 1211,
+      "coverage": 0.295654,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 5,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        12,
+        24,
+        52,
+        58
+      ],
+      "anchor": [
+        32,
+        58
+      ],
+      "material_ids": [
+        9,
+        13,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-380.png",
+      "png_sha256": "a7003744df5b98201a1165d3e6c8c331f920c4fb7cb2e7b332cfab5a34e69f86"
+    },
+    {
+      "id": "asset-381",
+      "kind": "stamp",
+      "subject": "ladder landing",
+      "category": "structural-kit",
+      "variant": "heavy",
+      "width": 64,
+      "height": 64,
+      "filled": 844,
+      "coverage": 0.206055,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 5,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        22,
+        15,
+        58,
+        52
+      ],
+      "anchor": [
+        40,
+        52
+      ],
+      "material_ids": [
+        9,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-381.png",
+      "png_sha256": "bcf2b972d4b8171e15816e2141ca177bc892413a4d1713d2b92e5ad755d78baa"
+    },
+    {
+      "id": "asset-382",
+      "kind": "stamp",
+      "subject": "wooden joist seat",
+      "category": "structural-kit",
+      "variant": "heavy",
+      "width": 64,
+      "height": 64,
+      "filled": 953,
+      "coverage": 0.232666,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 5,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        12,
+        31,
+        52,
+        58
+      ],
+      "anchor": [
+        32,
+        58
+      ],
+      "material_ids": [
+        9,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-382.png",
+      "png_sha256": "ac7ffdee8259cbebe1285f1ebf67bbfda2857927aeeb1ff54b72c8f8109f99e8"
+    },
+    {
+      "id": "asset-383",
+      "kind": "stamp",
+      "subject": "pylon base",
+      "category": "structural-kit",
+      "variant": "heavy",
+      "width": 64,
+      "height": 64,
+      "filled": 839,
+      "coverage": 0.204834,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 2,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        12,
+        24,
+        52,
+        61
+      ],
+      "anchor": [
+        32,
+        61
+      ],
+      "material_ids": [
+        9,
+        13,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-383.png",
+      "png_sha256": "1fbcacff798cc14595027b0023af282886bda44de696beb56be25dc7b609823b"
+    },
+    {
+      "id": "asset-384",
+      "kind": "stamp",
+      "subject": "half collapsed lintel",
+      "category": "structural-kit",
+      "variant": "heavy",
+      "width": 64,
+      "height": 64,
+      "filled": 837,
+      "coverage": 0.204346,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 3,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        8,
+        20,
+        60,
+        52
+      ],
+      "anchor": [
+        34,
+        52
+      ],
+      "material_ids": [
+        13,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-384.png",
+      "png_sha256": "d728ca5c9d43f5235c74f45d9c6ab5eedede7edca3996b5f714b504fd02fde88"
+    },
+    {
+      "id": "asset-385",
+      "kind": "stamp",
+      "subject": "winch and spool",
+      "category": "machine",
+      "variant": "heavy",
+      "width": 96,
+      "height": 96,
+      "filled": 1807,
+      "coverage": 0.196072,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 14,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        16,
+        31,
+        81,
+        68
+      ],
+      "anchor": [
+        48,
+        68
+      ],
+      "material_ids": [
+        9,
+        13,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-385.png",
+      "png_sha256": "0fec1e619f6e45961cac6ee60bdf1190dfc9b56907da3e572a0604ef0a2bd430"
+    },
+    {
+      "id": "asset-386",
+      "kind": "stamp",
+      "subject": "three stage gearbox",
+      "category": "machine",
+      "variant": "heavy",
+      "width": 96,
+      "height": 96,
+      "filled": 1705,
+      "coverage": 0.185004,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 13,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        14,
+        18,
+        82,
+        78
+      ],
+      "anchor": [
+        48,
+        78
+      ],
+      "material_ids": [
+        9,
+        13,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-386.png",
+      "png_sha256": "f4002dc8f86e317b8ee3ef4d556ac7debc380a0ebba7f9979ce2f2912909921d"
+    },
+    {
+      "id": "asset-387",
+      "kind": "stamp",
+      "subject": "weighted crank mechanism",
+      "category": "machine",
+      "variant": "heavy",
+      "width": 96,
+      "height": 96,
+      "filled": 1863,
+      "coverage": 0.202148,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 3,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        16,
+        34,
+        80,
+        92
+      ],
+      "anchor": [
+        48,
+        92
+      ],
+      "material_ids": [
+        13,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-387.png",
+      "png_sha256": "dd75f38dc01bca05d57b7fbf8510d47ac41ca3bc8d70bf8d580680a1194fc3f6"
+    },
+    {
+      "id": "asset-388",
+      "kind": "stamp",
+      "subject": "piston with mounting brackets",
+      "category": "machine",
+      "variant": "heavy",
+      "width": 96,
+      "height": 96,
+      "filled": 1187,
+      "coverage": 0.128798,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 9,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        23,
+        31,
+        86,
+        65
+      ],
+      "anchor": [
+        54,
+        65
+      ],
+      "material_ids": [
+        9,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-388.png",
+      "png_sha256": "443443383c8f3971837c0eff81ea703f45bcd7b36208374e729bc978ba993cb0"
+    },
+    {
+      "id": "asset-389",
+      "kind": "stamp",
+      "subject": "horizontal air compressor",
+      "category": "machine",
+      "variant": "heavy",
+      "width": 96,
+      "height": 96,
+      "filled": 2823,
+      "coverage": 0.306315,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 3,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        4,
+        16,
+        92,
+        72
+      ],
+      "anchor": [
+        48,
+        72
+      ],
+      "material_ids": [
+        9,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-389.png",
+      "png_sha256": "400413c3253e9f088820d5ca1d09029607fbee610d4d4b05af2fabafeb8e7319"
+    },
+    {
+      "id": "asset-390",
+      "kind": "stamp",
+      "subject": "flywheel cage",
+      "category": "machine",
+      "variant": "heavy",
+      "width": 96,
+      "height": 96,
+      "filled": 2173,
+      "coverage": 0.235786,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 17,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        18,
+        18,
+        78,
+        78
+      ],
+      "anchor": [
+        48,
+        78
+      ],
+      "material_ids": [
+        9,
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-390.png",
+      "png_sha256": "fc632745d4a90fb11b1b70a1e6a430adcb0cda96d9f9e50ea4baa968e87bc819"
+    },
+    {
+      "id": "asset-391",
+      "kind": "stamp",
+      "subject": "small belt conveyor",
+      "category": "machine",
+      "variant": "heavy",
+      "width": 96,
+      "height": 96,
+      "filled": 1958,
+      "coverage": 0.212457,
+      "full_coverage": false,
+      "geometry": "pass",
+      "blank_margin": 10,
+      "opposite_edge_mismatches": null,
+      "bounds": [
+        12,
+        26,
+        85,
+        60
+      ],
+      "anchor": [
+        48,
+        60
+      ],
+      "material_ids": [
+        27,
+        28,
+        29,
+        58
+      ],
+      "review": {
+        "status": "unreviewed",
+        "note": ""
+      },
+      "art": "media/asset-391.png",
+      "png_sha256": "a964a36f3ef5dc883328ccd3e3b8b73f5532a3ff3a61ec58d516a229311bbc2c"
     }
   ]
 }

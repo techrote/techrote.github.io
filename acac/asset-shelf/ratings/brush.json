@@ -1,0 +1,1036 @@
+{
+  "schema_version": 1,
+  "rubric": "rubric.json",
+  "base_url": "../",
+  "kind": "brush",
+  "entries": [
+    {
+      "asset_id": "acac-0742d5b6645f6ac84c11",
+      "run_id": "acac059-astra-brush-ab",
+      "job_id": "brush-001",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "brush",
+      "subject": "brass turnings spill",
+      "variant": "terse",
+      "width": 32,
+      "height": 32,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 366,
+        "occupied_bounds_xyxy": [
+          3,
+          7,
+          29,
+          28
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-brush-001-asset.png",
+        "source_sha256": "c2dd04718621aed7adfc6d507873877a546d8e8e4c41b9c3fdb31df3e04f2e50"
+      }
+    },
+    {
+      "asset_id": "acac-2c9623aa28717084f402",
+      "run_id": "acac059-astra-brush-ab",
+      "job_id": "brush-002",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "brush",
+      "subject": "brass turnings spill",
+      "variant": "feature",
+      "width": 32,
+      "height": 32,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 335,
+        "occupied_bounds_xyxy": [
+          2,
+          6,
+          29,
+          28
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-brush-002-asset.png",
+        "source_sha256": "137978aa9e3233d03654a493d5a481aff53950c7c7443b70d97acbb61169d00d"
+      }
+    },
+    {
+      "asset_id": "acac-7727e59a51a58a21cb8a",
+      "run_id": "acac059-astra-brush-ab",
+      "job_id": "brush-003",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "brush",
+      "subject": "charcoal rake fan",
+      "variant": "feature",
+      "width": 48,
+      "height": 48,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 505,
+        "occupied_bounds_xyxy": [
+          3,
+          3,
+          45,
+          44
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-brush-003-asset.png",
+        "source_sha256": "d7aa167643bacc4401feb8b775fb39f7b1544db945d77d601a32416e9dc14e52"
+      }
+    },
+    {
+      "asset_id": "acac-64c948c46d08b68fda41",
+      "run_id": "acac059-astra-brush-ab",
+      "job_id": "brush-004",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "brush",
+      "subject": "charcoal rake fan",
+      "variant": "terse",
+      "width": 48,
+      "height": 48,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 545,
+        "occupied_bounds_xyxy": [
+          4,
+          3,
+          45,
+          45
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-brush-004-asset.png",
+        "source_sha256": "197d203276ee2758693fe48c2cbb2e128a8e53c518b831baec1c43accefa65ab"
+      }
+    },
+    {
+      "asset_id": "acac-36add82feb5ec3ab90d0",
+      "run_id": "acac059-astra-brush-ab",
+      "job_id": "brush-005",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "brush",
+      "subject": "cottonwood seed fringe",
+      "variant": "terse",
+      "width": 48,
+      "height": 48,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 571,
+        "occupied_bounds_xyxy": [
+          2,
+          4,
+          43,
+          44
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-brush-005-asset.png",
+        "source_sha256": "a0c786fd8f069bb6bf1e963861c4a641ba78dcac13a6cc088a06e412687f0dd3"
+      }
+    },
+    {
+      "asset_id": "acac-ea12c4e4cce085382349",
+      "run_id": "acac059-astra-brush-ab",
+      "job_id": "brush-006",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "brush",
+      "subject": "cottonwood seed fringe",
+      "variant": "feature",
+      "width": 48,
+      "height": 48,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 224,
+        "occupied_bounds_xyxy": [
+          3,
+          2,
+          45,
+          41
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-brush-006-asset.png",
+        "source_sha256": "59bf2317a4005e36d563f5ef03484e32de9cd46e08eeff78ef51d151e8858ef7"
+      }
+    },
+    {
+      "asset_id": "acac-21f08796af2bf862706a",
+      "run_id": "acac059-astra-brush-ab",
+      "job_id": "brush-007",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "brush",
+      "subject": "ice scuff rosettes",
+      "variant": "feature",
+      "width": 64,
+      "height": 64,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 806,
+        "occupied_bounds_xyxy": [
+          3,
+          14,
+          60,
+          49
+        ]
+      },
+      "rating_status": "rated",
+      "scorer": "Dot, follow-up visual pass",
+      "review_pass": "visual_composite_unblinded",
+      "scores": {
+        "dab_readability": 3,
+        "overlap_continuity": 2,
+        "edge_taper_control": 3,
+        "detail_intricacy": 3,
+        "composition": 3,
+        "aesthetic_coherence": 3
+      },
+      "observation": "A dense, flatter ring cluster makes a stripe when repeated; usable for a directed horizontal edge.",
+      "earlier_blind_label": "composite-reviewed",
+      "evidence": {
+        "source_png": "previews/acac059-brush-007-asset.png",
+        "source_sha256": "ab34b0f8572b242adb1bc5590cc7f62ed18332ccd6610bdf792b5fdd164d9057",
+        "preview_id": "ACAC059 pair 01 Right",
+        "in_use_composite": "previews/acac059-pair-01.png",
+        "composite_sha256": "9606fc85c314e4e387e46fff3ee0161b6bce648e78c2e2ff7ab3654ed355f06d",
+        "context_type": "source PNG with exact native mask, graphics composite"
+      },
+      "reviewer_kind": "dot",
+      "review_state": "dot_rated",
+      "owner_calibration_status": "pending"
+    },
+    {
+      "asset_id": "acac-04b9796e063b5cb355d6",
+      "run_id": "acac059-astra-brush-ab",
+      "job_id": "brush-008",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "brush",
+      "subject": "ice scuff rosettes",
+      "variant": "terse",
+      "width": 64,
+      "height": 64,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 992,
+        "occupied_bounds_xyxy": [
+          3,
+          7,
+          61,
+          59
+        ]
+      },
+      "rating_status": "rated",
+      "scorer": "Dot, follow-up visual pass",
+      "review_pass": "visual_composite_unblinded",
+      "scores": {
+        "dab_readability": 4,
+        "overlap_continuity": 3,
+        "edge_taper_control": 4,
+        "detail_intricacy": 4,
+        "composition": 4,
+        "aesthetic_coherence": 4
+      },
+      "observation": "Three differently sized rings read clearly; repeated lower rings survive but meet in a pale middle band.",
+      "earlier_blind_label": "composite-pick",
+      "evidence": {
+        "source_png": "previews/acac059-brush-008-asset.png",
+        "source_sha256": "90704cd97d1d0137e78a42e1b36a7447bd75dcdc43b029a3d2ee909922b86f1f",
+        "preview_id": "ACAC059 pair 01 Left",
+        "in_use_composite": "previews/acac059-pair-01.png",
+        "composite_sha256": "9606fc85c314e4e387e46fff3ee0161b6bce648e78c2e2ff7ab3654ed355f06d",
+        "context_type": "source PNG with exact native mask, graphics composite"
+      },
+      "reviewer_kind": "dot",
+      "review_state": "dot_rated",
+      "owner_calibration_status": "pending"
+    },
+    {
+      "asset_id": "acac-4f11c8ba5927bdd54768",
+      "run_id": "acac059-astra-brush-ab",
+      "job_id": "brush-009",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "brush",
+      "subject": "peat wall root threads",
+      "variant": "terse",
+      "width": 32,
+      "height": 32,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 666,
+        "occupied_bounds_xyxy": [
+          3,
+          2,
+          29,
+          28
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-brush-009-asset.png",
+        "source_sha256": "588b94fa9e99d0751e1762ac23e976974dcc310cd24723c3bdd212fce8614470"
+      }
+    },
+    {
+      "asset_id": "acac-bebb55f1f75a72c5709a",
+      "run_id": "acac059-astra-brush-ab",
+      "job_id": "brush-010",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "brush",
+      "subject": "peat wall root threads",
+      "variant": "feature",
+      "width": 32,
+      "height": 32,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 491,
+        "occupied_bounds_xyxy": [
+          2,
+          2,
+          29,
+          29
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-brush-010-asset.png",
+        "source_sha256": "5b799d5f8514c202335248e6eacee36db9df7ba4e3fe298acdb58f81b37b492d"
+      }
+    },
+    {
+      "asset_id": "acac-fc053404accd07571af9",
+      "run_id": "acac059-astra-brush-ab",
+      "job_id": "brush-011",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "brush",
+      "subject": "wire brush burrs",
+      "variant": "feature",
+      "width": 48,
+      "height": 48,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 645,
+        "occupied_bounds_xyxy": [
+          2,
+          3,
+          45,
+          44
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-brush-011-asset.png",
+        "source_sha256": "5d41e811a234988d0eb59b356bdd92e3139ab6d5a5e5661a2e97c3fd9b3bea80"
+      }
+    },
+    {
+      "asset_id": "acac-5231783688160b2d607b",
+      "run_id": "acac059-astra-brush-ab",
+      "job_id": "brush-012",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "brush",
+      "subject": "wire brush burrs",
+      "variant": "terse",
+      "width": 48,
+      "height": 48,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 768,
+        "occupied_bounds_xyxy": [
+          3,
+          4,
+          45,
+          44
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-brush-012-asset.png",
+        "source_sha256": "dac7fed4de937168366015170f8b8b01526dadd9c4c39982ba3721539423010e"
+      }
+    },
+    {
+      "asset_id": "acac-a03168ddcd31fe09077c",
+      "run_id": "acac059-astra-brush-ab",
+      "job_id": "brush-013",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "brush",
+      "subject": "mortar trowel chatter",
+      "variant": "terse",
+      "width": 48,
+      "height": 48,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 571,
+        "occupied_bounds_xyxy": [
+          3,
+          15,
+          44,
+          34
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-brush-013-asset.png",
+        "source_sha256": "a7a58ae62fa8e118f5d9b658dc908a33cce371cc9fa4f7af9755c1cc38835008"
+      }
+    },
+    {
+      "asset_id": "acac-c8eff7943d923f975acc",
+      "run_id": "acac059-astra-brush-ab",
+      "job_id": "brush-014",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "brush",
+      "subject": "mortar trowel chatter",
+      "variant": "feature",
+      "width": 48,
+      "height": 48,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 704,
+        "occupied_bounds_xyxy": [
+          3,
+          5,
+          44,
+          44
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-brush-014-asset.png",
+        "source_sha256": "ab1ae4f6418e88d50bbd88a0d4c21df834420740ada4861f6fcecaf355cd219a"
+      }
+    },
+    {
+      "asset_id": "acac-35d9de9dba1e29e99552",
+      "run_id": "acac059-astra-brush-ab",
+      "job_id": "brush-015",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "brush",
+      "subject": "ash at a grate edge",
+      "variant": "feature",
+      "width": 64,
+      "height": 64,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 682,
+        "occupied_bounds_xyxy": [
+          3,
+          27,
+          60,
+          51
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-brush-015-asset.png",
+        "source_sha256": "878baec47d5776419ced660f899f4894cca59043214c928c0a75be186912a193"
+      }
+    },
+    {
+      "asset_id": "acac-0f6049fbefbea7cfecbb",
+      "run_id": "acac059-astra-brush-ab",
+      "job_id": "brush-016",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "brush",
+      "subject": "ash at a grate edge",
+      "variant": "terse",
+      "width": 64,
+      "height": 64,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 1048,
+        "occupied_bounds_xyxy": [
+          6,
+          21,
+          59,
+          52
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-brush-016-asset.png",
+        "source_sha256": "dade696699b9f6140b1c596c2d84b2c2fc4baa950aab288411c6eb6f1b2c0c37"
+      }
+    },
+    {
+      "asset_id": "acac-b86c9b8f42fca9ade735",
+      "run_id": "acac059-astra-brush-ab",
+      "job_id": "brush-017",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "brush",
+      "subject": "crushed terracotta spray",
+      "variant": "terse",
+      "width": 32,
+      "height": 32,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 273,
+        "occupied_bounds_xyxy": [
+          3,
+          3,
+          29,
+          28
+        ]
+      },
+      "rating_status": "rated",
+      "scorer": "Dot, follow-up visual pass",
+      "review_pass": "visual_composite_unblinded",
+      "scores": {
+        "dab_readability": 4,
+        "overlap_continuity": 2,
+        "edge_taper_control": 3,
+        "detail_intricacy": 4,
+        "composition": 3,
+        "aesthetic_coherence": 3
+      },
+      "observation": "Tall crackle reads sharply as a single dab, but repeat strokes merge into a dense orange bank.",
+      "earlier_blind_label": "composite-reviewed",
+      "evidence": {
+        "source_png": "previews/acac059-brush-017-asset.png",
+        "source_sha256": "19bbabf3786725b00ce706075e7b1e830a21d8a9da7f981d6b54e1365218ccd7",
+        "preview_id": "ACAC059 pair 02 Right",
+        "in_use_composite": "previews/acac059-pair-02.png",
+        "composite_sha256": "a8e33e6b08c0c9bb336bf010a7549ef74c83381005fab9a90b2d9cc9fb989d75",
+        "context_type": "source PNG with exact native mask, graphics composite"
+      },
+      "reviewer_kind": "dot",
+      "review_state": "dot_rated",
+      "owner_calibration_status": "pending"
+    },
+    {
+      "asset_id": "acac-a247cb2406f3c6434421",
+      "run_id": "acac059-astra-brush-ab",
+      "job_id": "brush-018",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "brush",
+      "subject": "crushed terracotta spray",
+      "variant": "feature",
+      "width": 32,
+      "height": 32,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 264,
+        "occupied_bounds_xyxy": [
+          2,
+          3,
+          29,
+          28
+        ]
+      },
+      "rating_status": "rated",
+      "scorer": "Dot, follow-up visual pass",
+      "review_pass": "visual_composite_unblinded",
+      "scores": {
+        "dab_readability": 3,
+        "overlap_continuity": 4,
+        "edge_taper_control": 4,
+        "detail_intricacy": 3,
+        "composition": 4,
+        "aesthetic_coherence": 4
+      },
+      "observation": "Separated shards and negative space survive all three dabs; emphasis stays low without becoming one slab.",
+      "earlier_blind_label": "composite-pick",
+      "evidence": {
+        "source_png": "previews/acac059-brush-018-asset.png",
+        "source_sha256": "223d33e059b18d3f24c6bab298b02421ad5ef0594943d502aaff9ab970fb4815",
+        "preview_id": "ACAC059 pair 02 Left",
+        "in_use_composite": "previews/acac059-pair-02.png",
+        "composite_sha256": "a8e33e6b08c0c9bb336bf010a7549ef74c83381005fab9a90b2d9cc9fb989d75",
+        "context_type": "source PNG with exact native mask, graphics composite"
+      },
+      "reviewer_kind": "dot",
+      "review_state": "dot_rated",
+      "owner_calibration_status": "pending"
+    },
+    {
+      "asset_id": "acac-8527a555696fed840931",
+      "run_id": "acac059-astra-brush-ab",
+      "job_id": "brush-019",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "brush",
+      "subject": "chalk lichen fissure",
+      "variant": "feature",
+      "width": 48,
+      "height": 48,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 755,
+        "occupied_bounds_xyxy": [
+          6,
+          3,
+          41,
+          44
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-brush-019-asset.png",
+        "source_sha256": "eeee8d172f5451c4f5021363eb1f51a07b33a0d8eb71b5a1a98d2c7ee3ff9953"
+      }
+    },
+    {
+      "asset_id": "acac-741eb7274141731df30f",
+      "run_id": "acac059-astra-brush-ab",
+      "job_id": "brush-020",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "brush",
+      "subject": "chalk lichen fissure",
+      "variant": "terse",
+      "width": 48,
+      "height": 48,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 1150,
+        "occupied_bounds_xyxy": [
+          3,
+          2,
+          44,
+          45
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-brush-020-asset.png",
+        "source_sha256": "c4ee00f57fa10360771108ebeef1be0a567ae8d1048db65724c60235ea458994"
+      }
+    },
+    {
+      "asset_id": "acac-a57fb080b61883925f45",
+      "run_id": "acac059-astra-brush-ab",
+      "job_id": "brush-021",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "brush",
+      "subject": "copper rain flecks",
+      "variant": "terse",
+      "width": 48,
+      "height": 48,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 292,
+        "occupied_bounds_xyxy": [
+          4,
+          3,
+          44,
+          45
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-brush-021-asset.png",
+        "source_sha256": "826b1729e36e2b3e185934b0d13aaefd3d9a8682c1d895eea3dc58287c37a3bb"
+      }
+    },
+    {
+      "asset_id": "acac-2266179f2187f950ff5b",
+      "run_id": "acac059-astra-brush-ab",
+      "job_id": "brush-022",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "brush",
+      "subject": "copper rain flecks",
+      "variant": "feature",
+      "width": 48,
+      "height": 48,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 56,
+        "occupied_bounds_xyxy": [
+          3,
+          3,
+          44,
+          44
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-brush-022-asset.png",
+        "source_sha256": "8bc0562077322dfbeb22068e1ce57759e26d9ed8b0bc07fcd0be779b85335dd3"
+      }
+    },
+    {
+      "asset_id": "acac-89043e3a6a72bb2162a9",
+      "run_id": "acac059-astra-brush-ab",
+      "job_id": "brush-023",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "brush",
+      "subject": "quartz vein breakthrough",
+      "variant": "feature",
+      "width": 64,
+      "height": 64,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 2076,
+        "occupied_bounds_xyxy": [
+          2,
+          2,
+          61,
+          60
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-brush-023-asset.png",
+        "source_sha256": "94966212ca4d440779f5dca151f6adbde25fa55242c592aa68a632ee2f07cdb9"
+      }
+    },
+    {
+      "asset_id": "acac-2f41c8f3ea106e768b48",
+      "run_id": "acac059-astra-brush-ab",
+      "job_id": "brush-024",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "brush",
+      "subject": "quartz vein breakthrough",
+      "variant": "terse",
+      "width": 64,
+      "height": 64,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 1990,
+        "occupied_bounds_xyxy": [
+          4,
+          5,
+          60,
+          57
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-brush-024-asset.png",
+        "source_sha256": "77b59ba8a198ebbd30173c245e42d8ed06696e169787bb27aaecb220dd650999"
+      }
+    },
+    {
+      "asset_id": "acac-6605d2e62dfc84c83a68",
+      "run_id": "acac059-astra-brush-ab",
+      "job_id": "brush-025",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "brush",
+      "subject": "slate spall scatter",
+      "variant": "terse",
+      "width": 32,
+      "height": 32,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 267,
+        "occupied_bounds_xyxy": [
+          2,
+          2,
+          29,
+          29
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-brush-025-asset.png",
+        "source_sha256": "c5b58f57af292a33c7435de85714efff7424ac339dd12298f0f370b4dca9c658"
+      }
+    },
+    {
+      "asset_id": "acac-c6ad71ab49efa07d4cb1",
+      "run_id": "acac059-astra-brush-ab",
+      "job_id": "brush-026",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "brush",
+      "subject": "slate spall scatter",
+      "variant": "feature",
+      "width": 32,
+      "height": 32,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 143,
+        "occupied_bounds_xyxy": [
+          2,
+          3,
+          29,
+          29
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-brush-026-asset.png",
+        "source_sha256": "e781a8611746cf4e281a12034f60d08798ff7ad9bf0980b41c8d5979a5aaa76b"
+      }
+    },
+    {
+      "asset_id": "acac-c7beb58da5823589a943",
+      "run_id": "acac059-astra-brush-ab",
+      "job_id": "brush-027",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "brush",
+      "subject": "misaligned milling striations",
+      "variant": "feature",
+      "width": 48,
+      "height": 48,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 681,
+        "occupied_bounds_xyxy": [
+          4,
+          3,
+          45,
+          45
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-brush-027-asset.png",
+        "source_sha256": "a3b90b88a7d2cc51a0654e529cfbd8fe8347111bfb95f02687a6d75134be8aba"
+      }
+    },
+    {
+      "asset_id": "acac-976cf4b6735fa6957cc3",
+      "run_id": "acac059-astra-brush-ab",
+      "job_id": "brush-028",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "brush",
+      "subject": "misaligned milling striations",
+      "variant": "terse",
+      "width": 48,
+      "height": 48,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 1439,
+        "occupied_bounds_xyxy": [
+          3,
+          5,
+          45,
+          42
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-brush-028-asset.png",
+        "source_sha256": "dfcb925e53fc6834ce2c669275c8b98131acc6f2c5871491905a44c0ad4a0a4c"
+      }
+    },
+    {
+      "asset_id": "acac-e89ae31fa5703702ec52",
+      "run_id": "acac059-astra-brush-ab",
+      "job_id": "brush-029",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "brush",
+      "subject": "frosted rush ends",
+      "variant": "terse",
+      "width": 48,
+      "height": 48,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 787,
+        "occupied_bounds_xyxy": [
+          4,
+          3,
+          44,
+          45
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-brush-029-asset.png",
+        "source_sha256": "5a142ed4054692e8ba1252eb51a4a3aac6fb59e0548d8665e4312e8eeedf365c"
+      }
+    },
+    {
+      "asset_id": "acac-edae7516895634261a2d",
+      "run_id": "acac059-astra-brush-ab",
+      "job_id": "brush-030",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "brush",
+      "subject": "frosted rush ends",
+      "variant": "feature",
+      "width": 48,
+      "height": 48,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 335,
+        "occupied_bounds_xyxy": [
+          5,
+          3,
+          44,
+          44
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-brush-030-asset.png",
+        "source_sha256": "44d7bb4caaaa667c76e9a44b7a69af75afb1100367c9b2536f0fa3b41e0970ea"
+      }
+    },
+    {
+      "asset_id": "acac-574006d875bb7bc315b9",
+      "run_id": "acac059-astra-brush-ab",
+      "job_id": "brush-031",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "brush",
+      "subject": "abrasive roller skid",
+      "variant": "feature",
+      "width": 64,
+      "height": 64,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 1905,
+        "occupied_bounds_xyxy": [
+          3,
+          7,
+          60,
+          58
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-brush-031-asset.png",
+        "source_sha256": "0f0b2a11907cd26a371726f6eb076ff7425e80b158aab189a27bdf87dee558bb"
+      }
+    },
+    {
+      "asset_id": "acac-7bb14626e2d5aca2dfb6",
+      "run_id": "acac059-astra-brush-ab",
+      "job_id": "brush-032",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "brush",
+      "subject": "abrasive roller skid",
+      "variant": "terse",
+      "width": 64,
+      "height": 64,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 2303,
+        "occupied_bounds_xyxy": [
+          3,
+          8,
+          61,
+          58
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-brush-032-asset.png",
+        "source_sha256": "00e478c4834e809725fb504ce42aac577c1393e9d0628e4014c4d4f4c72f6d06"
+      }
+    }
+  ]
+}

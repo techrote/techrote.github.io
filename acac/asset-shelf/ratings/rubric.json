@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "cohort": "ACAC059",
+  "kind_metrics": {
+    "brush": {
+      "dab_readability": "Single dab retains a readable intended mark at native scale.",
+      "overlap_continuity": "Three offset applications blend intentionally without seams or clumps.",
+      "edge_taper_control": "Density and edge sparsity give predictable, useful falloff."
+    },
+    "tile": {
+      "visual_seam": "In a 3 by 3 repeat, adjacent borders avoid false grids or discontinuities.",
+      "repeat_cadence": "The repeat reads as a continuous surface instead of an isolated repeated stamp, unless the intended use calls for modular repetition.",
+      "material_coherence": "Material distribution stays consistent across the tiled field."
+    },
+    "stamp": {
+      "silhouette": "Main contour and negative spaces remain identifiable on both backgrounds.",
+      "anchoring_contact": "The main body convincingly sits at the common baseline; detached flecks do not give false contact.",
+      "background_contrast": "The intended outline and internal detail hold up on both light and dark backgrounds."
+    }
+  },
+  "common_visual_dimensions": {
+    "detail_intricacy": "Supporting pixels enrich the object or texture without becoming indiscriminate noise.",
+    "composition": "Masses, spacing and visual priorities support the asset's intended use.",
+    "aesthetic_coherence": "Forms, highlights and material choices read as one design."
+  },
+  "scale": {
+    "1": "Not usable on this axis",
+    "2": "Poor; substantial revision needed",
+    "3": "Mixed; useful in a limited context",
+    "4": "Strong with minor reservations",
+    "5": "Excellent for this fixture"
+  },
+  "record_scope": "Ratings are independent per asset kind; there is no cross-kind total or production approval. No numeric values are assigned without inspecting evidence.",
+  "scoring_method": "Follow-up direct visual rating by Dot. This numeric pass is unblinded; the earlier blind pair choices are kept separate in legacy shelf labels. Evidence is composited original source PNG with exact native material mask, not a Workbench shader capture or a physics demonstration.",
+  "context": {
+    "brush": "One source dab and three offset neutral-background dabs with nonempty later paint overwriting earlier paint. Pair 1–2 use corrected overlap sheets.",
+    "tile": "Exact 3×3 repetition without separator gaps, judged visually in addition to native edge checks.",
+    "stamp": "One repeated silhouette each on fixed light/dark backgrounds; bottommost occupied row aligned at a shared baseline. No gameplay/contact-physics claim."
+  }
+}

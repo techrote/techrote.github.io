@@ -1,0 +1,1036 @@
+{
+  "schema_version": 1,
+  "rubric": "rubric.json",
+  "base_url": "../",
+  "kind": "stamp",
+  "entries": [
+    {
+      "asset_id": "acac-b6f022fc553d8bc9632c",
+      "run_id": "acac059-astra-stamp-ab",
+      "job_id": "stamp-001",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "stamp",
+      "subject": "folded inspection gantry hinge",
+      "variant": "terse",
+      "width": 48,
+      "height": 48,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 952,
+        "occupied_bounds_xyxy": [
+          4,
+          7,
+          44,
+          41
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-stamp-001-asset.png",
+        "source_sha256": "9ea89a7b75f055dec7ebad35571d114198b925f540b2cd41d59a88b2480cc267"
+      }
+    },
+    {
+      "asset_id": "acac-bf8914a7bd46e39fd2b8",
+      "run_id": "acac059-astra-stamp-ab",
+      "job_id": "stamp-002",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "stamp",
+      "subject": "folded inspection gantry hinge",
+      "variant": "feature",
+      "width": 48,
+      "height": 48,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 861,
+        "occupied_bounds_xyxy": [
+          5,
+          6,
+          44,
+          41
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-stamp-002-asset.png",
+        "source_sha256": "ce9582409296b8d5aae8aa2123c82104dd186ff67195b22f5d56a77216950e79"
+      }
+    },
+    {
+      "asset_id": "acac-b17c48cf83597428e14b",
+      "run_id": "acac059-astra-stamp-ab",
+      "job_id": "stamp-003",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "stamp",
+      "subject": "fractured periscope stalk",
+      "variant": "feature",
+      "width": 64,
+      "height": 64,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 1047,
+        "occupied_bounds_xyxy": [
+          10,
+          6,
+          49,
+          60
+        ]
+      },
+      "rating_status": "rated",
+      "scorer": "Dot, follow-up visual pass",
+      "review_pass": "visual_composite_unblinded",
+      "scores": {
+        "silhouette": 5,
+        "anchoring_contact": 4,
+        "background_contrast": 4,
+        "detail_intricacy": 4,
+        "composition": 4,
+        "aesthetic_coherence": 4
+      },
+      "observation": "The open break reads instantly and the foot is deliberate; light-board contrast is stronger than some of the dark outer edge.",
+      "earlier_blind_label": "composite-pick",
+      "evidence": {
+        "source_png": "previews/acac059-stamp-003-asset.png",
+        "source_sha256": "66a56c8567ae45fd89d0af5476ba6034afd4d654fa9466a5939be97d5a27778b",
+        "preview_id": "ACAC059 pair 05 Right",
+        "in_use_composite": "previews/acac059-pair-05.png",
+        "composite_sha256": "8ae3898a26d3596e29856aa8321a2d6db53613acbdf5746a7bccd3b12030ef36",
+        "context_type": "source PNG with exact native mask, graphics composite"
+      },
+      "reviewer_kind": "dot",
+      "review_state": "dot_rated",
+      "owner_calibration_status": "pending"
+    },
+    {
+      "asset_id": "acac-19bd98856193cc5d91f0",
+      "run_id": "acac059-astra-stamp-ab",
+      "job_id": "stamp-004",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "stamp",
+      "subject": "fractured periscope stalk",
+      "variant": "terse",
+      "width": 64,
+      "height": 64,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 1117,
+        "occupied_bounds_xyxy": [
+          9,
+          5,
+          58,
+          60
+        ]
+      },
+      "rating_status": "rated",
+      "scorer": "Dot, follow-up visual pass",
+      "review_pass": "visual_composite_unblinded",
+      "scores": {
+        "silhouette": 4,
+        "anchoring_contact": 4,
+        "background_contrast": 3,
+        "detail_intricacy": 4,
+        "composition": 3,
+        "aesthetic_coherence": 4
+      },
+      "observation": "The foot sits flush on both boards; pale outline recedes on the light board and the two tubes compete with the fracture.",
+      "earlier_blind_label": "composite-reviewed",
+      "evidence": {
+        "source_png": "previews/acac059-stamp-004-asset.png",
+        "source_sha256": "148856bba3e13342ba13e193f61e5a6be29887978f1be6f6b6752818d7f391ad",
+        "preview_id": "ACAC059 pair 05 Left",
+        "in_use_composite": "previews/acac059-pair-05.png",
+        "composite_sha256": "8ae3898a26d3596e29856aa8321a2d6db53613acbdf5746a7bccd3b12030ef36",
+        "context_type": "source PNG with exact native mask, graphics composite"
+      },
+      "reviewer_kind": "dot",
+      "review_state": "dot_rated",
+      "owner_calibration_status": "pending"
+    },
+    {
+      "asset_id": "acac-379f007885d2c3870b98",
+      "run_id": "acac059-astra-stamp-ab",
+      "job_id": "stamp-005",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "stamp",
+      "subject": "ratcheting cable tension drum",
+      "variant": "terse",
+      "width": 64,
+      "height": 64,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 2493,
+        "occupied_bounds_xyxy": [
+          3,
+          7,
+          61,
+          60
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-stamp-005-asset.png",
+        "source_sha256": "cbe471036f414b3b3714220ff91b5d1f30f88585f82af9f4d6d7420fe04ff69e"
+      }
+    },
+    {
+      "asset_id": "acac-66fcba5fa7152d832282",
+      "run_id": "acac059-astra-stamp-ab",
+      "job_id": "stamp-006",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "stamp",
+      "subject": "ratcheting cable tension drum",
+      "variant": "feature",
+      "width": 64,
+      "height": 64,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 2224,
+        "occupied_bounds_xyxy": [
+          4,
+          4,
+          60,
+          61
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-stamp-006-asset.png",
+        "source_sha256": "43c3da8d7a4031be908a021e0671f834f92c7f22709e61a7c430400979ad3385"
+      }
+    },
+    {
+      "asset_id": "acac-4689aad4905bb9c4b335",
+      "run_id": "acac059-astra-stamp-ab",
+      "job_id": "stamp-007",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "stamp",
+      "subject": "granular filter cartridge",
+      "variant": "feature",
+      "width": 96,
+      "height": 96,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 3802,
+        "occupied_bounds_xyxy": [
+          7,
+          23,
+          89,
+          73
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-stamp-007-asset.png",
+        "source_sha256": "1a42c5f13abc26089f55213731441cfe1b701b9d0942b3e3339b3c84726cd98d"
+      }
+    },
+    {
+      "asset_id": "acac-d3ef2cff3fe76488d3cc",
+      "run_id": "acac059-astra-stamp-ab",
+      "job_id": "stamp-008",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "stamp",
+      "subject": "granular filter cartridge",
+      "variant": "terse",
+      "width": 96,
+      "height": 96,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 4210,
+        "occupied_bounds_xyxy": [
+          20,
+          4,
+          75,
+          91
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-stamp-008-asset.png",
+        "source_sha256": "d3958000ed55db411136ae2986488b85378b717f61bd32eaa2da7be219127042"
+      }
+    },
+    {
+      "asset_id": "acac-6f0e138679090ab860a4",
+      "run_id": "acac059-astra-stamp-ab",
+      "job_id": "stamp-009",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "stamp",
+      "subject": "broken ceramic floodgate cuff",
+      "variant": "terse",
+      "width": 48,
+      "height": 48,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 1087,
+        "occupied_bounds_xyxy": [
+          3,
+          6,
+          45,
+          43
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-stamp-009-asset.png",
+        "source_sha256": "0ba9b9c21aabe8dfecf6612343bf019f306087dd4b6cb03c67ddca672294847b"
+      }
+    },
+    {
+      "asset_id": "acac-568bf91f6f4176f15784",
+      "run_id": "acac059-astra-stamp-ab",
+      "job_id": "stamp-010",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "stamp",
+      "subject": "broken ceramic floodgate cuff",
+      "variant": "feature",
+      "width": 48,
+      "height": 48,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 1191,
+        "occupied_bounds_xyxy": [
+          2,
+          5,
+          44,
+          43
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-stamp-010-asset.png",
+        "source_sha256": "0072088517c631e3c77020c68c9608fd746cb0e5e6535317d41947386cf0779b"
+      }
+    },
+    {
+      "asset_id": "acac-9e535f2847c967239e4e",
+      "run_id": "acac059-astra-stamp-ab",
+      "job_id": "stamp-011",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "stamp",
+      "subject": "small anchor fairlead",
+      "variant": "feature",
+      "width": 64,
+      "height": 64,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 1886,
+        "occupied_bounds_xyxy": [
+          3,
+          10,
+          60,
+          58
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-stamp-011-asset.png",
+        "source_sha256": "84b553ff7615790decb0bf46f1a68f4d0bcb38f15dcb203a545820d24741b454"
+      }
+    },
+    {
+      "asset_id": "acac-6ebff83663f025bd1109",
+      "run_id": "acac059-astra-stamp-ab",
+      "job_id": "stamp-012",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "stamp",
+      "subject": "small anchor fairlead",
+      "variant": "terse",
+      "width": 64,
+      "height": 64,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 1846,
+        "occupied_bounds_xyxy": [
+          4,
+          12,
+          59,
+          54
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-stamp-012-asset.png",
+        "source_sha256": "9b04bac13cdd47075a11b042153c41d23b454f1373c08e1555109124c472d76d"
+      }
+    },
+    {
+      "asset_id": "acac-bc224c468038fefdd423",
+      "run_id": "acac059-astra-stamp-ab",
+      "job_id": "stamp-013",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "stamp",
+      "subject": "V-shaped hoist clevis",
+      "variant": "terse",
+      "width": 64,
+      "height": 64,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 1413,
+        "occupied_bounds_xyxy": [
+          5,
+          7,
+          59,
+          59
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-stamp-013-asset.png",
+        "source_sha256": "9b70508fbb773ed9317090ff1c9ec076935d627d64f8546128164761286828da"
+      }
+    },
+    {
+      "asset_id": "acac-2c77150bbd945b4573db",
+      "run_id": "acac059-astra-stamp-ab",
+      "job_id": "stamp-014",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "stamp",
+      "subject": "V-shaped hoist clevis",
+      "variant": "feature",
+      "width": 64,
+      "height": 64,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 1686,
+        "occupied_bounds_xyxy": [
+          3,
+          6,
+          60,
+          59
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-stamp-014-asset.png",
+        "source_sha256": "27ab00e11e2bb1f77fe9895c66a2d09e0e36f8d7dc88ee7035330de017833173"
+      }
+    },
+    {
+      "asset_id": "acac-80eb1d63e57f2ee169f8",
+      "run_id": "acac059-astra-stamp-ab",
+      "job_id": "stamp-015",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "stamp",
+      "subject": "roofline turbine end cap",
+      "variant": "feature",
+      "width": 96,
+      "height": 96,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 4531,
+        "occupied_bounds_xyxy": [
+          9,
+          5,
+          91,
+          93
+        ]
+      },
+      "rating_status": "rated",
+      "scorer": "Dot, follow-up visual pass",
+      "review_pass": "visual_composite_unblinded",
+      "scores": {
+        "silhouette": 4,
+        "anchoring_contact": 1,
+        "background_contrast": 4,
+        "detail_intricacy": 5,
+        "composition": 4,
+        "aesthetic_coherence": 4
+      },
+      "observation": "Most mechanical detail of the pair; its detached fragment, not the main base, meets the common seating line.",
+      "earlier_blind_label": "composite-reviewed",
+      "evidence": {
+        "source_png": "previews/acac059-stamp-015-asset.png",
+        "source_sha256": "b3f559ca23a038a4a36274bc214312d9ad7c4defeecdf54c6bc582721c182257",
+        "preview_id": "ACAC059 pair 06 Right",
+        "in_use_composite": "previews/acac059-pair-06.png",
+        "composite_sha256": "70710428aa6c76a56e966afa8f523e2cd61ad613150662ca18d09e63438f1c26",
+        "context_type": "source PNG with exact native mask, graphics composite"
+      },
+      "reviewer_kind": "dot",
+      "review_state": "dot_rated",
+      "owner_calibration_status": "pending"
+    },
+    {
+      "asset_id": "acac-c31d49746e816808667e",
+      "run_id": "acac059-astra-stamp-ab",
+      "job_id": "stamp-016",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "stamp",
+      "subject": "roofline turbine end cap",
+      "variant": "terse",
+      "width": 96,
+      "height": 96,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 4857,
+        "occupied_bounds_xyxy": [
+          5,
+          9,
+          90,
+          91
+        ]
+      },
+      "rating_status": "rated",
+      "scorer": "Dot, follow-up visual pass",
+      "review_pass": "visual_composite_unblinded",
+      "scores": {
+        "silhouette": 5,
+        "anchoring_contact": 5,
+        "background_contrast": 4,
+        "detail_intricacy": 4,
+        "composition": 5,
+        "aesthetic_coherence": 5
+      },
+      "observation": "The pedestal grounds the round ribbed silhouette; arcs and small warm accents stay legible against either backing.",
+      "earlier_blind_label": "composite-pick",
+      "evidence": {
+        "source_png": "previews/acac059-stamp-016-asset.png",
+        "source_sha256": "a166be469558b5c315b1e108bf5cc63507e06a1c455ea5b92adfa2fb4744ae8f",
+        "preview_id": "ACAC059 pair 06 Left",
+        "in_use_composite": "previews/acac059-pair-06.png",
+        "composite_sha256": "70710428aa6c76a56e966afa8f523e2cd61ad613150662ca18d09e63438f1c26",
+        "context_type": "source PNG with exact native mask, graphics composite"
+      },
+      "reviewer_kind": "dot",
+      "review_state": "dot_rated",
+      "owner_calibration_status": "pending"
+    },
+    {
+      "asset_id": "acac-41783ddde71457c90d42",
+      "run_id": "acac059-astra-stamp-ab",
+      "job_id": "stamp-017",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "stamp",
+      "subject": "tide-pitted ballast valve",
+      "variant": "terse",
+      "width": 48,
+      "height": 48,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 869,
+        "occupied_bounds_xyxy": [
+          3,
+          2,
+          44,
+          44
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-stamp-017-asset.png",
+        "source_sha256": "1b26598a0f8f407c5bfd1221cd847890100a73747dd6e6a63ac58efa23c49fc0"
+      }
+    },
+    {
+      "asset_id": "acac-22694e853849a0b21a4f",
+      "run_id": "acac059-astra-stamp-ab",
+      "job_id": "stamp-018",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "stamp",
+      "subject": "tide-pitted ballast valve",
+      "variant": "feature",
+      "width": 48,
+      "height": 48,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 1006,
+        "occupied_bounds_xyxy": [
+          2,
+          3,
+          45,
+          41
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-stamp-018-asset.png",
+        "source_sha256": "5007581969d6968091547836f45a7721a1914ddcdbbeadfb06513119ffcc98c2"
+      }
+    },
+    {
+      "asset_id": "acac-cfd728beb5f8c6e69f7e",
+      "run_id": "acac059-astra-stamp-ab",
+      "job_id": "stamp-019",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "stamp",
+      "subject": "arched tram shoe",
+      "variant": "feature",
+      "width": 64,
+      "height": 64,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 1053,
+        "occupied_bounds_xyxy": [
+          3,
+          11,
+          61,
+          51
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-stamp-019-asset.png",
+        "source_sha256": "a7a4b013364a70a0ada2e0a14710f18e6886d1b11bc08ccdc03ee579e88bbfa5"
+      }
+    },
+    {
+      "asset_id": "acac-96d9947eeadb2878ed3d",
+      "run_id": "acac059-astra-stamp-ab",
+      "job_id": "stamp-020",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "stamp",
+      "subject": "arched tram shoe",
+      "variant": "terse",
+      "width": 64,
+      "height": 64,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 1444,
+        "occupied_bounds_xyxy": [
+          3,
+          12,
+          60,
+          54
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-stamp-020-asset.png",
+        "source_sha256": "8af72ada971ae911963a7a39789aa8b8bf1762f30bac777c58a9a77ad7331fcb"
+      }
+    },
+    {
+      "asset_id": "acac-9386241c46fe09f1b55c",
+      "run_id": "acac059-astra-stamp-ab",
+      "job_id": "stamp-021",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "stamp",
+      "subject": "nested pump piston",
+      "variant": "terse",
+      "width": 64,
+      "height": 64,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 1558,
+        "occupied_bounds_xyxy": [
+          4,
+          8,
+          61,
+          54
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-stamp-021-asset.png",
+        "source_sha256": "81a85a165d6801759a5c09bc2c918a5e9bfe35cf04f1a00c26be5b256fc5a5c7"
+      }
+    },
+    {
+      "asset_id": "acac-57e37279e95b648f4fa7",
+      "run_id": "acac059-astra-stamp-ab",
+      "job_id": "stamp-022",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "stamp",
+      "subject": "nested pump piston",
+      "variant": "feature",
+      "width": 64,
+      "height": 64,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 1236,
+        "occupied_bounds_xyxy": [
+          3,
+          19,
+          61,
+          52
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-stamp-022-asset.png",
+        "source_sha256": "7ec5bcc58700756a140cc7b8873c2831ee9cf26612f045a447ac5bc23c944b28"
+      }
+    },
+    {
+      "asset_id": "acac-89aa47ba4fd5a30863f0",
+      "run_id": "acac059-astra-stamp-ab",
+      "job_id": "stamp-023",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "stamp",
+      "subject": "fractured shunt insulator",
+      "variant": "feature",
+      "width": 96,
+      "height": 96,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 3437,
+        "occupied_bounds_xyxy": [
+          5,
+          16,
+          91,
+          82
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-stamp-023-asset.png",
+        "source_sha256": "9c3ba8468f93dfc90d966c48ae296358ee1b0c5c91cbd262ffa3bd4299d41281"
+      }
+    },
+    {
+      "asset_id": "acac-04c427ef5d9c7e9465fe",
+      "run_id": "acac059-astra-stamp-ab",
+      "job_id": "stamp-024",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "stamp",
+      "subject": "fractured shunt insulator",
+      "variant": "terse",
+      "width": 96,
+      "height": 96,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 2798,
+        "occupied_bounds_xyxy": [
+          23,
+          4,
+          78,
+          92
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-stamp-024-asset.png",
+        "source_sha256": "1b6a4924d1be97b40f8e3562a013abc14117faa0f83370ea7be81c1621c5d61d"
+      }
+    },
+    {
+      "asset_id": "acac-c7ed269e7261c4708c7f",
+      "run_id": "acac059-astra-stamp-ab",
+      "job_id": "stamp-025",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "stamp",
+      "subject": "rope splice tool",
+      "variant": "terse",
+      "width": 48,
+      "height": 48,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 356,
+        "occupied_bounds_xyxy": [
+          3,
+          17,
+          45,
+          31
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-stamp-025-asset.png",
+        "source_sha256": "75c2a26a5a97db2339ab69c3be063da2c5b47d4d06ae3fc6922b4e52dedab5f8"
+      }
+    },
+    {
+      "asset_id": "acac-7a39b2a58128aff62f17",
+      "run_id": "acac059-astra-stamp-ab",
+      "job_id": "stamp-026",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "stamp",
+      "subject": "rope splice tool",
+      "variant": "feature",
+      "width": 48,
+      "height": 48,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 518,
+        "occupied_bounds_xyxy": [
+          3,
+          14,
+          44,
+          36
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-stamp-026-asset.png",
+        "source_sha256": "1abb92315f0b1a2f83fd64851456217f8cf0ffcb3cea8f44e6fb93685c5cdd67"
+      }
+    },
+    {
+      "asset_id": "acac-88dec9e6d8c519522444",
+      "run_id": "acac059-astra-stamp-ab",
+      "job_id": "stamp-027",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "stamp",
+      "subject": "open cast-metal hinge key",
+      "variant": "feature",
+      "width": 64,
+      "height": 64,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 1190,
+        "occupied_bounds_xyxy": [
+          2,
+          14,
+          61,
+          51
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-stamp-027-asset.png",
+        "source_sha256": "cd8ffc5fcb14acc35f7d39595ecb6b9b2ea9f87fa8702068b70fe721b5a9e983"
+      }
+    },
+    {
+      "asset_id": "acac-ede4b099b1c27e1d24b4",
+      "run_id": "acac059-astra-stamp-ab",
+      "job_id": "stamp-028",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "stamp",
+      "subject": "open cast-metal hinge key",
+      "variant": "terse",
+      "width": 64,
+      "height": 64,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 882,
+        "occupied_bounds_xyxy": [
+          4,
+          7,
+          60,
+          49
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-stamp-028-asset.png",
+        "source_sha256": "e8572bebc01af916043036a1fe1ca21b985f2278b33bbb6759508149ef7a35d5"
+      }
+    },
+    {
+      "asset_id": "acac-686ab1249ad60128b503",
+      "run_id": "acac059-astra-stamp-ab",
+      "job_id": "stamp-029",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "stamp",
+      "subject": "curled kiln exhaust cowling",
+      "variant": "terse",
+      "width": 64,
+      "height": 64,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 1991,
+        "occupied_bounds_xyxy": [
+          7,
+          3,
+          58,
+          60
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-stamp-029-asset.png",
+        "source_sha256": "88829e69709bada9f079597571c47ca207a4c0f4184bf906bc3e1291e3cf051b"
+      }
+    },
+    {
+      "asset_id": "acac-a8e1ecffbbd1e8d80ee6",
+      "run_id": "acac059-astra-stamp-ab",
+      "job_id": "stamp-030",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "stamp",
+      "subject": "curled kiln exhaust cowling",
+      "variant": "feature",
+      "width": 64,
+      "height": 64,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 1593,
+        "occupied_bounds_xyxy": [
+          9,
+          6,
+          61,
+          60
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-stamp-030-asset.png",
+        "source_sha256": "36a11e662c79428010198195a26547a9afe1334815c60510d91cb8a5cab19964"
+      }
+    },
+    {
+      "asset_id": "acac-40a18f05a34bbafc3904",
+      "run_id": "acac059-astra-stamp-ab",
+      "job_id": "stamp-031",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "stamp",
+      "subject": "worn mechanical sight bracket",
+      "variant": "feature",
+      "width": 96,
+      "height": 96,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 3475,
+        "occupied_bounds_xyxy": [
+          10,
+          9,
+          85,
+          91
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-stamp-031-asset.png",
+        "source_sha256": "83b7306ba3900a61f151505071d80ae0920a50eef2b83f2376d92e6b4d304a6d"
+      }
+    },
+    {
+      "asset_id": "acac-4000196a825461c23167",
+      "run_id": "acac059-astra-stamp-ab",
+      "job_id": "stamp-032",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "stamp",
+      "subject": "worn mechanical sight bracket",
+      "variant": "terse",
+      "width": 96,
+      "height": 96,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 3124,
+        "occupied_bounds_xyxy": [
+          10,
+          9,
+          91,
+          87
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-stamp-032-asset.png",
+        "source_sha256": "37803d56e92b2984a6a96e69139700b4993f0ce101a1a19347b2284a93b7124f"
+      }
+    }
+  ]
+}

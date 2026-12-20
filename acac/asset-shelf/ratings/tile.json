@@ -1,0 +1,1036 @@
+{
+  "schema_version": 1,
+  "rubric": "rubric.json",
+  "base_url": "../",
+  "kind": "tile",
+  "entries": [
+    {
+      "asset_id": "acac-5a3a4f1b3b6fff4d51e3",
+      "run_id": "acac059-astra-tile-ab",
+      "job_id": "tile-001",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "tile",
+      "subject": "twill chain-link deck",
+      "variant": "terse",
+      "width": 32,
+      "height": 32,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": 0,
+        "filled_cells": 1024,
+        "occupied_bounds_xyxy": [
+          0,
+          0,
+          31,
+          31
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-tile-001-asset.png",
+        "source_sha256": "51f8c15f00352aaca9d5964f40a7c2e63870000a87b7fc8e3a7a02855b02f290"
+      }
+    },
+    {
+      "asset_id": "acac-91feca806b5a3a50b3dd",
+      "run_id": "acac059-astra-tile-ab",
+      "job_id": "tile-002",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "tile",
+      "subject": "twill chain-link deck",
+      "variant": "feature",
+      "width": 32,
+      "height": 32,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": 0,
+        "filled_cells": 1024,
+        "occupied_bounds_xyxy": [
+          0,
+          0,
+          31,
+          31
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-tile-002-asset.png",
+        "source_sha256": "f212bf2b5c3d337bb51df04a5752aaa887765fdf5add694f4a2b1bb25aaaf750"
+      }
+    },
+    {
+      "asset_id": "acac-137bf4c2abf13ff75e9e",
+      "run_id": "acac059-astra-tile-ab",
+      "job_id": "tile-003",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "tile",
+      "subject": "hexagonal boiler brick",
+      "variant": "feature",
+      "width": 48,
+      "height": 48,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": 0,
+        "filled_cells": 2304,
+        "occupied_bounds_xyxy": [
+          0,
+          0,
+          47,
+          47
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-tile-003-asset.png",
+        "source_sha256": "6e237bcf54f41c8c3262cd545928f41303fb8725a79eff5700d3fa4b09c04997"
+      }
+    },
+    {
+      "asset_id": "acac-07ed59b5b6f1f71a4a8d",
+      "run_id": "acac059-astra-tile-ab",
+      "job_id": "tile-004",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "tile",
+      "subject": "hexagonal boiler brick",
+      "variant": "terse",
+      "width": 48,
+      "height": 48,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": 0,
+        "filled_cells": 2304,
+        "occupied_bounds_xyxy": [
+          0,
+          0,
+          47,
+          47
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-tile-004-asset.png",
+        "source_sha256": "9c7e9925359864417b1927014f82ef3944cf4a908a73a0398f3bc90879540793"
+      }
+    },
+    {
+      "asset_id": "acac-086a67bc0610e5606b8c",
+      "run_id": "acac059-astra-tile-ab",
+      "job_id": "tile-005",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "tile",
+      "subject": "gothic vent tracery",
+      "variant": "terse",
+      "width": 48,
+      "height": 48,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": 0,
+        "filled_cells": 2304,
+        "occupied_bounds_xyxy": [
+          0,
+          0,
+          47,
+          47
+        ]
+      },
+      "rating_status": "rated",
+      "scorer": "Dot, follow-up visual pass",
+      "review_pass": "visual_composite_unblinded",
+      "scores": {
+        "visual_seam": 2,
+        "repeat_cadence": 2,
+        "material_coherence": 4,
+        "detail_intricacy": 4,
+        "composition": 3,
+        "aesthetic_coherence": 4
+      },
+      "observation": "Each delicate pair of windows is boxed; repeated outer frames and gaps break continuity in both directions.",
+      "earlier_blind_label": "composite-reviewed",
+      "evidence": {
+        "source_png": "previews/acac059-tile-005-asset.png",
+        "source_sha256": "ffebdde6517c7cdd84a15cbedf1f295250f4c83275168f5f1f9f2903af0b5e17",
+        "preview_id": "ACAC059 pair 03 Right",
+        "in_use_composite": "previews/acac059-pair-03.png",
+        "composite_sha256": "fe64240c60729ef30f75b7add9f7f072851e6fac3844792a2873aa97e394c37a",
+        "context_type": "source PNG with exact native mask, graphics composite"
+      },
+      "reviewer_kind": "dot",
+      "review_state": "dot_rated",
+      "owner_calibration_status": "pending"
+    },
+    {
+      "asset_id": "acac-7abe1727acbcf8447eb2",
+      "run_id": "acac059-astra-tile-ab",
+      "job_id": "tile-006",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "tile",
+      "subject": "gothic vent tracery",
+      "variant": "feature",
+      "width": 48,
+      "height": 48,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": 0,
+        "filled_cells": 2304,
+        "occupied_bounds_xyxy": [
+          0,
+          0,
+          47,
+          47
+        ]
+      },
+      "rating_status": "rated",
+      "scorer": "Dot, follow-up visual pass",
+      "review_pass": "visual_composite_unblinded",
+      "scores": {
+        "visual_seam": 2,
+        "repeat_cadence": 3,
+        "material_coherence": 4,
+        "detail_intricacy": 4,
+        "composition": 4,
+        "aesthetic_coherence": 4
+      },
+      "observation": "Tall slots align into a steady frieze; broad horizontal rails and the thin vertical seam still reveal the rectangular tile.",
+      "earlier_blind_label": "composite-pick",
+      "evidence": {
+        "source_png": "previews/acac059-tile-006-asset.png",
+        "source_sha256": "219a6480f2f2f4206495c9f810bcb90868c1185d2c5be1a5c75bd9ef719a7931",
+        "preview_id": "ACAC059 pair 03 Left",
+        "in_use_composite": "previews/acac059-pair-03.png",
+        "composite_sha256": "fe64240c60729ef30f75b7add9f7f072851e6fac3844792a2873aa97e394c37a",
+        "context_type": "source PNG with exact native mask, graphics composite"
+      },
+      "reviewer_kind": "dot",
+      "review_state": "dot_rated",
+      "owner_calibration_status": "pending"
+    },
+    {
+      "asset_id": "acac-0b9b2c53b553d8a7cae0",
+      "run_id": "acac059-astra-tile-ab",
+      "job_id": "tile-007",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "tile",
+      "subject": "fish-scale blasting shield",
+      "variant": "feature",
+      "width": 64,
+      "height": 64,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": 0,
+        "filled_cells": 4096,
+        "occupied_bounds_xyxy": [
+          0,
+          0,
+          63,
+          63
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-tile-007-asset.png",
+        "source_sha256": "d734ed5c683ceb6e8f88d8c9207be40b6633fb59af69a6763ea1aa18f694af1b"
+      }
+    },
+    {
+      "asset_id": "acac-6951ebae6f0c41e635ba",
+      "run_id": "acac059-astra-tile-ab",
+      "job_id": "tile-008",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "tile",
+      "subject": "fish-scale blasting shield",
+      "variant": "terse",
+      "width": 64,
+      "height": 64,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": 0,
+        "filled_cells": 4096,
+        "occupied_bounds_xyxy": [
+          0,
+          0,
+          63,
+          63
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-tile-008-asset.png",
+        "source_sha256": "6c26469a490f92ff7aeb35e3792afc324e0511ad7431bf9bfb75c2308060ceba"
+      }
+    },
+    {
+      "asset_id": "acac-2481f37b0200031864dc",
+      "run_id": "acac059-astra-tile-ab",
+      "job_id": "tile-009",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "tile",
+      "subject": "rilled sandstone plates",
+      "variant": "terse",
+      "width": 32,
+      "height": 32,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": 0,
+        "filled_cells": 1024,
+        "occupied_bounds_xyxy": [
+          0,
+          0,
+          31,
+          31
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-tile-009-asset.png",
+        "source_sha256": "2d37ed56d444c7735bff1e884a0c0ba3b6862dc7bb92c36a36e327f11c80a02e"
+      }
+    },
+    {
+      "asset_id": "acac-23c0f9f916d5d16f69ff",
+      "run_id": "acac059-astra-tile-ab",
+      "job_id": "tile-010",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "tile",
+      "subject": "rilled sandstone plates",
+      "variant": "feature",
+      "width": 32,
+      "height": 32,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": 0,
+        "filled_cells": 1024,
+        "occupied_bounds_xyxy": [
+          0,
+          0,
+          31,
+          31
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-tile-010-asset.png",
+        "source_sha256": "10ba6932c886ad2a2f06f3b32830ed7fda0733ae77548fef212323a5c3891036"
+      }
+    },
+    {
+      "asset_id": "acac-1ca37c6d8264fce1cf68",
+      "run_id": "acac059-astra-tile-ab",
+      "job_id": "tile-011",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "tile",
+      "subject": "sash-counterweight guides",
+      "variant": "feature",
+      "width": 48,
+      "height": 48,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": 0,
+        "filled_cells": 2304,
+        "occupied_bounds_xyxy": [
+          0,
+          0,
+          47,
+          47
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-tile-011-asset.png",
+        "source_sha256": "9056ad1a964253c539a9af2c024c0a2036d257f2f78be684ea57953a58c5377a"
+      }
+    },
+    {
+      "asset_id": "acac-2788ef4b7c23fa975b63",
+      "run_id": "acac059-astra-tile-ab",
+      "job_id": "tile-012",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "tile",
+      "subject": "sash-counterweight guides",
+      "variant": "terse",
+      "width": 48,
+      "height": 48,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": 0,
+        "filled_cells": 2304,
+        "occupied_bounds_xyxy": [
+          0,
+          0,
+          47,
+          47
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-tile-012-asset.png",
+        "source_sha256": "e881fc5ad175caca5aa05c81914fb88acf7ca267766c71ddb718f268037be2e6"
+      }
+    },
+    {
+      "asset_id": "acac-354edd17af31a821fb1b",
+      "run_id": "acac059-astra-tile-ab",
+      "job_id": "tile-013",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "tile",
+      "subject": "frost-heaved pavers",
+      "variant": "terse",
+      "width": 48,
+      "height": 48,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": 0,
+        "filled_cells": 2304,
+        "occupied_bounds_xyxy": [
+          0,
+          0,
+          47,
+          47
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-tile-013-asset.png",
+        "source_sha256": "96149171ff006316136681351c62f0fc7035ab772db1f2107380781f63cadcfc"
+      }
+    },
+    {
+      "asset_id": "acac-a7d7fe2d539cfc4c4d32",
+      "run_id": "acac059-astra-tile-ab",
+      "job_id": "tile-014",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "tile",
+      "subject": "frost-heaved pavers",
+      "variant": "feature",
+      "width": 48,
+      "height": 48,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": 0,
+        "filled_cells": 2304,
+        "occupied_bounds_xyxy": [
+          0,
+          0,
+          47,
+          47
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-tile-014-asset.png",
+        "source_sha256": "8f90e6f5dd627259a50f734fc7d8138bfe9d808cc709b5d70dce87867195b7e3"
+      }
+    },
+    {
+      "asset_id": "acac-d8e7a173d2f08a118fe6",
+      "run_id": "acac059-astra-tile-ab",
+      "job_id": "tile-015",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "tile",
+      "subject": "staggered porcelain fuse rails",
+      "variant": "feature",
+      "width": 64,
+      "height": 64,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": 0,
+        "filled_cells": 4096,
+        "occupied_bounds_xyxy": [
+          0,
+          0,
+          63,
+          63
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-tile-015-asset.png",
+        "source_sha256": "7d25c12e0dc0eb503a7d67a2908f9644070f14c392fa3d0fe6da741fa5340c52"
+      }
+    },
+    {
+      "asset_id": "acac-9876cf5564239f24b326",
+      "run_id": "acac059-astra-tile-ab",
+      "job_id": "tile-016",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "tile",
+      "subject": "staggered porcelain fuse rails",
+      "variant": "terse",
+      "width": 64,
+      "height": 64,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": 0,
+        "filled_cells": 4096,
+        "occupied_bounds_xyxy": [
+          0,
+          0,
+          63,
+          63
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-tile-016-asset.png",
+        "source_sha256": "93da511b71da5f7d0d270c88b5b863877bd0676de3f10963718e6bf480b33866"
+      }
+    },
+    {
+      "asset_id": "acac-1ddfc5038bd78532ed93",
+      "run_id": "acac059-astra-tile-ab",
+      "job_id": "tile-017",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "tile",
+      "subject": "interleaved leaf-spring flooring",
+      "variant": "terse",
+      "width": 32,
+      "height": 32,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": 0,
+        "filled_cells": 1024,
+        "occupied_bounds_xyxy": [
+          0,
+          0,
+          31,
+          31
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-tile-017-asset.png",
+        "source_sha256": "8c45bf139dead33b88bc65f0ce25bdb63a7e6b01ad3330a02c1214dcfb1d04c4"
+      }
+    },
+    {
+      "asset_id": "acac-1bfb87e26289dccc65bb",
+      "run_id": "acac059-astra-tile-ab",
+      "job_id": "tile-018",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "tile",
+      "subject": "interleaved leaf-spring flooring",
+      "variant": "feature",
+      "width": 32,
+      "height": 32,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": 0,
+        "filled_cells": 1024,
+        "occupied_bounds_xyxy": [
+          0,
+          0,
+          31,
+          31
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-tile-018-asset.png",
+        "source_sha256": "e46da0abd3f6442ffd97aab655aa344e39c3cf9df807e0bc9e48306262797518"
+      }
+    },
+    {
+      "asset_id": "acac-8ba42ef66bfac886c0d0",
+      "run_id": "acac059-astra-tile-ab",
+      "job_id": "tile-019",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "tile",
+      "subject": "patched marching treads",
+      "variant": "feature",
+      "width": 48,
+      "height": 48,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": 0,
+        "filled_cells": 2304,
+        "occupied_bounds_xyxy": [
+          0,
+          0,
+          47,
+          47
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-tile-019-asset.png",
+        "source_sha256": "67d6a82892abbded65cd8ca628e3bacbb42e9ef9299b108a232bb165e5309477"
+      }
+    },
+    {
+      "asset_id": "acac-97268935a7ce5b3cc7a1",
+      "run_id": "acac059-astra-tile-ab",
+      "job_id": "tile-020",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "tile",
+      "subject": "patched marching treads",
+      "variant": "terse",
+      "width": 48,
+      "height": 48,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": 0,
+        "filled_cells": 2304,
+        "occupied_bounds_xyxy": [
+          0,
+          0,
+          47,
+          47
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-tile-020-asset.png",
+        "source_sha256": "bf51d72c857596c9836c4214be10fee2b8727a0c656ea9a4e51a409e94b3f6b4"
+      }
+    },
+    {
+      "asset_id": "acac-0eda4d529806a5786d39",
+      "run_id": "acac059-astra-tile-ab",
+      "job_id": "tile-021",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "tile",
+      "subject": "serpentine jacket pipes",
+      "variant": "terse",
+      "width": 48,
+      "height": 48,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": 0,
+        "filled_cells": 2304,
+        "occupied_bounds_xyxy": [
+          0,
+          0,
+          47,
+          47
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-tile-021-asset.png",
+        "source_sha256": "52cc25aa8de2e566512bd3463529939b7ccabc7b79e5d1ddff14b43f150e7b40"
+      }
+    },
+    {
+      "asset_id": "acac-ef89ce31c2a5524d3b3e",
+      "run_id": "acac059-astra-tile-ab",
+      "job_id": "tile-022",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "tile",
+      "subject": "serpentine jacket pipes",
+      "variant": "feature",
+      "width": 48,
+      "height": 48,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": 0,
+        "filled_cells": 2304,
+        "occupied_bounds_xyxy": [
+          0,
+          0,
+          47,
+          47
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-tile-022-asset.png",
+        "source_sha256": "596baf0a30a783f267c517e0a3b0f893ce127ca1d1d07ba69e038f8dcecbe8c3"
+      }
+    },
+    {
+      "asset_id": "acac-a3391dd4b809986846d5",
+      "run_id": "acac059-astra-tile-ab",
+      "job_id": "tile-023",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "tile",
+      "subject": "rippled foundry glass",
+      "variant": "feature",
+      "width": 64,
+      "height": 64,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": 0,
+        "filled_cells": 4096,
+        "occupied_bounds_xyxy": [
+          0,
+          0,
+          63,
+          63
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-tile-023-asset.png",
+        "source_sha256": "3e35299c7786fdcf58445c51b879060188ea49ac307a49ec40ae1956d1800284"
+      }
+    },
+    {
+      "asset_id": "acac-8e33dc6c8cfb54d7a248",
+      "run_id": "acac059-astra-tile-ab",
+      "job_id": "tile-024",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "tile",
+      "subject": "rippled foundry glass",
+      "variant": "terse",
+      "width": 64,
+      "height": 64,
+      "mechanical": {
+        "result": "review_tile_edges_or_holes",
+        "edge_mismatches": 1,
+        "filled_cells": 4096,
+        "occupied_bounds_xyxy": [
+          0,
+          0,
+          63,
+          63
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-tile-024-asset.png",
+        "source_sha256": "d68a47e89cb82af0648c70c9e16e1a81f3d5fc27ca3f77502578544b0d9d4b32"
+      }
+    },
+    {
+      "asset_id": "acac-76bc6f342f7f15d90b48",
+      "run_id": "acac059-astra-tile-ab",
+      "job_id": "tile-025",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "tile",
+      "subject": "low-relief ammonite bricks",
+      "variant": "terse",
+      "width": 32,
+      "height": 32,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": 0,
+        "filled_cells": 1024,
+        "occupied_bounds_xyxy": [
+          0,
+          0,
+          31,
+          31
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-tile-025-asset.png",
+        "source_sha256": "ddb17ff2cad2d70a9d2b5469207562e7058b69f7eaddff0d34424c030df46290"
+      }
+    },
+    {
+      "asset_id": "acac-730496b4c7871591dbab",
+      "run_id": "acac059-astra-tile-ab",
+      "job_id": "tile-026",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "tile",
+      "subject": "low-relief ammonite bricks",
+      "variant": "feature",
+      "width": 32,
+      "height": 32,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": 0,
+        "filled_cells": 1024,
+        "occupied_bounds_xyxy": [
+          0,
+          0,
+          31,
+          31
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-tile-026-asset.png",
+        "source_sha256": "42cdce9c1af8c483ded986791e2729031d745f9415d5e6902b3ed6d9408a4965"
+      }
+    },
+    {
+      "asset_id": "acac-8149a1f7f86516bb54d4",
+      "run_id": "acac059-astra-tile-ab",
+      "job_id": "tile-027",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "tile",
+      "subject": "flint nodule herringbone",
+      "variant": "feature",
+      "width": 48,
+      "height": 48,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": 0,
+        "filled_cells": 2304,
+        "occupied_bounds_xyxy": [
+          0,
+          0,
+          47,
+          47
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-tile-027-asset.png",
+        "source_sha256": "f2461fad9307303afd63db985ea54dae8a59e06b3c385b13d20cf79aba8f372f"
+      }
+    },
+    {
+      "asset_id": "acac-bee0490a0765119e1221",
+      "run_id": "acac059-astra-tile-ab",
+      "job_id": "tile-028",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "tile",
+      "subject": "flint nodule herringbone",
+      "variant": "terse",
+      "width": 48,
+      "height": 48,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": 0,
+        "filled_cells": 2304,
+        "occupied_bounds_xyxy": [
+          0,
+          0,
+          47,
+          47
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-tile-028-asset.png",
+        "source_sha256": "2544233867e50ad14af4722bb6f52d81e6a2c589f8acaa1f6186c890220a3991"
+      }
+    },
+    {
+      "asset_id": "acac-36d05d973557c2333f70",
+      "run_id": "acac059-astra-tile-ab",
+      "job_id": "tile-029",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "tile",
+      "subject": "ribbed oil-sump plates",
+      "variant": "terse",
+      "width": 48,
+      "height": 48,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": 0,
+        "filled_cells": 2304,
+        "occupied_bounds_xyxy": [
+          0,
+          0,
+          47,
+          47
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-tile-029-asset.png",
+        "source_sha256": "dd705eb2d721ff502019ad7b5a9245c55b5659bd37c40d5d720840d52fe53b1a"
+      }
+    },
+    {
+      "asset_id": "acac-2296a79659777241782b",
+      "run_id": "acac059-astra-tile-ab",
+      "job_id": "tile-030",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "tile",
+      "subject": "ribbed oil-sump plates",
+      "variant": "feature",
+      "width": 48,
+      "height": 48,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": 0,
+        "filled_cells": 2304,
+        "occupied_bounds_xyxy": [
+          0,
+          0,
+          47,
+          47
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/acac059-tile-030-asset.png",
+        "source_sha256": "208400c15ad9597ea2471c211883c5dde4f03f8cdb363225305536131f06c509"
+      }
+    },
+    {
+      "asset_id": "acac-f1106f5a06f8a2fbadef",
+      "run_id": "acac059-astra-tile-ab",
+      "job_id": "tile-031",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "tile",
+      "subject": "iron weave cradle",
+      "variant": "feature",
+      "width": 64,
+      "height": 64,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": 0,
+        "filled_cells": 4096,
+        "occupied_bounds_xyxy": [
+          0,
+          0,
+          63,
+          63
+        ]
+      },
+      "rating_status": "rated",
+      "scorer": "Dot, follow-up visual pass",
+      "review_pass": "visual_composite_unblinded",
+      "scores": {
+        "visual_seam": 2,
+        "repeat_cadence": 1,
+        "material_coherence": 3,
+        "detail_intricacy": 4,
+        "composition": 3,
+        "aesthetic_coherence": 3
+      },
+      "observation": "Repeated dark gutters isolate each basket; varied rust and braces add object detail but do not make a continuous tile.",
+      "earlier_blind_label": "composite-reviewed",
+      "evidence": {
+        "source_png": "previews/acac059-tile-031-asset.png",
+        "source_sha256": "7f8146ed884eaa7552bf1fcad56bc946702768a9db86db78a5e1c60c4f40f5ee",
+        "preview_id": "ACAC059 pair 04 Left",
+        "in_use_composite": "previews/acac059-pair-04.png",
+        "composite_sha256": "4f0b191115582bc408034f15370522222017d4254eda390c91e39a09aa918465",
+        "context_type": "source PNG with exact native mask, graphics composite"
+      },
+      "reviewer_kind": "dot",
+      "review_state": "dot_rated",
+      "owner_calibration_status": "pending"
+    },
+    {
+      "asset_id": "acac-d5e85c0b03d3aee091e3",
+      "run_id": "acac059-astra-tile-ab",
+      "job_id": "tile-032",
+      "cohort": "ACAC059",
+      "model": "gpt-6-astra",
+      "kind": "tile",
+      "subject": "iron weave cradle",
+      "variant": "terse",
+      "width": 64,
+      "height": 64,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": 0,
+        "filled_cells": 4096,
+        "occupied_bounds_xyxy": [
+          0,
+          0,
+          63,
+          63
+        ]
+      },
+      "rating_status": "rated",
+      "scorer": "Dot, follow-up visual pass",
+      "review_pass": "visual_composite_unblinded",
+      "scores": {
+        "visual_seam": 2,
+        "repeat_cadence": 1,
+        "material_coherence": 4,
+        "detail_intricacy": 4,
+        "composition": 4,
+        "aesthetic_coherence": 4
+      },
+      "observation": "Clean diagonal weave and sturdy footing make a strong standalone motif, but the repeated silhouette remains isolated.",
+      "earlier_blind_label": "composite-reviewed",
+      "evidence": {
+        "source_png": "previews/acac059-tile-032-asset.png",
+        "source_sha256": "9bc1b65c3473c038361325108ede4c43166b31358d15e3d80d8ffa6b6ff583e0",
+        "preview_id": "ACAC059 pair 04 Right",
+        "in_use_composite": "previews/acac059-pair-04.png",
+        "composite_sha256": "4f0b191115582bc408034f15370522222017d4254eda390c91e39a09aa918465",
+        "context_type": "source PNG with exact native mask, graphics composite"
+      },
+      "reviewer_kind": "dot",
+      "review_state": "dot_rated",
+      "owner_calibration_status": "pending"
+    }
+  ]
+}

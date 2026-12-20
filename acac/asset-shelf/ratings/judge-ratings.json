@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "scope": "Only reproducible generation-loop judge receipts. No inferred or fabricated scores. Optional sort is off by default and compares only matching asset kind, judge model, rubric, protocol, and score scale.",
+  "required_fields": [
+    "asset_id",
+    "kind",
+    "rubric_id",
+    "judge_model",
+    "subject_protocol",
+    "score",
+    "max_score",
+    "receipt_ref"
+  ],
+  "entries": []
+}
