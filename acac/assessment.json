@@ -11369,6 +11369,758 @@
       "mean": 4.5,
       "note": "2 independent blind visual ratings.",
       "unscored_axes": []
+    },
+    "art-acac-037-ba00bdd912d9d2056b99f4": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "OpenCode creature grid",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 3.5,
+        "composition": 4.0,
+        "detail": 2.5,
+        "coherence": 3.5,
+        "originality": 3.0
+      },
+      "mean": 3.42,
+      "note": "2 independent visual ratings on the ordered-paint preview.",
+      "unscored_axes": []
+    },
+    "art-acac-037-0dd92f7987a0f3aa25816a": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "OpenCode creature grid",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 3.0,
+        "composition": 3.5,
+        "detail": 3.0,
+        "coherence": 3.5,
+        "originality": 3.5
+      },
+      "mean": 3.42,
+      "note": "2 independent visual ratings on the ordered-paint preview.",
+      "unscored_axes": []
+    },
+    "art-acac-037-8b73b251e5d2558cb2174f": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "OpenCode creature grid",
+      "scores": {
+        "prompt_fit": 3.0,
+        "silhouette": 2.0,
+        "composition": 3.0,
+        "detail": 2.0,
+        "coherence": 3.0,
+        "originality": 2.0
+      },
+      "mean": 2.5,
+      "note": "2 independent visual ratings on the ordered-paint preview.",
+      "unscored_axes": []
+    },
+    "art-acac-037-8ab4140bf3db5bbfb0ca73": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "OpenCode creature grid",
+      "scores": {
+        "prompt_fit": 5.0,
+        "silhouette": 5.0,
+        "composition": 5.0,
+        "detail": 5.0,
+        "coherence": 5.0,
+        "originality": 4.5
+      },
+      "mean": 4.92,
+      "note": "2 independent visual ratings on the ordered-paint preview. Layered wings shelter the figures. Stepped masonry and lantern highlights keep the dense silhouette clear.",
+      "unscored_axes": []
+    },
+    "art-acac-037-de38ee3c3656acc3282d2c": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "OpenCode creature grid",
+      "scores": {
+        "prompt_fit": 1.5,
+        "silhouette": 1.5,
+        "composition": 1.5,
+        "detail": 1.5,
+        "coherence": 1.5,
+        "originality": 1.5
+      },
+      "mean": 1.5,
+      "note": "2 independent visual ratings on the ordered-paint preview.",
+      "unscored_axes": []
+    },
+    "art-acac-037-5ed2d7858256774aa066e2": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "OpenCode creature grid",
+      "scores": {
+        "prompt_fit": 4.5,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.5
+      },
+      "mean": 3.92,
+      "note": "2 independent visual ratings on the ordered-paint preview.",
+      "unscored_axes": []
+    },
+    "art-acac-037-f1c0c31c848818a29ec2aa": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "OpenCode creature grid",
+      "scores": {
+        "prompt_fit": 5.0,
+        "silhouette": 4.5,
+        "composition": 4.5,
+        "detail": 4.0,
+        "coherence": 5.0,
+        "originality": 5.0
+      },
+      "mean": 4.67,
+      "note": "2 independent visual ratings on the ordered-paint preview.",
+      "unscored_axes": []
+    },
+    "art-acac-037-a3532afe9edbe2f5780092": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "OpenCode creature grid",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.5,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 4.5,
+        "originality": 3.5
+      },
+      "mean": 4.0,
+      "note": "2 independent visual ratings on the ordered-paint preview.",
+      "unscored_axes": []
+    },
+    "art-acac-037-a95c690f887d340bba6a08": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "OpenCode creature grid",
+      "scores": {
+        "prompt_fit": 4,
+        "silhouette": 4,
+        "composition": 4,
+        "detail": 3,
+        "coherence": 4,
+        "originality": 4
+      },
+      "mean": 3.83,
+      "note": "3 independent visual ratings on the ordered-paint preview. The lantern draws the mechanic and creature together. The waiting raptor reads more like an upright bird.",
+      "unscored_axes": []
+    },
+    "art-acac-037-dbfa727df1872779ef6e55": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "OpenCode creature grid",
+      "scores": {
+        "prompt_fit": 3.0,
+        "silhouette": 3.5,
+        "composition": 2.5,
+        "detail": 2.5,
+        "coherence": 3.5,
+        "originality": 3.0
+      },
+      "mean": 3.0,
+      "note": "2 independent visual ratings on the ordered-paint preview.",
+      "unscored_axes": []
+    },
+    "art-acac-037-6bd93fb2b9f8162ebe28fc": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "OpenCode creature grid",
+      "scores": {
+        "prompt_fit": 5.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 4.0
+      },
+      "mean": 4.08,
+      "note": "2 independent visual ratings on the ordered-paint preview.",
+      "unscored_axes": []
+    },
+    "art-acac-037-0cffcbebd07ab1955ff51d": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "OpenCode creature grid",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 3.0,
+        "composition": 3.5,
+        "detail": 3.0,
+        "coherence": 4.0,
+        "originality": 3.5
+      },
+      "mean": 3.5,
+      "note": "2 independent visual ratings on the ordered-paint preview.",
+      "unscored_axes": []
+    },
+    "art-acac-037-21879e7cc9f938de6dbea9": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "OpenCode creature grid",
+      "scores": {
+        "prompt_fit": 5.0,
+        "silhouette": 5.0,
+        "composition": 5.0,
+        "detail": 4.0,
+        "coherence": 5.0,
+        "originality": 4.5
+      },
+      "mean": 4.75,
+      "note": "2 independent visual ratings on the ordered-paint preview. Strong hierarchy from the folded wing to the smaller figures; the lit stone remains readable.",
+      "unscored_axes": []
+    },
+    "art-acac-037-65c2fc9c84c64d1f703ad0": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "OpenCode creature grid",
+      "scores": {
+        "prompt_fit": 1.0,
+        "silhouette": 1.5,
+        "composition": 1.5,
+        "detail": 0.5,
+        "coherence": 1.5,
+        "originality": 1.0
+      },
+      "mean": 1.17,
+      "note": "2 independent visual ratings on the ordered-paint preview.",
+      "unscored_axes": []
+    },
+    "art-acac-037-6eaff7388589114b3e9802": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "OpenCode creature grid",
+      "scores": {
+        "prompt_fit": 3,
+        "silhouette": 3,
+        "composition": 2,
+        "detail": 2,
+        "coherence": 3,
+        "originality": 3
+      },
+      "mean": 2.67,
+      "note": "3 independent visual ratings on the ordered-paint preview. The lantern and stairs anchor the scene, but the tiny figures are lost against the oversized sky.",
+      "unscored_axes": []
+    },
+    "art-acac-037-5921822c5f29d4c69fb6d1": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "OpenCode creature grid",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 4.5,
+        "coherence": 4.0,
+        "originality": 5.0
+      },
+      "mean": 4.25,
+      "note": "2 independent visual ratings on the ordered-paint preview.",
+      "unscored_axes": []
+    },
+    "art-acac-037-477ca764964ffac0c3ff02": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "OpenCode creature grid",
+      "scores": {
+        "prompt_fit": 5.0,
+        "silhouette": 5.0,
+        "composition": 4.5,
+        "detail": 4.5,
+        "coherence": 5.0,
+        "originality": 5.0
+      },
+      "mean": 4.83,
+      "note": "2 independent visual ratings on the ordered-paint preview. The bowed Gothic wing gives this composition a strong roof and foreground, without obscuring the cast.",
+      "unscored_axes": []
+    },
+    "art-acac-037-7acf06c3d93dd96077a032": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "OpenCode creature grid",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 4.0,
+        "composition": 4.0,
+        "detail": 3.0,
+        "coherence": 4.0,
+        "originality": 4.0
+      },
+      "mean": 3.83,
+      "note": "2 independent visual ratings on the ordered-paint preview.",
+      "unscored_axes": []
+    },
+    "art-acac-037-b1ea4a1fd4145205736339": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "OpenCode creature grid",
+      "scores": {
+        "prompt_fit": 5.0,
+        "silhouette": 5.0,
+        "composition": 4.5,
+        "detail": 4.0,
+        "coherence": 5.0,
+        "originality": 5.0
+      },
+      "mean": 4.75,
+      "note": "2 independent visual ratings on the ordered-paint preview.",
+      "unscored_axes": []
+    },
+    "art-acac-038-2c7cef4951f0ae28aeda6f": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "OpenCode creature packs",
+      "scores": {
+        "prompt_fit": 3.0,
+        "silhouette": 3.0,
+        "composition": 2.5,
+        "detail": 2.0,
+        "coherence": 3.0,
+        "originality": 2.5
+      },
+      "mean": 2.67,
+      "note": "2 independent visual ratings on the ordered-paint preview.",
+      "unscored_axes": []
+    },
+    "art-acac-038-66972e89861f312cbb5b60": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "OpenCode creature packs",
+      "scores": {
+        "prompt_fit": 5.0,
+        "silhouette": 3.5,
+        "composition": 4.5,
+        "detail": 4.0,
+        "coherence": 4.5,
+        "originality": 4.0
+      },
+      "mean": 4.25,
+      "note": "2 independent visual ratings on the ordered-paint preview.",
+      "unscored_axes": []
+    },
+    "art-acac-038-ecfc788c43bdd168d70de0": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "OpenCode creature packs",
+      "scores": {
+        "prompt_fit": 2.5,
+        "silhouette": 2.5,
+        "composition": 4.0,
+        "detail": 3.5,
+        "coherence": 4.0,
+        "originality": 3.5
+      },
+      "mean": 3.33,
+      "note": "2 independent visual ratings on the ordered-paint preview.",
+      "unscored_axes": []
+    },
+    "art-acac-038-5e53ca3a3cd8dc94abf918": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "OpenCode creature packs",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 3.0,
+        "coherence": 4.0,
+        "originality": 3.0
+      },
+      "mean": 3.5,
+      "note": "2 independent visual ratings on the ordered-paint preview.",
+      "unscored_axes": []
+    },
+    "art-acac-038-99157f0ee6ab41e115b55c": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "OpenCode creature packs",
+      "scores": {
+        "prompt_fit": 4.5,
+        "silhouette": 3.5,
+        "composition": 4.0,
+        "detail": 4.0,
+        "coherence": 4.5,
+        "originality": 4.0
+      },
+      "mean": 4.08,
+      "note": "2 independent visual ratings on the ordered-paint preview.",
+      "unscored_axes": []
+    },
+    "art-acac-038-60d264fffb91ed21479096": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "OpenCode creature packs",
+      "scores": {
+        "prompt_fit": 2.5,
+        "silhouette": 2.0,
+        "composition": 3.0,
+        "detail": 2.0,
+        "coherence": 3.0,
+        "originality": 3.0
+      },
+      "mean": 2.58,
+      "note": "2 independent visual ratings on the ordered-paint preview.",
+      "unscored_axes": []
+    },
+    "art-acac-038-7d12fc9d11126a63cddfeb": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "OpenCode creature packs",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 3.5,
+        "composition": 3.5,
+        "detail": 3.0,
+        "coherence": 3.5,
+        "originality": 3.0
+      },
+      "mean": 3.42,
+      "note": "2 independent visual ratings on the ordered-paint preview.",
+      "unscored_axes": []
+    },
+    "art-acac-038-e42a7d16e73a3b591f4027": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "OpenCode creature packs",
+      "scores": {
+        "prompt_fit": 4,
+        "silhouette": 4,
+        "composition": 3,
+        "detail": 2,
+        "coherence": 3,
+        "originality": 3
+      },
+      "mean": 3.17,
+      "note": "3 independent visual ratings on the ordered-paint preview. Three dark silhouettes separate under the lamp. The crank and boom imply action, but the torsos remain blocky.",
+      "unscored_axes": []
+    },
+    "art-acac-038-e2ad83ed79614d3ee61c89": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "OpenCode creature packs",
+      "scores": {
+        "prompt_fit": 5.0,
+        "silhouette": 4.5,
+        "composition": 5.0,
+        "detail": 5.0,
+        "coherence": 5.0,
+        "originality": 5.0
+      },
+      "mean": 4.92,
+      "note": "2 independent visual ratings on the ordered-paint preview. A readable repair tableau: distinct worker poses, a central gear, and clean staging.",
+      "unscored_axes": []
+    },
+    "art-acac-038-61b98596c1c0380fe48d38": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "OpenCode creature packs",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 3.0,
+        "composition": 4.0,
+        "detail": 5.0,
+        "coherence": 4.0,
+        "originality": 5.0
+      },
+      "mean": 4.17,
+      "note": "2 independent visual ratings on the ordered-paint preview.",
+      "unscored_axes": []
+    },
+    "art-acac-039-019c58ebc28092af14cb6d": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "OpenCode landscape",
+      "scores": {
+        "prompt_fit": 3,
+        "silhouette": 2,
+        "composition": 4,
+        "detail": 3,
+        "coherence": 4,
+        "originality": 4
+      },
+      "mean": 3.33,
+      "note": "3 independent visual ratings on the ordered-paint preview. Shallow cyan bands and rail reflections sell the flood. The foreground contours merge the raptors.",
+      "unscored_axes": []
+    },
+    "art-acac-039-074037352798c4948d634a": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "OpenCode landscape",
+      "scores": {
+        "prompt_fit": 3.0,
+        "silhouette": 2.5,
+        "composition": 3.0,
+        "detail": 3.0,
+        "coherence": 3.0,
+        "originality": 3.0
+      },
+      "mean": 2.92,
+      "note": "2 independent visual ratings on the ordered-paint preview.",
+      "unscored_axes": []
+    },
+    "art-acac-039-544266792051d138806a61": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "OpenCode landscape",
+      "scores": {
+        "prompt_fit": 4,
+        "silhouette": 3,
+        "composition": 3,
+        "detail": 3,
+        "coherence": 3,
+        "originality": 3
+      },
+      "mean": 3.17,
+      "note": "3 independent visual ratings on the ordered-paint preview. The workshop reads from crank to gear to lamp. Dark flooring merges limbs and leaves the upper-left inactive.",
+      "unscored_axes": []
+    },
+    "art-acac-039-0d880778cbcd6b274afdba": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "OpenCode landscape",
+      "scores": {
+        "prompt_fit": 2.0,
+        "silhouette": 1.5,
+        "composition": 2.5,
+        "detail": 1.5,
+        "coherence": 2.5,
+        "originality": 2.0
+      },
+      "mean": 2.0,
+      "note": "2 independent visual ratings on the ordered-paint preview.",
+      "unscored_axes": []
+    },
+    "art-acac-039-e8646ea78acf72403a3464": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "OpenCode landscape",
+      "scores": {
+        "prompt_fit": 2.5,
+        "silhouette": 2.5,
+        "composition": 2.5,
+        "detail": 2.0,
+        "coherence": 2.5,
+        "originality": 2.5
+      },
+      "mean": 2.42,
+      "note": "2 independent visual ratings on the ordered-paint preview.",
+      "unscored_axes": []
+    },
+    "art-acac-039-e3ee7da97363b42b82c19c": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "OpenCode landscape",
+      "scores": {
+        "prompt_fit": 5.0,
+        "silhouette": 5.0,
+        "composition": 5.0,
+        "detail": 5.0,
+        "coherence": 5.0,
+        "originality": 5.0
+      },
+      "mean": 5.0,
+      "note": "2 independent visual ratings on the ordered-paint preview. The wide lift bay gives the crew room to act, with a high density of purposeful small detail.",
+      "unscored_axes": []
+    },
+    "art-acac-039-b69a673b401b2f8f03a0a2": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "OpenCode landscape",
+      "scores": {
+        "prompt_fit": 4.5,
+        "silhouette": 4.0,
+        "composition": 5.0,
+        "detail": 5.0,
+        "coherence": 5.0,
+        "originality": 4.5
+      },
+      "mean": 4.67,
+      "note": "2 independent visual ratings on the ordered-paint preview. Lively raptor silhouettes and contrasting flood rails make the different poses easy to read.",
+      "unscored_axes": []
+    },
+    "art-acac-039-da3011d3581e2c4f77d1a4": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "OpenCode landscape",
+      "scores": {
+        "prompt_fit": 5.0,
+        "silhouette": 4.0,
+        "composition": 5.0,
+        "detail": 5.0,
+        "coherence": 5.0,
+        "originality": 4.5
+      },
+      "mean": 4.75,
+      "note": "2 independent visual ratings on the ordered-paint preview. An intact wide composition with a clear crew, layered rails and restrained accents.",
+      "unscored_axes": []
+    },
+    "art-acac-040-adf761bfbc2f8ca3a210f1": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "OpenCode sizes and aspects",
+      "scores": {
+        "prompt_fit": 3,
+        "silhouette": 2,
+        "composition": 2,
+        "detail": 2,
+        "coherence": 3,
+        "originality": 3
+      },
+      "mean": 2.5,
+      "note": "3 independent visual ratings on the ordered-paint preview. The diagonal and rust/cyan contrast help, but repetitive silhouettes fuse and clip the lower edge.",
+      "unscored_axes": []
+    },
+    "art-acac-040-f006284e4b757745ff385d": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "OpenCode sizes and aspects",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 3.0,
+        "composition": 4.0,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 4.5
+      },
+      "mean": 3.92,
+      "note": "2 independent visual ratings on the ordered-paint preview.",
+      "unscored_axes": []
+    },
+    "art-acac-040-81d130b8405d1e9f2ed60f": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "OpenCode sizes and aspects",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 2.5,
+        "composition": 3.5,
+        "detail": 4.0,
+        "coherence": 3.5,
+        "originality": 4.0
+      },
+      "mean": 3.5,
+      "note": "2 independent visual ratings on the ordered-paint preview.",
+      "unscored_axes": []
+    },
+    "art-acac-040-4b3d37cf00cce10681c7bf": {
+      "status": "reviewed",
+      "reviewer_count": 3,
+      "cohort": "OpenCode sizes and aspects",
+      "scores": {
+        "prompt_fit": 4,
+        "silhouette": 4,
+        "composition": 4,
+        "detail": 3,
+        "coherence": 4,
+        "originality": 3
+      },
+      "mean": 3.67,
+      "note": "3 independent visual ratings on the ordered-paint preview. A doorway and hanging lamp organize three distinct gremlins at 64 pixels. Roles read better than mechanics.",
+      "unscored_axes": []
+    },
+    "art-acac-040-1090683904127775580a44": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "OpenCode sizes and aspects",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 3.5,
+        "composition": 4.0,
+        "detail": 4.0,
+        "coherence": 4.0,
+        "originality": 4.0
+      },
+      "mean": 3.92,
+      "note": "2 independent visual ratings on the ordered-paint preview.",
+      "unscored_axes": []
+    },
+    "art-acac-043-bb7e0d0698a5ca8982c9b7": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "NVIDIA overnight",
+      "scores": {
+        "prompt_fit": 4.0,
+        "silhouette": 3.0,
+        "composition": 3.0,
+        "detail": 2.5,
+        "coherence": 3.5,
+        "originality": 3.5
+      },
+      "mean": 3.25,
+      "note": "2 independent visual ratings on the ordered-paint preview.",
+      "unscored_axes": []
+    },
+    "art-acac-043-bacf0802287b7e8da86686": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "NVIDIA overnight",
+      "scores": {
+        "prompt_fit": 3.5,
+        "silhouette": 3.0,
+        "composition": 3.5,
+        "detail": 3.0,
+        "coherence": 3.5,
+        "originality": 3.0
+      },
+      "mean": 3.25,
+      "note": "2 independent visual ratings on the ordered-paint preview.",
+      "unscored_axes": []
+    },
+    "art-acac-043-2afd04636f511583202faa": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "NVIDIA overnight",
+      "scores": {
+        "prompt_fit": 2.5,
+        "silhouette": 2.5,
+        "composition": 3.0,
+        "detail": 2.0,
+        "coherence": 3.0,
+        "originality": 2.0
+      },
+      "mean": 2.5,
+      "note": "2 independent visual ratings on the ordered-paint preview.",
+      "unscored_axes": []
+    },
+    "art-acac-043-ad766c5acdd6773b38d9db": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "NVIDIA overnight",
+      "scores": {
+        "prompt_fit": 1.5,
+        "silhouette": 1.5,
+        "composition": 2.0,
+        "detail": 1.0,
+        "coherence": 2.0,
+        "originality": 2.0
+      },
+      "mean": 1.67,
+      "note": "2 independent visual ratings on the ordered-paint preview.",
+      "unscored_axes": []
+    },
+    "art-acac-043-c293425c3355df651ee505": {
+      "status": "reviewed",
+      "reviewer_count": 2,
+      "cohort": "NVIDIA overnight",
+      "scores": {
+        "prompt_fit": 1.0,
+        "silhouette": 1.5,
+        "composition": 2.0,
+        "detail": 1.0,
+        "coherence": 2.0,
+        "originality": 1.0
+      },
+      "mean": 1.42,
+      "note": "2 independent visual ratings on the ordered-paint preview.",
+      "unscored_axes": []
     }
   },
   "representation_notice": "Earlier scores evaluate published monochrome occupancy images; recent entries evaluate the exact published native rendering, which may contain material colours. Prompt fit is omitted where the brief is unavailable."
