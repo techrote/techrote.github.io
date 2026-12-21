@@ -47,8 +47,19 @@
         58
       ],
       "review": {
-        "status": "unreviewed",
-        "note": ""
+        "status": "recommended",
+        "note": "Strong doorway silhouette and a clear floor contact on both backings. The deep opening reads at a glance.",
+        "scorer": "Dot",
+        "review_method": "workbench_graphical",
+        "scores": {
+          "silhouette": 5,
+          "anchoring_contact": 5,
+          "background_contrast": 4,
+          "detail_intricacy": 3,
+          "composition": 4,
+          "aesthetic_coherence": 4
+        },
+        "workbench_sha256": "b3d0350dfbe90a5456a2f415ea54584187e107922102b85792374c0c2f21b89f"
       },
       "art": "media/asset-001.png",
       "png_sha256": "7052b42069b88b2e7810805f1d46d9d2fb7a2bc9e001cc30eae452a3bcb688f1"
@@ -83,8 +94,19 @@
         28
       ],
       "review": {
-        "status": "unreviewed",
-        "note": ""
+        "status": "recommended",
+        "note": "Broad pedestal anchors well. Broken crown silhouette holds up on both backings, though dark stone flattens a little against dark brick.",
+        "scorer": "Dot",
+        "review_method": "workbench_graphical",
+        "scores": {
+          "silhouette": 4,
+          "anchoring_contact": 5,
+          "background_contrast": 4,
+          "detail_intricacy": 4,
+          "composition": 4,
+          "aesthetic_coherence": 4
+        },
+        "workbench_sha256": "6155e4bc6f4b5103fd049c73cf05203c02dea4fad2d13d4146e61690c4942b01"
       },
       "art": "media/asset-002.png",
       "png_sha256": "15d11ee33c37b6eeed1ff0acd6d951f95826b6398473293eb495340871dc06b0"
@@ -197,8 +219,19 @@
         58
       ],
       "review": {
-        "status": "unreviewed",
-        "note": ""
+        "status": "recommended",
+        "note": "Narrow rust-and-alloy tower reads as machinery on both backings. The side arms and foot give it more character than the brick variant.",
+        "scorer": "Dot",
+        "review_method": "workbench_graphical",
+        "scores": {
+          "silhouette": 5,
+          "anchoring_contact": 4,
+          "background_contrast": 4,
+          "detail_intricacy": 4,
+          "composition": 4,
+          "aesthetic_coherence": 5
+        },
+        "workbench_sha256": "d30935e406edfd56d2d0f514a318d3c7ed759468f7835a6d376f54643714e2e9"
       },
       "art": "media/asset-005.png",
       "png_sha256": "3d819450e70d947afa6ca6edc7b217c5b08682d8ce2e77ff10affb42cc6552b2"
@@ -349,7 +382,22 @@
       ],
       "review": {
         "status": "caution",
-        "note": "Repeating diagonal truss bays and square ends make a readable straight bridge segment. Ice accents need live-material review."
+        "note": "Good bridge truss on dark walls; pale diagonals nearly vanish against the cyan backing. Use over dark water or dark architecture.",
+        "scorer": "Dot",
+        "review_method": "workbench_graphical",
+        "scores": {
+          "silhouette": 4,
+          "anchoring_contact": 4,
+          "background_contrast": 2,
+          "detail_intricacy": 4,
+          "composition": 4,
+          "aesthetic_coherence": 3
+        },
+        "workbench_sha256": "6ba32938024a73e5649fe8ce39778d5ca94a6fc1c76b62562bfd18f98c3214db",
+        "earlier_review": {
+          "status": "caution",
+          "note": "Repeating diagonal truss bays and square ends make a readable straight bridge segment. Ice accents need live-material review."
+        }
       },
       "art": "media/asset-010.png",
       "png_sha256": "2798263e9542c478ca5a9e69badbdbc96d51e4d2e605c340efa2a7448c9107e5"
@@ -574,8 +622,19 @@
         58
       ],
       "review": {
-        "status": "unreviewed",
-        "note": ""
+        "status": "caution",
+        "note": "Clean diagonal scaffold against dark brick; the pale grid swallows much of the frame. Needs a dark or quiet backing.",
+        "scorer": "Dot",
+        "review_method": "workbench_graphical",
+        "scores": {
+          "silhouette": 4,
+          "anchoring_contact": 4,
+          "background_contrast": 2,
+          "detail_intricacy": 3,
+          "composition": 4,
+          "aesthetic_coherence": 3
+        },
+        "workbench_sha256": "56e30439f487e96dcfc061e68b365b3e405841c264475fddc5c6135dc313883b"
       },
       "art": "media/asset-016.png",
       "png_sha256": "fa9bda905c4b94e1b8b237645b3d5c569528fbd9096c1669e555cb0a21a84350"
@@ -838,8 +897,19 @@
         58
       ],
       "review": {
-        "status": "unreviewed",
-        "note": ""
+        "status": "recommended",
+        "note": "Pylon base has a broad planted stance and visible rust supports on both backgrounds. Small crown prongs are secondary detail.",
+        "scorer": "Dot",
+        "review_method": "workbench_graphical",
+        "scores": {
+          "silhouette": 4,
+          "anchoring_contact": 5,
+          "background_contrast": 4,
+          "detail_intricacy": 3,
+          "composition": 4,
+          "aesthetic_coherence": 4
+        },
+        "workbench_sha256": "4ab44001daca0574785b20923b69b1a9b0de06daa51e5394a266a6c339151165"
       },
       "art": "media/asset-023.png",
       "png_sha256": "1baa8b1d56ce3446873bb2c7190ce288dc5f8f6129bdd7b3a1e0f4e5fe7e83b7"
@@ -1365,8 +1435,23 @@
         58
       ],
       "review": {
-        "status": "caution",
-        "note": "Cyan drawer edges and rust at the base make a readable small tool chest. Two-pixel margin, little room to pad."
+        "status": "recommended",
+        "note": "Tool chest stays readable at small size on both backings. The rust lip and planted base are stronger cues than the cool drawer lines.",
+        "scorer": "Dot",
+        "review_method": "workbench_graphical",
+        "scores": {
+          "silhouette": 4,
+          "anchoring_contact": 5,
+          "background_contrast": 4,
+          "detail_intricacy": 4,
+          "composition": 4,
+          "aesthetic_coherence": 4
+        },
+        "workbench_sha256": "69b6cec78636bd256a669dc527e60c9ab613eebc4fa882e3d153aaa0e73f3a21",
+        "earlier_review": {
+          "status": "caution",
+          "note": "Cyan drawer edges and rust at the base make a readable small tool chest. Two-pixel margin, little room to pad."
+        }
       },
       "art": "media/asset-037.png",
       "png_sha256": "5a1ae3835f1021c56ed830f9faa89282ef6b772b18b7956261150fe91f00dd05"
@@ -2228,8 +2313,19 @@
         29
       ],
       "review": {
-        "status": "unreviewed",
-        "note": ""
+        "status": "caution",
+        "note": "Base is readable but the pale top disappears on the light backing. Best tucked into a darker rail bed, not a busy wall.",
+        "scorer": "Dot",
+        "review_method": "workbench_graphical",
+        "scores": {
+          "silhouette": 3,
+          "anchoring_contact": 4,
+          "background_contrast": 2,
+          "detail_intricacy": 3,
+          "composition": 3,
+          "aesthetic_coherence": 3
+        },
+        "workbench_sha256": "763c861161685490ef7ab35c1b14ee195c5ec5bd486515dbf2ebc2bad2ae698f"
       },
       "art": "media/asset-061.png",
       "png_sha256": "c6844c847a3f870b1e312840ba82a4d5776ad28087c03268178641d4ba27fe74"
@@ -4568,8 +4664,19 @@
         58
       ],
       "review": {
-        "status": "unreviewed",
-        "note": ""
+        "status": "caution",
+        "note": "The main tower anchors well, but the left ledge looks detached on both backing tests. Use the rust-and-alloy tower when silhouette matters.",
+        "scorer": "Dot",
+        "review_method": "workbench_graphical",
+        "scores": {
+          "silhouette": 4,
+          "anchoring_contact": 5,
+          "background_contrast": 3,
+          "detail_intricacy": 3,
+          "composition": 3,
+          "aesthetic_coherence": 3
+        },
+        "workbench_sha256": "a049e9f89ba69aca2f7903cff1cf6119151fc99edcb327793c34947b3b882d5e"
       },
       "art": "media/asset-125.png",
       "png_sha256": "d8e2c3061d6328b1a4f099ad3fbee03e542eb16b1193a15606e258286a7b6d02"
@@ -5179,8 +5286,19 @@
         58
       ],
       "review": {
-        "status": "unreviewed",
-        "note": ""
+        "status": "caution",
+        "note": "The ladder and orange landing make an intelligible route on dark brick. Thin pale rungs are easy to miss on a bright backing.",
+        "scorer": "Dot",
+        "review_method": "workbench_graphical",
+        "scores": {
+          "silhouette": 4,
+          "anchoring_contact": 4,
+          "background_contrast": 3,
+          "detail_intricacy": 3,
+          "composition": 4,
+          "aesthetic_coherence": 3
+        },
+        "workbench_sha256": "6dbe3eff9f678b9f3874b31515f8b36b390c996596da524f6018cfdf5920637b"
       },
       "art": "media/asset-141.png",
       "png_sha256": "e098940c5e8be74f3fd8240251c4ac1fce176cfdabf64edef108531096f61996"

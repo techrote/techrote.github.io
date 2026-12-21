@@ -203,7 +203,7 @@ function open(row, trigger) {
     [row.kind==="tile"?"Opposite edges":"Blank border",row.kind==="tile" ?
        row.opposite_edge_mismatches+" mismatches · "+(row.full_coverage?"fully filled":"has holes") :
        "Minimum "+row.blank_margin+" px"],
-    ["Visual review",names[row.review.status]], ["Material IDs",row.material_ids.join(", ")]
+    ["Visual review",names[row.review.status]], ...(row.review.scores ? Object.entries(row.review.scores).map(([axis,value])=>["Dot: "+axis.replaceAll("_"," "),value+"/5"]) : []), ["Material IDs",row.material_ids.join(", ")]
   ];
   for (const [k,v] of values) dl.append(create("dt",k),create("dd",v));
   const download=create("a","Open original PNG");

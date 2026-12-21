@@ -1,5 +1,1408 @@
 [
   {
+    "asset_id": "art-acac068-8d8e96f375de68f6dce3",
+    "job_id": "068-tile-06-64-0",
+    "source_job_id": "068-tile-06-64-0",
+    "model": "gpt-6-astra",
+    "cohort": "ACAC068",
+    "kind": "tile",
+    "variant": "terse",
+    "subject": "oxidized vent slots",
+    "width": 64,
+    "height": 64,
+    "preview": "previews/art-acac068-8d8e96f375de68f6dce3.png",
+    "workbench": null,
+    "preview_sha256": "b2f9d46123f2c48f7bdabf6d8ff531821dd3b975d461285c5ec799223f946e8d",
+    "anchor_xy": [
+      31,
+      63
+    ],
+    "material_ids": [
+      13,
+      27,
+      28,
+      29,
+      58
+    ],
+    "tags": [
+      "evidence:workbench",
+      "place:repeat"
+    ],
+    "review": "candidate",
+    "visual_note": "",
+    "geometric_check": "review_tile_edges_or_holes"
+  },
+  {
+    "asset_id": "art-acac068-2cb14befecd4b40b1e8c",
+    "job_id": "068-tile-06-64-1",
+    "source_job_id": "068-tile-06-64-1",
+    "model": "gpt-6-astra",
+    "cohort": "ACAC068",
+    "kind": "tile",
+    "variant": "seam-cue",
+    "subject": "oxidized vent slots",
+    "width": 64,
+    "height": 64,
+    "preview": "previews/art-acac068-2cb14befecd4b40b1e8c.png",
+    "workbench": null,
+    "preview_sha256": "ea6f4070af605400aa077e9d2087be33f11427e004bccdb837861883cdb30a12",
+    "anchor_xy": [
+      31,
+      63
+    ],
+    "material_ids": [
+      13,
+      27,
+      28,
+      29,
+      58
+    ],
+    "tags": [
+      "evidence:workbench",
+      "place:repeat",
+      "review:dot-2026-12-21"
+    ],
+    "review": "workbench-pick",
+    "visual_note": "Oxidized slots form a deliberate bank of vents. The repeat is visible but works when the level wants an engineered service grille.",
+    "geometric_check": "usable",
+    "review_method": "workbench_graphical"
+  },
+  {
+    "asset_id": "art-acac069-d12ac70958728423c977",
+    "job_id": "069-brush-09-64-1",
+    "source_job_id": "069-brush-09-64-1",
+    "model": "gpt-5.6-terra",
+    "cohort": "ACAC069",
+    "kind": "brush",
+    "variant": "contrast",
+    "subject": "oxidized vent slots",
+    "width": 64,
+    "height": 64,
+    "preview": "previews/art-acac069-d12ac70958728423c977.png",
+    "workbench": null,
+    "preview_sha256": "91cee9bb3dc952c90335ba2006353844f57431007dcd2e62a78aa81947149533",
+    "anchor_xy": [
+      31,
+      53
+    ],
+    "material_ids": [
+      14,
+      27,
+      28,
+      29
+    ],
+    "tags": [
+      "evidence:workbench",
+      "place:dab",
+      "application:directional"
+    ],
+    "review": "candidate",
+    "visual_note": "",
+    "geometric_check": "usable"
+  },
+  {
+    "asset_id": "art-acac068-49705daaf889ff3ccbe7",
+    "job_id": "068-tile-12-64-0",
+    "source_job_id": "068-tile-12-64-0",
+    "model": "gpt-6-astra",
+    "cohort": "ACAC068",
+    "kind": "tile",
+    "variant": "terse",
+    "subject": "cobalt crazed enamel",
+    "width": 64,
+    "height": 64,
+    "preview": "previews/art-acac068-49705daaf889ff3ccbe7.png",
+    "workbench": null,
+    "preview_sha256": "3865cd5f041c038f2b72e6610b0c05be958f2d9ec75d3bf6983d2c14c0e412cb",
+    "anchor_xy": [
+      31,
+      63
+    ],
+    "material_ids": [
+      9,
+      27,
+      28,
+      58
+    ],
+    "tags": [
+      "evidence:workbench",
+      "place:repeat"
+    ],
+    "review": "candidate",
+    "visual_note": "",
+    "geometric_check": "review_tile_edges_or_holes"
+  },
+  {
+    "asset_id": "art-acac068-9d2bdbd925cd59b1516d",
+    "job_id": "068-tile-12-64-1",
+    "source_job_id": "068-tile-12-64-1",
+    "model": "gpt-6-astra",
+    "cohort": "ACAC068",
+    "kind": "tile",
+    "variant": "seam-cue",
+    "subject": "cobalt crazed enamel",
+    "width": 64,
+    "height": 64,
+    "preview": "previews/art-acac068-9d2bdbd925cd59b1516d.png",
+    "workbench": null,
+    "preview_sha256": "da665bf75ec7a3c00729f2dd5312f595741fed341309340fc5cc62c5ee973758",
+    "anchor_xy": [
+      31,
+      63
+    ],
+    "material_ids": [
+      9,
+      13,
+      27,
+      28
+    ],
+    "tags": [
+      "evidence:workbench",
+      "place:repeat",
+      "review:dot-2026-12-21"
+    ],
+    "review": "workbench-caution",
+    "visual_note": "The edges match exactly but the bright cyan rosettes announce every repeat. Use as a decorative band or medallion, not a broad neutral surface.",
+    "geometric_check": "usable",
+    "review_method": "workbench_graphical"
+  },
+  {
+    "asset_id": "art-acac069-410d9fcdb6abaa65cf58",
+    "job_id": "069-brush-18-64-1",
+    "source_job_id": "069-brush-18-64-1",
+    "model": "gpt-5.6-terra",
+    "cohort": "ACAC069",
+    "kind": "brush",
+    "variant": "contrast",
+    "subject": "cobalt crazed enamel",
+    "width": 64,
+    "height": 64,
+    "preview": "previews/art-acac069-410d9fcdb6abaa65cf58.png",
+    "workbench": null,
+    "preview_sha256": "5b21dcbc6f9e945b7d196594223e413aa88c36cd8f2ff1c21ce8f77a50b02af2",
+    "anchor_xy": [
+      32,
+      50
+    ],
+    "material_ids": [
+      23,
+      27,
+      28
+    ],
+    "tags": [
+      "evidence:workbench",
+      "place:dab",
+      "application:scatter"
+    ],
+    "review": "candidate",
+    "visual_note": "",
+    "geometric_check": "usable"
+  },
+  {
+    "asset_id": "art-acac068-10846d73d1e6fbd24a22",
+    "job_id": "068-tile-16-64-0",
+    "source_job_id": "068-tile-16-64-0",
+    "model": "gpt-6-astra",
+    "cohort": "ACAC068",
+    "kind": "tile",
+    "variant": "terse",
+    "subject": "split-braid copper trim",
+    "width": 64,
+    "height": 64,
+    "preview": "previews/art-acac068-10846d73d1e6fbd24a22.png",
+    "workbench": null,
+    "preview_sha256": "aaab755d32360b607e3cfc1535762e99d67a3c20fd147c94b98696c53862b5a6",
+    "anchor_xy": [
+      31,
+      63
+    ],
+    "material_ids": [
+      13,
+      27,
+      28,
+      29,
+      58
+    ],
+    "tags": [
+      "evidence:workbench",
+      "place:repeat"
+    ],
+    "review": "candidate",
+    "visual_note": "",
+    "geometric_check": "review_tile_edges_or_holes"
+  },
+  {
+    "asset_id": "art-acac068-be49821c7795dd5125ec",
+    "job_id": "068-tile-16-64-1",
+    "source_job_id": "068-tile-16-64-1",
+    "model": "gpt-6-astra",
+    "cohort": "ACAC068",
+    "kind": "tile",
+    "variant": "seam-cue",
+    "subject": "split-braid copper trim",
+    "width": 64,
+    "height": 64,
+    "preview": "previews/art-acac068-be49821c7795dd5125ec.png",
+    "workbench": null,
+    "preview_sha256": "9c06517dd231fbe2ea122c18d6890ff3caefaa0a16e913e3a6bc963704b26279",
+    "anchor_xy": [
+      31,
+      63
+    ],
+    "material_ids": [
+      13,
+      27,
+      28,
+      29
+    ],
+    "tags": [
+      "evidence:workbench",
+      "place:repeat",
+      "review:dot-2026-12-21"
+    ],
+    "review": "workbench-pick",
+    "visual_note": "Copper rails read as continuous braided trim over the 3×3 board. My first pick for a long run; it has texture without a loud repeat.",
+    "geometric_check": "usable",
+    "review_method": "workbench_graphical"
+  },
+  {
+    "asset_id": "art-acac069-53f2ef2daf82aea2067a",
+    "job_id": "069-brush-24-64-1",
+    "source_job_id": "069-brush-24-64-1",
+    "model": "gpt-5.6-terra",
+    "cohort": "ACAC069",
+    "kind": "brush",
+    "variant": "contrast",
+    "subject": "split-braid copper trim",
+    "width": 64,
+    "height": 64,
+    "preview": "previews/art-acac069-53f2ef2daf82aea2067a.png",
+    "workbench": null,
+    "preview_sha256": "0bdc83546d685d36d8e9e7221565b1ad094b47636a3eaa69bb173cd3bc8124c6",
+    "anchor_xy": [
+      32,
+      55
+    ],
+    "material_ids": [
+      14,
+      27,
+      28,
+      29
+    ],
+    "tags": [
+      "evidence:workbench",
+      "place:dab",
+      "application:directional"
+    ],
+    "review": "candidate",
+    "visual_note": "",
+    "geometric_check": "usable"
+  },
+  {
+    "asset_id": "art-acac068-9ce09eeb5df19675e15b",
+    "job_id": "068-tile-02-48-0",
+    "source_job_id": "068-tile-02-48-0",
+    "model": "gpt-6-astra",
+    "cohort": "ACAC068",
+    "kind": "tile",
+    "variant": "terse",
+    "subject": "diamond grip paving",
+    "width": 48,
+    "height": 48,
+    "preview": "previews/art-acac068-9ce09eeb5df19675e15b.png",
+    "workbench": null,
+    "preview_sha256": "52e9b923f4171e76493d2555ad72579d51410e07a655bd3ad129ec4683fe9807",
+    "anchor_xy": [
+      23,
+      47
+    ],
+    "material_ids": [
+      9,
+      13,
+      27,
+      28,
+      29
+    ],
+    "tags": [
+      "evidence:workbench",
+      "place:repeat"
+    ],
+    "review": "candidate",
+    "visual_note": "",
+    "geometric_check": "review_tile_edges_or_holes"
+  },
+  {
+    "asset_id": "art-acac068-fed236c73443cc6970ef",
+    "job_id": "068-tile-02-48-1",
+    "source_job_id": "068-tile-02-48-1",
+    "model": "gpt-6-astra",
+    "cohort": "ACAC068",
+    "kind": "tile",
+    "variant": "seam-cue",
+    "subject": "diamond grip paving",
+    "width": 48,
+    "height": 48,
+    "preview": "previews/art-acac068-fed236c73443cc6970ef.png",
+    "workbench": null,
+    "preview_sha256": "2f57972f1acc84a600914010270e904159dc7b5514c552b8741d62d18fec425d",
+    "anchor_xy": [
+      23,
+      47
+    ],
+    "material_ids": [
+      13,
+      27,
+      28,
+      29,
+      58
+    ],
+    "tags": [
+      "evidence:workbench",
+      "place:repeat",
+      "review:dot-2026-12-21"
+    ],
+    "review": "workbench-pick",
+    "visual_note": "Quiet diamond grip is readable up close and recedes over a large floor. A better paving default than the bright repeating enamel.",
+    "geometric_check": "usable",
+    "review_method": "workbench_graphical"
+  },
+  {
+    "asset_id": "art-acac069-734ca323a48a969b6aad",
+    "job_id": "069-brush-03-48-1",
+    "source_job_id": "069-brush-03-48-1",
+    "model": "gpt-5.6-terra",
+    "cohort": "ACAC069",
+    "kind": "brush",
+    "variant": "contrast",
+    "subject": "diamond grip paving",
+    "width": 48,
+    "height": 48,
+    "preview": "previews/art-acac069-734ca323a48a969b6aad.png",
+    "workbench": null,
+    "preview_sha256": "9084d5c85e517b99cb52e06f63b76f6a74203983e379b3ee6bf1639db3421592",
+    "anchor_xy": [
+      23,
+      44
+    ],
+    "material_ids": [
+      13,
+      14,
+      27
+    ],
+    "tags": [
+      "evidence:workbench",
+      "place:dab",
+      "application:directional"
+    ],
+    "review": "candidate",
+    "visual_note": "",
+    "geometric_check": "usable"
+  },
+  {
+    "asset_id": "art-acac068-53b3c786809790b14c03",
+    "job_id": "068-tile-14-64-0",
+    "source_job_id": "068-tile-14-64-0",
+    "model": "gpt-6-astra",
+    "cohort": "ACAC068",
+    "kind": "tile",
+    "variant": "terse",
+    "subject": "smoke-fired clay",
+    "width": 64,
+    "height": 64,
+    "preview": "previews/art-acac068-53b3c786809790b14c03.png",
+    "workbench": null,
+    "preview_sha256": "c9dd7c56c5262a67eead5722ba1534c0b3bb5ce7dbed72c6997d3dad068639db",
+    "anchor_xy": [
+      31,
+      63
+    ],
+    "material_ids": [
+      13,
+      27,
+      28,
+      29
+    ],
+    "tags": [
+      "evidence:workbench",
+      "place:repeat"
+    ],
+    "review": "candidate",
+    "visual_note": "",
+    "geometric_check": "usable"
+  },
+  {
+    "asset_id": "art-acac068-8ddad0f83ba71a976bc6",
+    "job_id": "068-tile-14-64-1",
+    "source_job_id": "068-tile-14-64-1",
+    "model": "gpt-6-astra",
+    "cohort": "ACAC068",
+    "kind": "tile",
+    "variant": "seam-cue",
+    "subject": "smoke-fired clay",
+    "width": 64,
+    "height": 64,
+    "preview": "previews/art-acac068-8ddad0f83ba71a976bc6.png",
+    "workbench": null,
+    "preview_sha256": "bf6b9ae35b517518daa25c608176742c1f28e19f22a5faa494896a26e3c20825",
+    "anchor_xy": [
+      31,
+      63
+    ],
+    "material_ids": [
+      13,
+      27,
+      28,
+      29
+    ],
+    "tags": [
+      "evidence:workbench",
+      "place:repeat",
+      "review:dot-2026-12-21"
+    ],
+    "review": "workbench-caution",
+    "visual_note": "Reads as arranged pottery marks rather than a continuous clay field. The rigid cadence is clearer on the tiled board than in isolation.",
+    "geometric_check": "usable",
+    "review_method": "workbench_graphical"
+  },
+  {
+    "asset_id": "art-acac069-609c206e82230e6dfd8f",
+    "job_id": "069-brush-21-64-1",
+    "source_job_id": "069-brush-21-64-1",
+    "model": "gpt-5.6-terra",
+    "cohort": "ACAC069",
+    "kind": "brush",
+    "variant": "contrast",
+    "subject": "smoke-fired clay",
+    "width": 64,
+    "height": 64,
+    "preview": "previews/art-acac069-609c206e82230e6dfd8f.png",
+    "workbench": null,
+    "preview_sha256": "e6f6b5fcb85d012a0d236c348c6f5f829b73484adf4c1841391fba64c3ac1879",
+    "anchor_xy": [
+      30,
+      54
+    ],
+    "material_ids": [
+      13,
+      14,
+      23,
+      27,
+      29
+    ],
+    "tags": [
+      "evidence:workbench",
+      "place:dab",
+      "application:scatter"
+    ],
+    "review": "candidate",
+    "visual_note": "",
+    "geometric_check": "usable"
+  },
+  {
+    "asset_id": "art-acac068-86bf45460af749a16387",
+    "job_id": "068-tile-22-64-0",
+    "source_job_id": "068-tile-22-64-0",
+    "model": "gpt-6-astra",
+    "cohort": "ACAC068",
+    "kind": "tile",
+    "variant": "terse",
+    "subject": "half-lap ceramic edging",
+    "width": 64,
+    "height": 64,
+    "preview": "previews/art-acac068-86bf45460af749a16387.png",
+    "workbench": null,
+    "preview_sha256": "d84780705692da40ae7b27b16beaaab0d06b8fa728d082b4646de163af9e52d5",
+    "anchor_xy": [
+      31,
+      63
+    ],
+    "material_ids": [
+      9,
+      13,
+      27,
+      28,
+      58
+    ],
+    "tags": [
+      "evidence:workbench",
+      "place:repeat"
+    ],
+    "review": "candidate",
+    "visual_note": "",
+    "geometric_check": "usable"
+  },
+  {
+    "asset_id": "art-acac068-bc0878aa2cc90635207e",
+    "job_id": "068-tile-22-64-1",
+    "source_job_id": "068-tile-22-64-1",
+    "model": "gpt-6-astra",
+    "cohort": "ACAC068",
+    "kind": "tile",
+    "variant": "seam-cue",
+    "subject": "half-lap ceramic edging",
+    "width": 64,
+    "height": 64,
+    "preview": "previews/art-acac068-bc0878aa2cc90635207e.png",
+    "workbench": null,
+    "preview_sha256": "ce27a9d9e60822cbf1539fc7e64b0602a34635f7deb0b8e41e9d51dabb0f6145",
+    "anchor_xy": [
+      31,
+      63
+    ],
+    "material_ids": [
+      9,
+      13,
+      27,
+      28,
+      58
+    ],
+    "tags": [
+      "evidence:workbench",
+      "place:repeat"
+    ],
+    "review": "candidate",
+    "visual_note": "",
+    "geometric_check": "usable"
+  },
+  {
+    "asset_id": "art-acac069-36ce4bde3993d05179c6",
+    "job_id": "069-brush-33-64-1",
+    "source_job_id": "069-brush-33-64-1",
+    "model": "gpt-5.6-terra",
+    "cohort": "ACAC069",
+    "kind": "brush",
+    "variant": "contrast",
+    "subject": "half-lap ceramic edging",
+    "width": 64,
+    "height": 64,
+    "preview": "previews/art-acac069-36ce4bde3993d05179c6.png",
+    "workbench": null,
+    "preview_sha256": "0efdefbe58e69db9793c6c1b3972884e53fcd6d4aa93c071a4bfd10847bee792",
+    "anchor_xy": [
+      32,
+      52
+    ],
+    "material_ids": [
+      13,
+      14,
+      23,
+      27,
+      29
+    ],
+    "tags": [
+      "evidence:workbench",
+      "place:dab",
+      "application:directional"
+    ],
+    "review": "candidate",
+    "visual_note": "",
+    "geometric_check": "usable"
+  },
+  {
+    "asset_id": "art-acac069-71f1faac8955a0b7d3db",
+    "job_id": "069-brush-66-32-0",
+    "source_job_id": "069-brush-66-32-0",
+    "model": "gpt-5.6-terra",
+    "cohort": "ACAC069",
+    "kind": "brush",
+    "variant": "terse",
+    "subject": "graphite roll mark",
+    "width": 32,
+    "height": 32,
+    "preview": "previews/art-acac069-71f1faac8955a0b7d3db.png",
+    "workbench": null,
+    "preview_sha256": "6b66a3fac81e8497d01dae5a0de86e190fe9c6bbc95118ce3e71c57c13965127",
+    "anchor_xy": [
+      16,
+      29
+    ],
+    "material_ids": [
+      13,
+      14,
+      27
+    ],
+    "tags": [
+      "evidence:workbench",
+      "place:dab",
+      "application:directional"
+    ],
+    "review": "candidate",
+    "visual_note": "",
+    "geometric_check": "usable"
+  },
+  {
+    "asset_id": "art-acac069-b14583d4aeb4257f8c7d",
+    "job_id": "069-brush-66-32-1",
+    "source_job_id": "069-brush-66-32-1",
+    "model": "gpt-5.6-terra",
+    "cohort": "ACAC069",
+    "kind": "brush",
+    "variant": "contrast",
+    "subject": "graphite roll mark",
+    "width": 32,
+    "height": 32,
+    "preview": "previews/art-acac069-b14583d4aeb4257f8c7d.png",
+    "workbench": null,
+    "preview_sha256": "6bc61111b4bd1fcd2fb34aaef509c6b76f858099287d070d4fab7d7ca05a7e5e",
+    "anchor_xy": [
+      16,
+      23
+    ],
+    "material_ids": [
+      13,
+      14,
+      27
+    ],
+    "tags": [
+      "evidence:workbench",
+      "place:dab",
+      "application:directional",
+      "review:dot-2026-12-21"
+    ],
+    "review": "workbench-pick",
+    "visual_note": "Graphite streak keeps a readable direction and builds into a continuous rubbed mark over repeated dabs. Use along travel, not as isotropic scatter.",
+    "geometric_check": "usable",
+    "review_method": "workbench_graphical"
+  },
+  {
+    "asset_id": "art-acac069-4c0e423966a15db55c60",
+    "job_id": "069-brush-66-32-2",
+    "source_job_id": "069-brush-66-32-2",
+    "model": "gpt-5.6-terra",
+    "cohort": "ACAC069",
+    "kind": "brush",
+    "variant": "contrast+use-cue",
+    "subject": "graphite roll mark",
+    "width": 32,
+    "height": 32,
+    "preview": "previews/art-acac069-4c0e423966a15db55c60.png",
+    "workbench": null,
+    "preview_sha256": "852ab6b160f387573f192c0079d1b9335dbde629f81bbbb4a087b1505793e18d",
+    "anchor_xy": [
+      16,
+      22
+    ],
+    "material_ids": [
+      13,
+      14,
+      27
+    ],
+    "tags": [
+      "evidence:workbench",
+      "place:dab",
+      "application:directional"
+    ],
+    "review": "candidate",
+    "visual_note": "",
+    "geometric_check": "usable"
+  },
+  {
+    "asset_id": "art-acac069-ab37e0e694a88b0ff58a",
+    "job_id": "069-brush-27-48-0",
+    "source_job_id": "069-brush-27-48-0",
+    "model": "gpt-5.6-terra",
+    "cohort": "ACAC069",
+    "kind": "brush",
+    "variant": "terse",
+    "subject": "scalloped ironwork",
+    "width": 48,
+    "height": 48,
+    "preview": "previews/art-acac069-ab37e0e694a88b0ff58a.png",
+    "workbench": null,
+    "preview_sha256": "c667aa86bea0bdf5bffe8a136a69c96a11312772ad1073805abd72643c522e5b",
+    "anchor_xy": [
+      23,
+      37
+    ],
+    "material_ids": [
+      13,
+      14,
+      23,
+      27,
+      28,
+      29
+    ],
+    "tags": [
+      "evidence:workbench",
+      "place:dab",
+      "application:directional"
+    ],
+    "review": "candidate",
+    "visual_note": "",
+    "geometric_check": "usable"
+  },
+  {
+    "asset_id": "art-acac069-af647fdd55a1174699d3",
+    "job_id": "069-brush-27-48-1",
+    "source_job_id": "069-brush-27-48-1",
+    "model": "gpt-5.6-terra",
+    "cohort": "ACAC069",
+    "kind": "brush",
+    "variant": "contrast",
+    "subject": "scalloped ironwork",
+    "width": 48,
+    "height": 48,
+    "preview": "previews/art-acac069-af647fdd55a1174699d3.png",
+    "workbench": null,
+    "preview_sha256": "64c58b63bfe326a1d508a16c5aa75baebf255a350cbcc17a11cb28d26d8bf0f3",
+    "anchor_xy": [
+      23,
+      28
+    ],
+    "material_ids": [
+      27,
+      28,
+      29
+    ],
+    "tags": [
+      "evidence:workbench",
+      "place:dab",
+      "application:directional"
+    ],
+    "review": "candidate",
+    "visual_note": "",
+    "geometric_check": "usable"
+  },
+  {
+    "asset_id": "art-acac069-e01278d0006db6c0981a",
+    "job_id": "069-brush-27-48-2",
+    "source_job_id": "069-brush-27-48-2",
+    "model": "gpt-5.6-terra",
+    "cohort": "ACAC069",
+    "kind": "brush",
+    "variant": "contrast+use-cue",
+    "subject": "scalloped ironwork",
+    "width": 48,
+    "height": 48,
+    "preview": "previews/art-acac069-e01278d0006db6c0981a.png",
+    "workbench": null,
+    "preview_sha256": "b24cc54d34c660d0e7028c89379535c63634647ac33047daaaa73112c9ed31fd",
+    "anchor_xy": [
+      24,
+      32
+    ],
+    "material_ids": [
+      28,
+      29
+    ],
+    "tags": [
+      "evidence:workbench",
+      "place:dab",
+      "application:directional",
+      "review:dot-2026-12-21"
+    ],
+    "review": "workbench-caution",
+    "visual_note": "Scalloped ironwork loses definition against the tested substrate. Try a higher-contrast backing or use an isolated accent.",
+    "geometric_check": "usable",
+    "review_method": "workbench_graphical"
+  },
+  {
+    "asset_id": "art-acac069-f141821bc4f1e1e8edcb",
+    "job_id": "069-brush-03-64-0",
+    "source_job_id": "069-brush-03-64-0",
+    "model": "gpt-5.6-terra",
+    "cohort": "ACAC069",
+    "kind": "brush",
+    "variant": "terse",
+    "subject": "diamond grip paving",
+    "width": 64,
+    "height": 64,
+    "preview": "previews/art-acac069-f141821bc4f1e1e8edcb.png",
+    "workbench": null,
+    "preview_sha256": "ce19f54591312dae0703ed7f3054976810594ddc0b6f0c007b0796641b6d4559",
+    "anchor_xy": [
+      32,
+      61
+    ],
+    "material_ids": [
+      13,
+      14,
+      23,
+      27,
+      29,
+      58
+    ],
+    "tags": [
+      "evidence:workbench",
+      "place:dab",
+      "application:directional"
+    ],
+    "review": "candidate",
+    "visual_note": "",
+    "geometric_check": "usable"
+  },
+  {
+    "asset_id": "art-acac069-c261d7b80bca262d70af",
+    "job_id": "069-brush-03-64-1",
+    "source_job_id": "069-brush-03-64-1",
+    "model": "gpt-5.6-terra",
+    "cohort": "ACAC069",
+    "kind": "brush",
+    "variant": "contrast",
+    "subject": "diamond grip paving",
+    "width": 64,
+    "height": 64,
+    "preview": "previews/art-acac069-c261d7b80bca262d70af.png",
+    "workbench": null,
+    "preview_sha256": "167f101ba9cfed07ed09854f90ebeb737a9f53568fd782d1e620667f864d80a4",
+    "anchor_xy": [
+      32,
+      61
+    ],
+    "material_ids": [
+      13,
+      14,
+      27
+    ],
+    "tags": [
+      "evidence:workbench",
+      "place:dab",
+      "application:directional"
+    ],
+    "review": "candidate",
+    "visual_note": "",
+    "geometric_check": "usable"
+  },
+  {
+    "asset_id": "art-acac069-69a974379193dac3c36b",
+    "job_id": "069-brush-03-64-2",
+    "source_job_id": "069-brush-03-64-2",
+    "model": "gpt-5.6-terra",
+    "cohort": "ACAC069",
+    "kind": "brush",
+    "variant": "contrast+use-cue",
+    "subject": "diamond grip paving",
+    "width": 64,
+    "height": 64,
+    "preview": "previews/art-acac069-69a974379193dac3c36b.png",
+    "workbench": null,
+    "preview_sha256": "cf5187adf2d5a410e3c4dd1a219e1b2249be9df2a22a38951515f5c39ede389b",
+    "anchor_xy": [
+      33,
+      56
+    ],
+    "material_ids": [
+      13,
+      14,
+      58
+    ],
+    "tags": [
+      "evidence:workbench",
+      "place:dab",
+      "application:directional"
+    ],
+    "review": "candidate",
+    "visual_note": "",
+    "geometric_check": "usable"
+  },
+  {
+    "asset_id": "art-acac069-237bff611cd7af588964",
+    "job_id": "069-brush-64-96-0",
+    "source_job_id": "069-brush-64-96-0",
+    "model": "gpt-5.6-terra",
+    "cohort": "ACAC069",
+    "kind": "brush",
+    "variant": "terse",
+    "subject": "mica shear skid",
+    "width": 96,
+    "height": 96,
+    "preview": "previews/art-acac069-237bff611cd7af588964.png",
+    "workbench": null,
+    "preview_sha256": "fa9e53249b93ed412e3bb5c486d6bb19655c9ed32453bfe996e029e8caca7999",
+    "anchor_xy": [
+      48,
+      75
+    ],
+    "material_ids": [
+      2,
+      13,
+      14,
+      23,
+      27,
+      28,
+      29,
+      58
+    ],
+    "tags": [
+      "evidence:workbench",
+      "place:dab",
+      "application:directional"
+    ],
+    "review": "candidate",
+    "visual_note": "",
+    "geometric_check": "usable"
+  },
+  {
+    "asset_id": "art-acac069-376facae69c957a9d155",
+    "job_id": "069-brush-64-96-1",
+    "source_job_id": "069-brush-64-96-1",
+    "model": "gpt-5.6-terra",
+    "cohort": "ACAC069",
+    "kind": "brush",
+    "variant": "contrast",
+    "subject": "mica shear skid",
+    "width": 96,
+    "height": 96,
+    "preview": "previews/art-acac069-376facae69c957a9d155.png",
+    "workbench": null,
+    "preview_sha256": "ae1347b6f8935f031cd05e77b650a71e8cd370920bca00c9955c76ab3a003369",
+    "anchor_xy": [
+      47,
+      77
+    ],
+    "material_ids": [
+      14,
+      27,
+      28
+    ],
+    "tags": [
+      "evidence:workbench",
+      "place:dab",
+      "application:directional"
+    ],
+    "review": "candidate",
+    "visual_note": "",
+    "geometric_check": "usable"
+  },
+  {
+    "asset_id": "art-acac069-009aa21a5b060ce605aa",
+    "job_id": "069-brush-64-96-2",
+    "source_job_id": "069-brush-64-96-2",
+    "model": "gpt-5.6-terra",
+    "cohort": "ACAC069",
+    "kind": "brush",
+    "variant": "contrast+use-cue",
+    "subject": "mica shear skid",
+    "width": 96,
+    "height": 96,
+    "preview": "previews/art-acac069-009aa21a5b060ce605aa.png",
+    "workbench": null,
+    "preview_sha256": "dbab8bd31b658a5088f501cf167445eacf544ed7dfce3ebbf6d957a5cbbfe953",
+    "anchor_xy": [
+      49,
+      82
+    ],
+    "material_ids": [
+      13,
+      14,
+      23,
+      27,
+      28,
+      29
+    ],
+    "tags": [
+      "evidence:workbench",
+      "place:dab",
+      "application:directional",
+      "review:dot-2026-12-21"
+    ],
+    "review": "workbench-pick",
+    "visual_note": "Mica shear has a readable tapered direction at the large size without turning into a solid strip under overlap.",
+    "geometric_check": "usable",
+    "review_method": "workbench_graphical"
+  },
+  {
+    "asset_id": "art-acac069-bb74cf7c09fcb76fbd2a",
+    "job_id": "069-brush-29-32-0",
+    "source_job_id": "069-brush-29-32-0",
+    "model": "gpt-5.6-terra",
+    "cohort": "ACAC069",
+    "kind": "brush",
+    "variant": "terse",
+    "subject": "paper fibre loose edge",
+    "width": 32,
+    "height": 32,
+    "preview": "previews/art-acac069-bb74cf7c09fcb76fbd2a.png",
+    "workbench": null,
+    "preview_sha256": "2933424c81fd518fe9a227767ffcd07b06da3526c5d2e25e7392550c2e4ff4d2",
+    "anchor_xy": [
+      15,
+      29
+    ],
+    "material_ids": [
+      2,
+      13,
+      14,
+      23
+    ],
+    "tags": [
+      "evidence:workbench",
+      "place:dab",
+      "application:scatter"
+    ],
+    "review": "candidate",
+    "visual_note": "",
+    "geometric_check": "usable"
+  },
+  {
+    "asset_id": "art-acac069-517e72fc28928a53feb5",
+    "job_id": "069-brush-29-32-1",
+    "source_job_id": "069-brush-29-32-1",
+    "model": "gpt-5.6-terra",
+    "cohort": "ACAC069",
+    "kind": "brush",
+    "variant": "contrast",
+    "subject": "paper fibre loose edge",
+    "width": 32,
+    "height": 32,
+    "preview": "previews/art-acac069-517e72fc28928a53feb5.png",
+    "workbench": null,
+    "preview_sha256": "88d22d9c9054b5b7939a432312b90734f75258095e622ec935ba151bef36f68e",
+    "anchor_xy": [
+      15,
+      29
+    ],
+    "material_ids": [
+      2,
+      14,
+      23
+    ],
+    "tags": [
+      "evidence:workbench",
+      "place:dab",
+      "application:scatter"
+    ],
+    "review": "candidate",
+    "visual_note": "",
+    "geometric_check": "usable"
+  },
+  {
+    "asset_id": "art-acac069-40a8b4d0d47633cd7fec",
+    "job_id": "069-brush-29-32-2",
+    "source_job_id": "069-brush-29-32-2",
+    "model": "gpt-5.6-terra",
+    "cohort": "ACAC069",
+    "kind": "brush",
+    "variant": "contrast+use-cue",
+    "subject": "paper fibre loose edge",
+    "width": 32,
+    "height": 32,
+    "preview": "previews/art-acac069-40a8b4d0d47633cd7fec.png",
+    "workbench": null,
+    "preview_sha256": "4677194c2c133d5a838c420f07cc3d936ce77f7ff8ae358f650a3bb26881aaf0",
+    "anchor_xy": [
+      15,
+      28
+    ],
+    "material_ids": [
+      14,
+      23
+    ],
+    "tags": [
+      "evidence:workbench",
+      "place:dab",
+      "application:scatter",
+      "review:dot-2026-12-21"
+    ],
+    "review": "workbench-pick",
+    "visual_note": "Loose paper fibres keep air between the strands. Stacked dabs retain breakup rather than drawing an obvious patch boundary.",
+    "geometric_check": "usable",
+    "review_method": "workbench_graphical"
+  },
+  {
+    "asset_id": "art-acac069-fd5067a9305d2ae37028",
+    "job_id": "069-brush-15-48-0",
+    "source_job_id": "069-brush-15-48-0",
+    "model": "gpt-5.6-terra",
+    "cohort": "ACAC069",
+    "kind": "brush",
+    "variant": "terse",
+    "subject": "bronze flecked porcelain",
+    "width": 48,
+    "height": 48,
+    "preview": "previews/art-acac069-fd5067a9305d2ae37028.png",
+    "workbench": null,
+    "preview_sha256": "5add895b2f0ad5f60a0aefb616b8e28b1585dcd5af092488dee65d720df5ea02",
+    "anchor_xy": [
+      24,
+      44
+    ],
+    "material_ids": [
+      2,
+      13,
+      14,
+      23,
+      28,
+      29
+    ],
+    "tags": [
+      "evidence:workbench",
+      "place:dab",
+      "application:scatter"
+    ],
+    "review": "candidate",
+    "visual_note": "",
+    "geometric_check": "usable"
+  },
+  {
+    "asset_id": "art-acac069-754168bd25270d0ac09d",
+    "job_id": "069-brush-15-48-1",
+    "source_job_id": "069-brush-15-48-1",
+    "model": "gpt-5.6-terra",
+    "cohort": "ACAC069",
+    "kind": "brush",
+    "variant": "contrast",
+    "subject": "bronze flecked porcelain",
+    "width": 48,
+    "height": 48,
+    "preview": "previews/art-acac069-754168bd25270d0ac09d.png",
+    "workbench": null,
+    "preview_sha256": "d3c4441710fc674cd5ba6f808f2d5990f49e758f54a131b8c557abbd19861f47",
+    "anchor_xy": [
+      24,
+      43
+    ],
+    "material_ids": [
+      13,
+      14,
+      23,
+      28,
+      29
+    ],
+    "tags": [
+      "evidence:workbench",
+      "place:dab",
+      "application:scatter"
+    ],
+    "review": "candidate",
+    "visual_note": "",
+    "geometric_check": "usable"
+  },
+  {
+    "asset_id": "art-acac069-9855b8e8a6a061a936d1",
+    "job_id": "069-brush-15-48-2",
+    "source_job_id": "069-brush-15-48-2",
+    "model": "gpt-5.6-terra",
+    "cohort": "ACAC069",
+    "kind": "brush",
+    "variant": "contrast+use-cue",
+    "subject": "bronze flecked porcelain",
+    "width": 48,
+    "height": 48,
+    "preview": "previews/art-acac069-9855b8e8a6a061a936d1.png",
+    "workbench": null,
+    "preview_sha256": "ec8f563b96c6cd83082855781427ffbee2fac989ea93df16b5e1cc9d6876907d",
+    "anchor_xy": [
+      24,
+      45
+    ],
+    "material_ids": [
+      2,
+      14,
+      23,
+      28,
+      29
+    ],
+    "tags": [
+      "evidence:workbench",
+      "place:dab",
+      "application:scatter",
+      "review:dot-2026-12-21"
+    ],
+    "review": "workbench-pick",
+    "visual_note": "Bronze flecks work as scattered wear: multiple dabs build texture without leaving a strong silhouette.",
+    "geometric_check": "usable",
+    "review_method": "workbench_graphical"
+  },
+  {
+    "asset_id": "art-acac069-bd036fb1a600ee07308f",
+    "job_id": "069-brush-12-64-0",
+    "source_job_id": "069-brush-12-64-0",
+    "model": "gpt-5.6-terra",
+    "cohort": "ACAC069",
+    "kind": "brush",
+    "variant": "terse",
+    "subject": "black salt-glazed ceramic",
+    "width": 64,
+    "height": 64,
+    "preview": "previews/art-acac069-bd036fb1a600ee07308f.png",
+    "workbench": null,
+    "preview_sha256": "f718c324b1a757c62cd4da32946f56a14c5c6740b290d91815c2cf7665011cd5",
+    "anchor_xy": [
+      31,
+      61
+    ],
+    "material_ids": [
+      13,
+      14,
+      23,
+      27,
+      28,
+      58
+    ],
+    "tags": [
+      "evidence:workbench",
+      "place:dab",
+      "application:scatter"
+    ],
+    "review": "candidate",
+    "visual_note": "",
+    "geometric_check": "usable"
+  },
+  {
+    "asset_id": "art-acac069-3c12b68976d4eebf91de",
+    "job_id": "069-brush-12-64-1",
+    "source_job_id": "069-brush-12-64-1",
+    "model": "gpt-5.6-terra",
+    "cohort": "ACAC069",
+    "kind": "brush",
+    "variant": "contrast",
+    "subject": "black salt-glazed ceramic",
+    "width": 64,
+    "height": 64,
+    "preview": "previews/art-acac069-3c12b68976d4eebf91de.png",
+    "workbench": null,
+    "preview_sha256": "cf47b051491e31bf62a761a223680bf5c1972052d44f5efc2cfa88b921f56b74",
+    "anchor_xy": [
+      32,
+      61
+    ],
+    "material_ids": [
+      13,
+      14,
+      23,
+      27
+    ],
+    "tags": [
+      "evidence:workbench",
+      "place:dab",
+      "application:scatter"
+    ],
+    "review": "candidate",
+    "visual_note": "",
+    "geometric_check": "usable"
+  },
+  {
+    "asset_id": "art-acac069-7c0f52f04f9bd90e81c4",
+    "job_id": "069-brush-12-64-2",
+    "source_job_id": "069-brush-12-64-2",
+    "model": "gpt-5.6-terra",
+    "cohort": "ACAC069",
+    "kind": "brush",
+    "variant": "contrast+use-cue",
+    "subject": "black salt-glazed ceramic",
+    "width": 64,
+    "height": 64,
+    "preview": "previews/art-acac069-7c0f52f04f9bd90e81c4.png",
+    "workbench": null,
+    "preview_sha256": "1d59dcc065a32f314730ad1d57f3dcd7b935fc0d63c6d0126c0f4f30fe0c10ba",
+    "anchor_xy": [
+      32,
+      61
+    ],
+    "material_ids": [
+      14,
+      23,
+      27
+    ],
+    "tags": [
+      "evidence:workbench",
+      "place:dab",
+      "application:scatter",
+      "review:dot-2026-12-21"
+    ],
+    "review": "workbench-caution",
+    "visual_note": "High-coverage dark marks become obvious repeating clumps under overlap. Better for isolated deposits than steady broad application.",
+    "geometric_check": "usable",
+    "review_method": "workbench_graphical"
+  },
+  {
+    "asset_id": "art-acac069-8708f276330ac8d69c3b",
+    "job_id": "069-brush-26-96-0",
+    "source_job_id": "069-brush-26-96-0",
+    "model": "gpt-5.6-terra",
+    "cohort": "ACAC069",
+    "kind": "brush",
+    "variant": "terse",
+    "subject": "charcoal crumb fall",
+    "width": 96,
+    "height": 96,
+    "preview": "previews/art-acac069-8708f276330ac8d69c3b.png",
+    "workbench": null,
+    "preview_sha256": "db5fb338481d710a0e28358c5ddbab1e0140b4935b75ad13f4b5e4d1d8e32f53",
+    "anchor_xy": [
+      48,
+      92
+    ],
+    "material_ids": [
+      13,
+      14,
+      27,
+      28
+    ],
+    "tags": [
+      "evidence:workbench",
+      "place:dab",
+      "application:scatter"
+    ],
+    "review": "candidate",
+    "visual_note": "",
+    "geometric_check": "usable"
+  },
+  {
+    "asset_id": "art-acac069-669a8ad04bb2eedb2a3c",
+    "job_id": "069-brush-26-96-1",
+    "source_job_id": "069-brush-26-96-1",
+    "model": "gpt-5.6-terra",
+    "cohort": "ACAC069",
+    "kind": "brush",
+    "variant": "contrast",
+    "subject": "charcoal crumb fall",
+    "width": 96,
+    "height": 96,
+    "preview": "previews/art-acac069-669a8ad04bb2eedb2a3c.png",
+    "workbench": null,
+    "preview_sha256": "d876fab477013c08efa99745f45acfea065a9b82a4dc823517d7ce3206ca1e67",
+    "anchor_xy": [
+      44,
+      87
+    ],
+    "material_ids": [
+      14,
+      27
+    ],
+    "tags": [
+      "evidence:workbench",
+      "place:dab",
+      "application:scatter"
+    ],
+    "review": "candidate",
+    "visual_note": "",
+    "geometric_check": "usable"
+  },
+  {
+    "asset_id": "art-acac069-a44ddd51e67b4239d3fd",
+    "job_id": "069-brush-26-96-2",
+    "source_job_id": "069-brush-26-96-2",
+    "model": "gpt-5.6-terra",
+    "cohort": "ACAC069",
+    "kind": "brush",
+    "variant": "contrast+use-cue",
+    "subject": "charcoal crumb fall",
+    "width": 96,
+    "height": 96,
+    "preview": "previews/art-acac069-a44ddd51e67b4239d3fd.png",
+    "workbench": null,
+    "preview_sha256": "19db9bdeebdd1a575fa86de32b0bde1542a9100c6acf7102d701e5dbdf989efc",
+    "anchor_xy": [
+      49,
+      91
+    ],
+    "material_ids": [
+      13,
+      14,
+      27
+    ],
+    "tags": [
+      "evidence:workbench",
+      "place:dab",
+      "application:scatter"
+    ],
+    "review": "candidate",
+    "visual_note": "",
+    "geometric_check": "usable"
+  },
+  {
     "asset_id": "acac-38a14d71e502c46dce6d",
     "job_id": "brush-029",
     "subject": "cave water stain fingers",

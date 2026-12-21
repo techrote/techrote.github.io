@@ -1031,6 +1031,1072 @@
         "source_png": "previews/acac059-brush-032-asset.png",
         "source_sha256": "00e478c4834e809725fb504ce42aac577c1393e9d0628e4014c4d4f4c72f6d06"
       }
+    },
+    {
+      "asset_id": "art-acac069-d12ac70958728423c977",
+      "run_id": "acac069-terra-brush-use-cues",
+      "job_id": "069-brush-09-64-1",
+      "cohort": "ACAC069",
+      "model": "gpt-5.6-terra",
+      "kind": "brush",
+      "subject": "oxidized vent slots",
+      "variant": "contrast",
+      "width": 64,
+      "height": 64,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 1858,
+        "occupied_bounds_xyxy": [
+          6,
+          10,
+          57,
+          53
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/art-acac069-d12ac70958728423c977.png",
+        "source_sha256": "91cee9bb3dc952c90335ba2006353844f57431007dcd2e62a78aa81947149533",
+        "workbench": "../engine/abd439d824fc6c27e93dd92ca305818194ebccb4bf1752345717b4351f3b50f5/67cd334a64457b5312587077bbc5e3092b0cbf51a1ddc13a2240f3b889ad88ef.png",
+        "workbench_sha256": "67cd334a64457b5312587077bbc5e3092b0cbf51a1ddc13a2240f3b889ad88ef",
+        "context_type": "brush-overlap-v1"
+      }
+    },
+    {
+      "asset_id": "art-acac069-410d9fcdb6abaa65cf58",
+      "run_id": "acac069-terra-brush-use-cues",
+      "job_id": "069-brush-18-64-1",
+      "cohort": "ACAC069",
+      "model": "gpt-5.6-terra",
+      "kind": "brush",
+      "subject": "cobalt crazed enamel",
+      "variant": "contrast",
+      "width": 64,
+      "height": 64,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 1546,
+        "occupied_bounds_xyxy": [
+          7,
+          12,
+          58,
+          50
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/art-acac069-410d9fcdb6abaa65cf58.png",
+        "source_sha256": "5b21dcbc6f9e945b7d196594223e413aa88c36cd8f2ff1c21ce8f77a50b02af2",
+        "workbench": "../engine/0c73eddfb9dbfaad34a5cf2b7fb42ac89eaac66d3b9dc01a838f929c21c1f6e7/832cdeec5a32c0db1903ecad6eb5ea9cd4751127809e0059b9ebdc2340cda82a.png",
+        "workbench_sha256": "832cdeec5a32c0db1903ecad6eb5ea9cd4751127809e0059b9ebdc2340cda82a",
+        "context_type": "brush-overlap-v1"
+      }
+    },
+    {
+      "asset_id": "art-acac069-53f2ef2daf82aea2067a",
+      "run_id": "acac069-terra-brush-use-cues",
+      "job_id": "069-brush-24-64-1",
+      "cohort": "ACAC069",
+      "model": "gpt-5.6-terra",
+      "kind": "brush",
+      "subject": "split-braid copper trim",
+      "variant": "contrast",
+      "width": 64,
+      "height": 64,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 1842,
+        "occupied_bounds_xyxy": [
+          3,
+          9,
+          61,
+          55
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/art-acac069-53f2ef2daf82aea2067a.png",
+        "source_sha256": "0bdc83546d685d36d8e9e7221565b1ad094b47636a3eaa69bb173cd3bc8124c6",
+        "workbench": "../engine/f87656181c7acba1ba8a14d30385cff83c6d232b50eb254e61780b54dbcb912d/885ba1c106034e790a272085acebc863a22f0fc8683e5362a1185bdc08df9672.png",
+        "workbench_sha256": "885ba1c106034e790a272085acebc863a22f0fc8683e5362a1185bdc08df9672",
+        "context_type": "brush-overlap-v1"
+      }
+    },
+    {
+      "asset_id": "art-acac069-734ca323a48a969b6aad",
+      "run_id": "acac069-terra-brush-use-cues",
+      "job_id": "069-brush-03-48-1",
+      "cohort": "ACAC069",
+      "model": "gpt-5.6-terra",
+      "kind": "brush",
+      "subject": "diamond grip paving",
+      "variant": "contrast",
+      "width": 48,
+      "height": 48,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 1692,
+        "occupied_bounds_xyxy": [
+          3,
+          3,
+          44,
+          44
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/art-acac069-734ca323a48a969b6aad.png",
+        "source_sha256": "9084d5c85e517b99cb52e06f63b76f6a74203983e379b3ee6bf1639db3421592",
+        "workbench": "../engine/18a9b12e875a64d0216d75adb6d7d03ae1be1f7e21c9c15a1c24c7736e062384/13b2c44f9d2403a34df9c76bda02e26e6ba462d6dca20b9fedcdabb9a33409cb.png",
+        "workbench_sha256": "13b2c44f9d2403a34df9c76bda02e26e6ba462d6dca20b9fedcdabb9a33409cb",
+        "context_type": "brush-overlap-v1"
+      }
+    },
+    {
+      "asset_id": "art-acac069-609c206e82230e6dfd8f",
+      "run_id": "acac069-terra-brush-use-cues",
+      "job_id": "069-brush-21-64-1",
+      "cohort": "ACAC069",
+      "model": "gpt-5.6-terra",
+      "kind": "brush",
+      "subject": "smoke-fired clay",
+      "variant": "contrast",
+      "width": 64,
+      "height": 64,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 1613,
+        "occupied_bounds_xyxy": [
+          6,
+          10,
+          55,
+          54
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/art-acac069-609c206e82230e6dfd8f.png",
+        "source_sha256": "e6f6b5fcb85d012a0d236c348c6f5f829b73484adf4c1841391fba64c3ac1879",
+        "workbench": "../engine/c2760a00c5df0ee7ec884504d519978efb5e5339ff96ef600a28995c068e5a06/2c15b2827f2f5ab8ba5f34dd59ba9a1cb8ee16483a8dd4cebbcaebd62de65c7b.png",
+        "workbench_sha256": "2c15b2827f2f5ab8ba5f34dd59ba9a1cb8ee16483a8dd4cebbcaebd62de65c7b",
+        "context_type": "brush-overlap-v1"
+      }
+    },
+    {
+      "asset_id": "art-acac069-36ce4bde3993d05179c6",
+      "run_id": "acac069-terra-brush-use-cues",
+      "job_id": "069-brush-33-64-1",
+      "cohort": "ACAC069",
+      "model": "gpt-5.6-terra",
+      "kind": "brush",
+      "subject": "half-lap ceramic edging",
+      "variant": "contrast",
+      "width": 64,
+      "height": 64,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 1595,
+        "occupied_bounds_xyxy": [
+          7,
+          12,
+          57,
+          52
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/art-acac069-36ce4bde3993d05179c6.png",
+        "source_sha256": "0efdefbe58e69db9793c6c1b3972884e53fcd6d4aa93c071a4bfd10847bee792",
+        "workbench": "../engine/b09cb8c462e0668c125d846efd17c16f6f34492740f1cde7695dd0b8636d9dcb/185c538ad4f722474e3469e0d4a097f79c5a3d46f01c1f68d69ccb1e9cd6adc7.png",
+        "workbench_sha256": "185c538ad4f722474e3469e0d4a097f79c5a3d46f01c1f68d69ccb1e9cd6adc7",
+        "context_type": "brush-overlap-v1"
+      }
+    },
+    {
+      "asset_id": "art-acac069-71f1faac8955a0b7d3db",
+      "run_id": "acac069-terra-brush-use-cues",
+      "job_id": "069-brush-66-32-0",
+      "cohort": "ACAC069",
+      "model": "gpt-5.6-terra",
+      "kind": "brush",
+      "subject": "graphite roll mark",
+      "variant": "terse",
+      "width": 32,
+      "height": 32,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 290,
+        "occupied_bounds_xyxy": [
+          4,
+          4,
+          28,
+          29
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/art-acac069-71f1faac8955a0b7d3db.png",
+        "source_sha256": "6b66a3fac81e8497d01dae5a0de86e190fe9c6bbc95118ce3e71c57c13965127",
+        "workbench": "../engine/571cae105359ef3c770f5bdff7b28e665c9d2355df39d04201042b7270d8206c/73fa908b381d8d12bc522b42e48478102edee8b468698e9475efd369c82ce1e2.png",
+        "workbench_sha256": "73fa908b381d8d12bc522b42e48478102edee8b468698e9475efd369c82ce1e2",
+        "context_type": "brush-overlap-v1"
+      }
+    },
+    {
+      "asset_id": "art-acac069-b14583d4aeb4257f8c7d",
+      "run_id": "acac069-terra-brush-use-cues",
+      "job_id": "069-brush-66-32-1",
+      "cohort": "ACAC069",
+      "model": "gpt-5.6-terra",
+      "kind": "brush",
+      "subject": "graphite roll mark",
+      "variant": "contrast",
+      "width": 32,
+      "height": 32,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 253,
+        "occupied_bounds_xyxy": [
+          3,
+          8,
+          29,
+          23
+        ]
+      },
+      "rating_status": "rated",
+      "scores": {
+        "dab_readability": 5,
+        "overlap_continuity": 4,
+        "edge_taper_control": 4,
+        "detail_intricacy": 4,
+        "composition": 4,
+        "aesthetic_coherence": 5
+      },
+      "observation": "Graphite streak keeps a readable direction and builds into a continuous rubbed mark over repeated dabs. Use along travel, not as isotropic scatter.",
+      "evidence": {
+        "source_png": "previews/art-acac069-b14583d4aeb4257f8c7d.png",
+        "source_sha256": "6bc61111b4bd1fcd2fb34aaef509c6b76f858099287d070d4fab7d7ca05a7e5e",
+        "workbench": "../engine/48b8dfcd30c2513e764b384c67500d30033dd6cc91a12113deb492540a6bdab5/12969aec1dcb069965af55092a118bc5d18fe0fced006c57536a6e49e8e15cda.png",
+        "workbench_sha256": "12969aec1dcb069965af55092a118bc5d18fe0fced006c57536a6e49e8e15cda",
+        "context_type": "brush-overlap-v1"
+      },
+      "scorer": "Dot",
+      "review_pass": "workbench_graphical",
+      "reviewer_kind": "dot",
+      "review_state": "dot_rated",
+      "owner_calibration_status": "pending"
+    },
+    {
+      "asset_id": "art-acac069-4c0e423966a15db55c60",
+      "run_id": "acac069-terra-brush-use-cues",
+      "job_id": "069-brush-66-32-2",
+      "cohort": "ACAC069",
+      "model": "gpt-5.6-terra",
+      "kind": "brush",
+      "subject": "graphite roll mark",
+      "variant": "contrast+use-cue",
+      "width": 32,
+      "height": 32,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 306,
+        "occupied_bounds_xyxy": [
+          3,
+          9,
+          29,
+          22
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/art-acac069-4c0e423966a15db55c60.png",
+        "source_sha256": "852ab6b160f387573f192c0079d1b9335dbde629f81bbbb4a087b1505793e18d",
+        "workbench": "../engine/6c1f47bfa187c7dfa49649fad124c7567ad7741b4e8f4d28791cfcefd2ec0a25/4ef9cada6c9f4d4a3f37dfb294aecedf41f4ce44dbe3c477c0e1eb6fc89e7ed9.png",
+        "workbench_sha256": "4ef9cada6c9f4d4a3f37dfb294aecedf41f4ce44dbe3c477c0e1eb6fc89e7ed9",
+        "context_type": "brush-overlap-v1"
+      }
+    },
+    {
+      "asset_id": "art-acac069-ab37e0e694a88b0ff58a",
+      "run_id": "acac069-terra-brush-use-cues",
+      "job_id": "069-brush-27-48-0",
+      "cohort": "ACAC069",
+      "model": "gpt-5.6-terra",
+      "kind": "brush",
+      "subject": "scalloped ironwork",
+      "variant": "terse",
+      "width": 48,
+      "height": 48,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 931,
+        "occupied_bounds_xyxy": [
+          2,
+          10,
+          45,
+          37
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/art-acac069-ab37e0e694a88b0ff58a.png",
+        "source_sha256": "c667aa86bea0bdf5bffe8a136a69c96a11312772ad1073805abd72643c522e5b",
+        "workbench": "../engine/a7065e88bf09c74a0e2c893fac963e14c36d284a6bf1ee8f151b45ff1cb42682/b98285fd416bdf0fc36a7490df9578253d5baa80ff4cb579a93b29b57c6faf3e.png",
+        "workbench_sha256": "b98285fd416bdf0fc36a7490df9578253d5baa80ff4cb579a93b29b57c6faf3e",
+        "context_type": "brush-overlap-v1"
+      }
+    },
+    {
+      "asset_id": "art-acac069-af647fdd55a1174699d3",
+      "run_id": "acac069-terra-brush-use-cues",
+      "job_id": "069-brush-27-48-1",
+      "cohort": "ACAC069",
+      "model": "gpt-5.6-terra",
+      "kind": "brush",
+      "subject": "scalloped ironwork",
+      "variant": "contrast",
+      "width": 48,
+      "height": 48,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 615,
+        "occupied_bounds_xyxy": [
+          2,
+          7,
+          45,
+          28
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/art-acac069-af647fdd55a1174699d3.png",
+        "source_sha256": "64c58b63bfe326a1d508a16c5aa75baebf255a350cbcc17a11cb28d26d8bf0f3",
+        "workbench": "../engine/172f2d61536c7d482fc33d90b46001aa3e6d1ffdce6820d147f353b03c2c8833/8b972ce5be840cc3ea4ea457ed23b834d0e00bee6aff398b8f20981fc768a2c4.png",
+        "workbench_sha256": "8b972ce5be840cc3ea4ea457ed23b834d0e00bee6aff398b8f20981fc768a2c4",
+        "context_type": "brush-overlap-v1"
+      }
+    },
+    {
+      "asset_id": "art-acac069-e01278d0006db6c0981a",
+      "run_id": "acac069-terra-brush-use-cues",
+      "job_id": "069-brush-27-48-2",
+      "cohort": "ACAC069",
+      "model": "gpt-5.6-terra",
+      "kind": "brush",
+      "subject": "scalloped ironwork",
+      "variant": "contrast+use-cue",
+      "width": 48,
+      "height": 48,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 372,
+        "occupied_bounds_xyxy": [
+          3,
+          16,
+          45,
+          32
+        ]
+      },
+      "rating_status": "rated",
+      "scores": {
+        "dab_readability": 2,
+        "overlap_continuity": 3,
+        "edge_taper_control": 3,
+        "detail_intricacy": 3,
+        "composition": 3,
+        "aesthetic_coherence": 3
+      },
+      "observation": "Scalloped ironwork loses definition against the tested substrate. Try a higher-contrast backing or use an isolated accent.",
+      "evidence": {
+        "source_png": "previews/art-acac069-e01278d0006db6c0981a.png",
+        "source_sha256": "b24cc54d34c660d0e7028c89379535c63634647ac33047daaaa73112c9ed31fd",
+        "workbench": "../engine/be591843ada937f5860f8ca1e8413aecc0d9c3bc149fe9f6edac52a2d51ebfea/a9934adb11eff72d7da4881ce22057add923918f6531412f193156a4de4f2ed3.png",
+        "workbench_sha256": "a9934adb11eff72d7da4881ce22057add923918f6531412f193156a4de4f2ed3",
+        "context_type": "brush-overlap-v1"
+      },
+      "scorer": "Dot",
+      "review_pass": "workbench_graphical",
+      "reviewer_kind": "dot",
+      "review_state": "dot_rated",
+      "owner_calibration_status": "pending"
+    },
+    {
+      "asset_id": "art-acac069-f141821bc4f1e1e8edcb",
+      "run_id": "acac069-terra-brush-use-cues",
+      "job_id": "069-brush-03-64-0",
+      "cohort": "ACAC069",
+      "model": "gpt-5.6-terra",
+      "kind": "brush",
+      "subject": "diamond grip paving",
+      "variant": "terse",
+      "width": 64,
+      "height": 64,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 1741,
+        "occupied_bounds_xyxy": [
+          3,
+          3,
+          61,
+          61
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/art-acac069-f141821bc4f1e1e8edcb.png",
+        "source_sha256": "ce19f54591312dae0703ed7f3054976810594ddc0b6f0c007b0796641b6d4559",
+        "workbench": "../engine/5a4369e764d54442eab5f271ce854bf5cfc9fb755b029c124847abbb5a07f753/462c7056f8e43a2d458b991a1cdaef6c1e455c33ef3bf857a1803d5ded561ddb.png",
+        "workbench_sha256": "462c7056f8e43a2d458b991a1cdaef6c1e455c33ef3bf857a1803d5ded561ddb",
+        "context_type": "brush-overlap-v1"
+      }
+    },
+    {
+      "asset_id": "art-acac069-c261d7b80bca262d70af",
+      "run_id": "acac069-terra-brush-use-cues",
+      "job_id": "069-brush-03-64-1",
+      "cohort": "ACAC069",
+      "model": "gpt-5.6-terra",
+      "kind": "brush",
+      "subject": "diamond grip paving",
+      "variant": "contrast",
+      "width": 64,
+      "height": 64,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 2116,
+        "occupied_bounds_xyxy": [
+          4,
+          3,
+          60,
+          61
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/art-acac069-c261d7b80bca262d70af.png",
+        "source_sha256": "167f101ba9cfed07ed09854f90ebeb737a9f53568fd782d1e620667f864d80a4",
+        "workbench": "../engine/cf33f50f6314fdc2bd47c77e04dd7d886e7f2083ed1b89e38d74361329754bdb/388450bc300cf8e8b841688d7cdbb938945b9ae21f6bc756d46a7d2db519f28d.png",
+        "workbench_sha256": "388450bc300cf8e8b841688d7cdbb938945b9ae21f6bc756d46a7d2db519f28d",
+        "context_type": "brush-overlap-v1"
+      }
+    },
+    {
+      "asset_id": "art-acac069-69a974379193dac3c36b",
+      "run_id": "acac069-terra-brush-use-cues",
+      "job_id": "069-brush-03-64-2",
+      "cohort": "ACAC069",
+      "model": "gpt-5.6-terra",
+      "kind": "brush",
+      "subject": "diamond grip paving",
+      "variant": "contrast+use-cue",
+      "width": 64,
+      "height": 64,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 974,
+        "occupied_bounds_xyxy": [
+          8,
+          6,
+          58,
+          56
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/art-acac069-69a974379193dac3c36b.png",
+        "source_sha256": "cf5187adf2d5a410e3c4dd1a219e1b2249be9df2a22a38951515f5c39ede389b",
+        "workbench": "../engine/b5a8ac50be239735368483ed9524c2830d7515a4064adda42043921dd197918e/16e17ae9307205bd075aec3ff342c2681c539a728f3531730dad505ccab03f1c.png",
+        "workbench_sha256": "16e17ae9307205bd075aec3ff342c2681c539a728f3531730dad505ccab03f1c",
+        "context_type": "brush-overlap-v1"
+      }
+    },
+    {
+      "asset_id": "art-acac069-237bff611cd7af588964",
+      "run_id": "acac069-terra-brush-use-cues",
+      "job_id": "069-brush-64-96-0",
+      "cohort": "ACAC069",
+      "model": "gpt-5.6-terra",
+      "kind": "brush",
+      "subject": "mica shear skid",
+      "variant": "terse",
+      "width": 96,
+      "height": 96,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 1584,
+        "occupied_bounds_xyxy": [
+          7,
+          19,
+          89,
+          75
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/art-acac069-237bff611cd7af588964.png",
+        "source_sha256": "fa9e53249b93ed412e3bb5c486d6bb19655c9ed32453bfe996e029e8caca7999",
+        "workbench": "../engine/d248ac07e27ca90bb1e4646c755d151c02f7e24b6f8a71ac5b67267a0b987cd2/2131679e30d01d5ffcfa269562c1af8b1adbe4a22c586e7ae855ecaaf2a26816.png",
+        "workbench_sha256": "2131679e30d01d5ffcfa269562c1af8b1adbe4a22c586e7ae855ecaaf2a26816",
+        "context_type": "brush-overlap-v1"
+      }
+    },
+    {
+      "asset_id": "art-acac069-376facae69c957a9d155",
+      "run_id": "acac069-terra-brush-use-cues",
+      "job_id": "069-brush-64-96-1",
+      "cohort": "ACAC069",
+      "model": "gpt-5.6-terra",
+      "kind": "brush",
+      "subject": "mica shear skid",
+      "variant": "contrast",
+      "width": 96,
+      "height": 96,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 2302,
+        "occupied_bounds_xyxy": [
+          7,
+          19,
+          88,
+          77
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/art-acac069-376facae69c957a9d155.png",
+        "source_sha256": "ae1347b6f8935f031cd05e77b650a71e8cd370920bca00c9955c76ab3a003369",
+        "workbench": "../engine/72faa524388fb4d969a75d7389bbc200d5b475c3ef5a85345d3df73a903f8335/088ed7036f161779bea58ce66742f4c4a1c93291d05adfde4ccfc7c8ab41eeee.png",
+        "workbench_sha256": "088ed7036f161779bea58ce66742f4c4a1c93291d05adfde4ccfc7c8ab41eeee",
+        "context_type": "brush-overlap-v1"
+      }
+    },
+    {
+      "asset_id": "art-acac069-009aa21a5b060ce605aa",
+      "run_id": "acac069-terra-brush-use-cues",
+      "job_id": "069-brush-64-96-2",
+      "cohort": "ACAC069",
+      "model": "gpt-5.6-terra",
+      "kind": "brush",
+      "subject": "mica shear skid",
+      "variant": "contrast+use-cue",
+      "width": 96,
+      "height": 96,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 2256,
+        "occupied_bounds_xyxy": [
+          7,
+          22,
+          91,
+          82
+        ]
+      },
+      "rating_status": "rated",
+      "scores": {
+        "dab_readability": 5,
+        "overlap_continuity": 4,
+        "edge_taper_control": 4,
+        "detail_intricacy": 4,
+        "composition": 4,
+        "aesthetic_coherence": 4
+      },
+      "observation": "Mica shear has a readable tapered direction at the large size without turning into a solid strip under overlap.",
+      "evidence": {
+        "source_png": "previews/art-acac069-009aa21a5b060ce605aa.png",
+        "source_sha256": "dbab8bd31b658a5088f501cf167445eacf544ed7dfce3ebbf6d957a5cbbfe953",
+        "workbench": "../engine/94501cb7eacef7b874c74429c9576913fc3750ee3d8742c7a5862d004a06955e/d47583b1e06769d3892d814e0bf9193bff63f0dec947f951e79a81fa49ed8447.png",
+        "workbench_sha256": "d47583b1e06769d3892d814e0bf9193bff63f0dec947f951e79a81fa49ed8447",
+        "context_type": "brush-overlap-v1"
+      },
+      "scorer": "Dot",
+      "review_pass": "workbench_graphical",
+      "reviewer_kind": "dot",
+      "review_state": "dot_rated",
+      "owner_calibration_status": "pending"
+    },
+    {
+      "asset_id": "art-acac069-bb74cf7c09fcb76fbd2a",
+      "run_id": "acac069-terra-brush-use-cues",
+      "job_id": "069-brush-29-32-0",
+      "cohort": "ACAC069",
+      "model": "gpt-5.6-terra",
+      "kind": "brush",
+      "subject": "paper fibre loose edge",
+      "variant": "terse",
+      "width": 32,
+      "height": 32,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 514,
+        "occupied_bounds_xyxy": [
+          2,
+          3,
+          29,
+          29
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/art-acac069-bb74cf7c09fcb76fbd2a.png",
+        "source_sha256": "2933424c81fd518fe9a227767ffcd07b06da3526c5d2e25e7392550c2e4ff4d2",
+        "workbench": "../engine/3c337db8a6d4d1a73cb64d4a11dbeb83b743ce75f0ae42d25dd7d2104e2176be/056544ca86c160f60a91e73e335218fd9527002c61b04e53e4bc3acf5a39083f.png",
+        "workbench_sha256": "056544ca86c160f60a91e73e335218fd9527002c61b04e53e4bc3acf5a39083f",
+        "context_type": "brush-overlap-v1"
+      }
+    },
+    {
+      "asset_id": "art-acac069-517e72fc28928a53feb5",
+      "run_id": "acac069-terra-brush-use-cues",
+      "job_id": "069-brush-29-32-1",
+      "cohort": "ACAC069",
+      "model": "gpt-5.6-terra",
+      "kind": "brush",
+      "subject": "paper fibre loose edge",
+      "variant": "contrast",
+      "width": 32,
+      "height": 32,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 525,
+        "occupied_bounds_xyxy": [
+          2,
+          4,
+          29,
+          29
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/art-acac069-517e72fc28928a53feb5.png",
+        "source_sha256": "88d22d9c9054b5b7939a432312b90734f75258095e622ec935ba151bef36f68e",
+        "workbench": "../engine/1b7f56169032ab0cd6d0a9f7b859bdbb30d405e944f697b3046cbd0117efe9b1/a863c0b2e9cb97560e3abf47e30c95cbe9cb3e005f5af85047d911dd7e58b50b.png",
+        "workbench_sha256": "a863c0b2e9cb97560e3abf47e30c95cbe9cb3e005f5af85047d911dd7e58b50b",
+        "context_type": "brush-overlap-v1"
+      }
+    },
+    {
+      "asset_id": "art-acac069-40a8b4d0d47633cd7fec",
+      "run_id": "acac069-terra-brush-use-cues",
+      "job_id": "069-brush-29-32-2",
+      "cohort": "ACAC069",
+      "model": "gpt-5.6-terra",
+      "kind": "brush",
+      "subject": "paper fibre loose edge",
+      "variant": "contrast+use-cue",
+      "width": 32,
+      "height": 32,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 316,
+        "occupied_bounds_xyxy": [
+          2,
+          5,
+          29,
+          28
+        ]
+      },
+      "rating_status": "rated",
+      "scores": {
+        "dab_readability": 4,
+        "overlap_continuity": 5,
+        "edge_taper_control": 5,
+        "detail_intricacy": 4,
+        "composition": 4,
+        "aesthetic_coherence": 5
+      },
+      "observation": "Loose paper fibres keep air between the strands. Stacked dabs retain breakup rather than drawing an obvious patch boundary.",
+      "evidence": {
+        "source_png": "previews/art-acac069-40a8b4d0d47633cd7fec.png",
+        "source_sha256": "4677194c2c133d5a838c420f07cc3d936ce77f7ff8ae358f650a3bb26881aaf0",
+        "workbench": "../engine/9297ec1f55403e4769fa50edbf04608cc3b0f631816dab7d8c69d547a196438b/dec00e6ed3ea0e3dcbcd1f67e48135c4e63a752a7381e061cd6c6f7c08644812.png",
+        "workbench_sha256": "dec00e6ed3ea0e3dcbcd1f67e48135c4e63a752a7381e061cd6c6f7c08644812",
+        "context_type": "brush-overlap-v1"
+      },
+      "scorer": "Dot",
+      "review_pass": "workbench_graphical",
+      "reviewer_kind": "dot",
+      "review_state": "dot_rated",
+      "owner_calibration_status": "pending"
+    },
+    {
+      "asset_id": "art-acac069-fd5067a9305d2ae37028",
+      "run_id": "acac069-terra-brush-use-cues",
+      "job_id": "069-brush-15-48-0",
+      "cohort": "ACAC069",
+      "model": "gpt-5.6-terra",
+      "kind": "brush",
+      "subject": "bronze flecked porcelain",
+      "variant": "terse",
+      "width": 48,
+      "height": 48,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 1301,
+        "occupied_bounds_xyxy": [
+          3,
+          5,
+          45,
+          44
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/art-acac069-fd5067a9305d2ae37028.png",
+        "source_sha256": "5add895b2f0ad5f60a0aefb616b8e28b1585dcd5af092488dee65d720df5ea02",
+        "workbench": "../engine/bf664526221a12ee6187e79f63bd01a791c86f690f7fc775943af433809c4918/66bf95cc809c1fe37d88cccfb16af945bcf7619ca9832dd66580369b16413826.png",
+        "workbench_sha256": "66bf95cc809c1fe37d88cccfb16af945bcf7619ca9832dd66580369b16413826",
+        "context_type": "brush-overlap-v1"
+      }
+    },
+    {
+      "asset_id": "art-acac069-754168bd25270d0ac09d",
+      "run_id": "acac069-terra-brush-use-cues",
+      "job_id": "069-brush-15-48-1",
+      "cohort": "ACAC069",
+      "model": "gpt-5.6-terra",
+      "kind": "brush",
+      "subject": "bronze flecked porcelain",
+      "variant": "contrast",
+      "width": 48,
+      "height": 48,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 1202,
+        "occupied_bounds_xyxy": [
+          5,
+          6,
+          43,
+          43
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/art-acac069-754168bd25270d0ac09d.png",
+        "source_sha256": "d3c4441710fc674cd5ba6f808f2d5990f49e758f54a131b8c557abbd19861f47",
+        "workbench": "../engine/ea79d3a71a5837c6fddcc395d4c95e1b91b5f8520ae63a8da6940c11fc6d61c7/04da2ba50d0b1b743393d328fbaca1b41b8f2fad4112e5116a60080958154d5b.png",
+        "workbench_sha256": "04da2ba50d0b1b743393d328fbaca1b41b8f2fad4112e5116a60080958154d5b",
+        "context_type": "brush-overlap-v1"
+      }
+    },
+    {
+      "asset_id": "art-acac069-9855b8e8a6a061a936d1",
+      "run_id": "acac069-terra-brush-use-cues",
+      "job_id": "069-brush-15-48-2",
+      "cohort": "ACAC069",
+      "model": "gpt-5.6-terra",
+      "kind": "brush",
+      "subject": "bronze flecked porcelain",
+      "variant": "contrast+use-cue",
+      "width": 48,
+      "height": 48,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 904,
+        "occupied_bounds_xyxy": [
+          5,
+          10,
+          44,
+          45
+        ]
+      },
+      "rating_status": "rated",
+      "scores": {
+        "dab_readability": 4,
+        "overlap_continuity": 5,
+        "edge_taper_control": 4,
+        "detail_intricacy": 4,
+        "composition": 4,
+        "aesthetic_coherence": 4
+      },
+      "observation": "Bronze flecks work as scattered wear: multiple dabs build texture without leaving a strong silhouette.",
+      "evidence": {
+        "source_png": "previews/art-acac069-9855b8e8a6a061a936d1.png",
+        "source_sha256": "ec8f563b96c6cd83082855781427ffbee2fac989ea93df16b5e1cc9d6876907d",
+        "workbench": "../engine/e146966fed01cbf60f1511d32512514e0709fa405a594d31b2fd2e9b4a601482/26ba2d8113dc9babfc7cc3422278661b29d108aeb18d30ae68da0d55b63c9087.png",
+        "workbench_sha256": "26ba2d8113dc9babfc7cc3422278661b29d108aeb18d30ae68da0d55b63c9087",
+        "context_type": "brush-overlap-v1"
+      },
+      "scorer": "Dot",
+      "review_pass": "workbench_graphical",
+      "reviewer_kind": "dot",
+      "review_state": "dot_rated",
+      "owner_calibration_status": "pending"
+    },
+    {
+      "asset_id": "art-acac069-bd036fb1a600ee07308f",
+      "run_id": "acac069-terra-brush-use-cues",
+      "job_id": "069-brush-12-64-0",
+      "cohort": "ACAC069",
+      "model": "gpt-5.6-terra",
+      "kind": "brush",
+      "subject": "black salt-glazed ceramic",
+      "variant": "terse",
+      "width": 64,
+      "height": 64,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 1246,
+        "occupied_bounds_xyxy": [
+          17,
+          3,
+          45,
+          61
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/art-acac069-bd036fb1a600ee07308f.png",
+        "source_sha256": "f718c324b1a757c62cd4da32946f56a14c5c6740b290d91815c2cf7665011cd5",
+        "workbench": "../engine/8e552940cedd4729746b3fc5dc8980e6abfe8b8850c711d6f165caced0370564/7fceb11a8889752a603fbf56cf67e479051bfbb2b831871756529dbca39d538b.png",
+        "workbench_sha256": "7fceb11a8889752a603fbf56cf67e479051bfbb2b831871756529dbca39d538b",
+        "context_type": "brush-overlap-v1"
+      }
+    },
+    {
+      "asset_id": "art-acac069-3c12b68976d4eebf91de",
+      "run_id": "acac069-terra-brush-use-cues",
+      "job_id": "069-brush-12-64-1",
+      "cohort": "ACAC069",
+      "model": "gpt-5.6-terra",
+      "kind": "brush",
+      "subject": "black salt-glazed ceramic",
+      "variant": "contrast",
+      "width": 64,
+      "height": 64,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 929,
+        "occupied_bounds_xyxy": [
+          6,
+          5,
+          59,
+          61
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/art-acac069-3c12b68976d4eebf91de.png",
+        "source_sha256": "cf47b051491e31bf62a761a223680bf5c1972052d44f5efc2cfa88b921f56b74",
+        "workbench": "../engine/35b00b3f3d5d043e92126844234d40a8d6231c402631ac91eb708ab41bb1a2cd/0080e1b9229fbe5d15894185f10a6e17cb03396b41d60f02f02d9b880c45f939.png",
+        "workbench_sha256": "0080e1b9229fbe5d15894185f10a6e17cb03396b41d60f02f02d9b880c45f939",
+        "context_type": "brush-overlap-v1"
+      }
+    },
+    {
+      "asset_id": "art-acac069-7c0f52f04f9bd90e81c4",
+      "run_id": "acac069-terra-brush-use-cues",
+      "job_id": "069-brush-12-64-2",
+      "cohort": "ACAC069",
+      "model": "gpt-5.6-terra",
+      "kind": "brush",
+      "subject": "black salt-glazed ceramic",
+      "variant": "contrast+use-cue",
+      "width": 64,
+      "height": 64,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 1563,
+        "occupied_bounds_xyxy": [
+          4,
+          5,
+          60,
+          61
+        ]
+      },
+      "rating_status": "rated",
+      "scores": {
+        "dab_readability": 4,
+        "overlap_continuity": 2,
+        "edge_taper_control": 2,
+        "detail_intricacy": 3,
+        "composition": 2,
+        "aesthetic_coherence": 3
+      },
+      "observation": "High-coverage dark marks become obvious repeating clumps under overlap. Better for isolated deposits than steady broad application.",
+      "evidence": {
+        "source_png": "previews/art-acac069-7c0f52f04f9bd90e81c4.png",
+        "source_sha256": "1d59dcc065a32f314730ad1d57f3dcd7b935fc0d63c6d0126c0f4f30fe0c10ba",
+        "workbench": "../engine/55f00e60c664430ae349d81a37d88c541b2c29e4a8506d07d45d6ed07e654b07/af6d853bdf101df134ba9237ecc60866444a58ebcee44a98fcf4de57cf985cd4.png",
+        "workbench_sha256": "af6d853bdf101df134ba9237ecc60866444a58ebcee44a98fcf4de57cf985cd4",
+        "context_type": "brush-overlap-v1"
+      },
+      "scorer": "Dot",
+      "review_pass": "workbench_graphical",
+      "reviewer_kind": "dot",
+      "review_state": "dot_rated",
+      "owner_calibration_status": "pending"
+    },
+    {
+      "asset_id": "art-acac069-8708f276330ac8d69c3b",
+      "run_id": "acac069-terra-brush-use-cues",
+      "job_id": "069-brush-26-96-0",
+      "cohort": "ACAC069",
+      "model": "gpt-5.6-terra",
+      "kind": "brush",
+      "subject": "charcoal crumb fall",
+      "variant": "terse",
+      "width": 96,
+      "height": 96,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 1249,
+        "occupied_bounds_xyxy": [
+          25,
+          11,
+          72,
+          92
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/art-acac069-8708f276330ac8d69c3b.png",
+        "source_sha256": "db5fb338481d710a0e28358c5ddbab1e0140b4935b75ad13f4b5e4d1d8e32f53",
+        "workbench": "../engine/5ff1c7de827952b0f18b7b99b6ba1f59b0e7c5a57906b94ac50161cf7f92f6b4/67cbff596a806d14c699ba251b3438c34a0893771cd8e3a394ed4983ab6f6298.png",
+        "workbench_sha256": "67cbff596a806d14c699ba251b3438c34a0893771cd8e3a394ed4983ab6f6298",
+        "context_type": "brush-overlap-v1"
+      }
+    },
+    {
+      "asset_id": "art-acac069-669a8ad04bb2eedb2a3c",
+      "run_id": "acac069-terra-brush-use-cues",
+      "job_id": "069-brush-26-96-1",
+      "cohort": "ACAC069",
+      "model": "gpt-5.6-terra",
+      "kind": "brush",
+      "subject": "charcoal crumb fall",
+      "variant": "contrast",
+      "width": 96,
+      "height": 96,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 1829,
+        "occupied_bounds_xyxy": [
+          20,
+          12,
+          69,
+          87
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/art-acac069-669a8ad04bb2eedb2a3c.png",
+        "source_sha256": "d876fab477013c08efa99745f45acfea065a9b82a4dc823517d7ce3206ca1e67",
+        "workbench": "../engine/6d91e98337a4a9215012b44cfcdf64d458143131971d479af717ed9583023a02/724079c95c0ac7c9714024374113a62d47402f7a71aeb11e6e1b1f4fd962cdb9.png",
+        "workbench_sha256": "724079c95c0ac7c9714024374113a62d47402f7a71aeb11e6e1b1f4fd962cdb9",
+        "context_type": "brush-overlap-v1"
+      }
+    },
+    {
+      "asset_id": "art-acac069-a44ddd51e67b4239d3fd",
+      "run_id": "acac069-terra-brush-use-cues",
+      "job_id": "069-brush-26-96-2",
+      "cohort": "ACAC069",
+      "model": "gpt-5.6-terra",
+      "kind": "brush",
+      "subject": "charcoal crumb fall",
+      "variant": "contrast+use-cue",
+      "width": 96,
+      "height": 96,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": null,
+        "filled_cells": 2142,
+        "occupied_bounds_xyxy": [
+          12,
+          15,
+          87,
+          91
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/art-acac069-a44ddd51e67b4239d3fd.png",
+        "source_sha256": "19db9bdeebdd1a575fa86de32b0bde1542a9100c6acf7102d701e5dbdf989efc",
+        "workbench": "../engine/324b9c03c0d0ed1215a9a334ee8334d3141be64104750c0a6e4c9ec9db36a3dc/d9ad3833cd86e22c9cbf3fe39713f42bfc5a656b1deead66ee3766f91990a608.png",
+        "workbench_sha256": "d9ad3833cd86e22c9cbf3fe39713f42bfc5a656b1deead66ee3766f91990a608",
+        "context_type": "brush-overlap-v1"
+      }
     }
+  ],
+  "cohorts": [
+    "ACAC059",
+    "ACAC069"
   ]
 }

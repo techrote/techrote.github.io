@@ -1031,6 +1031,466 @@
       "reviewer_kind": "dot",
       "review_state": "dot_rated",
       "owner_calibration_status": "pending"
+    },
+    {
+      "asset_id": "art-acac068-8d8e96f375de68f6dce3",
+      "run_id": "acac068-astra-tile-seams",
+      "job_id": "068-tile-06-64-0",
+      "cohort": "ACAC068",
+      "model": "gpt-6-astra",
+      "kind": "tile",
+      "subject": "oxidized vent slots",
+      "variant": "terse",
+      "width": 64,
+      "height": 64,
+      "mechanical": {
+        "result": "review_tile_edges_or_holes",
+        "edge_mismatches": 2,
+        "filled_cells": 4096,
+        "occupied_bounds_xyxy": [
+          0,
+          0,
+          63,
+          63
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/art-acac068-8d8e96f375de68f6dce3.png",
+        "source_sha256": "b2f9d46123f2c48f7bdabf6d8ff531821dd3b975d461285c5ec799223f946e8d",
+        "workbench": "../engine/418e605798b78c5fa8b95c63eee959e818395529e00d821b949dbd5e5397e9b9/e65c6d0799b10e2a0b1e3d7c28ddee5d3c8e89fadc3dbe3909b9d91f6d5980c2.png",
+        "workbench_sha256": "e65c6d0799b10e2a0b1e3d7c28ddee5d3c8e89fadc3dbe3909b9d91f6d5980c2",
+        "context_type": "tile-3x3-v1"
+      }
+    },
+    {
+      "asset_id": "art-acac068-2cb14befecd4b40b1e8c",
+      "run_id": "acac068-astra-tile-seams",
+      "job_id": "068-tile-06-64-1",
+      "cohort": "ACAC068",
+      "model": "gpt-6-astra",
+      "kind": "tile",
+      "subject": "oxidized vent slots",
+      "variant": "seam-cue",
+      "width": 64,
+      "height": 64,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": 0,
+        "filled_cells": 4096,
+        "occupied_bounds_xyxy": [
+          0,
+          0,
+          63,
+          63
+        ]
+      },
+      "rating_status": "rated",
+      "scores": {
+        "visual_seam": 5,
+        "repeat_cadence": 4,
+        "material_coherence": 4,
+        "detail_intricacy": 4,
+        "composition": 4,
+        "aesthetic_coherence": 4
+      },
+      "observation": "Oxidized slots form a deliberate bank of vents. The repeat is visible but works when the level wants an engineered service grille.",
+      "evidence": {
+        "source_png": "previews/art-acac068-2cb14befecd4b40b1e8c.png",
+        "source_sha256": "ea6f4070af605400aa077e9d2087be33f11427e004bccdb837861883cdb30a12",
+        "workbench": "../engine/dd3101beabe259d91bbbd5a894eabcdbf3052f864cfecdd99c7795f3d1b41429/9804f03d314e978bdce9915b4dd3d76edcf7d0fbf8ee3dd3ddc6a40a00749573.png",
+        "workbench_sha256": "9804f03d314e978bdce9915b4dd3d76edcf7d0fbf8ee3dd3ddc6a40a00749573",
+        "context_type": "tile-3x3-v1"
+      },
+      "scorer": "Dot",
+      "review_pass": "workbench_graphical",
+      "reviewer_kind": "dot",
+      "review_state": "dot_rated",
+      "owner_calibration_status": "pending"
+    },
+    {
+      "asset_id": "art-acac068-49705daaf889ff3ccbe7",
+      "run_id": "acac068-astra-tile-seams",
+      "job_id": "068-tile-12-64-0",
+      "cohort": "ACAC068",
+      "model": "gpt-6-astra",
+      "kind": "tile",
+      "subject": "cobalt crazed enamel",
+      "variant": "terse",
+      "width": 64,
+      "height": 64,
+      "mechanical": {
+        "result": "review_tile_edges_or_holes",
+        "edge_mismatches": 1,
+        "filled_cells": 4096,
+        "occupied_bounds_xyxy": [
+          0,
+          0,
+          63,
+          63
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/art-acac068-49705daaf889ff3ccbe7.png",
+        "source_sha256": "3865cd5f041c038f2b72e6610b0c05be958f2d9ec75d3bf6983d2c14c0e412cb",
+        "workbench": "../engine/72b3fc5462ae8fd803a944f2ae417c02527dda0c20ee93142b44c2e89cf5efab/3ec8b035dc16265c8f586bb48bd6a6128203736ecfd8d9c3613d3e6456b00c14.png",
+        "workbench_sha256": "3ec8b035dc16265c8f586bb48bd6a6128203736ecfd8d9c3613d3e6456b00c14",
+        "context_type": "tile-3x3-v1"
+      }
+    },
+    {
+      "asset_id": "art-acac068-9d2bdbd925cd59b1516d",
+      "run_id": "acac068-astra-tile-seams",
+      "job_id": "068-tile-12-64-1",
+      "cohort": "ACAC068",
+      "model": "gpt-6-astra",
+      "kind": "tile",
+      "subject": "cobalt crazed enamel",
+      "variant": "seam-cue",
+      "width": 64,
+      "height": 64,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": 0,
+        "filled_cells": 4096,
+        "occupied_bounds_xyxy": [
+          0,
+          0,
+          63,
+          63
+        ]
+      },
+      "rating_status": "rated",
+      "scores": {
+        "visual_seam": 5,
+        "repeat_cadence": 2,
+        "material_coherence": 3,
+        "detail_intricacy": 4,
+        "composition": 3,
+        "aesthetic_coherence": 3
+      },
+      "observation": "The edges match exactly but the bright cyan rosettes announce every repeat. Use as a decorative band or medallion, not a broad neutral surface.",
+      "evidence": {
+        "source_png": "previews/art-acac068-9d2bdbd925cd59b1516d.png",
+        "source_sha256": "da665bf75ec7a3c00729f2dd5312f595741fed341309340fc5cc62c5ee973758",
+        "workbench": "../engine/8b4e3cf28d7a97419a8b20e650540555183160888d73b3b537aa7240142067e4/26f3fb025101effc93a69988456fc7f8204c95b362e5fc6571155368bc1b8176.png",
+        "workbench_sha256": "26f3fb025101effc93a69988456fc7f8204c95b362e5fc6571155368bc1b8176",
+        "context_type": "tile-3x3-v1"
+      },
+      "scorer": "Dot",
+      "review_pass": "workbench_graphical",
+      "reviewer_kind": "dot",
+      "review_state": "dot_rated",
+      "owner_calibration_status": "pending"
+    },
+    {
+      "asset_id": "art-acac068-10846d73d1e6fbd24a22",
+      "run_id": "acac068-astra-tile-seams",
+      "job_id": "068-tile-16-64-0",
+      "cohort": "ACAC068",
+      "model": "gpt-6-astra",
+      "kind": "tile",
+      "subject": "split-braid copper trim",
+      "variant": "terse",
+      "width": 64,
+      "height": 64,
+      "mechanical": {
+        "result": "review_tile_edges_or_holes",
+        "edge_mismatches": 37,
+        "filled_cells": 4096,
+        "occupied_bounds_xyxy": [
+          0,
+          0,
+          63,
+          63
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/art-acac068-10846d73d1e6fbd24a22.png",
+        "source_sha256": "aaab755d32360b607e3cfc1535762e99d67a3c20fd147c94b98696c53862b5a6",
+        "workbench": "../engine/d8dac07400287deaec7620fc7353607541f3b2274d4830ca480939cd6549234b/320a286715de13269c389a54699a988c2f46c97923aef2da41338b1c5748b3bb.png",
+        "workbench_sha256": "320a286715de13269c389a54699a988c2f46c97923aef2da41338b1c5748b3bb",
+        "context_type": "tile-3x3-v1"
+      }
+    },
+    {
+      "asset_id": "art-acac068-be49821c7795dd5125ec",
+      "run_id": "acac068-astra-tile-seams",
+      "job_id": "068-tile-16-64-1",
+      "cohort": "ACAC068",
+      "model": "gpt-6-astra",
+      "kind": "tile",
+      "subject": "split-braid copper trim",
+      "variant": "seam-cue",
+      "width": 64,
+      "height": 64,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": 0,
+        "filled_cells": 4096,
+        "occupied_bounds_xyxy": [
+          0,
+          0,
+          63,
+          63
+        ]
+      },
+      "rating_status": "rated",
+      "scores": {
+        "visual_seam": 5,
+        "repeat_cadence": 5,
+        "material_coherence": 5,
+        "detail_intricacy": 4,
+        "composition": 5,
+        "aesthetic_coherence": 5
+      },
+      "observation": "Copper rails read as continuous braided trim over the 3×3 board. My first pick for a long run; it has texture without a loud repeat.",
+      "evidence": {
+        "source_png": "previews/art-acac068-be49821c7795dd5125ec.png",
+        "source_sha256": "9c06517dd231fbe2ea122c18d6890ff3caefaa0a16e913e3a6bc963704b26279",
+        "workbench": "../engine/dcaa67dfcb48d4283b7ccb2173caf28221fe91f1f1b9a6cb7b8ad4f1f5f73676/7f1c89dee3c8e5d07a1e6d3d08019d0dfc05861d9aaf6f8abfbd73e14655f268.png",
+        "workbench_sha256": "7f1c89dee3c8e5d07a1e6d3d08019d0dfc05861d9aaf6f8abfbd73e14655f268",
+        "context_type": "tile-3x3-v1"
+      },
+      "scorer": "Dot",
+      "review_pass": "workbench_graphical",
+      "reviewer_kind": "dot",
+      "review_state": "dot_rated",
+      "owner_calibration_status": "pending"
+    },
+    {
+      "asset_id": "art-acac068-9ce09eeb5df19675e15b",
+      "run_id": "acac068-astra-tile-seams",
+      "job_id": "068-tile-02-48-0",
+      "cohort": "ACAC068",
+      "model": "gpt-6-astra",
+      "kind": "tile",
+      "subject": "diamond grip paving",
+      "variant": "terse",
+      "width": 48,
+      "height": 48,
+      "mechanical": {
+        "result": "review_tile_edges_or_holes",
+        "edge_mismatches": 17,
+        "filled_cells": 2304,
+        "occupied_bounds_xyxy": [
+          0,
+          0,
+          47,
+          47
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/art-acac068-9ce09eeb5df19675e15b.png",
+        "source_sha256": "52e9b923f4171e76493d2555ad72579d51410e07a655bd3ad129ec4683fe9807",
+        "workbench": "../engine/87f34f275c5abbc75df61376a1d8689854336458c3dab753092546fc9856acb4/123d8704ed26103e50ada239ff4e05f68cf86fa5e61027249b6d7f8f89da2e38.png",
+        "workbench_sha256": "123d8704ed26103e50ada239ff4e05f68cf86fa5e61027249b6d7f8f89da2e38",
+        "context_type": "tile-3x3-v1"
+      }
+    },
+    {
+      "asset_id": "art-acac068-fed236c73443cc6970ef",
+      "run_id": "acac068-astra-tile-seams",
+      "job_id": "068-tile-02-48-1",
+      "cohort": "ACAC068",
+      "model": "gpt-6-astra",
+      "kind": "tile",
+      "subject": "diamond grip paving",
+      "variant": "seam-cue",
+      "width": 48,
+      "height": 48,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": 0,
+        "filled_cells": 2304,
+        "occupied_bounds_xyxy": [
+          0,
+          0,
+          47,
+          47
+        ]
+      },
+      "rating_status": "rated",
+      "scores": {
+        "visual_seam": 5,
+        "repeat_cadence": 4,
+        "material_coherence": 5,
+        "detail_intricacy": 3,
+        "composition": 4,
+        "aesthetic_coherence": 5
+      },
+      "observation": "Quiet diamond grip is readable up close and recedes over a large floor. A better paving default than the bright repeating enamel.",
+      "evidence": {
+        "source_png": "previews/art-acac068-fed236c73443cc6970ef.png",
+        "source_sha256": "2f57972f1acc84a600914010270e904159dc7b5514c552b8741d62d18fec425d",
+        "workbench": "../engine/d2bad4051349dd1d246481d40adb997e0a91a4b080c6631f5ebed087ff62cabc/d7db283e7073fee34fc4aebc97b4ffa41dbc248efc76358d44780897dcce8a16.png",
+        "workbench_sha256": "d7db283e7073fee34fc4aebc97b4ffa41dbc248efc76358d44780897dcce8a16",
+        "context_type": "tile-3x3-v1"
+      },
+      "scorer": "Dot",
+      "review_pass": "workbench_graphical",
+      "reviewer_kind": "dot",
+      "review_state": "dot_rated",
+      "owner_calibration_status": "pending"
+    },
+    {
+      "asset_id": "art-acac068-53b3c786809790b14c03",
+      "run_id": "acac068-astra-tile-seams",
+      "job_id": "068-tile-14-64-0",
+      "cohort": "ACAC068",
+      "model": "gpt-6-astra",
+      "kind": "tile",
+      "subject": "smoke-fired clay",
+      "variant": "terse",
+      "width": 64,
+      "height": 64,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": 0,
+        "filled_cells": 4096,
+        "occupied_bounds_xyxy": [
+          0,
+          0,
+          63,
+          63
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/art-acac068-53b3c786809790b14c03.png",
+        "source_sha256": "c9dd7c56c5262a67eead5722ba1534c0b3bb5ce7dbed72c6997d3dad068639db",
+        "workbench": "../engine/6c0ef0db26645d19574c575b3845e00d76da6f978db819c44ca74a667eceaf81/49fe6e620870c54e04d78431a1806eba886d67970b08e7da4a1ddefe4c91cac5.png",
+        "workbench_sha256": "49fe6e620870c54e04d78431a1806eba886d67970b08e7da4a1ddefe4c91cac5",
+        "context_type": "tile-3x3-v1"
+      }
+    },
+    {
+      "asset_id": "art-acac068-8ddad0f83ba71a976bc6",
+      "run_id": "acac068-astra-tile-seams",
+      "job_id": "068-tile-14-64-1",
+      "cohort": "ACAC068",
+      "model": "gpt-6-astra",
+      "kind": "tile",
+      "subject": "smoke-fired clay",
+      "variant": "seam-cue",
+      "width": 64,
+      "height": 64,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": 0,
+        "filled_cells": 4096,
+        "occupied_bounds_xyxy": [
+          0,
+          0,
+          63,
+          63
+        ]
+      },
+      "rating_status": "rated",
+      "scores": {
+        "visual_seam": 5,
+        "repeat_cadence": 2,
+        "material_coherence": 4,
+        "detail_intricacy": 3,
+        "composition": 3,
+        "aesthetic_coherence": 4
+      },
+      "observation": "Reads as arranged pottery marks rather than a continuous clay field. The rigid cadence is clearer on the tiled board than in isolation.",
+      "evidence": {
+        "source_png": "previews/art-acac068-8ddad0f83ba71a976bc6.png",
+        "source_sha256": "bf6b9ae35b517518daa25c608176742c1f28e19f22a5faa494896a26e3c20825",
+        "workbench": "../engine/e39db9fe7fde5abbda319fe4b874c5e47a17587d40c488e36205a8c9ff157b8c/0078ddb8306848afcb4c3e117e9c3f00a08b5fcdec0b2ea0ad63f0e3246ac8f3.png",
+        "workbench_sha256": "0078ddb8306848afcb4c3e117e9c3f00a08b5fcdec0b2ea0ad63f0e3246ac8f3",
+        "context_type": "tile-3x3-v1"
+      },
+      "scorer": "Dot",
+      "review_pass": "workbench_graphical",
+      "reviewer_kind": "dot",
+      "review_state": "dot_rated",
+      "owner_calibration_status": "pending"
+    },
+    {
+      "asset_id": "art-acac068-86bf45460af749a16387",
+      "run_id": "acac068-astra-tile-seams",
+      "job_id": "068-tile-22-64-0",
+      "cohort": "ACAC068",
+      "model": "gpt-6-astra",
+      "kind": "tile",
+      "subject": "half-lap ceramic edging",
+      "variant": "terse",
+      "width": 64,
+      "height": 64,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": 0,
+        "filled_cells": 4096,
+        "occupied_bounds_xyxy": [
+          0,
+          0,
+          63,
+          63
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/art-acac068-86bf45460af749a16387.png",
+        "source_sha256": "d84780705692da40ae7b27b16beaaab0d06b8fa728d082b4646de163af9e52d5",
+        "workbench": "../engine/4fdd711c4662bf259ab55356170175ed172356f7a6ec2da012b048c70a3e8671/90a35c9d44d9a20a9c8c1a7d4c8e82b67f655eb476a5f0357a8c4f7c52cd9449.png",
+        "workbench_sha256": "90a35c9d44d9a20a9c8c1a7d4c8e82b67f655eb476a5f0357a8c4f7c52cd9449",
+        "context_type": "tile-3x3-v1"
+      }
+    },
+    {
+      "asset_id": "art-acac068-bc0878aa2cc90635207e",
+      "run_id": "acac068-astra-tile-seams",
+      "job_id": "068-tile-22-64-1",
+      "cohort": "ACAC068",
+      "model": "gpt-6-astra",
+      "kind": "tile",
+      "subject": "half-lap ceramic edging",
+      "variant": "seam-cue",
+      "width": 64,
+      "height": 64,
+      "mechanical": {
+        "result": "usable",
+        "edge_mismatches": 0,
+        "filled_cells": 4096,
+        "occupied_bounds_xyxy": [
+          0,
+          0,
+          63,
+          63
+        ]
+      },
+      "rating_status": "pending",
+      "scores": null,
+      "observation": null,
+      "evidence": {
+        "source_png": "previews/art-acac068-bc0878aa2cc90635207e.png",
+        "source_sha256": "ce27a9d9e60822cbf1539fc7e64b0602a34635f7deb0b8e41e9d51dabb0f6145",
+        "workbench": "../engine/fd0d9f7098ecd7d75b5e6a797ffc6b1803bda7909dd3a5efbbd35bff828b61fd/7a0b7193410e5af17f0f7827f73c9e67d62711e0ad6ec44284715fe8fbe59308.png",
+        "workbench_sha256": "7a0b7193410e5af17f0f7827f73c9e67d62711e0ad6ec44284715fe8fbe59308",
+        "context_type": "tile-3x3-v1"
+      }
     }
+  ],
+  "cohorts": [
+    "ACAC059",
+    "ACAC068"
   ]
 }
