@@ -1,5 +1,679 @@
 [
   {
+    "asset_id": "astra-depot-wave2-0138",
+    "job_id": "astra-depot-wave2-0138",
+    "source_job_id": "astra-depot-wave2-0138",
+    "subject": "brake slack adjuster",
+    "kind": "stamp",
+    "model": "gpt-6-astra",
+    "variant": "depot study",
+    "width": 64,
+    "height": 64,
+    "review": "workbench-pick",
+    "review_method": "manual graphical Workbench review",
+    "geometric_check": "usable",
+    "tags": [
+      "place:mounted",
+      "theme:blackout-tram-depot",
+      "evidence:workbench"
+    ],
+    "material_ids": [
+      13,
+      23,
+      27,
+      28,
+      29
+    ],
+    "preview": "previews/astra-depot-wave2-0138.png",
+    "preview_sha256": "e09ca5063c600b6a6e91a53b2be2423d236a1d89ca83943abc29554929d60b6f",
+    "workbench": null,
+    "cohort": "Blackout Tram Depot",
+    "anchor_xy": [
+      32,
+      60
+    ],
+    "occupied_bounds_xyxy": [
+      6,
+      25,
+      60,
+      60
+    ],
+    "filled": 1495,
+    "visual_note": "Low stance and a continuous runner stand out; the internal linkage still reads after moving to dark brick."
+  },
+  {
+    "asset_id": "astra-depot-0086",
+    "job_id": "astra-depot-0086",
+    "source_job_id": "astra-depot-0086",
+    "subject": "brake-shoe skid",
+    "kind": "stamp",
+    "model": "gpt-6-astra",
+    "variant": "depot study",
+    "width": 64,
+    "height": 64,
+    "review": "workbench-pick",
+    "review_method": "manual graphical Workbench review",
+    "geometric_check": "usable",
+    "tags": [
+      "place:mounted",
+      "theme:blackout-tram-depot",
+      "evidence:workbench"
+    ],
+    "material_ids": [
+      13,
+      23,
+      27,
+      28,
+      29
+    ],
+    "preview": "previews/astra-depot-0086.png",
+    "preview_sha256": "e502a5ac802601feff1d33b679110a5488341802cd3843cffee74c511f8bd852",
+    "workbench": null,
+    "cohort": "Blackout Tram Depot",
+    "anchor_xy": [
+      32,
+      60
+    ],
+    "occupied_bounds_xyxy": [
+      4,
+      28,
+      60,
+      60
+    ],
+    "filled": 1220,
+    "visual_note": "Two open saddles read immediately and the shared plinth is strong; dark brick swallows only the finest upper links."
+  },
+  {
+    "asset_id": "astra-depot-0089",
+    "job_id": "astra-depot-0089",
+    "source_job_id": "astra-depot-0089",
+    "subject": "resistor rack",
+    "kind": "stamp",
+    "model": "gpt-6-astra",
+    "variant": "depot study",
+    "width": 64,
+    "height": 64,
+    "review": "workbench-caution",
+    "review_method": "manual graphical Workbench review",
+    "geometric_check": "usable",
+    "tags": [
+      "place:mounted",
+      "theme:blackout-tram-depot",
+      "evidence:workbench"
+    ],
+    "material_ids": [
+      13,
+      23,
+      27,
+      28,
+      29
+    ],
+    "preview": "previews/astra-depot-0089.png",
+    "preview_sha256": "63e03807ad240882a4d0704a6b4b57c968edf0b6f636629e6d3e3bb662259c92",
+    "workbench": null,
+    "cohort": "Blackout Tram Depot",
+    "anchor_xy": [
+      32,
+      60
+    ],
+    "occupied_bounds_xyxy": [
+      6,
+      26,
+      58,
+      60
+    ],
+    "filled": 1404,
+    "visual_note": "Useful as a recessed panel, but the boxy interior becomes a grid of small strokes rather than a strong silhouette."
+  },
+  {
+    "asset_id": "astra-depot-0039",
+    "job_id": "astra-depot-0039",
+    "source_job_id": "astra-depot-0039",
+    "subject": "wheelset",
+    "kind": "stamp",
+    "model": "gpt-6-astra",
+    "variant": "depot study",
+    "width": 64,
+    "height": 64,
+    "review": "workbench-pick",
+    "review_method": "manual graphical Workbench review",
+    "geometric_check": "usable",
+    "tags": [
+      "place:mounted",
+      "theme:blackout-tram-depot",
+      "evidence:workbench"
+    ],
+    "material_ids": [
+      13,
+      23,
+      27,
+      28,
+      29
+    ],
+    "preview": "previews/astra-depot-0039.png",
+    "preview_sha256": "1c5bc6b88e1c5b465e6768440f5356235843becccb157c9dddffc2858c3a87ee",
+    "workbench": null,
+    "cohort": "Blackout Tram Depot",
+    "anchor_xy": [
+      32,
+      60
+    ],
+    "occupied_bounds_xyxy": [
+      4,
+      28,
+      59,
+      60
+    ],
+    "filled": 1533,
+    "visual_note": "Separate hubs and two feet survive both surfaces. The dark opening under the axle is the strongest part of the shape."
+  },
+  {
+    "asset_id": "astra-depot-0042",
+    "job_id": "astra-depot-0042",
+    "source_job_id": "astra-depot-0042",
+    "subject": "controller drum",
+    "kind": "stamp",
+    "model": "gpt-6-astra",
+    "variant": "depot study",
+    "width": 64,
+    "height": 64,
+    "review": "visually-reviewed",
+    "review_method": "manual graphical Workbench review",
+    "geometric_check": "usable",
+    "tags": [
+      "place:mounted",
+      "theme:blackout-tram-depot",
+      "evidence:workbench"
+    ],
+    "material_ids": [
+      13,
+      23,
+      27,
+      28,
+      29
+    ],
+    "preview": "previews/astra-depot-0042.png",
+    "preview_sha256": "e3aa155e82f79871b9ba8216f548348f0e592a1e132216fd3e7ba14ac6751ea0",
+    "workbench": null,
+    "cohort": "Blackout Tram Depot",
+    "anchor_xy": [
+      32,
+      60
+    ],
+    "occupied_bounds_xyxy": [
+      7,
+      21,
+      58,
+      60
+    ],
+    "filled": 1435,
+    "visual_note": "Good broad drum and a plausible foot. The tiny raised handle needs a lighter wall or a stronger edge."
+  },
+  {
+    "asset_id": "astra-depot-wave2-0038",
+    "job_id": "astra-depot-wave2-0038",
+    "source_job_id": "astra-depot-wave2-0038",
+    "subject": "ceramic standoff comb",
+    "kind": "stamp",
+    "model": "gpt-6-astra",
+    "variant": "depot study",
+    "width": 64,
+    "height": 64,
+    "review": "workbench-pick",
+    "review_method": "manual graphical Workbench review",
+    "geometric_check": "usable",
+    "tags": [
+      "place:mounted",
+      "theme:blackout-tram-depot",
+      "evidence:workbench"
+    ],
+    "material_ids": [
+      13,
+      23,
+      27,
+      28,
+      29
+    ],
+    "preview": "previews/astra-depot-wave2-0038.png",
+    "preview_sha256": "44e1d3b2e29132fc4078089aa4bf11b858228df0885792ba6f7e479a382b6276",
+    "workbench": null,
+    "cohort": "Blackout Tram Depot",
+    "anchor_xy": [
+      32,
+      60
+    ],
+    "occupied_bounds_xyxy": [
+      5,
+      28,
+      58,
+      60
+    ],
+    "filled": 1103,
+    "visual_note": "Three readable ceramic stacks and a single solid base carry the intended shape on either wall."
+  },
+  {
+    "asset_id": "astra-depot-wave2-0041",
+    "job_id": "astra-depot-wave2-0041",
+    "source_job_id": "astra-depot-wave2-0041",
+    "subject": "cable gland cassette",
+    "kind": "stamp",
+    "model": "gpt-6-astra",
+    "variant": "depot study",
+    "width": 64,
+    "height": 64,
+    "review": "visually-reviewed",
+    "review_method": "manual graphical Workbench review",
+    "geometric_check": "usable",
+    "tags": [
+      "place:mounted",
+      "theme:blackout-tram-depot",
+      "evidence:workbench"
+    ],
+    "material_ids": [
+      13,
+      23,
+      27,
+      28,
+      29
+    ],
+    "preview": "previews/astra-depot-wave2-0041.png",
+    "preview_sha256": "f5526076e8fc5772810a2a11d0dcb3d31d5be0a651ff5f17f89daa5c55d73f8f",
+    "workbench": null,
+    "cohort": "Blackout Tram Depot",
+    "anchor_xy": [
+      32,
+      60
+    ],
+    "occupied_bounds_xyxy": [
+      6,
+      31,
+      58,
+      60
+    ],
+    "filled": 1306,
+    "visual_note": "A grounded side-profile housing; several useful cast details disappear into the darker mounting wall."
+  },
+  {
+    "asset_id": "astra-depot-wave2-0087",
+    "job_id": "astra-depot-wave2-0087",
+    "source_job_id": "astra-depot-wave2-0087",
+    "subject": "pantograph contact pack",
+    "kind": "stamp",
+    "model": "gpt-6-astra",
+    "variant": "depot study",
+    "width": 64,
+    "height": 64,
+    "review": "workbench-caution",
+    "review_method": "manual graphical Workbench review",
+    "geometric_check": "usable",
+    "tags": [
+      "place:mounted",
+      "theme:blackout-tram-depot",
+      "evidence:workbench"
+    ],
+    "material_ids": [
+      13,
+      23,
+      27,
+      28,
+      29
+    ],
+    "preview": "previews/astra-depot-wave2-0087.png",
+    "preview_sha256": "5faae636fa2182879a03cc631fb105e26bd41f3b19447aaf3eea1ddb7f1a1d24",
+    "workbench": null,
+    "cohort": "Blackout Tram Depot",
+    "anchor_xy": [
+      32,
+      60
+    ],
+    "occupied_bounds_xyxy": [
+      4,
+      35,
+      60,
+      60
+    ],
+    "filled": 1283,
+    "visual_note": "Twin horizontal housings collapse into a low generic outline; keep it for trim, not as the room landmark."
+  },
+  {
+    "asset_id": "astra-depot-wave2-0088",
+    "job_id": "astra-depot-wave2-0088",
+    "source_job_id": "astra-depot-wave2-0088",
+    "subject": "traction motor terminal head",
+    "kind": "stamp",
+    "model": "gpt-6-astra",
+    "variant": "depot study",
+    "width": 64,
+    "height": 64,
+    "review": "workbench-pick",
+    "review_method": "manual graphical Workbench review",
+    "geometric_check": "usable",
+    "tags": [
+      "place:mounted",
+      "theme:blackout-tram-depot",
+      "evidence:workbench"
+    ],
+    "material_ids": [
+      13,
+      23,
+      27,
+      28,
+      29
+    ],
+    "preview": "previews/astra-depot-wave2-0088.png",
+    "preview_sha256": "125d84912186d11b77cf43618c0c6563b126e1027b6a18ccb7d243bc7c39dab2",
+    "workbench": null,
+    "cohort": "Blackout Tram Depot",
+    "anchor_xy": [
+      32,
+      60
+    ],
+    "occupied_bounds_xyxy": [
+      7,
+      23,
+      56,
+      60
+    ],
+    "filled": 1290,
+    "visual_note": "Pale forked lugs draw the eye above the low braced body; the base reads mounted on both boards."
+  },
+  {
+    "asset_id": "terra-depot-0570",
+    "job_id": "terra-depot-0570",
+    "source_job_id": "terra-depot-0570",
+    "subject": "brake-shoe skid",
+    "kind": "stamp",
+    "model": "gpt-5.6-terra",
+    "variant": "depot study",
+    "width": 64,
+    "height": 64,
+    "review": "workbench-caution",
+    "review_method": "manual graphical Workbench review",
+    "geometric_check": "usable",
+    "tags": [
+      "place:mounted",
+      "theme:blackout-tram-depot",
+      "evidence:workbench"
+    ],
+    "material_ids": [
+      13,
+      23,
+      27,
+      28,
+      29,
+      58
+    ],
+    "preview": "previews/terra-depot-0570.png",
+    "preview_sha256": "0ce464f4be047d3049c902867e26c1838418c0177892936b6399448e12cce2fc",
+    "workbench": null,
+    "cohort": "Blackout Tram Depot",
+    "anchor_xy": [
+      32,
+      60
+    ],
+    "occupied_bounds_xyxy": [
+      3,
+      17,
+      60,
+      60
+    ],
+    "filled": 1418,
+    "visual_note": "The central loop reads like a free-standing emblem rather than two supported saddles. Better as a salvage decal."
+  },
+  {
+    "asset_id": "terra-depot-0471",
+    "job_id": "terra-depot-0471",
+    "source_job_id": "terra-depot-0471",
+    "subject": "wheelset",
+    "kind": "stamp",
+    "model": "gpt-5.6-terra",
+    "variant": "depot study",
+    "width": 64,
+    "height": 64,
+    "review": "workbench-pick",
+    "review_method": "manual graphical Workbench review",
+    "geometric_check": "usable",
+    "tags": [
+      "place:mounted",
+      "theme:blackout-tram-depot",
+      "evidence:workbench"
+    ],
+    "material_ids": [
+      13,
+      23,
+      27,
+      28,
+      29
+    ],
+    "preview": "previews/terra-depot-0471.png",
+    "preview_sha256": "e2b9e71a683136b17e7d094244ceb89df2a3179d0fcbca881a991d8ebbf8a03e",
+    "workbench": null,
+    "cohort": "Blackout Tram Depot",
+    "anchor_xy": [
+      32,
+      60
+    ],
+    "occupied_bounds_xyxy": [
+      5,
+      29,
+      60,
+      60
+    ],
+    "filled": 1367,
+    "visual_note": "Distinct circular masses and two contact pads stay legible. The physical symmetry is a good teaching example."
+  },
+  {
+    "asset_id": "terra-depot-0445",
+    "job_id": "terra-depot-0445",
+    "source_job_id": "terra-depot-0445",
+    "subject": "controller drum",
+    "kind": "stamp",
+    "model": "gpt-5.6-terra",
+    "variant": "depot study",
+    "width": 64,
+    "height": 64,
+    "review": "workbench-pick",
+    "review_method": "manual graphical Workbench review",
+    "geometric_check": "usable",
+    "tags": [
+      "place:mounted",
+      "theme:blackout-tram-depot",
+      "evidence:workbench"
+    ],
+    "material_ids": [
+      13,
+      23,
+      27,
+      28,
+      29
+    ],
+    "preview": "previews/terra-depot-0445.png",
+    "preview_sha256": "3eba36424dcdb1bde62cd554f31bf2fb46d71f3461543f4ab6535a9ee683d592",
+    "workbench": null,
+    "cohort": "Blackout Tram Depot",
+    "anchor_xy": [
+      32,
+      60
+    ],
+    "occupied_bounds_xyxy": [
+      9,
+      21,
+      57,
+      60
+    ],
+    "filled": 1395,
+    "visual_note": "The ring and asymmetric hook make a memorable silhouette. The tiny hook is the first thing to lose in shadow."
+  },
+  {
+    "asset_id": "terra-depot-0325",
+    "job_id": "terra-depot-0325",
+    "source_job_id": "terra-depot-0325",
+    "subject": "resistor rack",
+    "kind": "stamp",
+    "model": "gpt-5.6-terra",
+    "variant": "depot study",
+    "width": 64,
+    "height": 64,
+    "review": "visually-reviewed",
+    "review_method": "manual graphical Workbench review",
+    "geometric_check": "usable",
+    "tags": [
+      "place:mounted",
+      "theme:blackout-tram-depot",
+      "evidence:workbench"
+    ],
+    "material_ids": [
+      13,
+      23,
+      27,
+      28,
+      29
+    ],
+    "preview": "previews/terra-depot-0325.png",
+    "preview_sha256": "d836b0d1fb4b7a3a78db32be6b4fe1f29dcaa1a05d41a47322352f8ba45f6dd2",
+    "workbench": null,
+    "cohort": "Blackout Tram Depot",
+    "anchor_xy": [
+      32,
+      60
+    ],
+    "occupied_bounds_xyxy": [
+      9,
+      18,
+      53,
+      60
+    ],
+    "filled": 1380,
+    "visual_note": "An offset stack gives this rack a scale cue. Useful against a quieter wall; bright rings and plaque compete on the patterned one."
+  },
+  {
+    "asset_id": "terra-depot-wave2-0280",
+    "job_id": "terra-depot-wave2-0280",
+    "source_job_id": "terra-depot-wave2-0280",
+    "subject": "ceramic standoff comb",
+    "kind": "stamp",
+    "model": "gpt-5.6-terra",
+    "variant": "depot study",
+    "width": 64,
+    "height": 64,
+    "review": "workbench-pick",
+    "review_method": "manual graphical Workbench review",
+    "geometric_check": "usable",
+    "tags": [
+      "place:mounted",
+      "theme:blackout-tram-depot",
+      "evidence:workbench"
+    ],
+    "material_ids": [
+      13,
+      14,
+      23,
+      27,
+      28,
+      29
+    ],
+    "preview": "previews/terra-depot-wave2-0280.png",
+    "preview_sha256": "27e2d7e1e7fc71dbe4a3b862aa9ae361aa1d030dafc9852300911407fe45bf05",
+    "workbench": null,
+    "cohort": "Blackout Tram Depot",
+    "anchor_xy": [
+      32,
+      60
+    ],
+    "occupied_bounds_xyxy": [
+      4,
+      30,
+      59,
+      60
+    ],
+    "filled": 1433,
+    "visual_note": "Paired pale ceramics and copper bars hold their rhythm on both backgrounds; visually distinct from the Astra comb."
+  },
+  {
+    "asset_id": "terra-depot-wave2-0018",
+    "job_id": "terra-depot-wave2-0018",
+    "source_job_id": "terra-depot-wave2-0018",
+    "subject": "cable gland cassette",
+    "kind": "stamp",
+    "model": "gpt-5.6-terra",
+    "variant": "depot study",
+    "width": 64,
+    "height": 64,
+    "review": "workbench-caution",
+    "review_method": "manual graphical Workbench review",
+    "geometric_check": "usable",
+    "tags": [
+      "place:mounted",
+      "theme:blackout-tram-depot",
+      "evidence:workbench"
+    ],
+    "material_ids": [
+      13,
+      23,
+      27,
+      28,
+      29
+    ],
+    "preview": "previews/terra-depot-wave2-0018.png",
+    "preview_sha256": "712e4c2e1f56d34fd66bcf548622194382a5fbc20b523297f0d5e42436faafb5",
+    "workbench": null,
+    "cohort": "Blackout Tram Depot",
+    "anchor_xy": [
+      32,
+      60
+    ],
+    "occupied_bounds_xyxy": [
+      8,
+      9,
+      58,
+      60
+    ],
+    "filled": 1398,
+    "visual_note": "Expressive splayed wires, but dark brick swallows the caps and separates bright contact dots from their supports. Prefer a light backing."
+  },
+  {
+    "asset_id": "terra-depot-wave2-0354",
+    "job_id": "terra-depot-wave2-0354",
+    "source_job_id": "terra-depot-wave2-0354",
+    "subject": "relay-contact drawer",
+    "kind": "stamp",
+    "model": "gpt-5.6-terra",
+    "variant": "depot study",
+    "width": 64,
+    "height": 64,
+    "review": "visually-reviewed",
+    "review_method": "manual graphical Workbench review",
+    "geometric_check": "usable",
+    "tags": [
+      "place:mounted",
+      "theme:blackout-tram-depot",
+      "evidence:workbench"
+    ],
+    "material_ids": [
+      13,
+      23,
+      27,
+      28,
+      29
+    ],
+    "preview": "previews/terra-depot-wave2-0354.png",
+    "preview_sha256": "51758bb63b7a238fcfbcde2eab43b07e084e2a73615a962b04e22d52515738b9",
+    "workbench": null,
+    "cohort": "Blackout Tram Depot",
+    "anchor_xy": [
+      32,
+      60
+    ],
+    "occupied_bounds_xyxy": [
+      4,
+      35,
+      59,
+      60
+    ],
+    "filled": 1353,
+    "visual_note": "Orange recesses make the drawer readable at low scale, but it needs a sill or slot to explain why it sits there."
+  },
+  {
     "asset_id": "art-acac068-8d8e96f375de68f6dce3",
     "job_id": "068-tile-06-64-0",
     "source_job_id": "068-tile-06-64-0",

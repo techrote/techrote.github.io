@@ -1,7 +1,7 @@
 {
   "cohort": "ACAC059",
-  "total": 138,
-  "rated": 23,
+  "total": 154,
+  "rated": 39,
   "pending": 115,
   "files": {
     "brush": "brush.json",
@@ -18,13 +18,14 @@
       "pending": 35
     },
     "stamp": {
-      "rated": 4,
+      "rated": 20,
       "pending": 28
     }
   },
   "cohorts": [
     "ACAC059",
     "ACAC068",
-    "ACAC069"
+    "ACAC069",
+    "Blackout Tram Depot"
   ]
 }
