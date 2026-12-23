@@ -1,0 +1,173 @@
+{
+  "schema": 1,
+  "date": "2026-12-23",
+  "scope": "Evidence gallery; review links do not imply firmware merged or runnable in browser",
+  "items": [
+    {
+      "id": "com14",
+      "title": "Roof Atlas · COM14 Fullscreen 001",
+      "state": "draft",
+      "badge": "Open evidence · draft #23",
+      "revision": "5ff821232d3c126322b72dbc7bc87658e8b3ff93",
+      "caption": "Two recovered receipts, bound to the original 500,208-byte app. Source already exists in the qualified ancestry. No COM14 representative frame was supplied.",
+      "links": [
+        [
+          "Evidence index",
+          "https://github.com/techrote/CYD-WANDERER/blob/cc9afa1237017605f1575096d1911a2cf84376c9/docs/ROOF-ATLAS-EVIDENCE.md"
+        ],
+        [
+          "Review #23",
+          "https://github.com/techrote/CYD-WANDERER/pull/23"
+        ]
+      ]
+    },
+    {
+      "id": "com13",
+      "title": "Roof Atlas · COM13 Orientation 005",
+      "state": "published",
+      "badge": "Open now · qualified reference",
+      "revision": "e132eca60475f6a5d2753f8ce89dd5cc904637eb",
+      "caption": "Four board passes compare portrait and landscape on this exact historical image. Firmware presents and endpoint hashes are separate from optical cadence or human touch latency.",
+      "links": [
+        [
+          "COM13 board record",
+          "https://github.com/techrote/CYD-WANDERER/blob/5ba412931ae112f9c02be95492fcb7d65042b98b/experiments/roofed-portrait-240x200/orientation-005/COM13.md"
+        ]
+      ]
+    },
+    {
+      "id": "host",
+      "title": "Roof Atlas · earlier 240×200 witness",
+      "state": "published",
+      "badge": "Open now · host witness",
+      "revision": "aa8b04593ff4a221653b8c3a6d23a1b0589e7714",
+      "caption": "Fixed 48,000-sample viewport. The retained host witness checks exact output and controls; it does not establish target FPS and is distinct from both fullscreen board runs.",
+      "links": [
+        [
+          "Host witness and output",
+          "https://github.com/techrote/CYD-WANDERER/tree/5ba412931ae112f9c02be95492fcb7d65042b98b/experiments/roofed-portrait-240x200"
+        ]
+      ]
+    },
+    {
+      "id": "visions",
+      "title": "Main Radiance / Worlds recovery",
+      "state": "draft",
+      "badge": "Open review · draft #44",
+      "revision": "ef66247be443907608c4fbed934c160fce2ac038",
+      "caption": "Separate branch preserves Stormglass #29 Prism and Amber. Supplied ABBA/phase reports keep their original firmware and board identity. The nine-scene proposals are UNBUILT / NOT-RUN; matching new representative frames remain on Main.",
+      "links": [
+        [
+          "Recovery and exact gaps",
+          "https://github.com/techrote/CYD-VISI0NS/blob/ef66247be443907608c4fbed934c160fce2ac038/docs/reconciliation/MAIN-20261223.md"
+        ],
+        [
+          "Review #44",
+          "https://github.com/techrote/CYD-VISI0NS/pull/44"
+        ],
+        [
+          "Preserved Stormglass #29",
+          "https://github.com/techrote/CYD-VISI0NS/pull/29"
+        ],
+        [
+          "Historical FX atlas",
+          "https://github.com/techrote/CYD-VISI0NS/blob/main/docs/fx-atlas/README.md"
+        ]
+      ],
+      "thumbnail": "historical-cloudsea.png",
+      "thumbnail_caption": "Historical native host Cloudsea preview from the existing atlas; not a recovered ABBA/phase run frame."
+    },
+    {
+      "id": "diviner",
+      "title": "Diviner · portrait source and VLC launcher",
+      "state": "draft",
+      "badge": "Published portrait · launcher draft #10",
+      "revision": "12a2a77a737278d9681f02477bd1bf803178c517",
+      "caption": "The native portrait implementation is already published; #6 is merged. The small launcher cleanup is draft #10. Independent #7 and #8 remain drafts. The thumbnail is an existing landscape interface preview, not a new portrait or hardware receipt.",
+      "links": [
+        [
+          "Published portrait source",
+          "https://github.com/techrote/cyd-diviner/tree/12a2a77a737278d9681f02477bd1bf803178c517"
+        ],
+        [
+          "Launcher review",
+          "https://github.com/techrote/cyd-diviner/blob/9bffd6c03d4af541885192a44cb83016b938b2d6/docs/MAIN-VLC-REVIEW-20261223.md"
+        ],
+        [
+          "Draft #10",
+          "https://github.com/techrote/cyd-diviner/pull/10"
+        ]
+      ],
+      "thumbnail": "diviner-landscape.png",
+      "thumbnail_caption": "Existing landscape interface preview from the published portrait source tree; not portrait hardware evidence."
+    },
+    {
+      "id": "rawreg",
+      "title": "SDR8266 · raw-register closeout",
+      "state": "local",
+      "badge": "Exact donor local · portable fix draft #35",
+      "revision": "70817e0ff6671204ab05ef863516d70ff73cdc6a",
+      "caption": "Four exact donor commits are retained on an isolated local ref; private owner paths are excluded from publication. The portable gate fix and 35 passing offline checks are in #35. The physical one-shot did NOT RUN; old CI qualifies e769217f only.",
+      "links": [
+        [
+          "Recovery and exact revisions",
+          "https://github.com/techrote/SDR8266/blob/47e441047d149dd3d9605d4dc7d87eef86e33692/docs/MAIN-RAWREG-RECOVERY-20261223.md"
+        ],
+        [
+          "Draft #35",
+          "https://github.com/techrote/SDR8266/pull/35"
+        ]
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "SDR8266 · separate S3 patch review",
+      "state": "local",
+      "badge": "Local patch · HOLD",
+      "revision": "c3bc9bcd3965abac5e473c1eeee44645ece54b03",
+      "caption": "Tracked patch applies to its manifest base, but three GDMA manifests and clock_brackets.py are missing. 85/90 PSRAM checks and 13/13 envelope checks pass; no S3 source is promoted and no hardware operation was performed.",
+      "links": [
+        [
+          "Review and exact missing files",
+          "https://github.com/techrote/SDR8266/blob/47e441047d149dd3d9605d4dc7d87eef86e33692/docs/MAIN-S3-REVIEW-20261223.md"
+        ]
+      ]
+    },
+    {
+      "id": "usb",
+      "title": "USB audio · existing published draft",
+      "state": "draft",
+      "badge": "Open review · draft #75",
+      "revision": "USBaudio-ESP32S3 #75",
+      "caption": "The existing USB audio work is cross-linked here. It remains a draft and is not merged; no duplicate capture or binary upload was made.",
+      "links": [
+        [
+          "USB audio draft #75",
+          "https://github.com/techrote/USBaudio-ESP32S3/pull/75"
+        ]
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "path": "historical-cloudsea.png",
+      "sha256": "dc08beba783ac58030417cce8d8b1b5adc0d700f2ed80e6e75da836984afcd56",
+      "bytes": 11352,
+      "source_repository": "techrote/CYD-VISI0NS",
+      "source_commit": "7ef683d33c76ad155d4369bd24be71c4c85c3fe0",
+      "source_path": "docs/fx-atlas/assets/foundation-gallery/voxelworld-0.png",
+      "caption": "Historical native host Cloudsea preview from the existing atlas; not a recovered ABBA/phase run frame."
+    },
+    {
+      "path": "diviner-landscape.png",
+      "sha256": "60185790e3689830e1748ba0594480c6dab563ef4c79036aa2d719e3fa81332b",
+      "bytes": 5493,
+      "source_repository": "techrote/cyd-diviner",
+      "source_commit": "12a2a77a737278d9681f02477bd1bf803178c517",
+      "source_path": "docs/previews/cyd-carousel.png",
+      "caption": "Existing landscape interface preview from the published portrait source tree; not portrait hardware evidence."
+    }
+  ],
+  "new_hardware_runs": 0,
+  "raw_logs_published": 0
+}
