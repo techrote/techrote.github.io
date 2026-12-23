@@ -6,18 +6,22 @@
     {
       "id": "com14",
       "title": "Roof Atlas \u00b7 COM14 Fullscreen 001",
-      "state": "draft",
-      "badge": "Evidence ready \u00b7 draft #23",
+      "state": "published",
+      "badge": "Merged \u00b7 evidence only",
       "revision": "5ff821232d3c126322b72dbc7bc87658e8b3ff93",
-      "caption": "Two exact COM14 Fullscreen 001 receipts remain byte-preserved. Main search found no surviving frame bound to this run. Evidence-only review is ready; COM13 and host images are kept separate.",
+      "caption": "Both COM14 receipts are on main. No original panel frame survived. Explore 16 new host renders below, separate from COM13 and the earlier 240\u00d7200 witness.",
       "links": [
         [
           "Evidence index",
-          "https://github.com/techrote/CYD-WANDERER/blob/333ac693799e827bcdc0e36f96e78ceb0fc0a174/docs/ROOF-ATLAS-EVIDENCE.md"
+          "https://github.com/techrote/CYD-WANDERER/blob/e675cf6301bb771eeebdc74d76452e0f89b2fa76/docs/ROOF-ATLAS-EVIDENCE.md"
         ],
         [
-          "Review #23",
+          "Merged #23",
           "https://github.com/techrote/CYD-WANDERER/pull/23"
+        ],
+        [
+          "Host render gallery",
+          "roof.html"
         ]
       ]
     },
@@ -280,6 +284,118 @@
       "measurement_source_tree": "9b46c1921c5095f39b24d4eac64d9616be8eb378627faf84434e07327aafc185",
       "original_rgb565le_sha256": "bc1659a3550973d84b8271d6b8694dc3f335b085920a917d3493df187bc00102",
       "caption": "radiance-expeditions, preset 0, step 126. original native host oracle; not panel capture; optional catalog differs from target. Source 0b630a1f5b36."
+    },
+    {
+      "path": "roof-1-1.png",
+      "sha256": "718d919bb8009e75061f016c3296fd3e22236ad507befe8edf92be16535d8971",
+      "rgb565le_sha256": "b6a856622c7d03ad7aa70ac08af85252fcfb4ffc7ecd382ed26609fef3979c2c",
+      "row": 1,
+      "divisor": 1
+    },
+    {
+      "path": "roof-1-2.png",
+      "sha256": "1c37e0a635fb0f3e34cd549e3b261bcbe558b6103ca9a2a30ca610f053f8d0e5",
+      "rgb565le_sha256": "3bdea5f423645b83215714cce63a74ae3c59eeec38d0e6bd02af05b61bbeeacc",
+      "row": 1,
+      "divisor": 2
+    },
+    {
+      "path": "roof-1-3.png",
+      "sha256": "2f6e79d8784124317164c12bde798d3aeaca2379f6e8b13e923ec2c29a7e1082",
+      "rgb565le_sha256": "f9a478e401fccdbe2e51a53b8e71936b060144c02b13d7f3f1be4e87ed3b1467",
+      "row": 1,
+      "divisor": 3
+    },
+    {
+      "path": "roof-1-4.png",
+      "sha256": "fae327a6abad26245b467b3ed3b7395e3a81ceb13ce0f3167701a7f3c35423a4",
+      "rgb565le_sha256": "de17ccdfd6138a445083d43c4444ba2a503e4217f6955edfc57608e9c8b03715",
+      "row": 1,
+      "divisor": 4
+    },
+    {
+      "path": "roof-15-1.png",
+      "sha256": "97e666893cff2295bee15dd186a13091016e1a461167a7191be6d968ba3d7ace",
+      "rgb565le_sha256": "078ff2e78047c43e276b7cf5fb1dbbded7ee3800006e634f814145d8517acace",
+      "row": 15,
+      "divisor": 1
+    },
+    {
+      "path": "roof-15-2.png",
+      "sha256": "47915f52af322e75e274ff02c7cab9f66bd42a975036dfb111b909ef3f992c87",
+      "rgb565le_sha256": "a737878fad32bc9d3248264f70afa5d3b938b4722ce36dbb3035af9f086dba0c",
+      "row": 15,
+      "divisor": 2
+    },
+    {
+      "path": "roof-15-3.png",
+      "sha256": "fcbf61514ebbccc475e33e43ab463697c6106f9b9ccaf0b2455c9edda6cf7e8e",
+      "rgb565le_sha256": "325664ca39435a23eeb16d6ab9ad53174b9ddfd16280763b18d6af93e7b4d1af",
+      "row": 15,
+      "divisor": 3
+    },
+    {
+      "path": "roof-15-4.png",
+      "sha256": "7425434b10e48d1e78f6c6e12fd58b1ec1fd61cca2951c09532af0d5d2fa3d86",
+      "rgb565le_sha256": "22446d040a8c8dc816e07520e174b4a2f8ac4d710cb0fa047e496bb61d67d115",
+      "row": 15,
+      "divisor": 4
+    },
+    {
+      "path": "roof-16-1.png",
+      "sha256": "6d05d1fad8ee8cf1b67f09bcaca1ca176a8b6878a13130edc24f398063db88ad",
+      "rgb565le_sha256": "dccb4ef87b6d819fffe8dae6fc0b91ce24c9e08816d270a2ef0400b7122f3055",
+      "row": 16,
+      "divisor": 1
+    },
+    {
+      "path": "roof-16-2.png",
+      "sha256": "2e6c755100f440861a9e1bf5cec7af01fa36cd79fe274a6d7ecb6b248e612344",
+      "rgb565le_sha256": "813e035c6f04224d22e807a868905fa57ff7c64c210785ad8708f8ff997c9d13",
+      "row": 16,
+      "divisor": 2
+    },
+    {
+      "path": "roof-16-3.png",
+      "sha256": "e86cd8457ea1c27204d6b443cba7bb54183f9587d3224c76f311772fb4df5a91",
+      "rgb565le_sha256": "defb8443e744cdb6adeac7a9eec29a5d72232cec1db534e67e0a55b094c97acf",
+      "row": 16,
+      "divisor": 3
+    },
+    {
+      "path": "roof-16-4.png",
+      "sha256": "2c3c7b856ffe41b9296801f091d90abc8ef3e4f7ed7458d6152582300e9d58b6",
+      "rgb565le_sha256": "b226fba4c09774ecc99ad9d848bc5be55c305df863864937327790b72b631d33",
+      "row": 16,
+      "divisor": 4
+    },
+    {
+      "path": "roof-17-1.png",
+      "sha256": "a05d0116b2fbd3abdb643b7366f4facaaa157647cb32f5c155473e5c55451001",
+      "rgb565le_sha256": "88a0755badc970926a4f80b3e77ab38c18848e077bc283b3b07feccd0958cc5a",
+      "row": 17,
+      "divisor": 1
+    },
+    {
+      "path": "roof-17-2.png",
+      "sha256": "6816e11f9eacb1e742529607146a87048ab4dcef3887396ea87703a2372cbf1a",
+      "rgb565le_sha256": "bfaa541aebc5af9aa80ead458ce04b4b5b38f43b9832d3769b644ea40ddf42b7",
+      "row": 17,
+      "divisor": 2
+    },
+    {
+      "path": "roof-17-3.png",
+      "sha256": "01c5b5e15beb316e1cbf41888029d8f2aa24c744d7d48f4799d1251e4f1033f3",
+      "rgb565le_sha256": "f4a0c52927e339d0036e314e88055a7414c4a80ffc627e2a8c30587e56e87222",
+      "row": 17,
+      "divisor": 3
+    },
+    {
+      "path": "roof-17-4.png",
+      "sha256": "74603a16f59f1093cc01aaa1ae3263bb48048701d56bfc6b39e81fa8640a51b3",
+      "rgb565le_sha256": "831b909d13dbe2cba9dcd9aca5de95c754158bd2c24f6c6a2e52e496d68c4edb",
+      "row": 17,
+      "divisor": 4
     }
   ],
   "new_hardware_runs": 0,
