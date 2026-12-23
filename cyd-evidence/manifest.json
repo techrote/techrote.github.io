@@ -113,7 +113,10 @@
           "caption": "radiance-expeditions, preset 0, step 126. original native host oracle; not panel capture; optional catalog differs from target. Source 0b630a1f5b36.",
           "source_url": "https://github.com/techrote/CYD-VISI0NS/blob/5424baed2b9663aab73d69f929922565d0b3867b/docs/reconciliation/main-originals/frames/radiance-expeditions-p0-pal2-s1380009029-f126.png"
         }
-      ]
+      ],
+      "render_gallery": "visions.html",
+      "render_manifest": "visions.json",
+      "render_count": 120
     },
     {
       "id": "diviner",
