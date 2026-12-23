@@ -54,16 +54,16 @@
       "title": "Main Radiance / Worlds recovery",
       "state": "draft",
       "badge": "Open review \u00b7 draft #44",
-      "revision": "e712ac3ffc726bacf0ac55ef0fa12ecb418d748d",
+      "revision": "5424baed2b9663aab73d69f929922565d0b3867b",
       "caption": "Main originals recovered: 50 packet hashes, 419 frozen source inputs, 64 reference and 24 B/C/C/B Worlds endpoints, and 18 Radiance native replays pass. Raw replay reproduces 2,304 Worlds and 4,896 Radiance intervals. Historical board evidence remains separate from fresh host replay. Both nine-scene proposals remain UNBUILT / NOT-RUN.",
       "links": [
         [
           "Original evidence, frames and replay",
-          "https://github.com/techrote/CYD-VISI0NS/blob/e712ac3ffc726bacf0ac55ef0fa12ecb418d748d/docs/reconciliation/main-originals/README.md"
+          "https://github.com/techrote/CYD-VISI0NS/blob/5424baed2b9663aab73d69f929922565d0b3867b/docs/reconciliation/main-originals/README.md"
         ],
         [
           "Retention / source manifest",
-          "https://github.com/techrote/CYD-VISI0NS/blob/e712ac3ffc726bacf0ac55ef0fa12ecb418d748d/docs/reconciliation/main-originals/manifest.json"
+          "https://github.com/techrote/CYD-VISI0NS/blob/5424baed2b9663aab73d69f929922565d0b3867b/docs/reconciliation/main-originals/manifest.json"
         ],
         [
           "Review #44",
@@ -75,39 +75,39 @@
         ],
         [
           "FX atlas",
-          "https://github.com/techrote/CYD-VISI0NS/blob/e712ac3ffc726bacf0ac55ef0fa12ecb418d748d/docs/fx-atlas/README.md"
+          "https://github.com/techrote/CYD-VISI0NS/blob/5424baed2b9663aab73d69f929922565d0b3867b/docs/fx-atlas/README.md"
         ]
       ],
       "frames": [
         {
           "path": "main-expedition-2-step504.png",
           "caption": "expedition, preset 2, step 504. lossless RGB565 decode of original native reference; not a panel capture. Source 3e421b287d07.",
-          "source_url": "https://github.com/techrote/CYD-VISI0NS/blob/e712ac3ffc726bacf0ac55ef0fa12ecb418d748d/docs/reconciliation/main-originals/frames/expedition-2-step504.png"
+          "source_url": "https://github.com/techrote/CYD-VISI0NS/blob/5424baed2b9663aab73d69f929922565d0b3867b/docs/reconciliation/main-originals/frames/expedition-2-step504.png"
         },
         {
           "path": "main-renaissance-0-step504.png",
           "caption": "renaissance, preset 0, step 504. lossless RGB565 decode of original native reference; not a panel capture. Source 3e421b287d07.",
-          "source_url": "https://github.com/techrote/CYD-VISI0NS/blob/e712ac3ffc726bacf0ac55ef0fa12ecb418d748d/docs/reconciliation/main-originals/frames/renaissance-0-step504.png"
+          "source_url": "https://github.com/techrote/CYD-VISI0NS/blob/5424baed2b9663aab73d69f929922565d0b3867b/docs/reconciliation/main-originals/frames/renaissance-0-step504.png"
         },
         {
           "path": "main-voxelworld-2-step504.png",
           "caption": "voxelworld, preset 2, step 504. lossless RGB565 decode of original native reference; not a panel capture. Source 3e421b287d07.",
-          "source_url": "https://github.com/techrote/CYD-VISI0NS/blob/e712ac3ffc726bacf0ac55ef0fa12ecb418d748d/docs/reconciliation/main-originals/frames/voxelworld-2-step504.png"
+          "source_url": "https://github.com/techrote/CYD-VISI0NS/blob/5424baed2b9663aab73d69f929922565d0b3867b/docs/reconciliation/main-originals/frames/voxelworld-2-step504.png"
         },
         {
           "path": "main-radiance-polar-p0-pal2-s1380009040-f126.png",
           "caption": "radiance-polar, preset 0, step 126. original native host oracle; not panel capture; optional catalog differs from target. Source 0b630a1f5b36.",
-          "source_url": "https://github.com/techrote/CYD-VISI0NS/blob/e712ac3ffc726bacf0ac55ef0fa12ecb418d748d/docs/reconciliation/main-originals/frames/radiance-polar-p0-pal2-s1380009040-f126.png"
+          "source_url": "https://github.com/techrote/CYD-VISI0NS/blob/5424baed2b9663aab73d69f929922565d0b3867b/docs/reconciliation/main-originals/frames/radiance-polar-p0-pal2-s1380009040-f126.png"
         },
         {
           "path": "main-radiance-nebula-p0-pal2-s1380009038-f126.png",
           "caption": "radiance-nebula, preset 0, step 126. original native host oracle; not panel capture; optional catalog differs from target. Source 0b630a1f5b36.",
-          "source_url": "https://github.com/techrote/CYD-VISI0NS/blob/e712ac3ffc726bacf0ac55ef0fa12ecb418d748d/docs/reconciliation/main-originals/frames/radiance-nebula-p0-pal2-s1380009038-f126.png"
+          "source_url": "https://github.com/techrote/CYD-VISI0NS/blob/5424baed2b9663aab73d69f929922565d0b3867b/docs/reconciliation/main-originals/frames/radiance-nebula-p0-pal2-s1380009038-f126.png"
         },
         {
           "path": "main-radiance-expeditions-p0-pal2-s1380009029-f126.png",
           "caption": "radiance-expeditions, preset 0, step 126. original native host oracle; not panel capture; optional catalog differs from target. Source 0b630a1f5b36.",
-          "source_url": "https://github.com/techrote/CYD-VISI0NS/blob/e712ac3ffc726bacf0ac55ef0fa12ecb418d748d/docs/reconciliation/main-originals/frames/radiance-expeditions-p0-pal2-s1380009029-f126.png"
+          "source_url": "https://github.com/techrote/CYD-VISI0NS/blob/5424baed2b9663aab73d69f929922565d0b3867b/docs/reconciliation/main-originals/frames/radiance-expeditions-p0-pal2-s1380009029-f126.png"
         }
       ]
     },
@@ -140,12 +140,12 @@
       "title": "SDR8266 \u00b7 raw-register closeout",
       "state": "draft",
       "badge": "Open review \u00b7 draft #35",
-      "revision": "bc07fb6db26c616feba68d18e0e7f461ccab48e0",
+      "revision": "a772602d17a4c270df16bc292052cddc794b17c7",
       "caption": "ESP8266 fix was already recovered and hosted-qualified at 2f6546e. Main now passes all 74 raw-register tests with the pinned local binary restored. Exact donor commits remain local; private receipt paths stay unpublished. The physical one-shot is NOT-RUN.",
       "links": [
         [
           "Recovery and exact revisions",
-          "https://github.com/techrote/SDR8266/blob/bc07fb6db26c616feba68d18e0e7f461ccab48e0/docs/MAIN-RAWREG-RECOVERY-20261223.md"
+          "https://github.com/techrote/SDR8266/blob/a772602d17a4c270df16bc292052cddc794b17c7/docs/MAIN-RAWREG-RECOVERY-20261223.md"
         ],
         [
           "Draft #35",
@@ -157,17 +157,21 @@
       "id": "s3",
       "title": "SDR8266 \u00b7 separate S3 patch review",
       "state": "local",
-      "badge": "Inputs recovered \u00b7 local S3 HOLD",
+      "badge": "Target builds pass \u00b7 local S3 review",
       "revision": "c3bc9bcd3965abac5e473c1eeee44645ece54b03",
-      "caption": "All exact missing inputs recovered separately: 90/90 PSRAM, 37/37 telemetry, 13/13 envelope and 6/6 clock checks pass. Three pinned GDMA patches and spool 0.1.3 candidate hashes verify. Historical repeatability receipts survive. S3 code remains local; fresh target build/integration remains open.",
+      "caption": "All 146 host checks and both isolated ESP32-S3 builds pass. Spool 0.1.3 matches all six historical load segments after excluding build metadata. The PSRAM 4.29 profile uses a local v3.7 type fix and differs from the older image. S3 packaging remains separate. No hardware ran.",
       "links": [
         [
           "Recovered inputs / checks",
-          "https://github.com/techrote/SDR8266/blob/bc07fb6db26c616feba68d18e0e7f461ccab48e0/docs/MAIN-S3-REVIEW-20261223.md"
+          "https://github.com/techrote/SDR8266/blob/a772602d17a4c270df16bc292052cddc794b17c7/docs/MAIN-S3-REVIEW-20261223.md"
         ],
         [
           "Retention manifest",
-          "https://github.com/techrote/SDR8266/blob/bc07fb6db26c616feba68d18e0e7f461ccab48e0/docs/main-s3-originals/manifest.json"
+          "https://github.com/techrote/SDR8266/blob/a772602d17a4c270df16bc292052cddc794b17c7/docs/main-s3-originals/manifest.json"
+        ],
+        [
+          "Target build receipts",
+          "https://techrote.github.io/cyd-evidence/s3-builds.json"
         ]
       ]
     },
@@ -210,7 +214,7 @@
       "sha256": "2b1989f18fdec2191822660b61b6656d69a18af47cc176f9b0f106a5a72c734f",
       "bytes": 20125,
       "source_repository": "techrote/CYD-VISI0NS",
-      "source_commit": "e712ac3ffc726bacf0ac55ef0fa12ecb418d748d",
+      "source_commit": "5424baed2b9663aab73d69f929922565d0b3867b",
       "source_path": "docs/reconciliation/main-originals/frames/expedition-2-step504.png",
       "measurement_source_commit": "3e421b287d07fcf4fbac6575c4233b4d7c53262a",
       "measurement_source_tree": "e4bf87547eb00d336dc088415f75d0972de63a2f899cd119f9396022edc1fd09",
@@ -222,7 +226,7 @@
       "sha256": "f5cffcedad86280366830a6fba6604de6d5e871c12b25856f970452e1047234a",
       "bytes": 14787,
       "source_repository": "techrote/CYD-VISI0NS",
-      "source_commit": "e712ac3ffc726bacf0ac55ef0fa12ecb418d748d",
+      "source_commit": "5424baed2b9663aab73d69f929922565d0b3867b",
       "source_path": "docs/reconciliation/main-originals/frames/renaissance-0-step504.png",
       "measurement_source_commit": "3e421b287d07fcf4fbac6575c4233b4d7c53262a",
       "measurement_source_tree": "e4bf87547eb00d336dc088415f75d0972de63a2f899cd119f9396022edc1fd09",
@@ -234,7 +238,7 @@
       "sha256": "feeb22cf43c33f0228317981454df9fd0d9c6558a609fc95eeba24db2772617b",
       "bytes": 6319,
       "source_repository": "techrote/CYD-VISI0NS",
-      "source_commit": "e712ac3ffc726bacf0ac55ef0fa12ecb418d748d",
+      "source_commit": "5424baed2b9663aab73d69f929922565d0b3867b",
       "source_path": "docs/reconciliation/main-originals/frames/voxelworld-2-step504.png",
       "measurement_source_commit": "3e421b287d07fcf4fbac6575c4233b4d7c53262a",
       "measurement_source_tree": "e4bf87547eb00d336dc088415f75d0972de63a2f899cd119f9396022edc1fd09",
@@ -246,7 +250,7 @@
       "sha256": "79fa875e3f8e7a767f354953e80a4270a5472d570a6fe4559baadabe7fae7043",
       "bytes": 8379,
       "source_repository": "techrote/CYD-VISI0NS",
-      "source_commit": "e712ac3ffc726bacf0ac55ef0fa12ecb418d748d",
+      "source_commit": "5424baed2b9663aab73d69f929922565d0b3867b",
       "source_path": "docs/reconciliation/main-originals/frames/radiance-polar-p0-pal2-s1380009040-f126.png",
       "measurement_source_commit": "0b630a1f5b3614f489b61b36ed2f841cf809f811",
       "measurement_source_tree": "9b46c1921c5095f39b24d4eac64d9616be8eb378627faf84434e07327aafc185",
@@ -258,7 +262,7 @@
       "sha256": "3a78b75bd303ef361b309a37f21a87c506f0a319fa3ab0c8f382eb904be80e5c",
       "bytes": 11637,
       "source_repository": "techrote/CYD-VISI0NS",
-      "source_commit": "e712ac3ffc726bacf0ac55ef0fa12ecb418d748d",
+      "source_commit": "5424baed2b9663aab73d69f929922565d0b3867b",
       "source_path": "docs/reconciliation/main-originals/frames/radiance-nebula-p0-pal2-s1380009038-f126.png",
       "measurement_source_commit": "0b630a1f5b3614f489b61b36ed2f841cf809f811",
       "measurement_source_tree": "9b46c1921c5095f39b24d4eac64d9616be8eb378627faf84434e07327aafc185",
@@ -270,7 +274,7 @@
       "sha256": "d3310486798f30c9802c0cf96e9d96324fdf6e5ff9bf8727d0c555d1cd23f780",
       "bytes": 14047,
       "source_repository": "techrote/CYD-VISI0NS",
-      "source_commit": "e712ac3ffc726bacf0ac55ef0fa12ecb418d748d",
+      "source_commit": "5424baed2b9663aab73d69f929922565d0b3867b",
       "source_path": "docs/reconciliation/main-originals/frames/radiance-expeditions-p0-pal2-s1380009029-f126.png",
       "measurement_source_commit": "0b630a1f5b3614f489b61b36ed2f841cf809f811",
       "measurement_source_tree": "9b46c1921c5095f39b24d4eac64d9616be8eb378627faf84434e07327aafc185",
