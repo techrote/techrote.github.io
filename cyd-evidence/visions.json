@@ -1325,5 +1325,23 @@
       "seed": 1347571777,
       "palette": 1
     }
-  ]
+  ],
+  "motion": {
+    "path": "lantern-gorge.mp4",
+    "sha256": "d5d3138946aef812468cf19763c1e9300027d8918036bb9ece8aafa02cdbfb39",
+    "host_only": true,
+    "simulation_hz": 60,
+    "frame_stride": 2,
+    "frames": 360,
+    "local_baseline_parents": [
+      "5424baed2b9663aab73d69f929922565d0b3867b",
+      "f91d319ae292afb29b2c1c65402dafeb8488d039"
+    ],
+    "camera_change": "In v2l updateYaw use uint32_t(yaw_shift) instead of uint32_t(16384 - yaw_shift).",
+    "source_frames_sha256_concatenated_ppm": {
+      "oldL": "07da60ab49bfbe58a8a758e38414b9f6ec72369cffaffe757c7c793040bb0e56",
+      "newL": "c815328ef264db2e0f9bd712a8a16343a2e51e976ff31ebea143deca6fc587fa",
+      "mega": "81384fbb54638da1dbf27106680af716d676aa4314874710fded37ffe452c3e5"
+    }
+  }
 }
