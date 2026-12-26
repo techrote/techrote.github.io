@@ -1,4 +1,5 @@
 {
+  "readback": "Complete flash compared before reset",
   "scope": "The published full images were downloaded from GitHub and checked against their release hashes. Each verified write started at offset zero. All 4,194,304 bytes were read back and compared before reset. USB port numbers identify this session only.",
   "results": [
     {
@@ -17,8 +18,8 @@
       ],
       "progress_unit": "frames",
       "cold_boot_confirmed": false,
-      "physical_controls": "pending",
-      "summary": "After reset, serial pause and resume worked. The four-pass demo matched all 280 historical COM13 state hashes, ray counts and traversal step counts in portrait and landscape. It recorded zero input drops, native aborts or collisions. Cold boot and physical touch checks remain pending.",
+      "physical_controls": "Camera movement observed. Operator reported corrupted UI font after ROTATE. Control acceptance incomplete.",
+      "summary": "After reset, serial pause and resume worked. The four-pass demo matched all 280 historical COM13 state hashes, ray counts and traversal step counts in portrait and landscape. It recorded zero input drops, native aborts or collisions. Camera position and heading changed during physical testing. The operator reported UI font corruption after ROTATE. Control acceptance is incomplete. A cold power cycle on this board remains unconfirmed.",
       "demo": {
         "passes": [
           "portrait",
