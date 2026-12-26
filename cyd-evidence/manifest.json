@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "date": "2026-12-23",
-  "scope": "Evidence gallery; review links do not imply firmware merged or runnable in browser",
+  "scope": "Historical handoff inventory. Hardware counts refer to the original handoff. Subsequent COM19 measurements are separate in com19.json.",
   "items": [
     {
       "id": "com14",
@@ -56,11 +56,15 @@
     {
       "id": "visions",
       "title": "Main Radiance / Worlds recovery",
-      "state": "draft",
-      "badge": "Open review \u00b7 draft #44",
+      "state": "published",
+      "badge": "Merged \u00b7 VISI0NS through #47",
       "revision": "5424baed2b9663aab73d69f929922565d0b3867b",
       "caption": "Main originals recovered: 50 packet hashes, 419 frozen source inputs, 64 reference and 24 B/C/C/B Worlds endpoints, and 18 Radiance native replays pass. Raw replay reproduces 2,304 Worlds and 4,896 Radiance intervals. Historical board evidence remains separate from fresh host replay. Both nine-scene proposals remain UNBUILT / NOT-RUN.",
       "links": [
+        [
+          "COM19 polling study and verified merge history",
+          "com19.html"
+        ],
         [
           "Original evidence, frames and replay",
           "https://github.com/techrote/CYD-VISI0NS/blob/5424baed2b9663aab73d69f929922565d0b3867b/docs/reconciliation/main-originals/README.md"
@@ -70,11 +74,11 @@
           "https://github.com/techrote/CYD-VISI0NS/blob/5424baed2b9663aab73d69f929922565d0b3867b/docs/reconciliation/main-originals/manifest.json"
         ],
         [
-          "Review #44",
+          "Merged #44",
           "https://github.com/techrote/CYD-VISI0NS/pull/44"
         ],
         [
-          "Preserved Stormglass #29",
+          "Merged #29",
           "https://github.com/techrote/CYD-VISI0NS/pull/29"
         ],
         [
@@ -116,7 +120,9 @@
       ],
       "render_gallery": "visions.html",
       "render_manifest": "visions.json",
-      "render_count": 120
+      "render_count": 120,
+      "latest_merge": "3cb56178df9c39c49439e88497b81f507c6b2435",
+      "follow_up": "com19.json"
     },
     {
       "id": "diviner",

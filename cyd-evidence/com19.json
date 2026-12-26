@@ -1,0 +1,579 @@
+{
+  "old": "9191838afbe3f9ab0b774a844c8e24ff5447705c",
+  "new": "b0d5fd2b609eb3d2adfacf710c492f07d22f6456",
+  "source_tree": "b46274dd76519bc0dfd277a4987b283934a9ac1467c498791af850eaf231c48b",
+  "binary_sha256": "6707038b272ceb6063bb52f21302e52947010e4ad89721dda6995c83f699c110",
+  "interval_seconds": 90,
+  "warmup_seconds": 3,
+  "order_seconds": [
+    0,
+    15,
+    1,
+    1,
+    15,
+    0
+  ],
+  "unit": "simulation steps dropped per 90-second window",
+  "runs": {
+    "before": {
+      "windows": [
+        {
+          "scene": "radiance-nebula",
+          "preset": 2,
+          "period": 0,
+          "order": 0,
+          "seconds": 90.047,
+          "steps": 5402,
+          "drops": 0,
+          "clamp": 0,
+          "interior_requests": 0
+        },
+        {
+          "scene": "radiance-nebula",
+          "preset": 2,
+          "period": 15,
+          "order": 1,
+          "seconds": 90.015,
+          "steps": 5400,
+          "drops": 2,
+          "clamp": 0,
+          "interior_requests": 5
+        },
+        {
+          "scene": "radiance-nebula",
+          "preset": 2,
+          "period": 1,
+          "order": 2,
+          "seconds": 89.984,
+          "steps": 5375,
+          "drops": 24,
+          "clamp": 0,
+          "interior_requests": 89
+        },
+        {
+          "scene": "radiance-nebula",
+          "preset": 2,
+          "period": 1,
+          "order": 3,
+          "seconds": 90.0,
+          "steps": 5378,
+          "drops": 22,
+          "clamp": 0,
+          "interior_requests": 89
+        },
+        {
+          "scene": "radiance-nebula",
+          "preset": 2,
+          "period": 15,
+          "order": 4,
+          "seconds": 90.016,
+          "steps": 5400,
+          "drops": 1,
+          "clamp": 0,
+          "interior_requests": 5
+        },
+        {
+          "scene": "radiance-nebula",
+          "preset": 2,
+          "period": 0,
+          "order": 5,
+          "seconds": 89.985,
+          "steps": 5399,
+          "drops": 0,
+          "clamp": 0,
+          "interior_requests": 0
+        },
+        {
+          "scene": "radiance-polar",
+          "preset": 0,
+          "period": 0,
+          "order": 0,
+          "seconds": 90.0,
+          "steps": 5400,
+          "drops": 0,
+          "clamp": 0,
+          "interior_requests": 0
+        },
+        {
+          "scene": "radiance-polar",
+          "preset": 0,
+          "period": 15,
+          "order": 1,
+          "seconds": 90.0,
+          "steps": 5399,
+          "drops": 0,
+          "clamp": 0,
+          "interior_requests": 5
+        },
+        {
+          "scene": "radiance-polar",
+          "preset": 0,
+          "period": 1,
+          "order": 2,
+          "seconds": 90.015,
+          "steps": 5389,
+          "drops": 11,
+          "clamp": 0,
+          "interior_requests": 89
+        },
+        {
+          "scene": "radiance-polar",
+          "preset": 0,
+          "period": 1,
+          "order": 3,
+          "seconds": 90.016,
+          "steps": 5393,
+          "drops": 7,
+          "clamp": 0,
+          "interior_requests": 89
+        },
+        {
+          "scene": "radiance-polar",
+          "preset": 0,
+          "period": 15,
+          "order": 4,
+          "seconds": 89.984,
+          "steps": 5399,
+          "drops": 0,
+          "clamp": 0,
+          "interior_requests": 5
+        },
+        {
+          "scene": "radiance-polar",
+          "preset": 0,
+          "period": 0,
+          "order": 5,
+          "seconds": 90.0,
+          "steps": 5400,
+          "drops": 0,
+          "clamp": 0,
+          "interior_requests": 0
+        }
+      ],
+      "observations": 400,
+      "memory": {
+        "heap_free": [
+          126356,
+          126356
+        ],
+        "heap_min": [
+          119632,
+          119632
+        ],
+        "largest_block": [
+          86004,
+          86004
+        ],
+        "loop_stack_hwm_bytes": [
+          4060,
+          4060
+        ],
+        "worker_stack_hwm_bytes": [
+          3404,
+          3404
+        ]
+      }
+    },
+    "after": {
+      "windows": [
+        {
+          "scene": "radiance-nebula",
+          "preset": 2,
+          "period": 0,
+          "order": 0,
+          "seconds": 89.985,
+          "steps": 5399,
+          "drops": 0,
+          "clamp": 0,
+          "interior_requests": 0
+        },
+        {
+          "scene": "radiance-nebula",
+          "preset": 2,
+          "period": 15,
+          "order": 1,
+          "seconds": 89.953,
+          "steps": 5397,
+          "drops": 0,
+          "clamp": 0,
+          "interior_requests": 5
+        },
+        {
+          "scene": "radiance-nebula",
+          "preset": 2,
+          "period": 1,
+          "order": 2,
+          "seconds": 89.984,
+          "steps": 5397,
+          "drops": 2,
+          "clamp": 0,
+          "interior_requests": 89
+        },
+        {
+          "scene": "radiance-nebula",
+          "preset": 2,
+          "period": 1,
+          "order": 3,
+          "seconds": 90.0,
+          "steps": 5398,
+          "drops": 2,
+          "clamp": 0,
+          "interior_requests": 89
+        },
+        {
+          "scene": "radiance-nebula",
+          "preset": 2,
+          "period": 15,
+          "order": 4,
+          "seconds": 89.969,
+          "steps": 5398,
+          "drops": 0,
+          "clamp": 0,
+          "interior_requests": 5
+        },
+        {
+          "scene": "radiance-nebula",
+          "preset": 2,
+          "period": 0,
+          "order": 5,
+          "seconds": 90.0,
+          "steps": 5399,
+          "drops": 0,
+          "clamp": 0,
+          "interior_requests": 0
+        },
+        {
+          "scene": "radiance-polar",
+          "preset": 0,
+          "period": 0,
+          "order": 0,
+          "seconds": 90.016,
+          "steps": 5401,
+          "drops": 0,
+          "clamp": 0,
+          "interior_requests": 0
+        },
+        {
+          "scene": "radiance-polar",
+          "preset": 0,
+          "period": 15,
+          "order": 1,
+          "seconds": 90.016,
+          "steps": 5401,
+          "drops": 0,
+          "clamp": 0,
+          "interior_requests": 5
+        },
+        {
+          "scene": "radiance-polar",
+          "preset": 0,
+          "period": 1,
+          "order": 2,
+          "seconds": 90.0,
+          "steps": 5400,
+          "drops": 0,
+          "clamp": 0,
+          "interior_requests": 89
+        },
+        {
+          "scene": "radiance-polar",
+          "preset": 0,
+          "period": 1,
+          "order": 3,
+          "seconds": 90.0,
+          "steps": 5400,
+          "drops": 0,
+          "clamp": 0,
+          "interior_requests": 89
+        },
+        {
+          "scene": "radiance-polar",
+          "preset": 0,
+          "period": 15,
+          "order": 4,
+          "seconds": 90.0,
+          "steps": 5401,
+          "drops": 0,
+          "clamp": 0,
+          "interior_requests": 5
+        },
+        {
+          "scene": "radiance-polar",
+          "preset": 0,
+          "period": 0,
+          "order": 5,
+          "seconds": 90.016,
+          "steps": 5401,
+          "drops": 0,
+          "clamp": 0,
+          "interior_requests": 0
+        }
+      ],
+      "observations": 400,
+      "memory": {
+        "heap_free": [
+          126332,
+          126332
+        ],
+        "heap_min": [
+          119608,
+          119608
+        ],
+        "largest_block": [
+          86004,
+          86004
+        ],
+        "loop_stack_hwm_bytes": [
+          4172,
+          4172
+        ],
+        "worker_stack_hwm_bytes": [
+          3404,
+          3404
+        ]
+      }
+    }
+  },
+  "summary": [
+    {
+      "scene": "polar",
+      "preset": 0,
+      "period": 0,
+      "before": [
+        0,
+        0
+      ],
+      "after": [
+        0,
+        0
+      ]
+    },
+    {
+      "scene": "polar",
+      "preset": 0,
+      "period": 15,
+      "before": [
+        0,
+        0
+      ],
+      "after": [
+        0,
+        0
+      ]
+    },
+    {
+      "scene": "polar",
+      "preset": 0,
+      "period": 1,
+      "before": [
+        11,
+        7
+      ],
+      "after": [
+        0,
+        0
+      ]
+    },
+    {
+      "scene": "nebula",
+      "preset": 2,
+      "period": 0,
+      "before": [
+        0,
+        0
+      ],
+      "after": [
+        0,
+        0
+      ]
+    },
+    {
+      "scene": "nebula",
+      "preset": 2,
+      "period": 15,
+      "before": [
+        2,
+        1
+      ],
+      "after": [
+        0,
+        0
+      ]
+    },
+    {
+      "scene": "nebula",
+      "preset": 2,
+      "period": 1,
+      "before": [
+        24,
+        22
+      ],
+      "after": [
+        2,
+        2
+      ]
+    }
+  ],
+  "long_runs": {
+    "radiance-polar0": [
+      {
+        "duration_s": 299.97,
+        "steps": 17997,
+        "lost": 1,
+        "clamp": 0,
+        "memory": {
+          "heap_free": [
+            126356,
+            126356
+          ],
+          "heap_min": [
+            119632,
+            119632
+          ],
+          "largest_block": [
+            86004,
+            86004
+          ],
+          "loop_stack_hwm_bytes": [
+            4060,
+            4060
+          ],
+          "worker_stack_hwm_bytes": [
+            3404,
+            3404
+          ]
+        }
+      },
+      {
+        "duration_s": 300.0,
+        "steps": 18002,
+        "lost": 0,
+        "clamp": 0,
+        "memory": {
+          "heap_free": [
+            126332,
+            126332
+          ],
+          "heap_min": [
+            119608,
+            119608
+          ],
+          "largest_block": [
+            86004,
+            86004
+          ],
+          "loop_stack_hwm_bytes": [
+            4172,
+            4172
+          ],
+          "worker_stack_hwm_bytes": [
+            3404,
+            3404
+          ]
+        }
+      }
+    ],
+    "radiance-nebula2": [
+      {
+        "duration_s": 299.95,
+        "steps": 17992,
+        "lost": 8,
+        "clamp": 0,
+        "memory": {
+          "heap_free": [
+            126356,
+            126356
+          ],
+          "heap_min": [
+            119632,
+            119632
+          ],
+          "largest_block": [
+            86004,
+            86004
+          ],
+          "loop_stack_hwm_bytes": [
+            4060,
+            4060
+          ],
+          "worker_stack_hwm_bytes": [
+            3404,
+            3404
+          ]
+        }
+      },
+      {
+        "duration_s": 299.92,
+        "steps": 17999,
+        "lost": 0,
+        "clamp": 0,
+        "memory": {
+          "heap_free": [
+            126332,
+            126332
+          ],
+          "heap_min": [
+            119608,
+            119608
+          ],
+          "largest_block": [
+            86004,
+            86004
+          ],
+          "loop_stack_hwm_bytes": [
+            4172,
+            4172
+          ],
+          "worker_stack_hwm_bytes": [
+            3404,
+            3404
+          ]
+        }
+      }
+    ]
+  },
+  "merge": {
+    "sha": "3cb56178df9c39c49439e88497b81f507c6b2435",
+    "date": "2026-12-26T05:32:04Z",
+    "tree": "6ada3a6b2e71c18bb0f4f2f4149e7a965004a936",
+    "parents": [
+      "b1c33a971d8905fafe770e97404ee4cb8db2b638",
+      "b0d5fd2b609eb3d2adfacf710c492f07d22f6456"
+    ],
+    "ci": {
+      "Windows native evaluator": "success",
+      "Classic ESP32 CYD firmware": "success",
+      "Native correctness and sanitizers": "success",
+      "Prism focused native qualification and gallery": "skipped",
+      "Visual gallery and host benchmarks": "success",
+      "Combined owner evaluator": "success"
+    }
+  },
+  "history": [
+    {
+      "pr": 45,
+      "merge": "f91d319ae292afb29b2c1c65402dafeb8488d039",
+      "summary": "The owner accepted a thin HUD with larger touch targets on COM19."
+    },
+    {
+      "pr": 29,
+      "merge": "320d543c6ebdf53733a574a0b3bb68fe462d017d",
+      "summary": "Forward-facing camera and relative touch steering. The historical stills remain pinned to their original builds."
+    },
+    {
+      "pr": 44,
+      "merge": "32bee49a09dd07d252e50916dc8d26dab90a15fd",
+      "summary": "Matched Radiance timing rose from 13.04 to 15.17 FPS. Losses fell from 1,561 to 73 over 2,592 intervals."
+    },
+    {
+      "pr": 46,
+      "merge": "b1c33a971d8905fafe770e97404ee4cb8db2b638",
+      "summary": "17.18 FPS and zero lost steps over 2,592 timed intervals. Separate monitored five-minute runs still lost one step on Polar 0 and eight on Nebula 2."
+    },
+    {
+      "pr": 47,
+      "merge": "3cb56178df9c39c49439e88497b81f507c6b2435",
+      "summary": "Stable flash metadata is reused. Live counters and safety checks remain live. The controlled study above measures this change separately from rendering."
+    }
+  ]
+}
