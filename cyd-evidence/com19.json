@@ -574,6 +574,588 @@
       "pr": 47,
       "merge": "3cb56178df9c39c49439e88497b81f507c6b2435",
       "summary": "Stable flash metadata is reused. Live counters and safety checks remain live. The controlled study above measures this change separately from rendering."
+    },
+    {
+      "pr": 48,
+      "merge": "9dc782255bfc66f8a4a2258ada74ae850f56ce36",
+      "summary": "Interactive status scheduled during the last full-width 16-row window transfer. Zero losses in the matched Nebula 2 runs and a ten-minute one-second stress run."
     }
-  ]
+  ],
+  "follow_up_48": {
+    "previous": "b0d5fd2b609eb3d2adfacf710c492f07d22f6456",
+    "tested": "17db2800c34e9753e7dc4504121fab79f43f12c8",
+    "firmware_sha256": "0f0fb30193ec380cefd5837d74110f0057bd77f28e24b43773911d145ade0c7a",
+    "input_sha256": "628613b60e6d94a0961a5ce7a0495c62506d58885c0f751df160eb177776aed4",
+    "rollback_slot": 0,
+    "active_slot": 1,
+    "ref": [
+      {
+        "idx": 0,
+        "mode": "quiet",
+        "steps": 5399,
+        "lost": 0,
+        "clamp": 0,
+        "bytes": 0,
+        "max_ms": 344,
+        "median_ms": 336.0,
+        "p95_ms": 344.0,
+        "min_loop_stack": 4172,
+        "min_worker_stack": 3404,
+        "free_heap": [
+          126332,
+          126332
+        ],
+        "largest_block": 86004,
+        "requests_per_interior_deadline": 0,
+        "deadlines": 2
+      },
+      {
+        "idx": 1,
+        "mode": "status",
+        "steps": 5394,
+        "lost": 2,
+        "clamp": 0,
+        "bytes": 2064,
+        "max_ms": 360,
+        "median_ms": 313.0,
+        "p95_ms": 360.0,
+        "min_loop_stack": 4172,
+        "min_worker_stack": 3404,
+        "free_heap": [
+          126332,
+          126332
+        ],
+        "largest_block": 86004,
+        "requests_per_interior_deadline": 1,
+        "deadlines": 91
+      },
+      {
+        "idx": 2,
+        "mode": "help",
+        "steps": 5397,
+        "lost": 0,
+        "clamp": 0,
+        "bytes": 446,
+        "max_ms": 344,
+        "median_ms": 110.0,
+        "p95_ms": 141.0,
+        "min_loop_stack": 4172,
+        "min_worker_stack": 3404,
+        "free_heap": [
+          126332,
+          126332
+        ],
+        "largest_block": 86004,
+        "requests_per_interior_deadline": 1,
+        "deadlines": 91
+      },
+      {
+        "idx": 3,
+        "mode": "burst",
+        "steps": 5399,
+        "lost": 0,
+        "clamp": 0,
+        "bytes": 1784,
+        "max_ms": 360,
+        "median_ms": 282.0,
+        "p95_ms": 313.0,
+        "min_loop_stack": 4172,
+        "min_worker_stack": 3404,
+        "free_heap": [
+          126332,
+          126332
+        ],
+        "largest_block": 86004,
+        "requests_per_interior_deadline": 4,
+        "deadlines": 91
+      },
+      {
+        "idx": 4,
+        "mode": "burst",
+        "steps": 5399,
+        "lost": 0,
+        "clamp": 0,
+        "bytes": 1787,
+        "max_ms": 344,
+        "median_ms": 282.0,
+        "p95_ms": 313.0,
+        "min_loop_stack": 4172,
+        "min_worker_stack": 3404,
+        "free_heap": [
+          126332,
+          126332
+        ],
+        "largest_block": 86004,
+        "requests_per_interior_deadline": 4,
+        "deadlines": 91
+      },
+      {
+        "idx": 5,
+        "mode": "help",
+        "steps": 5401,
+        "lost": 0,
+        "clamp": 0,
+        "bytes": 447,
+        "max_ms": 344,
+        "median_ms": 110.0,
+        "p95_ms": 141.0,
+        "min_loop_stack": 4172,
+        "min_worker_stack": 3404,
+        "free_heap": [
+          126332,
+          126332
+        ],
+        "largest_block": 86004,
+        "requests_per_interior_deadline": 1,
+        "deadlines": 91
+      },
+      {
+        "idx": 6,
+        "mode": "status",
+        "steps": 5395,
+        "lost": 1,
+        "clamp": 0,
+        "bytes": 2068,
+        "max_ms": 359,
+        "median_ms": 313.0,
+        "p95_ms": 359.0,
+        "min_loop_stack": 4172,
+        "min_worker_stack": 3404,
+        "free_heap": [
+          126332,
+          126332
+        ],
+        "largest_block": 86004,
+        "requests_per_interior_deadline": 1,
+        "deadlines": 91
+      },
+      {
+        "idx": 7,
+        "mode": "quiet",
+        "steps": 5399,
+        "lost": 0,
+        "clamp": 0,
+        "bytes": 0,
+        "max_ms": 344,
+        "median_ms": 336.0,
+        "p95_ms": 344.0,
+        "min_loop_stack": 4172,
+        "min_worker_stack": 3404,
+        "free_heap": [
+          126332,
+          126332
+        ],
+        "largest_block": 86004,
+        "requests_per_interior_deadline": 0,
+        "deadlines": 2
+      },
+      {
+        "idx": 0,
+        "mode": "larger",
+        "steps": 5399,
+        "lost": 0,
+        "clamp": 0,
+        "bytes": 2230,
+        "max_ms": 375,
+        "median_ms": 343.0,
+        "p95_ms": 375.0,
+        "min_loop_stack": 4172,
+        "min_worker_stack": 3404,
+        "free_heap": [
+          126332,
+          126332
+        ],
+        "largest_block": 86004,
+        "requests_per_interior_deadline": 5,
+        "deadlines": 91
+      },
+      {
+        "idx": 1,
+        "mode": "larger",
+        "steps": 5399,
+        "lost": 0,
+        "clamp": 0,
+        "bytes": 2232,
+        "max_ms": 375,
+        "median_ms": 344.0,
+        "p95_ms": 375.0,
+        "min_loop_stack": 4172,
+        "min_worker_stack": 3404,
+        "free_heap": [
+          126332,
+          126332
+        ],
+        "largest_block": 86004,
+        "requests_per_interior_deadline": 5,
+        "deadlines": 91
+      }
+    ],
+    "ref_status_median_ms": 313.0,
+    "test": [
+      {
+        "idx": 0,
+        "mode": "quiet",
+        "steps": 5402,
+        "lost": 0,
+        "clamp": 0,
+        "bytes": 0,
+        "max_ms": 359,
+        "median_ms": 343.5,
+        "p95_ms": 359.0,
+        "min_loop_stack": 3628,
+        "min_worker_stack": 3404,
+        "free_heap": [
+          126332,
+          126332
+        ],
+        "largest_block": 86004,
+        "requests_per_interior_deadline": 0,
+        "deadlines": 2
+      },
+      {
+        "idx": 1,
+        "mode": "status",
+        "steps": 5399,
+        "lost": 0,
+        "clamp": 0,
+        "bytes": 2057,
+        "max_ms": 390,
+        "median_ms": 359.0,
+        "p95_ms": 390.0,
+        "min_loop_stack": 3420,
+        "min_worker_stack": 3404,
+        "free_heap": [
+          126332,
+          126332
+        ],
+        "largest_block": 86004,
+        "requests_per_interior_deadline": 1,
+        "deadlines": 91
+      },
+      {
+        "idx": 2,
+        "mode": "help",
+        "steps": 5402,
+        "lost": 0,
+        "clamp": 0,
+        "bytes": 446,
+        "max_ms": 375,
+        "median_ms": 109.0,
+        "p95_ms": 141.0,
+        "min_loop_stack": 3420,
+        "min_worker_stack": 3404,
+        "free_heap": [
+          126332,
+          126332
+        ],
+        "largest_block": 86004,
+        "requests_per_interior_deadline": 1,
+        "deadlines": 91
+      },
+      {
+        "idx": 3,
+        "mode": "burst",
+        "steps": 5400,
+        "lost": 0,
+        "clamp": 0,
+        "bytes": 1784,
+        "max_ms": 344,
+        "median_ms": 281.0,
+        "p95_ms": 313.0,
+        "min_loop_stack": 3420,
+        "min_worker_stack": 3404,
+        "free_heap": [
+          126332,
+          126332
+        ],
+        "largest_block": 86004,
+        "requests_per_interior_deadline": 4,
+        "deadlines": 91
+      },
+      {
+        "idx": 4,
+        "mode": "burst",
+        "steps": 5400,
+        "lost": 0,
+        "clamp": 0,
+        "bytes": 1787,
+        "max_ms": 344,
+        "median_ms": 282.0,
+        "p95_ms": 313.0,
+        "min_loop_stack": 3420,
+        "min_worker_stack": 3404,
+        "free_heap": [
+          126332,
+          126332
+        ],
+        "largest_block": 86004,
+        "requests_per_interior_deadline": 4,
+        "deadlines": 91
+      },
+      {
+        "idx": 5,
+        "mode": "help",
+        "steps": 5402,
+        "lost": 0,
+        "clamp": 0,
+        "bytes": 447,
+        "max_ms": 375,
+        "median_ms": 110.0,
+        "p95_ms": 141.0,
+        "min_loop_stack": 3420,
+        "min_worker_stack": 3404,
+        "free_heap": [
+          126332,
+          126332
+        ],
+        "largest_block": 86004,
+        "requests_per_interior_deadline": 1,
+        "deadlines": 91
+      },
+      {
+        "idx": 6,
+        "mode": "status",
+        "steps": 5399,
+        "lost": 0,
+        "clamp": 0,
+        "bytes": 2062,
+        "max_ms": 391,
+        "median_ms": 360.0,
+        "p95_ms": 391.0,
+        "min_loop_stack": 3420,
+        "min_worker_stack": 3404,
+        "free_heap": [
+          126332,
+          126332
+        ],
+        "largest_block": 86004,
+        "requests_per_interior_deadline": 1,
+        "deadlines": 91
+      },
+      {
+        "idx": 7,
+        "mode": "quiet",
+        "steps": 5398,
+        "lost": 0,
+        "clamp": 0,
+        "bytes": 0,
+        "max_ms": 359,
+        "median_ms": 343.5,
+        "p95_ms": 359.0,
+        "min_loop_stack": 3420,
+        "min_worker_stack": 3404,
+        "free_heap": [
+          126332,
+          126332
+        ],
+        "largest_block": 86004,
+        "requests_per_interior_deadline": 0,
+        "deadlines": 2
+      },
+      {
+        "idx": 0,
+        "mode": "larger",
+        "steps": 5399,
+        "lost": 0,
+        "clamp": 0,
+        "bytes": 2230,
+        "max_ms": 375,
+        "median_ms": 344.0,
+        "p95_ms": 375.0,
+        "min_loop_stack": 3420,
+        "min_worker_stack": 3404,
+        "free_heap": [
+          126332,
+          126332
+        ],
+        "largest_block": 86004,
+        "requests_per_interior_deadline": 5,
+        "deadlines": 91
+      },
+      {
+        "idx": 1,
+        "mode": "larger",
+        "steps": 5399,
+        "lost": 0,
+        "clamp": 0,
+        "bytes": 2232,
+        "max_ms": 375,
+        "median_ms": 344.0,
+        "p95_ms": 375.0,
+        "min_loop_stack": 3420,
+        "min_worker_stack": 3404,
+        "free_heap": [
+          126332,
+          126332
+        ],
+        "largest_block": 86004,
+        "requests_per_interior_deadline": 5,
+        "deadlines": 91
+      }
+    ],
+    "test_status_median_ms": 359.0,
+    "sustained": {
+      "idx": 0,
+      "mode": "status",
+      "steps": 35998,
+      "lost": 0,
+      "clamp": 0,
+      "bytes": 2061,
+      "max_ms": 391,
+      "replies": 601,
+      "median_ms": 360.0,
+      "p95_ms": 391.0,
+      "min_loop_stack": 3420,
+      "min_worker_stack": 3404,
+      "free_heap": [
+        126332,
+        126332
+      ],
+      "largest_block": 86004
+    },
+    "original_protocol": {
+      "baseline": [
+        {
+          "scene": "radiance-nebula",
+          "preset": 2,
+          "period": 0,
+          "order": 0,
+          "seconds": 89.985,
+          "steps": 5399,
+          "drops": 0,
+          "clamp": 0
+        },
+        {
+          "scene": "radiance-nebula",
+          "preset": 2,
+          "period": 15,
+          "order": 1,
+          "seconds": 89.953,
+          "steps": 5397,
+          "drops": 0,
+          "clamp": 0
+        },
+        {
+          "scene": "radiance-nebula",
+          "preset": 2,
+          "period": 1,
+          "order": 2,
+          "seconds": 89.984,
+          "steps": 5397,
+          "drops": 2,
+          "clamp": 0
+        },
+        {
+          "scene": "radiance-nebula",
+          "preset": 2,
+          "period": 1,
+          "order": 3,
+          "seconds": 90.0,
+          "steps": 5398,
+          "drops": 2,
+          "clamp": 0
+        },
+        {
+          "scene": "radiance-nebula",
+          "preset": 2,
+          "period": 15,
+          "order": 4,
+          "seconds": 89.969,
+          "steps": 5398,
+          "drops": 0,
+          "clamp": 0
+        },
+        {
+          "scene": "radiance-nebula",
+          "preset": 2,
+          "period": 0,
+          "order": 5,
+          "seconds": 90.0,
+          "steps": 5399,
+          "drops": 0,
+          "clamp": 0
+        }
+      ],
+      "candidate": [
+        {
+          "scene": "radiance-nebula",
+          "preset": 2,
+          "period": 0,
+          "order": 0,
+          "seconds": 89.984,
+          "steps": 5399,
+          "drops": 0,
+          "clamp": 0
+        },
+        {
+          "scene": "radiance-nebula",
+          "preset": 2,
+          "period": 15,
+          "order": 1,
+          "seconds": 89.984,
+          "steps": 5399,
+          "drops": 0,
+          "clamp": 0
+        },
+        {
+          "scene": "radiance-nebula",
+          "preset": 2,
+          "period": 1,
+          "order": 2,
+          "seconds": 89.985,
+          "steps": 5399,
+          "drops": 0,
+          "clamp": 0
+        },
+        {
+          "scene": "radiance-nebula",
+          "preset": 2,
+          "period": 1,
+          "order": 3,
+          "seconds": 89.985,
+          "steps": 5399,
+          "drops": 0,
+          "clamp": 0
+        },
+        {
+          "scene": "radiance-nebula",
+          "preset": 2,
+          "period": 15,
+          "order": 4,
+          "seconds": 89.985,
+          "steps": 5399,
+          "drops": 0,
+          "clamp": 0
+        },
+        {
+          "scene": "radiance-nebula",
+          "preset": 2,
+          "period": 0,
+          "order": 5,
+          "seconds": 89.984,
+          "steps": 5399,
+          "drops": 0,
+          "clamp": 0
+        }
+      ]
+    },
+    "merge": {
+      "sha": "9dc782255bfc66f8a4a2258ada74ae850f56ce36",
+      "tree": "b7e196bb19bd522c6cd8f0b5aa32f483bcc94d2c",
+      "parents": [
+        "3cb56178df9c39c49439e88497b81f507c6b2435",
+        "17db2800c34e9753e7dc4504121fab79f43f12c8"
+      ],
+      "merged_at": "2026-12-26T11:42:16Z",
+      "ci": {
+        "Classic ESP32 CYD firmware": "success",
+        "Native correctness and sanitizers": "success",
+        "Windows native evaluator": "success",
+        "Prism focused native qualification and gallery": "skipped",
+        "Visual gallery and host benchmarks": "success",
+        "Combined owner evaluator": "success"
+      }
+    },
+    "scope": "Nebula 2, 90-second windows. Bytes are approximate per interior deadline. Full status latency includes all four records. The sustained test was 600 seconds."
+  }
 }

@@ -57,7 +57,7 @@
       "id": "visions",
       "title": "Main Radiance / Worlds recovery",
       "state": "published",
-      "badge": "Merged \u00b7 VISI0NS through #47",
+      "badge": "Merged \u00b7 VISI0NS through #48",
       "revision": "5424baed2b9663aab73d69f929922565d0b3867b",
       "caption": "Main originals recovered: 50 packet hashes, 419 frozen source inputs, 64 reference and 24 B/C/C/B Worlds endpoints, and 18 Radiance native replays pass. Raw replay reproduces 2,304 Worlds and 4,896 Radiance intervals. Historical board evidence remains separate from fresh host replay. Both nine-scene proposals remain UNBUILT / NOT-RUN.",
       "links": [
@@ -121,7 +121,7 @@
       "render_gallery": "visions.html",
       "render_manifest": "visions.json",
       "render_count": 120,
-      "latest_merge": "3cb56178df9c39c49439e88497b81f507c6b2435",
+      "latest_merge": "9dc782255bfc66f8a4a2258ada74ae850f56ce36",
       "follow_up": "com19.json"
     },
     {
