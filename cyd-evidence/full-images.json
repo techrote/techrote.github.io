@@ -46,8 +46,11 @@
     "input_drops": 0,
     "native_aborts": 0,
     "collisions": 0,
-    "cold_boot_confirmed": false,
-    "physical_retest": "Pending",
-    "pr": "https://github.com/techrote/CYD-WANDERER/pull/25"
+    "cold_boot_confirmed": true,
+    "physical_retest": "After a 6.1-second USB disconnect, the app started with fresh counters. Frames advanced from 14 to 17 with zero input drops. The owner found the landscape font large but acceptable after the ROTATE retest. The full 006 download was assembled and verified offline. The physical test used an app upgrade over the verified 005 layout.",
+    "pr": "https://github.com/techrote/CYD-WANDERER/pull/25",
+    "release": "https://github.com/techrote/CYD-WANDERER/releases/tag/roof-atlas-orientation-006",
+    "full_image_sha256": "205e243cdd8ca8f45975c6ba30925c13e4e4cc6a23993557084da8294d1be150",
+    "full_install_tested": false
   }
 }
