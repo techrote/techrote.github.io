@@ -33,6 +33,57 @@
         "collisions": 0,
         "matching_reference_frames": 280
       }
+    },
+    {
+      "port": "COM19",
+      "title": "VISI0NS",
+      "source": "afdc20eba2ef742ce39508fdb7b8ca43ad206b1d",
+      "file": "VISI0NS-2026.12.26-FULL-4MB.bin",
+      "release": "https://github.com/techrote/CYD-VISI0NS/releases/tag/visions-2026.12.26",
+      "sha256": "df0a3d21e6ee2f7577edad79cb40dfebd86a751ed46a124f60c4ee980fc963de",
+      "size": 4194304,
+      "backup": "No backup was requested for this replacement board. The full write replaced the previous installation.",
+      "full_readback_match": true,
+      "reset_progress": [
+        331,
+        399
+      ],
+      "progress_unit": "step",
+      "cold_boot_confirmed": true,
+      "physical_controls": "The owner accepted Lantern Gorge steering, controls and legibility on retest. Touch telemetry independently recorded eye-height changes, HUD hide and reveal, and pause.",
+      "summary": "After a 2.0-second USB disconnect, the replacement CYD cold-booted into Amber Shear. The owner confirmed clean motion. Steps advanced from 291 to 359 with touch ready. Serial checks passed for scene, preset, palette, pause, resume and HUD controls. The owner accepted Lantern Gorge steering, controls and legibility on retest. Touch telemetry independently recorded eye-height changes, HUD hide and reveal, and pause. No input or telemetry drops were reported in these checks.",
+      "cold_progress": [
+        291,
+        359
+      ],
+      "usb_disconnect_seconds": 2.0,
+      "boot_scene": "amber003-worker",
+      "boot_preset": 0,
+      "running_offset": 65536,
+      "selected_offset": 65536,
+      "slot_bytes": 1572864,
+      "bootstrap_state": -1,
+      "serial_pause_step": 24,
+      "serial_resume_step": 26,
+      "input_drops": 0,
+      "telemetry_drops": 0,
+      "touch_observations": {
+        "scenes": [
+          "stormglass-v2l"
+        ],
+        "presets": [
+          0
+        ],
+        "hud": [
+          false,
+          true
+        ],
+        "paused": [
+          false,
+          true
+        ],
+        "queue_high_water": 5
+      }
     }
   ],
   "orientation006": {
