@@ -579,6 +579,11 @@
       "pr": 48,
       "merge": "9dc782255bfc66f8a4a2258ada74ae850f56ce36",
       "summary": "Interactive status scheduled during the last full-width 16-row window transfer. Zero losses in the matched Nebula 2 runs and a ten-minute one-second stress run."
+    },
+    {
+      "pr": 49,
+      "merge": "601d6b4ffafd4722c6743de217718d02416e14f4",
+      "summary": "Median time to receive all four records fell from 354.4 to 278.2 ms (21.5% lower). Each ten-minute run returned 601 complete replies, including both endpoints."
     }
   ],
   "follow_up_48": {
@@ -1157,5 +1162,560 @@
       }
     },
     "scope": "Nebula 2, 90-second windows. Bytes are approximate per interior deadline. Full status latency includes all four records. The sustained test was 600 seconds."
+  },
+  "follow_up_49": {
+    "tested": "afdc20eba2ef742ce39508fdb7b8ca43ad206b1d",
+    "firmware_sha256": "0e196d0fb780e8b35ded53d262134311042218491e86cd43c778d8a758903550",
+    "scope": "COM19. Time from host write to newline for each request-matched record in order. ms contains four cumulative medians. period 0 polls endpoints only. Heap and stack in bytes. Clamp in microseconds. p95 uses nearest rank.",
+    "Nebula2_48": [
+      {
+        "duration": 90,
+        "period": 0,
+        "lost": 0,
+        "clamp": 0,
+        "steps": 5399,
+        "ms": [
+          246.9,
+          285.4,
+          332.3,
+          363.1
+        ],
+        "heap": 126332,
+        "stack": 3420,
+        "drop_counter_start": 57,
+        "replies": 2,
+        "full_p95_ms": 379.584,
+        "full_max_ms": 379.584,
+        "heap_range": [
+          126332,
+          126332
+        ],
+        "worker_min": 3404,
+        "bytes_range": [
+          2069,
+          2070
+        ]
+      },
+      {
+        "duration": 90,
+        "period": 1,
+        "lost": 0,
+        "clamp": 0,
+        "steps": 5399,
+        "ms": [
+          235.7,
+          274.7,
+          322.1,
+          352.2
+        ],
+        "heap": 126332,
+        "stack": 3420,
+        "drop_counter_start": 57,
+        "replies": 91,
+        "full_p95_ms": 383.204,
+        "full_max_ms": 386.731,
+        "heap_range": [
+          126332,
+          126332
+        ],
+        "worker_min": 3404,
+        "bytes_range": [
+          2069,
+          2070
+        ]
+      },
+      {
+        "duration": 90,
+        "period": 1,
+        "lost": 0,
+        "clamp": 0,
+        "steps": 5399,
+        "ms": [
+          235.7,
+          274.0,
+          323.8,
+          353.0
+        ],
+        "heap": 126332,
+        "stack": 3420,
+        "drop_counter_start": 57,
+        "replies": 91,
+        "full_p95_ms": 382.735,
+        "full_max_ms": 389.039,
+        "heap_range": [
+          126332,
+          126332
+        ],
+        "worker_min": 3404,
+        "bytes_range": [
+          2069,
+          2070
+        ]
+      },
+      {
+        "duration": 90,
+        "period": 0,
+        "lost": 0,
+        "clamp": 0,
+        "steps": 5399,
+        "ms": [
+          249.9,
+          288.5,
+          335.5,
+          365.9
+        ],
+        "heap": 126332,
+        "stack": 3420,
+        "drop_counter_start": 57,
+        "replies": 2,
+        "full_p95_ms": 379.289,
+        "full_max_ms": 379.289,
+        "heap_range": [
+          126332,
+          126332
+        ],
+        "worker_min": 3404,
+        "bytes_range": [
+          2069,
+          2070
+        ]
+      },
+      {
+        "duration": 600,
+        "period": 1,
+        "lost": 0,
+        "clamp": 0,
+        "steps": 35998,
+        "ms": [
+          237.4,
+          276.4,
+          324.1,
+          354.4
+        ],
+        "heap": 126332,
+        "stack": 3420,
+        "drop_counter_start": 57,
+        "replies": 601,
+        "full_p95_ms": 383.059,
+        "full_max_ms": 388.873,
+        "heap_range": [
+          126332,
+          126332
+        ],
+        "worker_min": 3404,
+        "bytes_range": [
+          2069,
+          2075
+        ]
+      }
+    ],
+    "Polar0_48": [
+      {
+        "duration": 90,
+        "period": 1,
+        "lost": 0,
+        "clamp": 0,
+        "steps": 5399,
+        "ms": [
+          235.6,
+          272.7,
+          316.5,
+          346.5
+        ],
+        "heap": 126332,
+        "stack": 3420,
+        "drop_counter_start": 57,
+        "replies": 91,
+        "full_p95_ms": 373.584,
+        "full_max_ms": 379.893,
+        "heap_range": [
+          126332,
+          126332
+        ],
+        "worker_min": 3404,
+        "bytes_range": [
+          2067,
+          2068
+        ]
+      },
+      {
+        "duration": 90,
+        "period": 1,
+        "lost": 0,
+        "clamp": 0,
+        "steps": 5400,
+        "ms": [
+          235.8,
+          271.0,
+          316.4,
+          346.9
+        ],
+        "heap": 126332,
+        "stack": 3420,
+        "drop_counter_start": 57,
+        "replies": 91,
+        "full_p95_ms": 375.585,
+        "full_max_ms": 380.154,
+        "heap_range": [
+          126332,
+          126332
+        ],
+        "worker_min": 3404,
+        "bytes_range": [
+          2067,
+          2068
+        ]
+      }
+    ],
+    "Nebula2_49": [
+      {
+        "duration": 90,
+        "period": 0,
+        "lost": 0,
+        "clamp": 0,
+        "steps": 5402,
+        "ms": [
+          203.6,
+          222.9,
+          250.9,
+          281.3
+        ],
+        "heap": 126316,
+        "stack": 3420,
+        "drop_counter_start": 54,
+        "replies": 2,
+        "full_p95_ms": 296.574,
+        "full_max_ms": 296.574,
+        "heap_range": [
+          126316,
+          126316
+        ],
+        "worker_min": 3404,
+        "bytes_range": [
+          2064,
+          2066
+        ]
+      },
+      {
+        "duration": 90,
+        "period": 1,
+        "lost": 0,
+        "clamp": 0,
+        "steps": 5401,
+        "ms": [
+          199.8,
+          219.3,
+          247.5,
+          278.4
+        ],
+        "heap": 126316,
+        "stack": 3420,
+        "drop_counter_start": 54,
+        "replies": 91,
+        "full_p95_ms": 307.087,
+        "full_max_ms": 310.333,
+        "heap_range": [
+          126316,
+          126316
+        ],
+        "worker_min": 3404,
+        "bytes_range": [
+          2065,
+          2066
+        ]
+      },
+      {
+        "duration": 90,
+        "period": 1,
+        "lost": 0,
+        "clamp": 0,
+        "steps": 5401,
+        "ms": [
+          200.2,
+          219.2,
+          247.5,
+          277.8
+        ],
+        "heap": 126316,
+        "stack": 3420,
+        "drop_counter_start": 54,
+        "replies": 91,
+        "full_p95_ms": 306.8,
+        "full_max_ms": 308.687,
+        "heap_range": [
+          126316,
+          126316
+        ],
+        "worker_min": 3404,
+        "bytes_range": [
+          2065,
+          2066
+        ]
+      },
+      {
+        "duration": 90,
+        "period": 0,
+        "lost": 0,
+        "clamp": 0,
+        "steps": 5401,
+        "ms": [
+          200.0,
+          219.6,
+          247.3,
+          278.0
+        ],
+        "heap": 126316,
+        "stack": 3420,
+        "drop_counter_start": 54,
+        "replies": 2,
+        "full_p95_ms": 290.386,
+        "full_max_ms": 290.386,
+        "heap_range": [
+          126316,
+          126316
+        ],
+        "worker_min": 3404,
+        "bytes_range": [
+          2065,
+          2066
+        ]
+      },
+      {
+        "duration": 600,
+        "period": 1,
+        "lost": 0,
+        "clamp": 0,
+        "steps": 35999,
+        "ms": [
+          200.1,
+          219.5,
+          247.9,
+          278.2
+        ],
+        "heap": 126316,
+        "stack": 3420,
+        "drop_counter_start": 54,
+        "replies": 601,
+        "full_p95_ms": 306.984,
+        "full_max_ms": 311.067,
+        "heap_range": [
+          126316,
+          126316
+        ],
+        "worker_min": 3404,
+        "bytes_range": [
+          2065,
+          2074
+        ]
+      }
+    ],
+    "Polar0_49": [
+      {
+        "duration": 90,
+        "period": 1,
+        "lost": 0,
+        "clamp": 0,
+        "steps": 5402,
+        "ms": [
+          201.2,
+          220.7,
+          248.5,
+          279.1
+        ],
+        "heap": 126316,
+        "stack": 3420,
+        "drop_counter_start": 54,
+        "replies": 91,
+        "full_p95_ms": 302.315,
+        "full_max_ms": 307.634,
+        "heap_range": [
+          126316,
+          126316
+        ],
+        "worker_min": 3404,
+        "bytes_range": [
+          2066,
+          2067
+        ]
+      },
+      {
+        "duration": 90,
+        "period": 1,
+        "lost": 0,
+        "clamp": 0,
+        "steps": 5401,
+        "ms": [
+          201.4,
+          221.0,
+          249.2,
+          279.6
+        ],
+        "heap": 126316,
+        "stack": 3420,
+        "drop_counter_start": 54,
+        "replies": 91,
+        "full_p95_ms": 303.049,
+        "full_max_ms": 307.88,
+        "heap_range": [
+          126316,
+          126316
+        ],
+        "worker_min": 3404,
+        "bytes_range": [
+          2066,
+          2067
+        ]
+      }
+    ],
+    "original_protocol": {
+      "matched48": [
+        {
+          "scene": "radiance-nebula",
+          "preset": 2,
+          "period": 0,
+          "order": 0,
+          "seconds": 89.984,
+          "steps": 5399,
+          "drops": 0,
+          "clamp": 0
+        },
+        {
+          "scene": "radiance-nebula",
+          "preset": 2,
+          "period": 15,
+          "order": 1,
+          "seconds": 89.984,
+          "steps": 5399,
+          "drops": 0,
+          "clamp": 0
+        },
+        {
+          "scene": "radiance-nebula",
+          "preset": 2,
+          "period": 1,
+          "order": 2,
+          "seconds": 89.985,
+          "steps": 5399,
+          "drops": 0,
+          "clamp": 0
+        },
+        {
+          "scene": "radiance-nebula",
+          "preset": 2,
+          "period": 1,
+          "order": 3,
+          "seconds": 89.985,
+          "steps": 5399,
+          "drops": 0,
+          "clamp": 0
+        },
+        {
+          "scene": "radiance-nebula",
+          "preset": 2,
+          "period": 15,
+          "order": 4,
+          "seconds": 89.985,
+          "steps": 5399,
+          "drops": 0,
+          "clamp": 0
+        },
+        {
+          "scene": "radiance-nebula",
+          "preset": 2,
+          "period": 0,
+          "order": 5,
+          "seconds": 89.984,
+          "steps": 5399,
+          "drops": 0,
+          "clamp": 0
+        }
+      ],
+      "control": [
+        {
+          "scene": "radiance-nebula",
+          "preset": 2,
+          "period": 0,
+          "order": 0,
+          "seconds": 90.031,
+          "steps": 5402,
+          "drops": 0,
+          "clamp": 0
+        },
+        {
+          "scene": "radiance-nebula",
+          "preset": 2,
+          "period": 15,
+          "order": 1,
+          "seconds": 90.0,
+          "steps": 5400,
+          "drops": 0,
+          "clamp": 0
+        },
+        {
+          "scene": "radiance-nebula",
+          "preset": 2,
+          "period": 1,
+          "order": 2,
+          "seconds": 90.016,
+          "steps": 5401,
+          "drops": 0,
+          "clamp": 0
+        },
+        {
+          "scene": "radiance-nebula",
+          "preset": 2,
+          "period": 1,
+          "order": 3,
+          "seconds": 90.016,
+          "steps": 5402,
+          "drops": 0,
+          "clamp": 0
+        },
+        {
+          "scene": "radiance-nebula",
+          "preset": 2,
+          "period": 15,
+          "order": 4,
+          "seconds": 89.984,
+          "steps": 5399,
+          "drops": 0,
+          "clamp": 0
+        },
+        {
+          "scene": "radiance-nebula",
+          "preset": 2,
+          "period": 0,
+          "order": 5,
+          "seconds": 90.031,
+          "steps": 5402,
+          "drops": 0,
+          "clamp": 0
+        }
+      ]
+    },
+    "setup": {
+      "full_reply_repeats": 8,
+      "first_record_repeats": 8,
+      "configuration_repeats": 6,
+      "substitution_trials": 9,
+      "summary": "An earlier build lost a step in each of eight setup repeats with the full-reply reader. The next revision passed those repeats but lost a step in each of eight first-record repeats. A third build passed both but lost a step in each of six rapid configuration sequences. The final build passed all 16 reader repeats, six configuration repeats and nine command substitution trials. Its lifetime drop counter stayed at 54 from the first setup sample through all 13 timed windows, including the intervals between them. A separate intermediate probe with parallel rendering disabled showed losses. The zero-loss finding applies to the tested parallel configuration."
+    },
+    "merge": {
+      "sha": "601d6b4ffafd4722c6743de217718d02416e14f4",
+      "tree": "163dc16a3552c7faa73f5ead08e6de909934ab6e",
+      "parents": [
+        "9dc782255bfc66f8a4a2258ada74ae850f56ce36",
+        "afdc20eba2ef742ce39508fdb7b8ca43ad206b1d"
+      ],
+      "merged_at": "2026-12-26T14:48:33Z",
+      "ci": {
+        "Windows native evaluator": "success",
+        "Classic ESP32 CYD firmware": "success",
+        "Native correctness and sanitizers": "success",
+        "Prism focused native qualification and gallery": "skipped",
+        "Visual gallery and host benchmarks": "success",
+        "Combined owner evaluator": "success"
+      }
+    }
   }
 }
