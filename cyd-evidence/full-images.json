@@ -1,0 +1,37 @@
+{
+  "scope": "The published full images were downloaded from GitHub and checked against their release hashes. Each verified write started at offset zero. All 4,194,304 bytes were read back and compared before reset. USB port numbers identify this session only.",
+  "results": [
+    {
+      "port": "COM14",
+      "title": "Roof Atlas 005",
+      "source": "e132eca60475f6a5d2753f8ce89dd5cc904637eb",
+      "file": "Roof-Atlas-005-FULL-4MB.bin",
+      "release": "https://github.com/techrote/CYD-WANDERER/releases/tag/roof-atlas-orientation-005",
+      "sha256": "bbda87f49b9049e4aaf3af7be9e7de5882a30df5b9d69091714b7cbbce567ea8",
+      "size": 4194304,
+      "backup": "Two independent 4 MiB reads matched each other and the flash checksum before writing. A private recovery copy was retained. Restoration was not exercised.",
+      "full_readback_match": true,
+      "reset_progress": [
+        15,
+        18
+      ],
+      "progress_unit": "frames",
+      "cold_boot_confirmed": false,
+      "physical_controls": "pending",
+      "summary": "After reset, serial pause and resume worked. The four-pass demo matched all 280 historical COM13 state hashes, ray counts and traversal step counts in portrait and landscape. It recorded zero input drops, native aborts or collisions. Cold boot and physical touch checks remain pending.",
+      "demo": {
+        "passes": [
+          "portrait",
+          "landscape",
+          "landscape",
+          "portrait"
+        ],
+        "frames": 280,
+        "input_drops": 0,
+        "native_aborts": 0,
+        "collisions": 0,
+        "matching_reference_frames": 280
+      }
+    }
+  ]
+}
