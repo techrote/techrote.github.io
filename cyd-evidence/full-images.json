@@ -34,5 +34,20 @@
         "matching_reference_frames": 280
       }
     }
-  ]
+  ],
+  "orientation006": {
+    "app_sha256": "7793e73481f6e1265acb0adce39e6ebd8c27f42fc3afd1f347fee3ca4520f7c8",
+    "size": 499344,
+    "protected_unchanged": true,
+    "source": "b46048e8c3b8885acfb4f4f5aa286b9c0021b315",
+    "installation": "app only at 0x10000 after 005 full-image test",
+    "native_pairs": 20,
+    "route_states_matched": 280,
+    "input_drops": 0,
+    "native_aborts": 0,
+    "collisions": 0,
+    "cold_boot_confirmed": false,
+    "physical_retest": "Pending",
+    "pr": "https://github.com/techrote/CYD-WANDERER/pull/25"
+  }
 }
