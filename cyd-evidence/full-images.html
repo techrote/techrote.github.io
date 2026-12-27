@@ -8,6 +8,19 @@
 <section id="com19"><h2>VISI0NS · Replacement COM19</h2>
 <a href="https://github.com/techrote/CYD-VISI0NS/releases/tag/visions-2026.12.26">Full image and installation guide</a>
 <p><strong>4 MiB readback matched.</strong> The published image was written at offset zero. The board ran clean source <code>afdc20eb</code>. After a 2.0-second USB disconnect, the replacement CYD cold-booted into Amber Shear. The owner confirmed clean motion. Steps advanced from 291 to 359 with touch ready. Serial checks passed for scene, preset, palette, pause, resume and HUD controls. The owner accepted Lantern Gorge steering, controls and legibility on retest. Touch telemetry independently recorded eye-height changes, HUD hide and reveal, and pause. No input or telemetry drops were reported in these checks.</p>
-<p>The active and selected slot was app0 (0x10000). The full image starts in the factory bootstrap state (−1). This test did not exercise a later OTA update or rollback. No backup was requested for this replacement board. The full write replaced the previous installation.</p>
+<p>The active and selected slot was app0 (0x10000). The full image starts in the factory bootstrap state (−1). See the <a href="#ota">subsequent OTA and rollback test</a>. No backup was requested for this replacement board. The full write replaced the previous installation.</p>
 <p>The <a href="com19.html#latency">earlier latency study</a> used a different board on the same port. Its performance results are separate.</p>
 <small>Full image SHA-256</small><br><code>df0a3d21e6ee2f7577edad79cb40dfebd86a751ed46a124f60c4ee980fc963de</code></section>
+
+<section id="ota"><small>REPLACEMENT COM19 · 2026-12-27 UTC</small>
+<h2>VISI0NS serial OTA and automatic rollback</h2>
+<p>All 7 hardware checks passed. The <a href="https://github.com/techrote/CYD-VISI0NS/releases/tag/visions-2026.12.26">published OTA ZIP</a> contains the same 1,101,744-byte application as the full image. This run used USB serial and kept power connected throughout.</p>
+<ol>
+<li><strong>Preflight and transfer checks.</strong> The board started in app0 (0x10000), state −1. Bad CRC, an interrupted transfer that timed out, and cancellation after staging a complete image all left app0 selected.</li>
+<li><strong>Update.</strong> The published app passed first-boot self-test in app1 (0x190000). The running and selected slot matched, with image state VALID (2).</li>
+<li><strong>Rollback.</strong> A qualification build in app0 deliberately rejected itself on first boot. The bootloader automatically returned to app1. The release source and tree matched, app1 was VALID and the rejection flag was clear.</li>
+<li><strong>Restore.</strong> The published app replaced the test build in app0 and passed self-test. Both slots now contain the release. App0 was running and selected, state VALID (2).</li>
+</ol>
+<p>After restart, Lantern Gorge ran with the HUD hidden and touch ready. Steps advanced from 70 to 1,869 over 30 seconds with zero input or telemetry drops. The dropped-step counter stayed at 50 throughout the sample. Amber Shear remains the boot default.</p>
+<small>Published application SHA-256</small><br><code>0e196d0fb780e8b35ded53d262134311042218491e86cd43c778d8a758903550</code>
+<p><a href="full-images.json">Case timings and slot states</a> · <a href="https://github.com/techrote/CYD-VISI0NS/blob/afdc20eba2ef742ce39508fdb7b8ca43ad206b1d/experiments/voxel-worlds-003/serial-ota-prototype/qualify.py">Test procedure</a></p></section>

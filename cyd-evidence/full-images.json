@@ -103,5 +103,138 @@
     "release": "https://github.com/techrote/CYD-WANDERER/releases/tag/roof-atlas-orientation-006",
     "full_image_sha256": "205e243cdd8ca8f45975c6ba30925c13e4e4cc6a23993557084da8294d1be150",
     "full_install_tested": false
+  },
+  "ota": {
+    "board": "Replacement COM19",
+    "release": "https://github.com/techrote/CYD-VISI0NS/releases/tag/visions-2026.12.26",
+    "transport": "resident serial OTA over USB",
+    "scope": "Same-release update and deliberate first-boot rejection. No power interruption.",
+    "started_utc": "2026-12-27T11:32:36.812250+00:00",
+    "finished_utc": "2026-12-27T11:40:21.212889+00:00",
+    "outcome": "PASS",
+    "source_commit": "afdc20eba2ef742ce39508fdb7b8ca43ad206b1d",
+    "source_tree_sha256": "518b172c320efca3f598b639ee147d08eed94019fd0ed6bf4997ba68b05f650b",
+    "image_sha256": "0e196d0fb780e8b35ded53d262134311042218491e86cd43c778d8a758903550",
+    "image_bytes": 1101744,
+    "qualification_only_reject_sha256": "a24de4fd9917ae11f2de913889ca9697440de3a216cc542cb3fc1c812daa9630",
+    "cases": [
+      {
+        "name": "preflight",
+        "status": "PASS",
+        "elapsed_s": 0.906
+      },
+      {
+        "name": "bad-crc",
+        "status": "PASS",
+        "elapsed_s": 1.969
+      },
+      {
+        "name": "interrupted-timeout",
+        "status": "PASS",
+        "elapsed_s": 11.953
+      },
+      {
+        "name": "stage-abort",
+        "status": "PASS",
+        "elapsed_s": 112.516
+      },
+      {
+        "name": "commit-valid",
+        "status": "PASS",
+        "elapsed_s": 117.11
+      },
+      {
+        "name": "fault-rollback",
+        "status": "PASS",
+        "elapsed_s": 102.813
+      },
+      {
+        "name": "commit-valid-final",
+        "status": "PASS",
+        "elapsed_s": 117.016
+      }
+    ],
+    "sequence": "The replacement COM19 board installed the published app in app1. A test build in app0 deliberately failed its first boot. The bootloader automatically returned to app1. Reinstalling the published app in app0 passed self-test and left both slots on the release.",
+    "slots": [
+      {
+        "case": "preflight",
+        "running_offset": 65536,
+        "selected_offset": 65536,
+        "image_state": -1,
+        "qualification_reject": false
+      },
+      {
+        "case": "bad-crc",
+        "running_offset": 65536,
+        "selected_offset": 65536,
+        "image_state": -1,
+        "qualification_reject": false
+      },
+      {
+        "case": "interrupted-timeout",
+        "running_offset": 65536,
+        "selected_offset": 65536,
+        "image_state": -1,
+        "qualification_reject": false
+      },
+      {
+        "case": "stage-abort",
+        "running_offset": 65536,
+        "selected_offset": 65536,
+        "image_state": -1,
+        "qualification_reject": false
+      },
+      {
+        "case": "commit-valid",
+        "running_offset": 1638400,
+        "selected_offset": 1638400,
+        "image_state": 2,
+        "qualification_reject": false
+      },
+      {
+        "case": "fault-rollback",
+        "running_offset": 1638400,
+        "selected_offset": 1638400,
+        "image_state": 2,
+        "qualification_reject": false
+      },
+      {
+        "case": "commit-valid-final",
+        "running_offset": 65536,
+        "selected_offset": 65536,
+        "image_state": 2,
+        "qualification_reject": false
+      }
+    ],
+    "lantern_gorge": {
+      "duration_s": 30,
+      "samples": 31,
+      "first": {
+        "step": 70,
+        "scene": "stormglass-v2l",
+        "preset": 0,
+        "palette": 2,
+        "cap_fps": 30,
+        "paused": false,
+        "hud": false,
+        "touch_ready": true,
+        "dropped_steps": 50,
+        "input_drops": 0,
+        "telemetry_drops": 0
+      },
+      "last": {
+        "step": 1869,
+        "scene": "stormglass-v2l",
+        "preset": 0,
+        "palette": 2,
+        "cap_fps": 30,
+        "paused": false,
+        "hud": false,
+        "touch_ready": true,
+        "dropped_steps": 50,
+        "input_drops": 0,
+        "telemetry_drops": 0
+      }
+    }
   }
 }
