@@ -68,7 +68,15 @@ try {
   try {
     await page.goto(origin + '/', {waitUntil:'domcontentloaded'});
     const cards = await page.locator('article.card h3').allTextContents();
-    assert.equal(cards.length, 27);
+    assert.equal(cards.length, 29);
+    assert.equal(await page.locator('.readout-foot span').first().textContent(), cards.length + ' ENTRIES');
+    assert.equal(cards.filter(t => t === 'TokenSplurge Arcade').length, 1);
+    assert.equal(cards.filter(t => t === 'Roof Atlas').length, 1);
+    for (const [label, href] of [['PLAY','roof-atlas/'], ['CONCEPT','roof-atlas/concept.html']]) {
+      const link=page.locator('#roof-atlas').getByRole('link',{name:label,exact:true});
+      assert.equal(await link.getAttribute('href'),href);
+      assert.equal((await page.request.get(origin+'/'+href)).status(),200);
+    }
     for (const [name, slug] of [['GlyphPaint','glyphpaint'], ['GlyphPoint','glyphpoint'], ['GlyphPoint Studio','glyphpoint-studio']]) {
       const card = page.locator('article.card').filter({has:page.getByRole('heading',{name,exact:true})});
       assert.equal(await card.count(),1,name);
