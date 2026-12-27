@@ -1,0 +1,553 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Explore the original Roof Atlas concept. Compare Stone, Neon and Hybrid views of four landmarks in Resonance Hall.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; object-src 'none'">
+<title>Resonance Hall · Roof Atlas concept</title>
+<style>:root {
+  color-scheme: light dark;
+  background-color: var(
+    --background,
+    var(--color-background-primary, light-dark(rgb(255 255 255), rgb(24 24 24)))
+  ) !important;
+
+  --background: var(
+    --color-background-primary,
+    light-dark(rgb(255 255 255), rgb(24 24 24))
+  );
+  --foreground: var(
+    --color-text-primary,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --popover: var(
+    --color-background-secondary,
+    light-dark(rgb(255 255 255), rgb(45 45 45))
+  );
+  --popover-foreground: var(
+    --color-text-primary,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --primary: var(
+    --color-text-info,
+    light-dark(rgb(51 156 255), rgb(131 195 255))
+  );
+  --primary-foreground: var(
+    --color-text-inverse,
+    light-dark(rgb(255 255 255), rgb(13 13 13))
+  );
+  --secondary: var(
+    --color-background-secondary,
+    light-dark(rgb(255 255 255 / 96%), rgb(54 54 54 / 96%))
+  );
+  --secondary-foreground: var(
+    --color-text-primary,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --muted-foreground: var(
+    --color-text-secondary,
+    light-dark(rgb(0 0 0 / 60%), rgb(255 255 255 / 49.8%))
+  );
+  --border: var(
+    --color-border-secondary,
+    light-dark(rgb(26 28 31 / 8%), rgb(255 255 255 / 8.2%))
+  );
+  --input: var(
+    --color-border-primary,
+    light-dark(
+      rgb(26 28 31 / 11.8%),
+      color-mix(in oklab, rgb(0 0 0) 10%, transparent)
+    )
+  );
+  --ring: var(
+    --color-ring-primary,
+    light-dark(rgb(51 156 255), rgb(131 195 255 / 76%))
+  );
+  --font-size-base: var(--font-text-md-size, 16px);
+  --blue: light-dark(rgb(51 156 255), rgb(51 156 255));
+  --font-sans:
+    -apple-system-body, ui-sans-serif, -apple-system, system-ui, "Segoe UI",
+    Helvetica, "Apple Color Emoji", Arial, sans-serif, "Segoe UI Emoji",
+    "Segoe UI Symbol";
+  --font-size-small: max(11px, calc(var(--font-size-base) - 2px));
+  --font-weight-normal: 400;
+  --line-height-small: calc(var(--font-size-small) + 4px);
+  --corner-shape: round;
+  --radius-full: 9999px;
+}
+
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  padding: 1rem;
+  color: var(--foreground);
+  background: transparent !important;
+  font-family: var(--font-sans) !important;
+  -webkit-font-smoothing: antialiased;
+  font-size: var(--font-size-base);
+  line-height: calc(var(--font-size-base) * 1.625);
+  font-weight: var(--font-weight-normal);
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin-block: 0;
+}
+h1 {
+  font-size: calc(var(--font-size-base) * 1.125);
+  line-height: 1.5555555556;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+b,
+strong,
+th {
+  font-weight: 600;
+}
+small,
+.text-small {
+  font-size: var(--font-size-small);
+  line-height: var(--line-height-small);
+}
+
+.text-muted {
+  color: var(--muted-foreground);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.viz-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.viz-controls > .form-label {
+  display: grid;
+  min-width: min(100%, 260px);
+  flex: 1 1 280px;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 2px 12px;
+  margin-bottom: 0;
+}
+
+.viz-controls > .form-label > :is(.form-control, .form-range, .form-select) {
+  grid-column: 1 / -1;
+}
+
+.btn,
+.nav-link,
+.form-check-input,
+.form-control,
+.form-range,
+.form-select {
+  font: inherit;
+}
+
+/* Match inline alignment without overriding a containing flex or grid layout. */
+.btn,
+.nav-link,
+.form-control,
+.form-select,
+.form-range,
+.form-check {
+  vertical-align: middle;
+}
+
+.btn,
+.nav-link {
+  --btn-size: calc(12px + 2 * var(--control-spacing, 12px));
+  appearance: button;
+  display: inline-flex;
+  inline-size: fit-content;
+  max-inline-size: 100%;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  margin: 0;
+  padding: 0 8px;
+  -webkit-app-region: no-drag;
+  border: 1px solid var(--input);
+  corner-shape: var(--corner-shape);
+  cursor: var(--cursor-interaction, pointer);
+  text-align: center;
+  text-decoration: none;
+  white-space: nowrap;
+  user-select: none;
+  -webkit-font-smoothing: inherit;
+  font-family: var(--font-sans);
+  height: fit-content;
+  min-height: var(--btn-size);
+  padding-inline: var(--control-spacing, 12px);
+  border-color: transparent;
+  border-radius: var(--radius-full);
+  color: var(--foreground);
+  background: color-mix(in srgb, var(--foreground) 5%, transparent);
+  font-size: calc(var(--font-size-base) * 14 / 16);
+  font-size: round(nearest, calc(var(--font-size-base) * 14 / 16), 1px);
+  font-weight: var(--font-weight-normal);
+  line-height: 18px;
+}
+
+.btn {
+  border-color: var(--border);
+  color: var(--secondary-foreground);
+  background: var(--secondary);
+}
+
+.btn:not(:disabled):hover {
+  background: light-dark(
+    color-mix(in srgb, var(--foreground) 5.5%, transparent),
+    color-mix(in srgb, var(--foreground) 8%, transparent)
+  );
+}
+.form-label {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--foreground);
+}
+
+.form-select {
+  appearance: none;
+  display: block;
+  width: 100%;
+  height: fit-content;
+  min-height: calc(12px + 2 * var(--control-spacing, 12px));
+  margin: 0;
+  /* The secondary icon role is 14px at compact density and 16px at web density. */
+  --icon-size: calc(10px + var(--control-spacing, 12px) / 2);
+  /* Settings dropdowns retain a 12px inset and a 4px text-to-chevron gap. */
+  padding: 0 calc(16px + var(--icon-size)) 0 12px;
+  outline: none;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-full);
+  corner-shape: var(--corner-shape);
+  color: var(--foreground);
+  background-color: var(--secondary);
+  background-image:
+    linear-gradient(
+      45deg,
+      transparent calc(50% - 0.6px),
+      var(--muted-foreground) calc(50% - 0.6px) calc(50% + 0.6px),
+      transparent calc(50% + 0.6px)
+    ),
+    linear-gradient(
+      135deg,
+      transparent calc(50% - 0.6px),
+      var(--muted-foreground) calc(50% - 0.6px) calc(50% + 0.6px),
+      transparent calc(50% + 0.6px)
+    );
+  background-position:
+    calc(100% - 12px - var(--icon-size) / 2) 50%,
+    calc(100% - 12px - var(--icon-size) * 0.18) 50%;
+  background-repeat: no-repeat;
+  background-size: calc(var(--icon-size) * 0.32) calc(var(--icon-size) * 0.32);
+  cursor: var(--cursor-interaction, default);
+  font-size: calc(var(--font-size-base) * 14 / 16);
+  font-size: round(nearest, calc(var(--font-size-base) * 14 / 16), 1px);
+  font-weight: var(--font-weight-normal);
+  line-height: 18px;
+}
+
+.form-select :is(option, optgroup) {
+  color: var(--popover-foreground);
+  background-color: var(--popover);
+}
+
+.form-select :is(option, optgroup):disabled {
+  color: var(--muted-foreground);
+}
+
+.form-select:not(:disabled):hover {
+  background-color: light-dark(
+    color-mix(in srgb, var(--foreground) 5.5%, transparent),
+    color-mix(in srgb, var(--foreground) 8%, transparent)
+  );
+}
+
+.form-select:focus-visible {
+  box-shadow: 0 0 0 2px var(--ring);
+}
+.btn:not(.btn-primary, .viz-tile):is(
+  [aria-pressed="true"],
+  [aria-selected="true"],
+  .is-selected
+) {
+  border-color: transparent;
+  color: var(--primary-foreground);
+  background: var(--blue);
+}
+@media (pointer: coarse) {
+  .btn,
+  .nav-link,
+  .viz-carousel-controls button,
+  .viz-carousel-picker > summary,
+  .form-control,
+  .form-select {
+    --btn-size: 44px;
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  /* Keep small-screen WebKit from zooming when a text field receives focus. */
+  .form-control,
+  .form-select {
+    font-size: max(16px, calc(var(--font-size-base) * 14 / 16));
+    font-size: max(
+      16px,
+      round(nearest, calc(var(--font-size-base) * 14 / 16), 1px)
+    );
+  }
+}
+main {
+  max-width: 840px;
+  margin: 0 auto;
+}
+footer {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  padding-top: 1rem;
+  margin-top: 1.5rem;
+  border-top: 1px solid var(--border);
+}
+footer a {
+  text-underline-offset: 3px;
+  color: var(--foreground);
+}
+</style>
+</head>
+<body>
+<main>
+<div id="atlas-crossing-27">
+  <h1>The Resonance Hall</h1>
+  <div class="text-small text-muted" style="margin-bottom:12px">Concept study · Three viewpoints in one room</div>
+  <div class="viz-controls" role="group" aria-label="Rendering style">
+    <button type="button" class="btn" data-mode="0">Stone</button>
+    <button type="button" class="btn" data-mode="1">Neon</button>
+    <button type="button" class="btn" data-mode="2">Hybrid</button>
+  </div>
+  <canvas width="840" height="480" style="display:block;width:100%;height:auto;border-radius:8px;margin:10px 0" role="img" aria-label="Perspective sketch of an arched hall and luminous sculpture"></canvas>
+  <div class="viz-controls">
+    <label class="form-label">Viewpoint
+      <select class="form-select" id="hall-view">
+        <option>Lower nave</option><option>High bridge</option><option>Return aisle</option>
+      </select>
+    </label>
+    <label class="form-label">Landmark
+      <select class="form-select" id="hall-art">
+        <option>Torus Nexus</option><option>Fourier Loom</option><option>Lissajous Bloom</option><option>Harmonic Organ</option>
+      </select>
+    </label>
+  </div>
+  <span class="sr-only" aria-live="polite"></span>
+</div>
+<footer class="text-small">
+  <a href="index.html">Play Roof Atlas →</a>
+  <a href="https://github.com/techrote/roof-atlas/blob/main/docs/concept.md">About this study</a>
+</footer>
+</main>
+<script>
+(()=>{
+const root=document.getElementById('atlas-crossing-27'), canvas=root.querySelector('canvas'),ctx=canvas.getContext('2d')
+const view=root.querySelector('#hall-view'),art=root.querySelector('#hall-art'),modes=Array.from(root.querySelectorAll('[data-mode]'))
+const W=canvas.width,H=canvas.height,N=W*H,TAU=Math.PI*2,{sin,cos,min,max,abs,round}=Math
+let mode=2
+function paint(){
+  modes.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===mode)))
+  const title=[modes[mode].textContent,view.value,art.value].join(' · ')
+  canvas.setAttribute('aria-label',title)
+  root.querySelector('span').textContent=title
+  const light=matchMedia('(prefers-color-scheme: light)').matches
+  const neon=mode===1, mix=mode===2
+  const [ex,ey,ez,a,p]=[[.35,1.56,10.96,-.045,.224],[-2.2,5.5,9.85,.26,-.17],[3.45,1.58,24.55,-2.69,.224]][view.selectedIndex]
+  const f=413,dep=new Float32Array(N),img=ctx.createImageData(W,H),pix=img.data
+  const fog=neon?[21,13,52]:[34,55,68],base=neon?[8,5,26]:[18,26,32],shine=light?1.11:1
+  const pal=neon?[[65,212,255],[255,77,202],[145,101,255],[231,247,255]]:mix?[[56,242,225],[255,155,64],[89,156,202],[255,231,155]]:[[167,203,195],[242,156,76],[118,151,164],[255,222,160]]
+  const solids=[[82,100,110],[77,75,74],[118,131,128],[137,92,56],[38,54,69],[89,124,127]]
+  const lines=[]
+  function proj([x,y,z]){
+    x-=ex;y-=ey;z-=ez
+    const xx=x*cos(a)-z*sin(a),zz=x*sin(a)+z*cos(a)
+    return [xx,y*cos(p)-zz*sin(p),zz*cos(p)+y*sin(p)]
+  }
+  function screen([x,y,z]){return [W/2+f*x/z,H/2-f*y/z,1/z]}
+  function cut(a,b){const t=(.18-a[2])/(b[2]-a[2]);return [a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t,.18]}
+  function tri(A,B,C,col,shade){
+    const [x,y,z]=A,u=B[0]-x,v=B[1]-y,r=C[0]-x,s=C[1]-y,D=u*s-v*r
+    if(abs(D)<.001)return
+    const xl=max(0,Math.ceil(min(x,B[0],C[0]))),xr=min(W-1,Math.floor(max(x,B[0],C[0])))
+    const yt=max(0,Math.ceil(min(y,B[1],C[1]))),yb=min(H-1,Math.floor(max(y,B[1],C[1])))
+    for(let j=yt;j<=yb;j++)for(let i=xl;i<=xr;i++){
+      const b=((i-x)*s-(j-y)*r)/D,c=((j-y)*u-(i-x)*v)/D
+      if(b<-.00001||c<-.00001||b+c>1.00001)continue
+      const k=j*W+i,q=z+b*(B[2]-z)+c*(C[2]-z)
+      if(dep[k]>=q)continue
+      dep[k]=q
+      const mist=min(.85,.022/q),grain=((Math.imul(i,374761393)^Math.imul(j,668265263))>>>27)/32
+      const g=(shade+grain*.08)*(neon?.085:1)
+      for(let n=0;n<3;n++)pix[4*k+n]=shine*((base[n]+g*solids[col][n])*(1-mist)+fog[n]*mist)
+      pix[4*k+3]=255
+    }
+  }
+  function line(A,B,id=0,e=1,width=1.35){lines.push([A,B,id,e,width])}
+  function face(verts,col,shade,edge){
+    const t=verts.map(proj),clip=[]
+    for(let i=0;i<4;i++){
+      const b=t[i],d=t[(i+1)%4]
+      if(b[2]>=.18)clip.push(screen(b))
+      if((b[2]>=.18)!==(d[2]>=.18))clip.push(screen(cut(b,d)))
+      if(neon&&edge>=0)line(verts[i],verts[(i+1)%4],edge,.42,1)
+    }
+    for(let i=2;i<clip.length;i++)tri(clip[0],clip[i-1],clip[i],col,shade)
+  }
+  function box(x,y,z,w,h,d,c=0,e=2,k=1){
+    const A=[x,y,z],B=[x+w,y,z],C=[x+w,y,z+d],D=[x,y,z+d]
+    const [E,F,G,J]=[A,B,C,D].map(([x,y,z])=>[x,y+h,z])
+    face([A,B,F,E],c,.58*k,e);face([B,C,G,F],c,.36*k,e);face([C,D,J,G],c,.5*k,e)
+    face([D,A,E,J],c,.45*k,e);face([E,F,G,J],c,.75*k,e);face([A,B,C,D],c,.19*k,e)
+  }
+  const P=(x,y,z)=>[x,y,z]
+  for(let i=-4;i<4;i++)for(let j=0;j<15;j++){
+    const x=2*i,z=j*2
+    face([[x,0,z],[x+2,0,z],[x+2,0,z+2],[x,0,z+2]],i===-1||i===0?5:0,.26+.08*((i+j+4)%2),2)
+    if(!neon){line([x,0,z],[x+2,0,z],2,.15,.9);line([x,0,z],[x,0,z+2],2,.15,.9)}
+  }
+  box(-8,10,0,16,.5,30,0,-1,.45)
+  for(let z of [0,29.8])box(-8,0,z,16,10,.2,4)
+  for(let sign of [-1,1]){
+    const X=sign*4.6
+    box(sign*7.95-.1,0,0,.2,10,30,4)
+    box(sign*6.17-1.7,3.55,0,3.4,.45,30,2)
+    for(let z=2;z<=28;z+=4){
+      for(let k=0;k<6;k++)box(X-.46,k*1.25,z-.46,.92,1.25,.92,k===3?3:0,k===3?1:-1,.86+.14*(k%2))
+      for(let [y,w,h,c] of [[0,1.62,.36,2],[.36,1.28,.35,1],[3.6,1.22,.25,3],[6.7,1.38,.54,3],[7.24,1.84,.38,2],[7.62,2.28,.69,0],[8.31,3.46,.7,2],[9.01,5.6,1,4]]){
+        box(X-w/2,y,z-w*.26,w,h,w*.52,c,c===3?1:2)
+      }
+      for(let offset of [-.38,.38]){
+        const v=[X-sign*.47,.75,z+offset],t=[v[0],6.7,v[2]]
+        line(v,t,0,neon?1:mix?.64:.18,1.8)
+      }
+      for(let j=0;j<2;j++){
+        const x=sign*7.81
+        box(x-.07,j*4.0+1,z+.72,.14,2,2.4,1,1)
+        for(let i=0;i<5;i++)line([x-sign*.12,j*4+1.2,z+1+.45*i],[x-sign*.12,j*4+2.8,z+1+.45*i],1,.74,2)
+      }
+      box(X-sign*.54-.14,2,z-.22,.28,.82,.44,3,1)
+      for(let j of [-.12,0,.12])line([X-sign*.695,2.08,z+j],[X-sign*.695,2.72,z+j],3,1.1,3)
+    }
+    for(let x of [1.79,1.93,3.81])line([x*sign,.01,0],[x*sign,.01,30],x>3?0:1,neon||mix?.78:.46,1.8)
+    for(let z=0;z<30;z+=.6)line([1.8*sign,.02,z],[1.93*sign,.02,z],1,.88,1)
+    for(let j=0;j<5;j++)line([sign*(.33+j*.74),9.98,0],[sign*(.33+j*.74),9.98,30],j%2,neon?.76:.37,1.7)
+  }
+  box(-5,3.48,8.65,10,.52,2.1,2,0)
+  for(let z of [8.68,10.72]){
+    line([-4.1,3.65,z],[4.1,3.65,z],0,1,3)
+    for(let i=-4;i<=4;i++){box(i-.045,4,z-.045,.09,.78,.09,3,1);if(i<4)line([i,4.02,z],[i+1,4.75,z],1,.7)}
+    box(-4.5,4.74,z-.05,9,.07,.1,3,1)
+    line([-4.5,4.83,z],[4.5,4.83,z],1,1,2)
+  }
+  for(let j=0;j<4;j++){
+    const m=2.25-j*.36,y=j*.29
+    box(-m,y,18-m,2*m,.29,2*m,j%2?3:0,2)
+    for(let t of [-1,1]){
+      line([-m,y+.3,18+m*t],[m,y+.3,18+m*t],j%2,.94,1.7)
+      line([t*m,y+.3,18-m],[t*m,y+.3,18+m],j%2,.94,1.7)
+    }
+  }
+  function curve(fn,n,id,e=1,w=1.6){let q=fn(0);for(let i=1;i<=n;i++){const r=fn(TAU*i/n);line(q,r,id,e,w);q=r}}
+  const land=(x,y,z)=>[x,3.96+y,18+z]
+  if(art.selectedIndex===0){
+    function tor(u,v){const r=1.79+.53*cos(v),y=.53*sin(v);return land(r*cos(u),r*sin(u)*.86+y*.51,y*.86-r*sin(u)*.51)}
+    if(mode===0){
+      for(let i=0;i<24;i++)for(let j=0;j<8;j++){
+        const u=TAU*i/24,v=TAU*j/8,l=u+TAU/24-.012,r=v+TAU/8
+        face([tor(u,v),tor(l,v),tor(l,r),tor(u,r)],i%3===0?3:2,.65+.3*sin(u)*cos(v)-.22*sin(v),-1)
+      }
+    }else{
+      for(let i=0;i<32;i++)curve(t=>tor(TAU*i/32,t),16,i%4===0?3:0,.94,1.55)
+      for(let j=0;j<9;j++)curve(t=>tor(t,TAU*j/9),64,1,.92,1.7)
+    }
+  }else if(art.selectedIndex===1){
+    for(let i=-6;i<=6;i++)for(let sign of [-1,1])curve(t=>land(5.6*(t/TAU-.5),i*.15+sign*1.25*sin(2*t+i*.12),.8*cos(t*2+i*.14)*sign),64,sign===1?0:1,.94)
+  }else if(art.selectedIndex===2){
+    for(let i=0;i<9;i++)curve(t=>land(2.3*cos(t*3+i*.14),2.05*sin(t*4),1.65*cos(t*2+i*.12)),144,i%2,.85,1.4)
+  }else{
+    for(let i=-11;i<=11;i++){const x=.21*i,y=1.5*cos(i*.71)+.5,z=18+sin(i*.45)
+      box(x-.07,1.16,z-.07,.14,2.8+y,.14,3,i%2===0?0:1)
+      line([x,1.16,z-.09],[x,3.96+y,z-.09],abs(i)%2,1,3.5)
+      line([x,1.16,z+.09],[x,3.96+y,z+.09],abs(i)%2,1,3.5)
+    }
+  }
+  for(let n=0;n<N;n++)if(!dep[n]){pix.set([...fog,255],4*n)}
+  ctx.putImageData(img,0,0)
+  const layer=document.createElement('canvas');layer.width=W;layer.height=H
+  const pen=layer.getContext('2d');pen.lineCap='round'
+  for(let [A,B,id,e,w] of lines){
+    let a=proj(A),b=proj(B)
+    if(a[2]<.18&&b[2]<.18)continue
+    if(a[2]<.18)a=cut(a,b);if(b[2]<.18)b=cut(b,a)
+    let [x,y,z]=screen(a),[X,Y,Z]=screen(b)
+    if(max(x,X)<0||min(x,X)>=W||max(y,Y)<0||min(y,Y)>=H)continue
+    let n=Math.ceil(max(abs(X-x),abs(Y-y))),visible=false
+    pen.strokeStyle='rgb('+pal[id].join(',')+')';pen.globalAlpha=min(1,e*max(.18,1-(a[2]+b[2])*.013))
+    pen.lineWidth=w;pen.beginPath()
+    for(let i=0;i<=n;i++){
+      let t=i/(n||1),u=x+(X-x)*t,v=y+(Y-y)*t,q=z+(Z-z)*t
+      if(u<0||u>=W||v<0||v>=H||dep[Math.floor(v)*W+Math.floor(u)]>q*1.012+.0005){visible=false;continue}
+      if(visible)pen.lineTo(u,v);else pen.moveTo(u,v)
+      visible=true
+    }
+    pen.stroke()
+  }
+  ctx.save();ctx.globalCompositeOperation='lighter'
+  for(const [blur,amt] of [[13,neon?.92:mix?.8:.2],[3,neon?.85:mix?.7:.2],[0,1]]){
+    ctx.filter=blur?'blur('+blur+'px)':'none';ctx.globalAlpha=amt;ctx.drawImage(layer,0,0)
+  }
+  ctx.restore()
+}
+const key='roof-atlas.resonance-hall.concept.v1'
+function update(){
+  paint()
+  try {
+    localStorage.setItem(key,JSON.stringify({mode,view:view.selectedIndex,art:art.selectedIndex}))
+  } catch {} // Private browsing and downloaded copies may have no storage.
+}
+function restore(){
+  let s
+  try { s=JSON.parse(localStorage.getItem(key)) } catch {}
+  if(s){if([0,1,2].includes(s.mode))mode=s.mode;if([0,1,2].includes(s.view))view.selectedIndex=s.view;if([0,1,2,3].includes(s.art))art.selectedIndex=s.art}
+  paint()
+}
+modes.forEach((b,i)=>b.onclick=()=>{mode=i;update()})
+view.onchange=art.onchange=update
+restore()
+matchMedia('(prefers-color-scheme: light)').addEventListener('change',paint)
+})()
+</script>
+</body>
+</html>

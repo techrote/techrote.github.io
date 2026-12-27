@@ -1,5 +1,15 @@
 # Roof Atlas 008 · The Orrery
 
+## Tideworks · Optional 009 expedition
+
+[Enter Flood Street](https://techrote.github.io/roof-atlas/tideworks/#tideworks) · [Walk and building notes](https://github.com/techrote/roof-atlas/blob/670502be14a45f0ccfefa5bf03d9dc91fd761abb/docs/tideworks.md) · [Gallery](https://github.com/techrote/roof-atlas/tree/670502be14a45f0ccfefa5bf03d9dc91fd761abb/docs/tideworks)
+
+Take the freight lifts between the street, the substation, the viaduct and the rooftop gantry. The trip holds the expedition in memory. Leave Tideworks to resume. The 009 explorer saves to separate keys and can read earlier 008 and 007 progress on this origin.
+
+The two files under `tideworks/` were built from [670502b](https://github.com/techrote/roof-atlas/tree/670502be14a45f0ccfefa5bf03d9dc91fd761abb) with Emscripten 4.0.21. The district includes the later curved steel spans. The first board trial used an earlier build with stepped supports. Both files are self-contained and covered by [SHA256SUMS.txt](SHA256SUMS.txt).
+
+## Original 008 expedition
+
 [Play the expedition](https://techrote.github.io/roof-atlas/) · [Visit the Orrery](https://techrote.github.io/roof-atlas/#orrery) · [Original presentation](https://techrote.github.io/roof-atlas/concept.html) · [008 source and documentation](https://github.com/techrote/roof-atlas/tree/6661a33dd7a3db3336ba6445f529621b102590f7)
 
 Restore power and find two archives in a district to wake its moon. In Resonance Hall, the first moon opens a lift to the roof. Use W/S to walk, A/D to turn, J to read the journal and Space to interact. On touchscreens drag to walk and tap to use a mechanism or open the menu.
