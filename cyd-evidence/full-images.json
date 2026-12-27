@@ -1,6 +1,6 @@
 {
   "readback": "Complete flash compared before reset",
-  "scope": "The published full images were downloaded from GitHub and checked against their release hashes. Each verified write started at offset zero. All 4,194,304 bytes were read back and compared before reset. USB port numbers identify this session only.",
+  "scope": "The 005 and VISI0NS release checks in results used full byte readback. Later 006 and 007 checks are documented separately. USB port numbers identify the recorded sessions only.",
   "results": [
     {
       "port": "COM14",
@@ -235,6 +235,36 @@
         "input_drops": 0,
         "telemetry_drops": 0
       }
+    }
+  },
+  "roof007": {
+    "summary": "The 007 development build started in Resonance Hall on both devices. COM14 received an app-only upgrade over 006. COM19 replaced VISI0NS with the full CI image. Verified recovery copies were retained privately.",
+    "report": "https://github.com/techrote/roof-atlas/blob/56380abcbd6a2d26a2432117ef284e4ec6e4b9fc/docs/COM14-007.md",
+    "measurements": "https://github.com/techrote/roof-atlas/blob/56380abcbd6a2d26a2432117ef284e4ec6e4b9fc/docs/evidence/com14-007.json",
+    "COM14": {
+      "source": "80fb14dd102287c71e8375c9d2bd99d9c73cbd24",
+      "workflow": 52176549713,
+      "utc": "2026-12-27T22:03:25.428320+00:00",
+      "previous": "006",
+      "app_sha256": "32e3047a56a549c479abd0513a6cac197f98d3cd274fee85f0d943bb7d209338",
+      "size": 444048,
+      "readback_ok": true,
+      "protected_verified": true,
+      "backup_verified": true,
+      "sector_bytes": 446464
+    },
+    "COM19": {
+      "source": "80fb14dd102287c71e8375c9d2bd99d9c73cbd24",
+      "workflow": 52176549713,
+      "utc": "2026-12-27T22:43:10.192955+00:00",
+      "previous": "VISI0NS",
+      "full_sha256": "f51f5b738cc14bd7a311765b1998f34ee064185d7210c2ab63a0a692311aeb64",
+      "app_sha256": "32e3047a56a549c479abd0513a6cac197f98d3cd274fee85f0d943bb7d209338",
+      "app_size": 444048,
+      "full_size": 4194304,
+      "app_readback_ok": true,
+      "full_device_digest_ok": true,
+      "backup_verified": true
     }
   }
 }
