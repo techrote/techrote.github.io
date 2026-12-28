@@ -1,12 +1,12 @@
 # Roof Atlas 008 · The Orrery
 
-## Tideworks · Optional 009 expedition
+## Roof Atlas 009 · Tideworks
 
-[Enter Flood Street](https://techrote.github.io/roof-atlas/tideworks/#tideworks) · [Walk and building notes](https://github.com/techrote/roof-atlas/blob/670502be14a45f0ccfefa5bf03d9dc91fd761abb/docs/tideworks.md) · [Gallery](https://github.com/techrote/roof-atlas/tree/670502be14a45f0ccfefa5bf03d9dc91fd761abb/docs/tideworks)
+[Release downloads](https://github.com/techrote/roof-atlas/releases/tag/roof-atlas-009) · [Enter Flood Street](https://techrote.github.io/roof-atlas/tideworks/#tideworks) · [Walk and building notes](https://github.com/techrote/roof-atlas/blob/01dc32884a6b99b1e1f9c1ee1267fd6d94a29b9d/docs/tideworks.md) · [Gallery](https://github.com/techrote/roof-atlas/tree/01dc32884a6b99b1e1f9c1ee1267fd6d94a29b9d/docs/tideworks)
 
 Take the freight lifts between the street, the substation, the viaduct and the rooftop gantry. The trip holds the expedition in memory. Leave Tideworks to resume. The 009 explorer saves to separate keys and can read earlier 008 and 007 progress on this origin.
 
-The two files under `tideworks/` were built from [670502b](https://github.com/techrote/roof-atlas/tree/670502be14a45f0ccfefa5bf03d9dc91fd761abb) with Emscripten 4.0.21. The district includes the later curved steel spans. The first board trial used an earlier build with stepped supports. Both files are self-contained and covered by [SHA256SUMS.txt](SHA256SUMS.txt).
+The two files under `tideworks/` were built from [01dc328](https://github.com/techrote/roof-atlas/tree/01dc32884a6b99b1e1f9c1ee1267fd6d94a29b9d) with Emscripten 4.0.21. The district includes the later curved steel spans. The first board trial used an earlier build with stepped supports. Both files are self-contained and covered by [SHA256SUMS.txt](SHA256SUMS.txt).
 
 ## Original 008 expedition
 
