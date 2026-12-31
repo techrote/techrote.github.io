@@ -68,7 +68,11 @@ try {
   try {
     await page.goto(origin + '/', {waitUntil:'domcontentloaded'});
     const cards = await page.locator('article.card h3').allTextContents();
-    assert.equal(cards.length, 29);
+    assert.equal(cards.length, 30);
+    assert.equal(cards.filter(t => t === 'GLB / P3D → STL').length, 1);
+    const converter = page.locator('#mesh-stl-converter').getByRole('link',{name:'CONVERT',exact:true});
+    assert.equal(await converter.getAttribute('href'),'3dscripts/');
+    assert.equal((await page.request.get(origin+'/3dscripts/')).status(),200);
     assert.equal(await page.locator('.readout-foot span').first().textContent(), cards.length + ' ENTRIES');
     assert.equal(cards.filter(t => t === 'TokenSplurge Arcade').length, 1);
     assert.equal(cards.filter(t => t === 'Roof Atlas').length, 1);
