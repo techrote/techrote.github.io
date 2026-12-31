@@ -1,0 +1,5 @@
+Bundled Google Draco glTF decoder binaries and wrapper.
+Source: three@0.180.0, examples/jsm/libs/draco/gltf/
+Upstream: https://github.com/google/draco (gltf_2.0_draco_extension)
+Distributed under Apache License 2.0 (LICENSE-Draco.txt).
+The vendored files are unchanged from the pinned package.
