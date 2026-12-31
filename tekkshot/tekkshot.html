@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TEKKSHOT | Movement calibration</title><link rel="stylesheet" href="tekkshot.css">
+</head><body>
+<div id="world"></div>
+<header><div><b>TEKKSHOT</b><span> // PRE-ALPHA / SWITCHYARD</span></div><a href="index.html">Websurf classic reference</a></header>
+<section id="telemetry" aria-label="Movement telemetry">
+  <div><strong id="speed">0</strong><small> u/s HORIZONTAL</small></div>
+  <div id="drive">GROUND // SR40</div><div id="stats">Tick 0</div><div id="launch">No launch recorded</div>
+  <div id="identity"></div>
+</section>
+<div class="crosshair" aria-hidden="true">+</div>
+<section id="menu" aria-label="Movement settings">
+ <h1>BUILD SPEED. CARRY THE LINE.</h1><p>First movement slice: independently driven axes, approach-powered first jump, buffered landing and hold-to-bhop. City, combat and aerial tools are not yet implemented.</p>
+ <div class="form">
+ <label>Profile <select id="profile"><option value="tekkshot">Tekkshot / assisted landing</option><option value="classic">Classic donor (same yard)</option></select></label>
+ <label>Simulation <select id="hz"><option>66</option><option>100</option></select> Hz</label>
+ <label>Renderer <select id="backend"><option value="webgpu">WebGPU preferred</option><option value="webgl">WebGL</option></select></label>
+ <label><input type="checkbox" id="lock"> Lock SR50 drive heading</label>
+ <label><input type="checkbox" id="auto" checked> Hold Space to bhop</label>
+ <label>Buffer (s) <input id="buffer" type="number" min="0" max=".3" step=".01" value=".12"></label>
+ <label>Launch gain <input id="gain" type="number" min="0" max="2" step=".1" value=".8"></label>
+ <label>Horizontal bonus limit <input id="horizontal" type="number" min="0" max="200" step="5" value="100"></label>
+ <label>Vertical bonus limit <input id="vertical" type="number" min="0" max="100" step="5" value="40"></label>
+ </div>
+ <p><kbd>W A S D</kbd> steer &nbsp; <kbd>Shift</kbd> SR50 modifier &nbsp; <kbd>Space</kbd> jump &nbsp; <kbd>R</kbd> reset &nbsp; <kbd>Esc</kbd> pause</p>
+ <p class="hint">Try W then W+D, then W+D+Shift, holding until speed stabilises. Turn gently during your run-up and jump. Reverse/side braking and broad approach alignment affect actual speed.</p>
+ <button id="play" disabled>Enter yard (mouse capture)</button><button id="keyboard" disabled>Keyboard-only entry</button>
+ <p id="notice" role="status">Initializing renderer...</p>
+</section>
+<footer id="footer">Movement lab, not a finished game. <a href="index.html">Classic courses unchanged.</a></footer>
+<script type="module" src="tekkshot.mjs"></script>
+</body></html>
